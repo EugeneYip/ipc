@@ -6,6 +6,10 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 
 **Website:** https://eugeneyip.github.io/ipc/
 
+## v2.5.4 — 2026-12-06
+- Batch E: six entries, Visee/FASIO/ESPRIQUE, eight shades, eleven retailer-corroborated JANs. Totals 150 items, 192 shades, 24 brands, 85 JANs. See docs/expansion-v2.5-e.md.
+- Previous 144 entries unchanged; v2.5.3 browser CI and deployment passed.
+
 ## v2.5.3 — 2026-12-06
 - Batch D: five makeup entries, two brands, 15 shade options and 17 retailer-corroborated JANs. Totals 144 items, 184 shades, 21 brands, 74 JANs. Separate shade JAN sources; new base-makeup category. See docs/expansion-v2.5-d.md.
 - Previous 139 entries unchanged; v2.5.2 browser CI and deployment passed.

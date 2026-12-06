@@ -4609,5 +4609,250 @@ const products=[
     "jan": "4909978146207",
     "janSource": "https://www.askul.co.jp/p/EP23493/",
     "spf": "SPF50+ PA++++"
+  },
+  {
+    "id": "visee-nenmaku-fake-rouge-ii",
+    "brand": "Visee",
+    "name": "粘膜感持色唇膏 II",
+    "jp": "ヴィセ ネンマクフェイク ルージュ Ⅱ",
+    "category": "唇彩",
+    "subtype": "唇膏",
+    "price": 1650,
+    "volume": "3.8 g",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/visee/g/gYNRN850/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 官方商店明列含稅售價。",
+    "sourceId": "YNRN850",
+    "url": "https://maison.kose.co.jp/site/visee/g/gYNRN850/",
+    "images": [
+      "https://kose.co.jp/visee/resources/images/vsr/lip/nenmaku_fake_rouge_2/bescos20260624/pc_item_pk850.png?rev=2a2b8e971425d1a42204d65ea90d9acf"
+    ],
+    "shades": [
+      {
+        "code": "BE351",
+        "name": "完熟桃のはにかみ",
+        "jan": "4971710621860",
+        "janSource": "https://www.matsukiyococokara-online.com/store/catalog/product/view/id/4971710621860",
+        "url": "https://maison.kose.co.jp/site/visee/g/gYNRN351/",
+        "image": "https://maison.kose.co.jp/img/goods/9/YNRN351_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "BE352",
+        "name": "桜のハミング",
+        "jan": "4971710621914",
+        "janSource": "https://www.matsukiyococokara-online.com/store/catalog/product/view/id/4971710621914",
+        "url": "https://maison.kose.co.jp/site/visee/g/gYNRN352/",
+        "image": "https://maison.kose.co.jp/img/goods/9/YNRN352_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "RO650",
+        "name": "チェリーのプライド",
+        "jan": "4971710621938",
+        "janSource": "https://www.matsukiyococokara-online.com/store/catalog/product/view/id/4971710621938",
+        "url": "https://maison.kose.co.jp/site/visee/g/gYNRN650/",
+        "image": "https://maison.kose.co.jp/img/goods/9/YNRN650_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "PK850",
+        "name": "うさぎのフィアンセ",
+        "jan": "4971710621877",
+        "janSource": "https://www.matsukiyococokara-online.com/store/catalog/product/view/id/4971710621877",
+        "url": "https://maison.kose.co.jp/site/visee/g/gYNRN850/",
+        "image": "https://maison.kose.co.jp/img/goods/9/YNRN850_tama.png",
+        "imageType": "swatch"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ヴィセ",
+      "Visée"
+    ],
+    "note": "新版 II；僅收錄四個已核對色號，不代表全系列。官方代表圖包含品牌獎項標示，IPC 未另外查證或收錄該獎項。官方商店含稅參考價；JAN 由松本清／Cocokara Fine 商品頁核對。"
+  },
+  {
+    "id": "fasio-film-mascara-skinny",
+    "brand": "FASIO",
+    "name": "極細溫水卸除睫毛膏 01 黑色",
+    "jp": "ファシオ まつパ級 フィルム マスカラ （極細） 01 ブラック",
+    "category": "睫毛膏",
+    "subtype": "睫毛膏",
+    "price": 1320,
+    "volume": "5 g",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/fasio/g/gDXAO001/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 官方商店明列含稅售價。",
+    "sourceId": "DXAO001",
+    "url": "https://maison.kose.co.jp/site/fasio/g/gDXAO001/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/DXAO_main.png"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファシオ"
+    ],
+    "note": "日本官方商店含稅參考售價；JAN 由松本清／Cocokara Fine 商品頁明列資料核對，並非製造商條碼文件。實際門市售價及庫存未確認。",
+    "jan": "4971710580471",
+    "janSource": "https://www.matsukiyococokara-online.com/store/catalog/product/view/id/4971710580471"
+  },
+  {
+    "id": "fasio-mascara-base-clear",
+    "brand": "FASIO",
+    "name": "睫毛打底膏 00 透明",
+    "jp": "ファシオ ハリコシアップ マスカラ下地 00 クリアカラー",
+    "category": "睫毛膏",
+    "subtype": "睫毛膏打底",
+    "price": 1320,
+    "volume": "5.5 mL",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/fasio/g/gDXPY000/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 官方商店明列含稅售價。",
+    "sourceId": "DXPY000",
+    "url": "https://maison.kose.co.jp/site/fasio/g/gDXPY000/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/DXPY000_main.png"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファシオ"
+    ],
+    "note": "日本官方商店含稅參考售價；JAN 由松本清／Cocokara Fine 商品頁明列資料核對，並非製造商條碼文件。實際門市售價及庫存未確認。",
+    "jan": "4971710642612",
+    "janSource": "https://www.matsukiyococokara-online.com/store/catalog/product/view/id/4971710642612"
+  },
+  {
+    "id": "fasio-lash-serum",
+    "brand": "FASIO",
+    "name": "睫毛保養精華",
+    "jp": "ファシオ まつ毛 ハリコシアップ美容液",
+    "category": "保養",
+    "subtype": "睫毛精華",
+    "price": 1320,
+    "volume": "5.5 mL",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/fasio/g/gDXVM/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 官方商店明列含稅售價。",
+    "sourceId": "DXVM",
+    "url": "https://maison.kose.co.jp/site/fasio/g/gDXVM/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/DXVM_main.png"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファシオ"
+    ],
+    "note": "日本官方商店含稅參考售價；JAN 由松本清／Cocokara Fine 商品頁明列資料核對，並非製造商條碼文件。實際門市售價及庫存未確認。",
+    "jan": "4971710586565",
+    "janSource": "https://www.matsukiyococokara-online.com/store/catalog/product/view/id/4971710586565"
+  },
+  {
+    "id": "esprique-lasting-serum-base",
+    "brand": "ESPRIQUE",
+    "name": "持妝精華妝前乳",
+    "jp": "エスプリーク ラスティング セラム ベース",
+    "category": "底妝",
+    "subtype": "妝前乳",
+    "price": 2970,
+    "volume": "25 g",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMLQM001/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 官方商店明列含稅售價。",
+    "sourceId": "MLQM001",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMLQM001/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MLQM001_main.png"
+    ],
+    "shades": [
+      {
+        "code": "01",
+        "name": "ピンクベージュ",
+        "jan": "4971710624311",
+        "janSource": "https://www.matsukiyococokara-online.com/store/catalog/product/view/id/4971710624311",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMLQM001/",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLQM001_MLQN001_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "02",
+        "name": "ラベンダー",
+        "jan": "4971710624328",
+        "janSource": "https://www.matsukiyococokara-online.com/store/catalog/product/view/id/4971710624328",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMLQM002/",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLQM002_MLQN002_tama.png",
+        "imageType": "swatch"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "日本官方商店含稅參考售價；JAN 由松本清／Cocokara Fine 商品頁明列資料核對，並非製造商條碼文件。實際門市售價及庫存未確認。"
+  },
+  {
+    "id": "esprique-triple-moisture-primer",
+    "brand": "ESPRIQUE",
+    "name": "三重保濕妝前乳",
+    "jp": "エスプリーク トリプル モイスチュア プライマー",
+    "category": "底妝",
+    "subtype": "妝前乳",
+    "price": 2970,
+    "volume": "30 g",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMLZE001/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 官方商店明列含稅售價。",
+    "sourceId": "MLZE001",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMLZE001/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MLZE001_main.png",
+      "https://maison.kose.co.jp/img/goods/L/MLZE002_main.png"
+    ],
+    "shades": [
+      {
+        "code": "01",
+        "name": "ベージュ",
+        "jan": "4971710585322",
+        "janSource": "https://www.matsukiyococokara-online.com/store/catalog/product/view/id/4971710585322",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMLZE001/",
+        "image": "https://maison.kose.co.jp/img/goods/L/MLZE001_main.png",
+        "imageType": "package"
+      },
+      {
+        "code": "02",
+        "name": "ラベンダー",
+        "jan": "4971710585339",
+        "janSource": "https://www.matsukiyococokara-online.com/store/catalog/product/view/id/4971710585339",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMLZE002/",
+        "image": "https://maison.kose.co.jp/img/goods/L/MLZE002_main.png",
+        "imageType": "package"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "官方商店含稅參考價；色號圖為商品外觀，非實際試色。JAN 由松本清／Cocokara Fine 商品頁核對。"
   }
 ];
