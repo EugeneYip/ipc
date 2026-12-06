@@ -6,6 +6,11 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 
 **Website:** https://eugeneyip.github.io/ipc/
 
+## v2.1.0 — 2026-12-06
+- Verified @cosme award index: 16 award records, 5 series, 6 linked catalog entries. Year and award-kind filters, product-level evidence links, award directory, distinct sales awards, no live ranks or scores. Original IPSA and current e version not conflated.
+- Existing 100 products, 169 shades, 12 brands, 18 JANs, 10 listing-only entries and shopping data unchanged.
+- See docs/awards-v2.1.md; new awards tests and expanded browser smoke.
+
 ## v2.0.0 — 2026-12-06
 - Four navigable workspaces: Discover, Brands, In-store, My collection. Redesigned mobile navigation, brand profiles, personal summaries, recent history, three-item comparison, shareable product/shade links, official retailer/award resource links.
 - New pure catalog indexes and query layer; new workspace controller. Existing 100 products, 169 shades, 12 brands, 18 JANs, 10 discovery records and personal data formats preserved. No account/backend/runtime dependency. Recent and comparison are independent local UI preferences, not part of v1 backup.

@@ -19,6 +19,7 @@ jobs:
           node tests/validate.cjs
           node tests/functional.cjs
           node tests/catalog.cjs
+          node tests/awards.cjs
           node --check workspace.js
           node --check scanner.js
       - name: Install browser test dependency

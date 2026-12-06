@@ -24,7 +24,7 @@ function createCatalog(products, discovery) {
     const words=normalize(f.query).trim().split(/\s+/).filter(Boolean);
     const out=(f.brand?brandIndex.get(f.brand)||[]:products).filter(p=>
       (!f.category||p.category===f.category)&&(!f.subtype||p.subtype===f.subtype)&&(!f.package||(p.package||'standard')===f.package)&&
-      (!f.band||band(p)===f.band)&&(!f.favorites||f.favorites.has(p.id))&&(!f.listed||f.listed.has(p.id))&&words.every(w=>searchIndex.get(p.id).includes(w)));
+      (!f.awardIds||f.awardIds.has(p.id))&&(!f.band||band(p)===f.band)&&(!f.favorites||f.favorites.has(p.id))&&(!f.listed||f.listed.has(p.id))&&words.every(w=>searchIndex.get(p.id).includes(w)));
     if(f.sort==='name')out.sort((a,b)=>a.name.localeCompare(b.name,'zh-Hant-TW'));
     else if(f.sort==='brand')out.sort((a,b)=>a.brand.localeCompare(b.brand)||a.name.localeCompare(b.name,'zh-Hant-TW'));
     else if(f.sort==='asc'||f.sort==='desc')out.sort((a,b)=>(f.sort==='asc'?1:-1)*(a.price-b.price));
