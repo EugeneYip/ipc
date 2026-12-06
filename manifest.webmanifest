@@ -1,11 +1,11 @@
 {
-  "name": "IPC｜日本彩妝與保養",
+  "name": "IPC｜日本美妝購物指南",
   "short_name": "IPC",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#faf5f7",
-  "theme_color": "#75464e",
+  "background_color": "#f7f4f2",
+  "theme_color": "#713f4a",
   "lang": "zh-Hant-TW",
   "icons": [
     {

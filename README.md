@@ -6,6 +6,11 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 
 **Website:** https://eugeneyip.github.io/ipc/
 
+## v2.0.0 — 2026-12-06
+- Four navigable workspaces: Discover, Brands, In-store, My collection. Redesigned mobile navigation, brand profiles, personal summaries, recent history, three-item comparison, shareable product/shade links, official retailer/award resource links.
+- New pure catalog indexes and query layer; new workspace controller. Existing 100 products, 169 shades, 12 brands, 18 JANs, 10 discovery records and personal data formats preserved. No account/backend/runtime dependency. Recent and comparison are independent local UI preferences, not part of v1 backup.
+- Domain and functional tests plus expanded real-browser acceptance. See docs/architecture-v2.md.
+
 ## v1.9.0 — 2026-12-06
 - 100 detailed entries, 169 shades, 12 brands, 18 JANs, 10 discovery entries. Three CANMAKE promotions and six Curél SKUs; prior 91 entries unchanged. 100-item milestone reached (includes independent packaging variants).
 - Compact text-only list view, Japanese names, persistent view preference. Product detail photos remain available. Curél price source link added to details; price and stock caveats retained.

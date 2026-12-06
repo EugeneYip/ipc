@@ -80,3 +80,7 @@ Remaining: CANMAKE full coverage, CEZANNE other categories, remaining Hada Labo 
 
 ## Phase IX — 2026-12-06
 100 detailed entries / 169 shades / 10 discovery entries. Six Curél SKUs and three CANMAKE promotions; first 100-item milestone. See [v1.9](v1.9.md).
+
+
+## v2.0 architecture — 2026-12-06
+100 detailed items / 169 shades / 12 brands / 18 JANs / 10 discovery entries unchanged. See [architecture](architecture-v2.md).
