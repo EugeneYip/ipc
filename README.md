@@ -6,6 +6,12 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 
 **Website:** https://eugeneyip.github.io/ipc/
 
+## v1.5.0 — 2026-12-06
+- 72 items, 116 shades, 9 brands; added Curél (3), DECORTÉ (4), KATE Lip Monster (one series, four verified shades). Earlier 64 product records unchanged.
+- Exact JAN lookup for seven manufacturer-confirmed codes; checksum, fullwidth normalization, shade selection; no camera scanning or inferred JANs.
+- Price bands and reference price per 100 g/mL, explicitly unit-specific. No live shop prices or inventory. KATE package photos not swatches; selected shades only.
+- See docs/identification.md for official sources and deferred coverage.
+
 ## v1.4.0 — 2026-12-06
 - 64 items, 112 shades, 6 brands, 10 categories. Added ANESSA (3) and excel (3, including 10 shade variants). Prior 58 records unchanged.
 - Store companion: official store links (Tokyo, Osaka, Nagoya), Tokyo floor map and brand listings, ten exact catalog series verified on Tokyo retailer lists (not real-time stock); optional filter. No unverified store availability claims.

@@ -1,0 +1,17 @@
+# v1.5 identification evidence — 2026-12-06
+Official price and product sources. JANs explicitly listed in My Kao Mall product details; no numeric URL inference. All new image links opened at their sources. Images not rehosted. DECORTÉ official online boutique prices current at check; source photos may depict award emblems but no award ranking is independently asserted. KATE price from https://www.nomorerules.net/pickup/lip_monster/ ; partial four-shade coverage, no physical inventory claim.
+
+- Curél | キュレル 潤浸保湿 フェイスクリーム | 40 g | ¥2970 | https://www.kao-kirei.com/ja/item/kbb/curel/4901301236210/ | https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3Aa7546f45-dd19-4cb4-a312-f4957a69102e/as/GG01.jpg?auto-format=false&t=1 | JAN 4901301236210
+- Curél | キュレル 潤浸保湿 フェイスクリーム 70g | 70 g | ¥4950 | https://www.kao-kirei.com/ja/item/kbb/curel/4901301450555/ | https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3A6cf1bd51-d42b-49c1-8c2c-8490acc2d696/as/GG01.jpg?auto-format=false&t=1 | JAN 4901301450555
+- Curél | キュレル ディープモイスチャースプレー 150g | 150 g | ¥1980 | https://www.kao-kirei.com/ja/item/kbb/curel/4901301382320/ | https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3Abe3afda3-c455-4d10-9a1e-f155a5ecfe24/as/GG01.jpg?auto-format=false&t=1 | JAN 4901301382320
+- DECORTÉ | リポソーム アドバンスト リペアセラム | 30 mL | ¥8800 | https://www.decorte.com/site/g/gJVAI/ | https://www.decorte.com/img/goods/L/JVAI_bestcosme261120_500x600.png
+- DECORTÉ | リポソーム アドバンスト リペアセラム | 50 mL | ¥13200 | https://www.decorte.com/site/g/gJVAN/ | https://www.decorte.com/img/goods/L/JVAN_bestcosme261120_500x600.png
+- DECORTÉ | リポソーム アドバンスト リペアクリーム | 50 g | ¥12100 | https://www.decorte.com/site/g/gJVAW/ | https://www.decorte.com/img/goods/L/JVAW_bestcosme251219_500x600.png
+- DECORTÉ | リポソーム アドバンスト リペアリップセラム | 7 g | ¥8800 | https://www.decorte.com/site/g/gJVAK/ | https://www.decorte.com/img/goods/L/JVAK_500x600.png
+- KATE | ケイト リップモンスター | 3 g | ¥1540 | https://www.nomorerules.net/pickup/lip_monster/ | https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3A0930dc7d-c010-45a1-aeb4-246cdd5a692d/as/GG01.jpg?auto-format=false&t=1
+  - 02 Pink banana | JAN 4973167820186 | https://www.kao-kirei.com/ja/item/kbb/kate/4973167820186/ | https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3A0930dc7d-c010-45a1-aeb4-246cdd5a692d/as/GG01.jpg?auto-format=false&t=1
+  - 03 陽炎 | JAN 4973167820193 | https://www.kao-kirei.com/ja/item/kbb/kate/4973167820193/ | https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3Aecf9b961-c75e-4605-858d-2e47c90dfbfe/as/GG01.jpg?auto-format=false&t=1
+  - 05 ダークフィグ | JAN 4973167820247 | https://www.kao-kirei.com/ja/item/kbb/kate/4973167820247/ | https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3A33b364b0-e2d6-445f-8d89-8f6ba105ad2a/as/GG01.jpg?auto-format=false&t=1
+  - 07 ラスボス | JAN 4973167820308 | https://www.kao-kirei.com/ja/item/kbb/kate/4973167820308/ | https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3A99d7f9ee-4cf7-4b63-8647-fad12f7d22ff/as/GG01.jpg?auto-format=false&t=1
+
+Known limitations: 7 JANs only, no camera, no full physical inventory, existing 64 records not re-audited. @cosme retail data unchanged. Public site inaccessible via web reader this turn, browser QA remains outstanding. Product image permission still to be assessed.

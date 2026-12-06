@@ -1,4 +1,4 @@
-/* IPC v1.4: source-linked product data. */
+/* IPC v1.5: source-linked catalog; JANs only when manufacturer explicitly confirms. */
 const products=[
   {
     "id": "cream-cheek",
@@ -1963,5 +1963,261 @@ const products=[
     "availability": "not-checked",
     "package": "standard",
     "sourceId": "excel-skinny-rich-shadow-n"
+  },
+  {
+    "id": "curel-face-cream-40",
+    "brand": "Curél",
+    "name": "Curél 潤浸保濕乳霜",
+    "jp": "キュレル 潤浸保湿 フェイスクリーム",
+    "category": "保養",
+    "subtype": "乳霜",
+    "price": 2970,
+    "priceType": "official-store",
+    "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236210/",
+    "images": [
+      "https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3Aa7546f45-dd19-4cb4-a312-f4957a69102e/as/GG01.jpg?auto-format=false&t=1"
+    ],
+    "shades": [],
+    "volume": "40 g",
+    "package": "standard",
+    "jan": "4901301236210",
+    "sourceId": "4901301236210",
+    "aliases": [
+      "珂潤",
+      "Curel",
+      "キュレル"
+    ],
+    "note": "日本分類：醫藥部外品。",
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked"
+  },
+  {
+    "id": "curel-face-cream-70",
+    "brand": "Curél",
+    "name": "Curél 潤浸保濕乳霜・大容量",
+    "jp": "キュレル 潤浸保湿 フェイスクリーム 70g",
+    "category": "保養",
+    "subtype": "乳霜",
+    "price": 4950,
+    "priceType": "official-store",
+    "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301450555/",
+    "images": [
+      "https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3A6cf1bd51-d42b-49c1-8c2c-8490acc2d696/as/GG01.jpg?auto-format=false&t=1"
+    ],
+    "shades": [],
+    "volume": "70 g",
+    "package": "large",
+    "jan": "4901301450555",
+    "sourceId": "4901301450555",
+    "aliases": [
+      "珂潤",
+      "Curel",
+      "キュレル"
+    ],
+    "note": "日本分類：醫藥部外品。",
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked"
+  },
+  {
+    "id": "curel-deep-moisture-spray-150",
+    "brand": "Curél",
+    "name": "Curél 深層保濕噴霧",
+    "jp": "キュレル ディープモイスチャースプレー 150g",
+    "category": "保養",
+    "subtype": "化妝水",
+    "price": 1980,
+    "priceType": "official-store",
+    "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301382320/",
+    "images": [
+      "https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3Abe3afda3-c455-4d10-9a1e-f155a5ecfe24/as/GG01.jpg?auto-format=false&t=1"
+    ],
+    "shades": [],
+    "volume": "150 g",
+    "package": "standard",
+    "jan": "4901301382320",
+    "sourceId": "4901301382320",
+    "aliases": [
+      "珂潤",
+      "Curel",
+      "キュレル"
+    ],
+    "note": "日本分類：醫藥部外品。加壓噴霧，航空攜帶規定請另向航空公司確認。",
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked"
+  },
+  {
+    "id": "decorte-liposome-serum-30",
+    "brand": "DECORTÉ",
+    "name": "黛珂超微脂修護精華・30 mL",
+    "jp": "リポソーム アドバンスト リペアセラム",
+    "category": "保養",
+    "subtype": "精華液",
+    "price": 8800,
+    "priceType": "official-store",
+    "url": "https://www.decorte.com/site/g/gJVAI/",
+    "images": [
+      "https://www.decorte.com/img/goods/L/JVAI_bestcosme261120_500x600.png"
+    ],
+    "shades": [],
+    "volume": "30 mL",
+    "package": "standard",
+    "sourceId": "JVAI",
+    "aliases": [
+      "DECORTE",
+      "黛珂",
+      "コスメデコルテ",
+      "Liposome Advanced"
+    ],
+    "note": "官方線上精品店含稅單次售價；不代表實體店庫存。",
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked"
+  },
+  {
+    "id": "decorte-liposome-serum-50",
+    "brand": "DECORTÉ",
+    "name": "黛珂超微脂修護精華・50 mL",
+    "jp": "リポソーム アドバンスト リペアセラム",
+    "category": "保養",
+    "subtype": "精華液",
+    "price": 13200,
+    "priceType": "official-store",
+    "url": "https://www.decorte.com/site/g/gJVAN/",
+    "images": [
+      "https://www.decorte.com/img/goods/L/JVAN_bestcosme261120_500x600.png"
+    ],
+    "shades": [],
+    "volume": "50 mL",
+    "package": "large",
+    "sourceId": "JVAN",
+    "aliases": [
+      "DECORTE",
+      "黛珂",
+      "コスメデコルテ",
+      "Liposome Advanced"
+    ],
+    "note": "官方線上精品店含稅單次售價；不代表實體店庫存。",
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked"
+  },
+  {
+    "id": "decorte-liposome-cream",
+    "brand": "DECORTÉ",
+    "name": "黛珂超微脂修護乳霜",
+    "jp": "リポソーム アドバンスト リペアクリーム",
+    "category": "保養",
+    "subtype": "乳霜",
+    "price": 12100,
+    "priceType": "official-store",
+    "url": "https://www.decorte.com/site/g/gJVAW/",
+    "images": [
+      "https://www.decorte.com/img/goods/L/JVAW_bestcosme251219_500x600.png"
+    ],
+    "shades": [],
+    "volume": "50 g",
+    "package": "standard",
+    "sourceId": "JVAW",
+    "aliases": [
+      "DECORTE",
+      "黛珂",
+      "コスメデコルテ",
+      "Liposome Advanced"
+    ],
+    "note": "官方線上精品店含稅單次售價；不代表實體店庫存。",
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked"
+  },
+  {
+    "id": "decorte-liposome-lip-serum",
+    "brand": "DECORTÉ",
+    "name": "黛珂超微脂修護唇部精華",
+    "jp": "リポソーム アドバンスト リペアリップセラム",
+    "category": "保養",
+    "subtype": "唇部保養",
+    "price": 8800,
+    "priceType": "official-store",
+    "url": "https://www.decorte.com/site/g/gJVAK/",
+    "images": [
+      "https://www.decorte.com/img/goods/L/JVAK_500x600.png"
+    ],
+    "shades": [],
+    "volume": "7 g",
+    "package": "standard",
+    "sourceId": "JVAK",
+    "aliases": [
+      "DECORTE",
+      "黛珂",
+      "コスメデコルテ",
+      "Liposome Advanced"
+    ],
+    "note": "官方線上精品店含稅單次售價；不代表實體店庫存。",
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked"
+  },
+  {
+    "id": "kate-lip-monster",
+    "brand": "KATE",
+    "name": "怪獸級持色唇膏",
+    "jp": "ケイト リップモンスター",
+    "category": "唇彩",
+    "subtype": "唇膏",
+    "price": 1540,
+    "priceType": "official-store",
+    "url": "https://www.nomorerules.net/pickup/lip_monster/",
+    "images": [
+      "https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3A0930dc7d-c010-45a1-aeb4-246cdd5a692d/as/GG01.jpg?auto-format=false&t=1"
+    ],
+    "shades": [
+      {
+        "code": "02",
+        "name": "Pink banana",
+        "jan": "4973167820186",
+        "url": "https://www.kao-kirei.com/ja/item/kbb/kate/4973167820186/",
+        "image": "https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3A0930dc7d-c010-45a1-aeb4-246cdd5a692d/as/GG01.jpg?auto-format=false&t=1",
+        "imageType": "package"
+      },
+      {
+        "code": "03",
+        "name": "陽炎",
+        "jan": "4973167820193",
+        "url": "https://www.kao-kirei.com/ja/item/kbb/kate/4973167820193/",
+        "image": "https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3Aecf9b961-c75e-4605-858d-2e47c90dfbfe/as/GG01.jpg?auto-format=false&t=1",
+        "imageType": "package"
+      },
+      {
+        "code": "05",
+        "name": "ダークフィグ",
+        "jan": "4973167820247",
+        "url": "https://www.kao-kirei.com/ja/item/kbb/kate/4973167820247/",
+        "image": "https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3A33b364b0-e2d6-445f-8d89-8f6ba105ad2a/as/GG01.jpg?auto-format=false&t=1",
+        "imageType": "package"
+      },
+      {
+        "code": "07",
+        "name": "ラスボス",
+        "jan": "4973167820308",
+        "url": "https://www.kao-kirei.com/ja/item/kbb/kate/4973167820308/",
+        "image": "https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3A99d7f9ee-4cf7-4b63-8647-fad12f7d22ff/as/GG01.jpg?auto-format=false&t=1",
+        "imageType": "package"
+      }
+    ],
+    "volume": "3 g",
+    "package": "standard",
+    "sourceId": "lip-monster",
+    "aliases": [
+      "Lip Monster",
+      "怪獸唇膏",
+      "ケイト"
+    ],
+    "note": "目前選錄 02、03、05、07 四色；官網另列其他色號、網路限定及未上市品項。色號圖片為官方外盒，不是實際試色。",
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked"
   }
 ];
