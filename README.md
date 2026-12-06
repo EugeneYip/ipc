@@ -6,6 +6,10 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 
 **Website:** https://eugeneyip.github.io/ipc/
 
+## v2.5.3 — 2026-12-06
+- Batch D: five makeup entries, two brands, 15 shade options and 17 retailer-corroborated JANs. Totals 144 items, 184 shades, 21 brands, 74 JANs. Separate shade JAN sources; new base-makeup category. See docs/expansion-v2.5-d.md.
+- Previous 139 entries unchanged; v2.5.2 browser CI and deployment passed.
+
 ## v2.5.2 — 2026-12-06
 - Expansion batch C: 16 ELIXIR items and JANs, 7 matched package groups. Totals 139 entries, 169 shades, 19 brands, 57 JANs. July 30, 2026 official revised prices. See docs/expansion-v2.5-c.md.
 - Previous 123 entries retained; v2.5.1 browser CI and deployment succeeded.

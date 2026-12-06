@@ -108,3 +108,6 @@ Existing catalog unchanged; local scanner fallback. See [scanner](scanner-v2.4.m
 
 ## v2.5 batch C
 139 entries, 169 shades, 19 brands, 57 JANs, 10 discovery entries. See [expansion evidence](expansion-v2.5-c.md).
+
+## v2.5 batch D
+144 entries, 184 shades, 21 brands, 74 JANs, 10 discovery entries. See [expansion evidence](expansion-v2.5-d.md).

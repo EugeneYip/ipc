@@ -4327,5 +4327,287 @@ const products=[
       "アドバンスド"
     ],
     "note": "官方含稅參考價（2026-07-30 起）；各店實際售價、庫存及販售狀態未確認。 補充包須搭配相同款式的適用容器。"
+  },
+  {
+    "id": "maquillage-essence-rouge",
+    "brand": "MAQuillAGE",
+    "name": "心機星魅精華唇膏",
+    "jp": "マキアージュ ドラマティックエッセンスルージュ",
+    "category": "唇彩",
+    "subtype": "唇膏",
+    "price": 3300,
+    "volume": "4 g",
+    "package": "standard",
+    "priceType": "brand",
+    "priceSource": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&sweb_shohin_cd=4909978146023",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "資生堂官方 Beauty Key 型錄明列含稅參考小售價格。",
+    "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&sweb_shohin_cd=4909978146023",
+    "images": [
+      "https://www.shiseido.co.jp/resources/sw/products/img/20260129/SHOHIN_PL_C1_G98601_L.jpg",
+      "https://www.shiseido.co.jp/resources/sw/products/img/20260129/SHOHIN_PL_C2_G98601_L.jpg"
+    ],
+    "shades": [
+      {
+        "code": "PK700",
+        "name": "飾らない主張",
+        "jan": "4909978237813",
+        "janSource": "https://www.matsukiyococokara-online.com/store/catalog/product/view/id/4909978237813",
+        "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&sweb_shohin_cd=4909978146023",
+        "image": "https://www.shiseido.co.jp/resources/sw/products/img/20250421/IRODAMA120_4909978237813.jpg",
+        "imageType": "swatch"
+      },
+      {
+        "code": "RD500",
+        "name": "ココロ躍る方へ",
+        "jan": "4909978237820",
+        "janSource": "https://www.matsukiyococokara-online.com/store/catalog/product/view/id/4909978237820",
+        "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&sweb_shohin_cd=4909978146023",
+        "image": "https://www.shiseido.co.jp/resources/sw/products/img/20250421/IRODAMA120_4909978237820.jpg",
+        "imageType": "swatch"
+      },
+      {
+        "code": "BR300",
+        "name": "マイルール",
+        "jan": "4909978237837",
+        "janSource": "https://www.matsukiyococokara-online.com/store/catalog/product/view/id/4909978237837",
+        "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&sweb_shohin_cd=4909978146023",
+        "image": "https://www.shiseido.co.jp/resources/sw/products/img/20250421/IRODAMA120_4909978237837.jpg",
+        "imageType": "swatch"
+      },
+      {
+        "code": "OR301",
+        "name": "レイジータイム",
+        "jan": "4909978146078",
+        "janSource": "https://www.nanohana-mall.jp/c/brands/mline/maquillage/4909978146023",
+        "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&sweb_shohin_cd=4909978146023",
+        "image": "https://www.shiseido.co.jp/resources/sw/products/img/20240902/IRODAMA120_4909978146078.jpg",
+        "imageType": "swatch"
+      },
+      {
+        "code": "RS301",
+        "name": "かけひきの瞬間",
+        "jan": "4909978146023",
+        "janSource": "https://www.nanohana-mall.jp/c/brands/mline/maquillage/4909978146023",
+        "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&sweb_shohin_cd=4909978146023",
+        "image": "https://www.shiseido.co.jp/resources/sw/products/img/20240902/IRODAMA120_4909978146023.jpg",
+        "imageType": "swatch"
+      },
+      {
+        "code": "RD401",
+        "name": "無邪気な誘惑",
+        "jan": "4909978146054",
+        "janSource": "https://www.nanohana-mall.jp/c/brands/mline/maquillage/4909978146023",
+        "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&sweb_shohin_cd=4909978146023",
+        "image": "https://www.shiseido.co.jp/resources/sw/products/img/20240902/IRODAMA120_4909978146054.jpg",
+        "imageType": "swatch"
+      },
+      {
+        "code": "RS501",
+        "name": "7センチのヒールで",
+        "jan": "4909978146047",
+        "janSource": "https://www.nanohana-mall.jp/c/brands/mline/maquillage/4909978146023",
+        "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&sweb_shohin_cd=4909978146023",
+        "image": "https://www.shiseido.co.jp/resources/sw/products/img/20240902/IRODAMA120_4909978146047.jpg",
+        "imageType": "swatch"
+      },
+      {
+        "code": "RD301",
+        "name": "また会う約束",
+        "jan": "4909978146061",
+        "janSource": "https://www.nanohana-mall.jp/c/brands/mline/maquillage/4909978146023",
+        "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&sweb_shohin_cd=4909978146023",
+        "image": "https://www.shiseido.co.jp/resources/sw/products/img/20240902/IRODAMA120_4909978146061.jpg",
+        "imageType": "swatch"
+      },
+      {
+        "code": "BE701",
+        "name": "ウィスパートーク",
+        "jan": "4909978146085",
+        "janSource": "https://www.nanohana-mall.jp/c/brands/mline/maquillage/4909978146023",
+        "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&sweb_shohin_cd=4909978146023",
+        "image": "https://www.shiseido.co.jp/resources/sw/products/img/20240902/IRODAMA120_4909978146085.jpg",
+        "imageType": "swatch"
+      },
+      {
+        "code": "PK301",
+        "name": "未来予想",
+        "jan": "4909978146030",
+        "janSource": "https://www.nanohana-mall.jp/c/brands/mline/maquillage/4909978146023",
+        "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&sweb_shohin_cd=4909978146023",
+        "image": "https://www.shiseido.co.jp/resources/sw/products/img/20240902/IRODAMA120_4909978146030.jpg",
+        "imageType": "swatch"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "マキアージュ",
+      "心機彩妝"
+    ],
+    "note": "日本官方含稅參考價；實際店價及庫存未確認。JAN 由日本零售商明列資料交叉核對。"
+  },
+  {
+    "id": "maquillage-skin-sensor-neo",
+    "brand": "MAQuillAGE",
+    "name": "心機星魅控油妝前乳 NEO",
+    "jp": "マキアージュ ドラマティックスキンセンサーベース NEO",
+    "category": "底妝",
+    "subtype": "妝前乳",
+    "price": 2970,
+    "volume": "25 mL",
+    "package": "standard",
+    "priceType": "brand",
+    "priceSource": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&shohin_pl_c_cd=G60301",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "資生堂官方 Beauty Key 型錄明列含稅參考小售價格。",
+    "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&shohin_pl_c_cd=G60301",
+    "images": [
+      "https://www.shiseido.co.jp/resources/sw/products/img/20231221/SHOHIN_PL_C1_G60301_L.jpg"
+    ],
+    "shades": [
+      {
+        "code": "beige",
+        "name": "ヌーディーベージュ",
+        "jan": "4909978145941",
+        "janSource": "https://ainz-tulpe.jp/products/4909978145941",
+        "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&shohin_pl_c_cd=G60301",
+        "image": "https://www.shiseido.co.jp/resources/sw/products/img/20221222/IRODAMA120_4909978145941.jpg",
+        "imageType": "swatch"
+      },
+      {
+        "code": "lavender",
+        "name": "ラベンダー",
+        "jan": "4909978145958",
+        "janSource": "https://ainz-tulpe.jp/products/4909978145941",
+        "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&shohin_pl_c_cd=G60301",
+        "image": "https://www.shiseido.co.jp/resources/sw/products/img/20221222/IRODAMA120_4909978145958.jpg",
+        "imageType": "swatch"
+      },
+      {
+        "code": "mint",
+        "name": "ミント",
+        "jan": "4909978201227",
+        "janSource": "https://ainz-tulpe.jp/products/4909978145941",
+        "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&shohin_pl_c_cd=G60301",
+        "image": "https://www.shiseido.co.jp/resources/sw/products/img/20231221/IRODAMA120_4909978201227.jpg",
+        "imageType": "swatch"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "マキアージュ",
+      "心機彩妝"
+    ],
+    "note": "日本官方含稅參考價；實際店價及庫存未確認。JAN 由日本零售商明列資料交叉核對。",
+    "spf": "SPF50+ PA++++"
+  },
+  {
+    "id": "maquillage-cover-jelly-bb",
+    "brand": "MAQuillAGE",
+    "name": "心機星魅遮瑕水凝 BB 霜",
+    "jp": "マキアージュ ドラマティック カバージェリー BB",
+    "category": "底妝",
+    "subtype": "BB 霜",
+    "price": 3080,
+    "volume": "30 g",
+    "package": "standard",
+    "priceType": "brand",
+    "priceSource": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&shohin_pl_c_cd=F73301",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "資生堂官方 Beauty Key 型錄明列含稅參考小售價格。",
+    "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&shohin_pl_c_cd=F73301",
+    "images": [
+      "https://www.shiseido.co.jp/resources/sw/products/img/20251127/SHOHIN_PL_C1_F73301_L.jpg"
+    ],
+    "shades": [
+      {
+        "code": "light",
+        "name": "ライトベージュ",
+        "jan": "4909978122874",
+        "janSource": "https://ainz-tulpe.jp/products/4909978122874",
+        "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&shohin_pl_c_cd=F73301",
+        "image": "https://www.shiseido.co.jp/resources/sw/products/img/20210803/IRODAMA120_4909978122874.jpg",
+        "imageType": "swatch"
+      },
+      {
+        "code": "medium",
+        "name": "ミディアムベージュ",
+        "jan": "4909978126391",
+        "janSource": "https://ainz-tulpe.jp/products/4909978122874",
+        "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&shohin_pl_c_cd=F73301",
+        "image": "https://www.shiseido.co.jp/resources/sw/products/img/20210803/IRODAMA120_4909978126391.jpg",
+        "imageType": "swatch"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "マキアージュ",
+      "心機彩妝"
+    ],
+    "note": "日本官方含稅參考價；實際店價及庫存未確認。JAN 由日本零售商明列資料交叉核對。",
+    "spf": "SPF50+ PA+++"
+  },
+  {
+    "id": "maquillage-nude-jelly-bb",
+    "brand": "MAQuillAGE",
+    "name": "心機星魅裸妝水凝 BB 霜",
+    "jp": "マキアージュ ドラマティック ヌードジェリー BB",
+    "category": "底妝",
+    "subtype": "BB 霜",
+    "price": 3080,
+    "volume": "30 g",
+    "package": "standard",
+    "priceType": "brand",
+    "priceSource": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&sweb_shohin_cd=4909978121631",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "資生堂官方 Beauty Key 型錄明列含稅參考小售價格。",
+    "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&sweb_shohin_cd=4909978121631",
+    "images": [
+      "https://www.shiseido.co.jp/resources/sw/products/img/20251127/SHOHIN_PL_C1_F38901_L.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "マキアージュ",
+      "心機彩妝"
+    ],
+    "note": "日本官方含稅參考價；實際店價及庫存未確認。JAN 由日本零售商明列資料交叉核對。",
+    "jan": "4909978121631",
+    "janSource": "https://ainz-tulpe.jp/products/4909978121631",
+    "spf": "SPF50+ PA+++"
+  },
+  {
+    "id": "integrate-suppin-tone-up-uv",
+    "brand": "INTEGRATE",
+    "name": "素顏亮白 UV 妝前乳",
+    "jp": "インテグレート すっぴんメイカー トーンアップUV",
+    "category": "底妝",
+    "subtype": "妝前乳",
+    "price": 1540,
+    "volume": "25 mL",
+    "package": "standard",
+    "priceType": "brand",
+    "priceSource": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&sweb_shohin_cd=4909978146207",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "資生堂官方 Beauty Key 型錄明列含稅參考小售價格。",
+    "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&sweb_shohin_cd=4909978146207",
+    "images": [
+      "https://www.shiseido.co.jp/resources/sw/products/img/20240704/SHOHIN_PL_C1_G68501_L.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "インテグレート",
+      "INTEGRATE"
+    ],
+    "note": "日本官方含稅參考價；實際店價及庫存未確認。JAN 由日本零售商明列資料交叉核對。",
+    "jan": "4909978146207",
+    "janSource": "https://www.askul.co.jp/p/EP23493/",
+    "spf": "SPF50+ PA++++"
   }
 ];
