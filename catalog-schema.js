@@ -444,6 +444,72 @@ const IPC_SERIES_GROUPS=[
     ],
     "basis": "official-product-line-texture-and-order-options",
     "review": "provisional"
+  },
+  {
+    "id": "fancl-enrich-plus-lotion-family",
+    "displayName": "Enrich Plus 抗皺化妝水",
+    "productIds": [
+      "fancl-enrich-plus-lotion-i-30",
+      "fancl-enrich-plus-lotion-i-double",
+      "fancl-enrich-plus-lotion-i-triple",
+      "fancl-enrich-plus-lotion-ii-30",
+      "fancl-enrich-plus-lotion-ii-double",
+      "fancl-enrich-plus-lotion-ii-triple"
+    ],
+    "basis": "official-product-line-texture-and-order-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-enrich-plus-emulsion-family",
+    "displayName": "Enrich Plus 抗皺乳液",
+    "productIds": [
+      "fancl-enrich-plus-emulsion-i-30",
+      "fancl-enrich-plus-emulsion-i-double",
+      "fancl-enrich-plus-emulsion-i-triple",
+      "fancl-enrich-plus-emulsion-ii-30",
+      "fancl-enrich-plus-emulsion-ii-double",
+      "fancl-enrich-plus-emulsion-ii-triple"
+    ],
+    "basis": "official-product-line-texture-and-order-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-brightening-lotion-family",
+    "displayName": "Brightening 亮白化妝水",
+    "productIds": [
+      "fancl-brightening-lotion-i-30",
+      "fancl-brightening-lotion-i-double",
+      "fancl-brightening-lotion-i-triple",
+      "fancl-brightening-lotion-ii-30",
+      "fancl-brightening-lotion-ii-double",
+      "fancl-brightening-lotion-ii-triple"
+    ],
+    "basis": "official-product-line-texture-and-order-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-brightening-emulsion-family",
+    "displayName": "Brightening 亮白乳液",
+    "productIds": [
+      "fancl-brightening-emulsion-i-30",
+      "fancl-brightening-emulsion-i-double",
+      "fancl-brightening-emulsion-i-triple",
+      "fancl-brightening-emulsion-ii-30",
+      "fancl-brightening-emulsion-ii-double",
+      "fancl-brightening-emulsion-ii-triple"
+    ],
+    "basis": "official-product-line-texture-and-order-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-brightening-essence-family",
+    "displayName": "Brightening 亮白精華液",
+    "productIds": [
+      "fancl-brightening-essence-18",
+      "fancl-brightening-essence-double"
+    ],
+    "basis": "official-product-page-order-options",
+    "review": "provisional"
   }
 ];
 function createCatalogMetadata(products,groups=IPC_SERIES_GROUPS){

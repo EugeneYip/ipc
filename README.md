@@ -6,6 +6,9 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 
 **Website:** https://eugeneyip.github.io/ipc/
 
+## v2.7.3 — 2026-12-06
+- FANCL Enrich Plus 4/4 and Brightening 7/7 official directory identities, 28 additional order options across seven cards. 285 records, 184 cards, 314 shades, 101 JANs. Japanese quasi-drug label and single-unit reference image labeling. v2.7.2 CI/Pages passed; new CI/deployment pending. See docs/fancl-enrich-brightening-inventory.json.
+
 ## v2.7.2 — 2026-12-06
 - FANCL Moist Refine 4/4 official listings (12 options), wash tools 3/3. Two texture-aware skincare families and three individual tool cards. 257 records, 177 cards, 314 shades, 101 JANs. v2.7.1 CI/Pages passed; new CI/deployment pending. See docs/fancl-moist-refine-inventory.json.
 

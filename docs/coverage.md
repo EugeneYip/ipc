@@ -147,3 +147,6 @@ Existing catalog unchanged; local scanner fallback. See [scanner](scanner-v2.4.m
 
 ## v2.7.2 — 2026-12-06
 257 records, 177 series cards, 314 shades, 488 selectable variants, 25 brands, 101 JANs. FANCL 64 options / 18 cards; Moist Refine 4/4 official listings, tools 3/3. All 15 images linked from official order rows. CNAME unchanged.
+
+## v2.7.3 — 2026-12-06
+285 records, 184 series cards, 314 shades, 516 selectable variants, 25 brands, 101 JANs. FANCL 92 options / 25 cards; Enrich Plus 4/4, Brightening 7/7 official directory identities, 28 additional order options. One single-unit reference photo explicitly labeled. CNAME unchanged.

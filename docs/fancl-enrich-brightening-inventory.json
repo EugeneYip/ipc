@@ -1,0 +1,103 @@
+{
+  "brand": "FANCL",
+  "verified": "2026-12-06",
+  "scope": "Official all-cosmetics directory Enrich Plus and Brightening headings; one-time order options",
+  "source": "https://www.fancl.co.jp/shopping/all_beauty.html",
+  "categories": [
+    {
+      "name": "Enrich Plus",
+      "reportedTotal": 4,
+      "entries": [
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3761d/",
+          "orderIds": [
+            "fancl-enrich-plus-lotion-i-30",
+            "fancl-enrich-plus-lotion-i-double",
+            "fancl-enrich-plus-lotion-i-triple"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3762d/",
+          "orderIds": [
+            "fancl-enrich-plus-lotion-ii-30",
+            "fancl-enrich-plus-lotion-ii-double",
+            "fancl-enrich-plus-lotion-ii-triple"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3763d/",
+          "orderIds": [
+            "fancl-enrich-plus-emulsion-i-30",
+            "fancl-enrich-plus-emulsion-i-double",
+            "fancl-enrich-plus-emulsion-i-triple"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3764d/",
+          "orderIds": [
+            "fancl-enrich-plus-emulsion-ii-30",
+            "fancl-enrich-plus-emulsion-ii-double",
+            "fancl-enrich-plus-emulsion-ii-triple"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Brightening",
+      "reportedTotal": 7,
+      "entries": [
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3751d/",
+          "orderIds": [
+            "fancl-brightening-lotion-i-30",
+            "fancl-brightening-lotion-i-double",
+            "fancl-brightening-lotion-i-triple"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3752d/",
+          "orderIds": [
+            "fancl-brightening-lotion-ii-30",
+            "fancl-brightening-lotion-ii-double",
+            "fancl-brightening-lotion-ii-triple"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3753d/",
+          "orderIds": [
+            "fancl-brightening-emulsion-i-30",
+            "fancl-brightening-emulsion-i-double",
+            "fancl-brightening-emulsion-i-triple"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3754d/",
+          "orderIds": [
+            "fancl-brightening-emulsion-ii-30",
+            "fancl-brightening-emulsion-ii-double",
+            "fancl-brightening-emulsion-ii-triple"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3756d/",
+          "orderIds": [
+            "fancl-brightening-essence-18",
+            "fancl-brightening-essence-double"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3757-31/",
+          "orderIds": [
+            "fancl-brightening-mask-6"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3788-91/",
+          "orderIds": [
+            "fancl-brightening-cream-extra-moist-30"
+          ]
+        }
+      ]
+    }
+  ]
+}

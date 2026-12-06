@@ -84,3 +84,35 @@ Official Moist Refine category lists 4 formulations, one page; the dedicated too
 - 3701-06: 洗顔マッサージパフ; 1 個; ¥770; https://www.fancl.co.jp/beauty/item/3701-06/; https://www.fancl.co.jp/ItemImages/middle/3701-06.jpg.
 - 3988-01: 泡立てボール（2層式）; 1 個; ¥110; https://www.fancl.co.jp/beauty/item/3988-01/; https://www.fancl.co.jp/ItemImages/middle/3988-01.jpg.
 - 3988-17: 濃密もっちり泡立てネット; 1 個; ¥198; https://www.fancl.co.jp/beauty/item/3988-17/; https://www.fancl.co.jp/ItemImages/middle/3988-17.jpg.
+
+## v2.7.3 — Enrich Plus and Brightening
+Official all-cosmetics directory headings list 4 Enrich Plus and 7 Brightening product identities; Brightening dedicated category https://www.fancl.co.jp/beauty/List/4700/ confirms 7. All 11 detail pages and all 28 one-time order rows checked. All carry Japanese 医薬部外品 classification (not a claim of equivalent classification elsewhere). 27 corresponding order images opened; 3751-33 image linked by official row was inaccessible on two attempts, so verified same-formula 3751-31 single-unit reference used with an explicit UI label, original source URL retained as unverified order image. No new JAN established. Brightening cream explicitly quantity-limited. Mask is six 21mL sheets; unit price per 100mL intentionally not inferred for sheet masks. No store stock or rights claim. See docs/fancl-enrich-brightening-inventory.json.
+
+- 3761-41: エンリッチプラス 化粧液 I さっぱり 1本＜医薬部外品＞; 30 mL; ¥1870; https://www.fancl.co.jp/beauty/item/3761d/; https://www.fancl.co.jp/ItemImages/middle/3761-41.jpg.
+- 3761-42: エンリッチプラス 化粧液 I さっぱり 2本＜医薬部外品＞; 30 mL × 2; ¥3630; https://www.fancl.co.jp/beauty/item/3761d/; https://www.fancl.co.jp/ItemImages/middle/3761-42.jpg.
+- 3761-43: エンリッチプラス 化粧液 I さっぱり 3本＜医薬部外品＞; 30 mL × 3; ¥5280; https://www.fancl.co.jp/beauty/item/3761d/; https://www.fancl.co.jp/ItemImages/middle/3761-43.jpg.
+- 3762-41: エンリッチプラス 化粧液 II しっとり 1本＜医薬部外品＞; 30 mL; ¥1870; https://www.fancl.co.jp/beauty/item/3762d/; https://www.fancl.co.jp/ItemImages/middle/3762-41.jpg.
+- 3762-42: エンリッチプラス 化粧液 II しっとり 2本＜医薬部外品＞; 30 mL × 2; ¥3630; https://www.fancl.co.jp/beauty/item/3762d/; https://www.fancl.co.jp/ItemImages/middle/3762-42.jpg.
+- 3762-43: エンリッチプラス 化粧液 II しっとり 3本＜医薬部外品＞; 30 mL × 3; ¥5280; https://www.fancl.co.jp/beauty/item/3762d/; https://www.fancl.co.jp/ItemImages/middle/3762-43.jpg.
+- 3763-41: エンリッチプラス 乳液 I さっぱり 1本＜医薬部外品＞; 30 mL; ¥1870; https://www.fancl.co.jp/beauty/item/3763d/; https://www.fancl.co.jp/ItemImages/middle/3763-41.jpg.
+- 3763-42: エンリッチプラス 乳液 I さっぱり 2本＜医薬部外品＞; 30 mL × 2; ¥3630; https://www.fancl.co.jp/beauty/item/3763d/; https://www.fancl.co.jp/ItemImages/middle/3763-42.jpg.
+- 3763-43: エンリッチプラス 乳液 I さっぱり 3本＜医薬部外品＞; 30 mL × 3; ¥5280; https://www.fancl.co.jp/beauty/item/3763d/; https://www.fancl.co.jp/ItemImages/middle/3763-43.jpg.
+- 3764-41: エンリッチプラス 乳液 II しっとり 1本＜医薬部外品＞; 30 mL; ¥1870; https://www.fancl.co.jp/beauty/item/3764d/; https://www.fancl.co.jp/ItemImages/middle/3764-41.jpg.
+- 3764-42: エンリッチプラス 乳液 II しっとり 2本＜医薬部外品＞; 30 mL × 2; ¥3630; https://www.fancl.co.jp/beauty/item/3764d/; https://www.fancl.co.jp/ItemImages/middle/3764-42.jpg.
+- 3764-43: エンリッチプラス 乳液 II しっとり 3本＜医薬部外品＞; 30 mL × 3; ¥5280; https://www.fancl.co.jp/beauty/item/3764d/; https://www.fancl.co.jp/ItemImages/middle/3764-43.jpg.
+- 3751-31: ブライトニング 化粧液 I さっぱり 1本＜医薬部外品＞; 30 mL; ¥1870; https://www.fancl.co.jp/beauty/item/3751d/; https://www.fancl.co.jp/ItemImages/middle/3751-31.jpg.
+- 3751-32: ブライトニング 化粧液 I さっぱり 2本＜医薬部外品＞; 30 mL × 2; ¥3630; https://www.fancl.co.jp/beauty/item/3751d/; https://www.fancl.co.jp/ItemImages/middle/3751-32.jpg.
+- 3751-33: ブライトニング 化粧液 I さっぱり 3本＜医薬部外品＞; 30 mL × 3; ¥5280; https://www.fancl.co.jp/beauty/item/3751d/; https://www.fancl.co.jp/ItemImages/middle/3751-31.jpg (single-unit reference; order image unavailable: https://www.fancl.co.jp/ItemImages/middle/3751-33.jpg).
+- 3752-31: ブライトニング 化粧液 II しっとり 1本＜医薬部外品＞; 30 mL; ¥1870; https://www.fancl.co.jp/beauty/item/3752d/; https://www.fancl.co.jp/ItemImages/middle/3752-31.jpg.
+- 3752-32: ブライトニング 化粧液 II しっとり 2本＜医薬部外品＞; 30 mL × 2; ¥3630; https://www.fancl.co.jp/beauty/item/3752d/; https://www.fancl.co.jp/ItemImages/middle/3752-32.jpg.
+- 3752-33: ブライトニング 化粧液 II しっとり 3本＜医薬部外品＞; 30 mL × 3; ¥5280; https://www.fancl.co.jp/beauty/item/3752d/; https://www.fancl.co.jp/ItemImages/middle/3752-33.jpg.
+- 3753-31: ブライトニング 乳液 I さっぱり 1本＜医薬部外品＞; 30 mL; ¥1870; https://www.fancl.co.jp/beauty/item/3753d/; https://www.fancl.co.jp/ItemImages/middle/3753-31.jpg.
+- 3753-32: ブライトニング 乳液 I さっぱり 2本＜医薬部外品＞; 30 mL × 2; ¥3630; https://www.fancl.co.jp/beauty/item/3753d/; https://www.fancl.co.jp/ItemImages/middle/3753-32.jpg.
+- 3753-33: ブライトニング 乳液 I さっぱり 3本＜医薬部外品＞; 30 mL × 3; ¥5280; https://www.fancl.co.jp/beauty/item/3753d/; https://www.fancl.co.jp/ItemImages/middle/3753-33.jpg.
+- 3754-31: ブライトニング 乳液 II しっとり 1本＜医薬部外品＞; 30 mL; ¥1870; https://www.fancl.co.jp/beauty/item/3754d/; https://www.fancl.co.jp/ItemImages/middle/3754-31.jpg.
+- 3754-32: ブライトニング 乳液 II しっとり 2本＜医薬部外品＞; 30 mL × 2; ¥3630; https://www.fancl.co.jp/beauty/item/3754d/; https://www.fancl.co.jp/ItemImages/middle/3754-32.jpg.
+- 3754-33: ブライトニング 乳液 II しっとり 3本＜医薬部外品＞; 30 mL × 3; ¥5280; https://www.fancl.co.jp/beauty/item/3754d/; https://www.fancl.co.jp/ItemImages/middle/3754-33.jpg.
+- 3756-31: ブライトニング エッセンス 1本＜医薬部外品＞; 18 mL; ¥3300; https://www.fancl.co.jp/beauty/item/3756d/; https://www.fancl.co.jp/ItemImages/middle/3756-31.jpg.
+- 3756-32: ブライトニング エッセンス 2本＜医薬部外品＞; 18 mL × 2; ¥6275; https://www.fancl.co.jp/beauty/item/3756d/; https://www.fancl.co.jp/ItemImages/middle/3756-32.jpg.
+- 3757-31: ブライトニング マスク＜医薬部外品＞; 21 mL × 6 片; ¥3300; https://www.fancl.co.jp/beauty/item/3757-31/; https://www.fancl.co.jp/ItemImages/middle/3757-31.jpg.
+- 3788-91: ブライトニング クリーム エクストラモイスト＜医薬部外品＞; 30 g; ¥5170; https://www.fancl.co.jp/beauty/item/3788-91/; https://www.fancl.co.jp/ItemImages/middle/3788-91.jpg.
