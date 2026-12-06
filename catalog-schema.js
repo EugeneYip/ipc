@@ -209,6 +209,15 @@ const IPC_SERIES_GROUPS=[
     ],
     "basis": "official-product-page-size-options",
     "review": "provisional"
+  },
+  {
+    "id": "esprique-lasting-serum-base-family",
+    "productIds": [
+      "esprique-lasting-serum-base",
+      "esprique-lasting-serum-base-mini"
+    ],
+    "basis": "official-product-page-size-options",
+    "review": "provisional"
   }
 ];
 function createCatalogMetadata(products,groups=IPC_SERIES_GROUPS){
@@ -230,8 +239,9 @@ function createCatalogMetadata(products,groups=IPC_SERIES_GROUPS){
    if(!p.lifecycleVerified)flags.push('lifecycle-unverified');
    records.set(p.id,{id:p.id,seriesId:membership.get(p.id),quantity:measure(p.volume),quantityLabel:p.volume||null,package:p.package||null,price:{amount:p.price,currency:'JPY',tax:'inclusive-reference',type:p.priceType||'legacy-unspecified',source:p.priceSource||p.url,checkedAt:dateOK(p.priceVerified)?p.priceVerified:null},evidence:{productSource:p.url,legacyRecordDate:dateOK(p.verified)?p.verified:null,imageRecordDate:dateOK(p.imageVerified)?p.imageVerified:null},lifecycle:{state:p.limited===true?'limited-marked':'unknown',checkedAt:null},flags})
  }
+ function cards(items){const out=new Map();for(const p of items){const id=membership.get(p.id);if(!id)continue;if(!out.has(id))out.set(id,{id,p,members:[]});out.get(id).members.push(p)}return [...out.values()]}
  const stats={products:products.length,series:families.size,groupedFamilies:groups.length,variants:variants.size,jan:[...variants.values()].filter(v=>v.jan).length,imageDates:[...records.values()].filter(r=>r.evidence.imageRecordDate).length,priceDates:[...records.values()].filter(r=>r.price.checkedAt).length};
- return {stats,record:id=>records.get(id),family:id=>families.get(membership.get(id)),related:id=>(families.get(membership.get(id))?.productIds||[]).filter(x=>x!==id).map(x=>byId.get(x)),variant:key=>variants.get(key),report:()=>({schema:1,stats,series:[...families.values()],products:[...records.values()],variants:[...variants.values()]})};
+ return {stats,cards,record:id=>records.get(id),family:id=>families.get(membership.get(id)),related:id=>(families.get(membership.get(id))?.productIds||[]).filter(x=>x!==id).map(x=>byId.get(x)),variant:key=>variants.get(key),report:()=>({schema:1,stats,series:[...families.values()],products:[...records.values()],variants:[...variants.values()]})};
 }
 /* Price-only batch staging: explicit expected value and evidence; no deletion or identity edits. */
 function stageCatalogPrices(products,changes){

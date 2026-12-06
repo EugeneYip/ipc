@@ -6,6 +6,10 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 
 **Website:** https://eugeneyip.github.io/ipc/
 
+## v2.6.0 — 2026-12-06
+- Series-first catalog cards; independent SKU/variant identity retained. Sticky mobile category chips, cross-brand 粉底/面膜/口紅 filters, compact product detail, shade charts and package switching. 158 records, 131 series, 207 shades, 25 brands, 90 JANs. ESPRIQUE official list audit (45 vs 46 across snapshots); two full foundation ranges and one mini primer. See docs/v2.6.md and docs/brand-audit-esprique.md.
+- v2.5.5 CI and Pages succeeded; new CI and deployment pending.
+
 ## v2.5.5 — 2026-12-06
 - Batch F: FANCL 2026 renewal, five independent cleansing-oil SKUs, five @cosme SHOPPING-corroborated JANs, two provisional package families. Totals 155 items, 129 series, 25 brands, 192 shades, 90 JANs. All previous 150 records unchanged. See docs/expansion-v2.5-f.md.
 - v2.5.4 push quality checks succeeded; Pages deployment not independently confirmed. Updated source wording and cache version; new CI and live deployment pending.

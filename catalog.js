@@ -19,11 +19,13 @@ function createCatalog(products, discovery) {
     p.shades.forEach((s,i)=>register(s.jan,i));
   }
   const brands=[...brandIndex].map(([name,items])=>({name,items:items.length,shades:items.reduce((n,p)=>n+p.shades.length,0),categories:[...new Set(items.map(p=>p.category))],min:Math.min(...items.map(p=>p.price)),max:Math.max(...items.map(p=>p.price))}));
-  const categories=[...new Set(products.map(p=>p.category))];
+  const isLipstick=p=>p.category==='唇彩'&&(p.subtype==='唇膏'||p.id==='muchi-puru-tint');
+  const categoryMatches=(p,c)=>!c||p.category===c||(c==='粉底'&&['粉底液','粉餅','氣墊粉餅','粉霜'].includes(p.subtype))||(c==='面膜'&&p.subtype==='面膜')||(c==='口紅'&&isLipstick(p));
+  const categories=[...new Set([...products.map(p=>p.category),...['粉底','面膜','口紅'].filter(c=>products.some(p=>categoryMatches(p,c)))])];
   function select(f={}) {
     const words=normalize(f.query).trim().split(/\s+/).filter(Boolean);
     const out=(f.brand?brandIndex.get(f.brand)||[]:products).filter(p=>
-      (!f.category||p.category===f.category)&&(!f.subtype||p.subtype===f.subtype)&&(!f.package||(p.package||'standard')===f.package)&&
+      categoryMatches(p,f.category)&&(!f.subtype||p.subtype===f.subtype)&&(!f.package||(p.package||'standard')===f.package)&&
       (!f.awardIds||f.awardIds.has(p.id))&&(!f.band||band(p)===f.band)&&(!f.favorites||f.favorites.has(p.id))&&(!f.listed||f.listed.has(p.id))&&words.every(w=>searchIndex.get(p.id).includes(w)));
     if(f.sort==='name')out.sort((a,b)=>a.name.localeCompare(b.name,'zh-Hant-TW'));
     else if(f.sort==='brand')out.sort((a,b)=>a.brand.localeCompare(b.brand)||a.name.localeCompare(b.name,'zh-Hant-TW'));
@@ -34,6 +36,6 @@ function createCatalog(products, discovery) {
   function findJan(value){return validJan(value)?byJan.get(normalizeJan(value))||null:null}
   function resolve(id,code){const p=byId.get(id);if(!p)return null;if(code==null||code==='')return {p,index:0};const index=p.shades.findIndex(s=>s.code===code);return index<0?null:{p,index}}
   const stats={products:products.length,shades:products.reduce((n,p)=>n+p.shades.length,0),brands:brands.length,jan:byJan.size,discovery:discovery.length,categories:categories.length};
-  return {normalize,normalizeJan,validJan,band,select,keyValid,findJan,resolve,get:id=>byId.get(id),brands,categories,stats};
+  return {normalize,normalizeJan,validJan,band,categoryMatches,select,keyValid,findJan,resolve,get:id=>byId.get(id),brands,categories,stats};
 }
 const IPC_CATALOG = createCatalog(products, typeof IPC_DISCOVERY==='undefined'?[]:IPC_DISCOVERY);

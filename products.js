@@ -5009,5 +5009,186 @@ const products=[
     "note": "2026 年改版商品；JAN 由 @cosme SHOPPING 對應規格明列資料核對。非限量增量包裝，實際門市售價、庫存及圖片授權未確認。 補充包須搭配官方指定同款新版容器。",
     "jan": "4908049688974",
     "janSource": "https://www.cosme.com/products/detail.php?product_id=395030"
+  },
+  {
+    "id": "esprique-lasting-serum-liquid",
+    "brand": "ESPRIQUE",
+    "name": "Lasting Serum 持妝精華粉底液",
+    "jp": "ラスティング セラム リキッド",
+    "category": "底妝",
+    "subtype": "粉底液",
+    "price": 3520,
+    "volume": "30 g",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMLVC200/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 官方商店標示含稅售價。",
+    "sourceId": "MLVC200",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMLVC200/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MLVC_main.png"
+    ],
+    "shades": [
+      {
+        "code": "PO-200",
+        "name": "ピンクオークル",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLVC200_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "PO-205",
+        "name": "ピンクオークル",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLVC205_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "BO-305",
+        "name": "ベージュオークル",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLVC305_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "BO-310",
+        "name": "ベージュオークル",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLVC310_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "OC-405",
+        "name": "オークル",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLVC405_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "OC-410",
+        "name": "オークル",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLVC410_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "OC-415",
+        "name": "オークル",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLVC415_tama.png",
+        "imageType": "swatch"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "日本官方商店含稅參考售價；實際門市售價及庫存未確認。",
+    "shadeChart": "https://maison.kose.co.jp/img/esprique/basemake/images/30/foundation_30_img03.png",
+    "sharedProductPhoto": true
+  },
+  {
+    "id": "esprique-melty-serum-glow-powder",
+    "brand": "ESPRIQUE",
+    "name": "Melty Serum Glow 精華光澤粉餅（補充蕊）",
+    "jp": "【レフィル】メルティセラム グロウパウダー",
+    "category": "底妝",
+    "subtype": "粉餅",
+    "price": 3080,
+    "volume": "9 g",
+    "package": "refill",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMLPG205/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 官方商店標示含稅售價。",
+    "sourceId": "MLPG205",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMLPG205/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MLPG205_main.png"
+    ],
+    "shades": [
+      {
+        "code": "PO-205",
+        "name": "ピンクオークル",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLIC205_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "BO-305",
+        "name": "ベージュオークル",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLIC305_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "BO-310",
+        "name": "ベージュオークル",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLIC310_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "OC-400",
+        "name": "オークル",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLIC400_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "OC-405",
+        "name": "オークル",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLIC405_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "OC-410",
+        "name": "オークル",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLIC410_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "OC-415",
+        "name": "オークル",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLIC415_tama.png",
+        "imageType": "swatch"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "官方標示僅販售補充蕊、附海綿，粉盒另售。代表圖為 PO-205 外盒；其他色號以官網色票為準。實際門市售價及庫存未確認。",
+    "shadeChart": "https://maison.kose.co.jp/img/esprique/basemake/images/33/foundation_33_img02.png",
+    "sharedProductPhoto": true
+  },
+  {
+    "id": "esprique-lasting-serum-base-mini",
+    "brand": "ESPRIQUE",
+    "name": "Lasting Serum 持妝精華妝前乳（迷你裝）",
+    "jp": "ラスティング セラム ベース ＜8g＞",
+    "category": "底妝",
+    "subtype": "妝前乳",
+    "price": 1078,
+    "volume": "8 g",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMLQN001/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 官方商店標示含稅售價。",
+    "sourceId": "MLQN001",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMLQN001/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MLQN001_main.png"
+    ],
+    "shades": [
+      {
+        "code": "01",
+        "name": "ピンクベージュ",
+        "image": "https://maison.kose.co.jp/img/goods/L/MLQN001_main.png",
+        "imageType": "package"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "官方標示限量迷你裝，查閱時官方網路商店顯示無法購買；實體門市庫存未確認。",
+    "limited": true,
+    "officialShopStatus": "unavailable",
+    "lifecycleVerified": "2026-12-06"
   }
 ];
