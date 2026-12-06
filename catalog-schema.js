@@ -510,6 +510,49 @@ const IPC_SERIES_GROUPS=[
     ],
     "basis": "official-product-page-order-options",
     "review": "provisional"
+  },
+  {
+    "id": "fancl-acne-care-washing-cream-family",
+    "displayName": "FDR Acne Care 洗顏霜",
+    "productIds": [
+      "fancl-acne-care-washing-cream-90",
+      "fancl-acne-care-washing-cream-double",
+      "fancl-acne-care-washing-cream-triple"
+    ],
+    "basis": "official-product-page-order-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-acne-care-lotion-family",
+    "displayName": "FDR Acne Care 化妝水",
+    "productIds": [
+      "fancl-acne-care-lotion-30",
+      "fancl-acne-care-lotion-double",
+      "fancl-acne-care-lotion-triple"
+    ],
+    "basis": "official-product-page-order-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-acne-care-essence-family",
+    "displayName": "FDR Acne Care 局部精華液",
+    "productIds": [
+      "fancl-acne-care-essence-8",
+      "fancl-acne-care-essence-double"
+    ],
+    "basis": "official-product-page-order-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-acne-care-gel-emulsion-family",
+    "displayName": "FDR Acne Care 凝膠乳液",
+    "productIds": [
+      "fancl-acne-care-gel-emulsion-18",
+      "fancl-acne-care-gel-emulsion-double",
+      "fancl-acne-care-gel-emulsion-triple"
+    ],
+    "basis": "official-product-page-order-options",
+    "review": "provisional"
   }
 ];
 function createCatalogMetadata(products,groups=IPC_SERIES_GROUPS){

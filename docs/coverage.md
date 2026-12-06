@@ -150,3 +150,6 @@ Existing catalog unchanged; local scanner fallback. See [scanner](scanner-v2.4.m
 
 ## v2.7.3 — 2026-12-06
 285 records, 184 series cards, 314 shades, 516 selectable variants, 25 brands, 101 JANs. FANCL 92 options / 25 cards; Enrich Plus 4/4, Brightening 7/7 official directory identities, 28 additional order options. One single-unit reference photo explicitly labeled. CNAME unchanged.
+
+## v2.7.4 — 2026-12-06
+302 records, 194 series cards, 314 shades, 533 selectable variants, 25 brands, 101 JANs. FANCL 109 options / 35 cards; Acne Care 5/5, BC 5/5, 17 new options. Official routine links and online-only set labeling. CNAME unchanged.

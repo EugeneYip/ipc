@@ -6,6 +6,9 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 
 **Website:** https://eugeneyip.github.io/ipc/
 
+## v2.7.4 — 2026-12-06
+- FANCL Acne Care 5/5 and BC 5/5 official listing identities, 17 new order options across ten cards. 302 records, 194 cards, 314 shades, 101 JANs. Official routine navigation and online-only kit labeling. v2.7.3 CI/Pages passed; new CI/deployment pending. See docs/fancl-acne-bc-inventory.json.
+
 ## v2.7.3 — 2026-12-06
 - FANCL Enrich Plus 4/4 and Brightening 7/7 official directory identities, 28 additional order options across seven cards. 285 records, 184 cards, 314 shades, 101 JANs. Japanese quasi-drug label and single-unit reference image labeling. v2.7.2 CI/Pages passed; new CI/deployment pending. See docs/fancl-enrich-brightening-inventory.json.
 

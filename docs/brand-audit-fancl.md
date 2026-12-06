@@ -116,3 +116,24 @@ Official all-cosmetics directory headings list 4 Enrich Plus and 7 Brightening p
 - 3756-32: ブライトニング エッセンス 2本＜医薬部外品＞; 18 mL × 2; ¥6275; https://www.fancl.co.jp/beauty/item/3756d/; https://www.fancl.co.jp/ItemImages/middle/3756-32.jpg.
 - 3757-31: ブライトニング マスク＜医薬部外品＞; 21 mL × 6 片; ¥3300; https://www.fancl.co.jp/beauty/item/3757-31/; https://www.fancl.co.jp/ItemImages/middle/3757-31.jpg.
 - 3788-91: ブライトニング クリーム エクストラモイスト＜医薬部外品＞; 30 g; ¥5170; https://www.fancl.co.jp/beauty/item/3788-91/; https://www.fancl.co.jp/ItemImages/middle/3788-91.jpg.
+
+## v2.7.4 — FDR Acne Care and BC
+Current all-cosmetics directory and dedicated categories each identify five Acne Care and five BC listings. All 10 identities and 17 ordinary purchase order rows mapped. All 17 photos opened via official order-row image links. Acne Care four formulas marked Japanese quasi-drug, separate online-only total set 3140-99 contains four regular sizes (single-item sum equals ¥6820, no discount claim); BC ordinary cosmetics not marked quasi-drug. Routine order derived from official detail pages; BC general essence/mask steps not represented as BC SKUs. Optional use, not mandatory purchase. No new JAN established. Dedicated original cleansing/wash category totals remain unchanged; BC/Acne cleansers belong to separate line listings. See docs/fancl-acne-bc-inventory.json.
+
+- 3776-31: アクネケア 洗顔クリーム＜医薬部外品＞ 1本; 90 g; ¥1540; https://www.fancl.co.jp/beauty/item/3776c/; https://www.fancl.co.jp/ItemImages/middle/3776-31.jpg.
+- 3776-32: アクネケア 洗顔クリーム＜医薬部外品＞ 2本; 90 g × 2; ¥2987; https://www.fancl.co.jp/beauty/item/3776c/; https://www.fancl.co.jp/ItemImages/middle/3776-32.jpg.
+- 3776-33: アクネケア 洗顔クリーム＜医薬部外品＞ 3本; 90 g × 3; ¥4389; https://www.fancl.co.jp/beauty/item/3776c/; https://www.fancl.co.jp/ItemImages/middle/3776-33.jpg.
+- 3771-21: アクネケア 化粧液＜医薬部外品＞ 1本; 30 mL; ¥1650; https://www.fancl.co.jp/beauty/item/3771c/; https://www.fancl.co.jp/ItemImages/middle/3771-21.jpg.
+- 3771-22: アクネケア 化粧液＜医薬部外品＞ 2本; 30 mL × 2; ¥3190; https://www.fancl.co.jp/beauty/item/3771c/; https://www.fancl.co.jp/ItemImages/middle/3771-22.jpg.
+- 3771-23: アクネケア 化粧液＜医薬部外品＞ 3本; 30 mL × 3; ¥4620; https://www.fancl.co.jp/beauty/item/3771c/; https://www.fancl.co.jp/ItemImages/middle/3771-23.jpg.
+- 3773-21: アクネケア エッセンス＜医薬部外品＞ 1本; 8 g; ¥1980; https://www.fancl.co.jp/beauty/item/3773c/; https://www.fancl.co.jp/ItemImages/middle/3773-21.jpg.
+- 3773-22: アクネケア エッセンス＜医薬部外品＞ 2本; 8 g × 2; ¥3762; https://www.fancl.co.jp/beauty/item/3773c/; https://www.fancl.co.jp/ItemImages/middle/3773-22.jpg.
+- 3772-21: アクネケア ジェル乳液＜医薬部外品＞ 1本; 18 g; ¥1650; https://www.fancl.co.jp/beauty/item/3772c/; https://www.fancl.co.jp/ItemImages/middle/3772-21.jpg.
+- 3772-22: アクネケア ジェル乳液＜医薬部外品＞ 2本; 18 g × 2; ¥3190; https://www.fancl.co.jp/beauty/item/3772c/; https://www.fancl.co.jp/ItemImages/middle/3772-22.jpg.
+- 3772-23: アクネケア ジェル乳液＜医薬部外品＞ 3本; 18 g × 3; ¥4620; https://www.fancl.co.jp/beauty/item/3772c/; https://www.fancl.co.jp/ItemImages/middle/3772-23.jpg.
+- 3140-99: アクネケア トータルセット; 洗顏霜90 g＋化妝水30 mL＋精華8 g＋凝膠乳液18 g; ¥6820; https://www.fancl.co.jp/beauty/item/3140-99/; https://www.fancl.co.jp/ItemImages/middle/3140-99.jpg.
+- 3790-11: BC クレンジングオイル; 120 mL; ¥3142; https://www.fancl.co.jp/beauty/item/3790-11/; https://www.fancl.co.jp/ItemImages/middle/3790-11.jpg.
+- 3791-11: BC 洗顔クリーム; 90 g; ¥2618; https://www.fancl.co.jp/beauty/item/3791-11/; https://www.fancl.co.jp/ItemImages/middle/3791-11.jpg.
+- 3792-11: BC 化粧液; 30 mL; ¥3142; https://www.fancl.co.jp/beauty/item/3792-11/; https://www.fancl.co.jp/ItemImages/middle/3792-11.jpg.
+- 3793-11: BC 乳液; 30 mL; ¥3142; https://www.fancl.co.jp/beauty/item/3793-11/; https://www.fancl.co.jp/ItemImages/middle/3793-11.jpg.
+- 3794-11: BC ナイトインテンシヴ クリーム; 20 g; ¥9428; https://www.fancl.co.jp/beauty/item/3794-11/; https://www.fancl.co.jp/ItemImages/middle/3794-11.jpg.

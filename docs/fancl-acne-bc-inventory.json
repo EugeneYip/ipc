@@ -1,0 +1,90 @@
+{
+  "brand": "FANCL",
+  "verified": "2026-12-06",
+  "scope": "Dedicated category listing identities; ordinary one-time purchase options",
+  "categories": [
+    {
+      "name": "FDR Acne Care",
+      "url": "https://www.fancl.co.jp/beauty/List/4800/",
+      "reportedTotal": 5,
+      "pageCount": 1,
+      "entries": [
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3776c/",
+          "orderIds": [
+            "fancl-acne-care-washing-cream-90",
+            "fancl-acne-care-washing-cream-double",
+            "fancl-acne-care-washing-cream-triple"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3771c/",
+          "orderIds": [
+            "fancl-acne-care-lotion-30",
+            "fancl-acne-care-lotion-double",
+            "fancl-acne-care-lotion-triple"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3773c/",
+          "orderIds": [
+            "fancl-acne-care-essence-8",
+            "fancl-acne-care-essence-double"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3772c/",
+          "orderIds": [
+            "fancl-acne-care-gel-emulsion-18",
+            "fancl-acne-care-gel-emulsion-double",
+            "fancl-acne-care-gel-emulsion-triple"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3140-99/",
+          "orderIds": [
+            "fancl-acne-care-total-set"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "BC",
+      "url": "https://www.fancl.co.jp/beauty/List/4900/?sc_intcmp=kisoerabikata",
+      "reportedTotal": 5,
+      "pageCount": 1,
+      "entries": [
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3790-11/",
+          "orderIds": [
+            "fancl-bc-cleansing-oil"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3791-11/",
+          "orderIds": [
+            "fancl-bc-washing-cream"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3792-11/",
+          "orderIds": [
+            "fancl-bc-lotion"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3793-11/",
+          "orderIds": [
+            "fancl-bc-emulsion"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3794-11/",
+          "orderIds": [
+            "fancl-bc-night-intensive-cream"
+          ]
+        }
+      ]
+    }
+  ]
+}
