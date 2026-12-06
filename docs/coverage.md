@@ -92,3 +92,7 @@ Remaining: CANMAKE full coverage, CEZANNE other categories, remaining Hada Labo 
 
 ## v2.2 — 2026-12-06
 Catalog and award data unchanged. Personal multi-store plan and official retailer directories. See [retail planning](retail-v2.2.md).
+
+
+## v2.3 — 2026-12-06
+Existing catalog unchanged. See [metadata and maintenance](catalog-v2.3.md).

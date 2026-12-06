@@ -1,0 +1,115 @@
+/* IPC v2.3 — derived metadata; existing IDs and records remain canonical. */
+const IPC_SERIES_GROUPS=[
+  {
+    "id": "hadalabo-gokujyun-premium-lotion",
+    "productIds": [
+      "hadalabo-167012",
+      "hadalabo-167463"
+    ],
+    "basis": "existing-catalog-name-and-packaging",
+    "review": "provisional"
+  },
+  {
+    "id": "hadalabo-shirojyun-premium-lotion",
+    "productIds": [
+      "hadalabo-168446",
+      "hadalabo-168460"
+    ],
+    "basis": "existing-catalog-name-and-packaging",
+    "review": "provisional"
+  },
+  {
+    "id": "hadalabo-shirojyun-premium-milk",
+    "productIds": [
+      "hadalabo-168507",
+      "hadalabo-168484"
+    ],
+    "basis": "existing-catalog-name-and-packaging",
+    "review": "provisional"
+  },
+  {
+    "id": "hadalabo-gokujyun-lotion",
+    "productIds": [
+      "hadalabo-155767",
+      "hadalabo-155712",
+      "hadalabo-155729"
+    ],
+    "basis": "existing-catalog-name-and-packaging",
+    "review": "provisional"
+  },
+  {
+    "id": "hadalabo-gokujyun-milk",
+    "productIds": [
+      "hadalabo-127054",
+      "hadalabo-127061"
+    ],
+    "basis": "existing-catalog-name-and-packaging",
+    "review": "provisional"
+  },
+  {
+    "id": "curel-face-cream",
+    "productIds": [
+      "curel-face-cream-40",
+      "curel-face-cream-70"
+    ],
+    "basis": "existing-catalog-name-and-packaging",
+    "review": "provisional"
+  },
+  {
+    "id": "curel-deep-moisture-spray",
+    "productIds": [
+      "curel-deep-moisture-spray-150",
+      "curel-deep-moisture-spray-250"
+    ],
+    "basis": "existing-catalog-name-and-packaging",
+    "review": "provisional"
+  },
+  {
+    "id": "decorte-liposome-serum",
+    "productIds": [
+      "decorte-liposome-serum-30",
+      "decorte-liposome-serum-50"
+    ],
+    "basis": "existing-catalog-name-and-packaging",
+    "review": "provisional"
+  }
+];
+function createCatalogMetadata(products,groups=IPC_SERIES_GROUPS){
+ const byId=new Map(products.map(p=>[p.id,p])), membership=new Map(), families=new Map(), variants=new Map(), records=new Map();
+ if(byId.size!==products.length)throw Error('Duplicate catalog ID');
+ const dateOK=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&Number.isFinite(Date.parse(s))&&new Date(s+'T00:00:00Z').toISOString().slice(0,10)===s;
+ const measure=s=>{const m=String(s??'').match(/^([0-9]+(?:\.[0-9]+)?)\s*(mL|g)$/i);return m&&Number(m[1])>0?{amount:Number(m[1]),unit:m[2].toLowerCase()==='ml'?'mL':'g'}:null};
+ for(const g of groups){if(!g.id||families.has(g.id)||!Array.isArray(g.productIds)||g.productIds.length<2||g.review!=='provisional')throw Error('Invalid family '+g.id);const ps=g.productIds.map(id=>byId.get(id));if(ps.some(x=>!x)||new Set(ps.map(x=>x.brand)).size!==1)throw Error('Family product mismatch '+g.id);for(const id of g.productIds){if(membership.has(id))throw Error('Duplicate family membership '+id);membership.set(id,g.id)}families.set(g.id,{...g,brand:ps[0].brand})}
+ for(const p of products){
+   if(!membership.has(p.id)){const id='single-'+p.id;if(families.has(id))throw Error('Family ID collision');membership.set(p.id,id);families.set(id,{id,productIds:[p.id],brand:p.brand,basis:'ungrouped',review:'unassessed'})}
+   const slots=p.shades.length?p.shades:[null];
+   for(const s of slots){const key=p.id+'::'+(s?.code||'');if(variants.has(key))throw Error('Duplicate variant '+key);variants.set(key,{key,productId:p.id,seriesId:membership.get(p.id),shadeCode:s?.code??null,shadeName:s?.name??null,jan:s?s.jan??null:p.jan??null,janSource:s?.jan?s.url??null:p.jan?p.url:null,limited:s?.limited===true||p.limited===true})}
+   const flags=[];
+   if(!dateOK(p.priceVerified))flags.push('price-date-unconfirmed');
+   if(!p.priceType)flags.push('price-type-unspecified');
+   if(!dateOK(p.imageVerified))flags.push('image-date-unrecorded');
+   if(!slots.every(s=>s?!!s.jan:!!p.jan))flags.push('jan-incomplete');
+   if(!measure(p.volume))flags.push('simple-quantity-unavailable');
+   if(!p.lifecycleVerified)flags.push('lifecycle-unverified');
+   records.set(p.id,{id:p.id,seriesId:membership.get(p.id),quantity:measure(p.volume),quantityLabel:p.volume||null,package:p.package||null,price:{amount:p.price,currency:'JPY',tax:'inclusive-reference',type:p.priceType||'legacy-unspecified',source:p.priceSource||p.url,checkedAt:dateOK(p.priceVerified)?p.priceVerified:null},evidence:{productSource:p.url,legacyRecordDate:dateOK(p.verified)?p.verified:null,imageRecordDate:dateOK(p.imageVerified)?p.imageVerified:null},lifecycle:{state:p.limited===true?'limited-marked':'unknown',checkedAt:null},flags})
+ }
+ const stats={products:products.length,series:families.size,groupedFamilies:groups.length,variants:variants.size,jan:[...variants.values()].filter(v=>v.jan).length,imageDates:[...records.values()].filter(r=>r.evidence.imageRecordDate).length,priceDates:[...records.values()].filter(r=>r.price.checkedAt).length};
+ return {stats,record:id=>records.get(id),family:id=>families.get(membership.get(id)),related:id=>(families.get(membership.get(id))?.productIds||[]).filter(x=>x!==id).map(x=>byId.get(x)),variant:key=>variants.get(key),report:()=>({schema:1,stats,series:[...families.values()],products:[...records.values()],variants:[...variants.values()]})};
+}
+/* Price-only batch staging: explicit expected value and evidence; no deletion or identity edits. */
+function stageCatalogPrices(products,changes){
+ if(!Array.isArray(changes)||!changes.length||changes.length>500)throw Error('Expected 1–500 changes');
+ const byId=new Map(products.map(p=>[p.id,p])),seen=new Set(),updates=new Map();
+ const allowed=new Set(['id','expectedPrice','price','priceType','source','checkedAt','note']);
+ for(const x of changes){
+  if(!x||typeof x!=='object'||Object.keys(x).some(k=>!allowed.has(k))||seen.has(x.id))throw Error('Invalid or duplicate patch');
+  const p=byId.get(x.id);
+  if(!p||p.price!==x.expectedPrice||!Number.isInteger(x.price)||x.price<=0||x.price>99999999||!['brand','official-store'].includes(x.priceType))throw Error('Price guard failed: '+x.id);
+  if(typeof x.checkedAt!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(x.checkedAt)||!Number.isFinite(Date.parse(x.checkedAt))||new Date(x.checkedAt+'T00:00:00Z').toISOString().slice(0,10)!==x.checkedAt||x.checkedAt>new Date().toISOString().slice(0,10)||typeof x.note!=='string'||!x.note.trim()||x.note.length>500)throw Error('Evidence required: '+x.id);
+  const match=String(x.source||'').match(/^https:\/\/([a-z0-9.-]+)\/(?:[^\s]*)$/i),host=String(p.url).match(/^https:\/\/([a-z0-9.-]+)\//i)?.[1];
+  if(!match||match[1]!==host)throw Error('Source host must match product official host: '+x.id);
+  seen.add(x.id);updates.set(x.id,{...p,price:x.price,priceType:x.priceType,priceSource:x.source,priceVerified:x.checkedAt,priceEvidence:x.note.trim()});
+ }
+ return products.map(p=>updates.get(p.id)||p);
+}
+const IPC_METADATA=createCatalogMetadata(products);

@@ -19,6 +19,8 @@ jobs:
           node tests/validate.cjs
           node tests/functional.cjs
           node tests/catalog.cjs
+          node tests/catalog-schema.cjs
+          node scripts/catalog-maintenance.cjs report > /tmp/ipc-catalog-report.json
           node tests/awards.cjs
           node tests/retail-plan.cjs
           node --check retail-ui.js

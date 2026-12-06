@@ -6,6 +6,11 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 
 **Website:** https://eugeneyip.github.io/ipc/
 
+## v2.3.0 — 2026-12-06
+- Derived catalog metadata: 91 provisional/ungrouped series, 222 selectable cart keys, 18 JANs. Existing 100 entries and all product/shade IDs unchanged.
+- Explicit provenance, data gaps, related package variants, guarded dry-run price patch and non-overwriting candidate export. No inferred JANs or new source verification.
+- v2.2 price observation regression addressed and browser tests extended. See docs/catalog-v2.3.md.
+
 ## v2.2.0 — 2026-12-06
 - Personal multi-store plan, per-cart-line assignment, unassigned bucket, per-store totals, store-plan TXT and explicit application of same-SKU personal observed prices.
 - Official matsukiyo/cocokara and SUNDRUG directory entrypoints; no new inventory claims. Existing catalog and awards preserved.
