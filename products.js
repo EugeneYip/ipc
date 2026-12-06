@@ -5689,5 +5689,337 @@ const products=[
     "note": "粉餅用海綿，可乾濕兩用；不含粉餅。",
     "jan": "4971710598841",
     "janSource": "https://shop.aeon.com/netsuper/01050000005010/010500000050104971710598841.html"
+  },
+  {
+    "id": "esprique-w-eyebrow-pencil-powder",
+    "brand": "ESPRIQUE",
+    "name": "W Eyebrow Styler 雙效眉彩筆（眉筆＋眉粉）",
+    "jp": "W アイブロウ スタイラー （ペンシル＆パウダー）",
+    "category": "眉妝",
+    "subtype": "眉筆",
+    "price": 2860,
+    "volume": "0.5 g",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMHOG002/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MHOG002",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMHOG002/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MHOG002_main.png"
+    ],
+    "shades": [
+      {
+        "code": "GY002",
+        "name": "グレー",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHOG002_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHOG002_main.png"
+      },
+      {
+        "code": "BR300",
+        "name": "ブラウン",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHOG300_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHOG300_main.png"
+      },
+      {
+        "code": "BR301",
+        "name": "ライトブラウン",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHOG301_tama.png",
+        "imageType": "swatch"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "含筆桿、眉筆、眉粉及眉刷。BR301 官方商品頁本次查閱顯示網路缺貨；實體門市未確認。BR301 獨立商品照未能確認，使用系列代表照。",
+    "variantLabel": "眉筆＋眉粉正裝"
+  },
+  {
+    "id": "esprique-w-eyebrow-liquid-powder",
+    "brand": "ESPRIQUE",
+    "name": "W Eyebrow Styler 雙效眉彩筆（眉液＋眉粉）",
+    "jp": "W アイブロウ スタイラー （リキッド＆パウダー）",
+    "category": "眉妝",
+    "subtype": "眉液",
+    "price": 2860,
+    "volume": "0.7 g",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMHOF002/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MHOF002",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMHOF002/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MHOF002_main.png"
+    ],
+    "shades": [
+      {
+        "code": "GY002",
+        "name": "グレー",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHOF002_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHOF002_main.png"
+      },
+      {
+        "code": "BR300",
+        "name": "ブラウン",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHOF300_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHOF300_main.png"
+      },
+      {
+        "code": "BR301",
+        "name": "ライトブラウン",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHOF301_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHOF301_main.png"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "含筆桿、眉液、眉粉及眉刷；兩類替換芯另售。實體門市庫存未確認。",
+    "variantLabel": "眉液＋眉粉正裝"
+  },
+  {
+    "id": "esprique-w-eyebrow-pencil-refill",
+    "brand": "ESPRIQUE",
+    "name": "W Eyebrow Styler 眉筆替換芯",
+    "jp": "〖レフィル〗W アイブロウ スタイラー （ペンシル）",
+    "category": "眉妝",
+    "subtype": "眉筆",
+    "price": 770,
+    "volume": "0.1 g",
+    "package": "refill",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMHOA300/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MHOA300",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMHOA300/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MHOA300_main.png"
+    ],
+    "shades": [
+      {
+        "code": "GY002",
+        "name": "グレー",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHOA002_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHOA002_main.png"
+      },
+      {
+        "code": "BR300",
+        "name": "ブラウン",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHOA300_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHOA300_main.png"
+      },
+      {
+        "code": "BR301",
+        "name": "ライトブラウン",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHOA301_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHOA301_main.png"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "僅眉筆替換芯，不含完整筆桿。適用眉筆＋眉粉正裝。",
+    "variantLabel": "眉筆替換芯"
+  },
+  {
+    "id": "esprique-w-eyebrow-liquid-refill",
+    "brand": "ESPRIQUE",
+    "name": "W Eyebrow Styler 眉液替換芯",
+    "jp": "〖レフィル〗W アイブロウ スタイラー （リキッド）",
+    "category": "眉妝",
+    "subtype": "眉液",
+    "price": 770,
+    "volume": "0.3 g",
+    "package": "refill",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMHOC300/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MHOC300",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMHOC300/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MHOC002_main.png"
+    ],
+    "shades": [
+      {
+        "code": "GY002",
+        "name": "グレー",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHOC002_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHOC002_main.png"
+      },
+      {
+        "code": "BR300",
+        "name": "ブラウン",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHOC300_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "BR301",
+        "name": "ライトブラウン",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHOC301_tama.png",
+        "imageType": "swatch"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "僅眉液替換芯，不含完整筆桿；BR300、BR301 使用已確認的 GY002 系列代表照與各自官方色票。",
+    "variantLabel": "眉液替換芯"
+  },
+  {
+    "id": "esprique-w-eyebrow-powder-refill",
+    "brand": "ESPRIQUE",
+    "name": "W Eyebrow Styler 眉粉替換芯（附眉刷）",
+    "jp": "〖レフィル〗W アイブロウ スタイラー （パウダー）",
+    "category": "眉妝",
+    "subtype": "眉粉",
+    "price": 770,
+    "volume": "0.4 g",
+    "package": "refill",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMHOD300/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MHOD300",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMHOD300/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MHOD300_main.png"
+    ],
+    "shades": [
+      {
+        "code": "GY002",
+        "name": "グレー",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHOD002_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHOD002_main.png"
+      },
+      {
+        "code": "BR300",
+        "name": "ブラウン",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHOD300_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHOD300_main.png"
+      },
+      {
+        "code": "BR301",
+        "name": "ライトブラウン",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHOD301_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHOD301_main.png"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "附眉刷，不含上妝海綿頭（チップ）；適用兩款雙效正裝。",
+    "variantLabel": "眉粉替換芯"
+  },
+  {
+    "id": "esprique-styling-eyebrow-mascara-volume",
+    "brand": "ESPRIQUE",
+    "name": "Styling 染眉膏（蓬鬆立體款）",
+    "jp": "スタイリング アイブロウ マスカラ （ふんわり立体感）",
+    "category": "眉妝",
+    "subtype": "染眉膏",
+    "price": 1320,
+    "volume": "7 g",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMHMB030/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MHMB030",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMHMB030/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MHMB030_main.png"
+    ],
+    "shades": [
+      {
+        "code": "BR30v",
+        "name": "やや暗めの自然なブラウン",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHMB030_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHMB030_main.png"
+      },
+      {
+        "code": "BR31v",
+        "name": "やや明るめの自然なブラウン",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHMB031_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHMB031_main.png"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "溫水可卸的膜型染眉膏。",
+    "variantLabel": "蓬鬆立體款"
+  },
+  {
+    "id": "esprique-styling-eyebrow-mascara-cover",
+    "brand": "ESPRIQUE",
+    "name": "Styling 染眉膏（眉色修飾款）",
+    "jp": "スタイリング アイブロウ マスカラ （眉色カバー）",
+    "category": "眉妝",
+    "subtype": "染眉膏",
+    "price": 1320,
+    "volume": "7 g",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMHMC030/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MHMC030",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMHMC030/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MHMC030_main.png"
+    ],
+    "shades": [
+      {
+        "code": "BR30c",
+        "name": "やや暗めの自然なブラウン",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHMC030_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHMC030_main.png"
+      },
+      {
+        "code": "BR31c",
+        "name": "BR31c",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHMC031_tama.png",
+        "imageType": "swatch"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "溫水可卸的膜型染眉膏；BR31c 獨立商品照及正式色名未能確認，保留官方色號及色票。",
+    "variantLabel": "眉色修飾款"
   }
 ];

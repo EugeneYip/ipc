@@ -238,6 +238,29 @@ const IPC_SERIES_GROUPS=[
     ],
     "basis": "official-product-page-finish-options",
     "review": "provisional"
+  },
+  {
+    "id": "esprique-w-eyebrow-styler-family",
+    "displayName": "W Eyebrow Styler 雙效眉彩筆",
+    "productIds": [
+      "esprique-w-eyebrow-pencil-powder",
+      "esprique-w-eyebrow-liquid-powder",
+      "esprique-w-eyebrow-pencil-refill",
+      "esprique-w-eyebrow-liquid-refill",
+      "esprique-w-eyebrow-powder-refill"
+    ],
+    "basis": "official-product-page-finish-options",
+    "review": "provisional"
+  },
+  {
+    "id": "esprique-styling-eyebrow-mascara-family",
+    "displayName": "Styling 染眉膏",
+    "productIds": [
+      "esprique-styling-eyebrow-mascara-volume",
+      "esprique-styling-eyebrow-mascara-cover"
+    ],
+    "basis": "official-product-page-finish-options",
+    "review": "provisional"
   }
 ];
 function createCatalogMetadata(products,groups=IPC_SERIES_GROUPS){

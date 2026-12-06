@@ -126,3 +126,6 @@ Existing catalog unchanged; local scanner fallback. See [scanner](scanner-v2.4.m
 
 ## v2.6.2 — 2026-12-06
 170 records, 141 series cards, 227 shades, 336 selectable variants, 25 brands, 99 JANs. Seven ESPRIQUE records added with nine source-linked JANs. Prior records retained. See brand-audit-esprique.md.
+
+## v2.6.3 — 2026-12-06
+177 records, 143 series cards, 246 shades, 355 selectable variants, 25 brands, 99 JANs. ESPRIQUE eyebrow 7/7 official listings represented; two series cards. No new JAN. Existing custom-domain CNAME preserved.
