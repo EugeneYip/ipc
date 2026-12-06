@@ -1,1 +1,4 @@
 source-audit.json
+
+node_modules/
+playwright-report/

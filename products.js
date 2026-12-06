@@ -1,4 +1,4 @@
-/* IPC v1.6: source-linked catalog. */
+/* IPC v1.7: source-linked detailed catalog. */
 const products=[
   {
     "id": "cream-cheek",
@@ -2461,5 +2461,260 @@ const products=[
       "https://img.ipsa.co.jp/products/43827_01_l.jpg"
     ],
     "note": "2026 年改版；200 mL 官網分類定價 ¥5,500。詳情頁網址容量參數與頁面商品標題不一致，以商品標題及分類清單為準，購買前請再次確認容量。日本分類：醫藥部外品。"
+  },
+  {
+    "id": "tokaseru-mascara-remover",
+    "brand": "CANMAKE",
+    "name": "細梳睫毛膏卸除液",
+    "jp": "梳（と）かせるマスカラリムーバー",
+    "category": "保養",
+    "price": 550,
+    "priceType": "brand",
+    "url": "https://www.canmake.com/item/detail/tokaseru-mascara-remover/",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/12/Tokaseru-Mascara-Remover_RGB.jpg"
+    ],
+    "shades": [],
+    "note": "透明卸除液；梳齒型刷頭。",
+    "aliases": [
+      "Tokaseru Mascara Remover",
+      "卸妝"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked"
+  },
+  {
+    "id": "metalook-mascara-volume-look",
+    "brand": "CANMAKE",
+    "name": "金屬梳濃密睫毛膏",
+    "jp": "メタルックマスカラ～ボリュームルック～",
+    "category": "睫毛膏",
+    "price": 990,
+    "priceType": "brand",
+    "url": "https://www.canmake.com/item/detail/metalook-mascara-volume-look/",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/C02_189_common_img_01.jpg"
+    ],
+    "shades": [
+      {
+        "code": "V01",
+        "name": "ブラック",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_180_col01_chip_01.png"
+      }
+    ],
+    "note": "濃密型。",
+    "aliases": [
+      "Metalook Mascara Volume Look"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked"
+  },
+  {
+    "id": "quick-lash-curler",
+    "brand": "CANMAKE",
+    "name": "持久捲翹睫毛膏／打底膏",
+    "jp": "クイックラッシュカーラー",
+    "category": "睫毛膏",
+    "price": 748,
+    "priceType": "brand",
+    "url": "https://www.canmake.com/item/detail/quick-lash-curler/",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/C02_40_col00_img_00.jpg"
+    ],
+    "shades": [
+      {
+        "code": "CLEAR",
+        "name": "透明タイプ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_40_col00_chip_01.jpg"
+      },
+      {
+        "code": "BK",
+        "name": "ブラック",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_40_colBK_chip_01.jpg"
+      },
+      {
+        "code": "BR",
+        "name": "ブラウン",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_40_colBR_chip_01.jpg"
+      }
+    ],
+    "note": "CLEAR 為 IPC 透明款識別碼，官網未列正式色號。透明款梳頭陸續改版。",
+    "aliases": [
+      "Quick Lash Curler"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked"
+  },
+  {
+    "id": "creamy-touch-liner",
+    "brand": "CANMAKE",
+    "name": "柔滑極細眼線膠筆",
+    "jp": "クリーミータッチライナー",
+    "category": "眼線",
+    "price": 715,
+    "priceType": "brand",
+    "url": "https://www.canmake.com/item/detail/creamy-touch-liner/",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col01_img_00.jpg"
+    ],
+    "shades": [
+      {
+        "code": "01",
+        "name": "ディープブラック",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col01_chip_01.jpg"
+      },
+      {
+        "code": "02",
+        "name": "ミディアムブラウン",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col02_chip_01.jpg"
+      },
+      {
+        "code": "03",
+        "name": "ダークブラウン",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col03_chip_01.jpg"
+      },
+      {
+        "code": "04",
+        "name": "ガーネットバーガンディ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col04_chip_01.jpg"
+      },
+      {
+        "code": "06",
+        "name": "フォギープラム",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col06_chip_01.jpg"
+      },
+      {
+        "code": "07",
+        "name": "アズキブラウン",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col07_chip_01.jpg"
+      },
+      {
+        "code": "09",
+        "name": "ダージリンピンク",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col09_chip_01.jpg"
+      },
+      {
+        "code": "11",
+        "name": "クラウディーグレー",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col11_chip_01.jpg"
+      },
+      {
+        "code": "15",
+        "name": "カプチーノピンク",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col15_chip_01.jpg"
+      },
+      {
+        "code": "16",
+        "name": "プリティミルクティー",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/5481679ffc721767733285b9ccff10dc.png"
+      },
+      {
+        "code": "17",
+        "name": "キャンディピンク",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/2a526cee2905a25add9db5f27c5313cf.png"
+      }
+    ],
+    "note": "1.5 mm 筆芯，旋出後不可轉回。PLAZA 限定包裝 10 不在本次常態色號清單。",
+    "aliases": [
+      "Creamy Touch Liner",
+      "眼線筆"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked"
+  },
+  {
+    "id": "lasting-multi-brow-coat",
+    "brand": "CANMAKE",
+    "name": "持久眉妝定型液",
+    "jp": "ラスティングマルチブロウコート",
+    "category": "眉妝",
+    "price": 550,
+    "priceType": "brand",
+    "url": "https://www.canmake.com/item/detail/lasting-multi-brow-coat/",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/C04_33_col01_img_01.jpg"
+    ],
+    "shades": [
+      {
+        "code": "01",
+        "name": "クリア",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_109_col01_chip_01.jpg"
+      }
+    ],
+    "note": "透明眉妝定型液。",
+    "aliases": [
+      "Lasting Multi Brow Coat"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked"
+  },
+  {
+    "id": "quick-lash-curler-separate",
+    "brand": "CANMAKE",
+    "name": "纖細分明捲翹睫毛膏",
+    "jp": "クイックラッシュカーラーセパレート",
+    "category": "睫毛膏",
+    "price": 748,
+    "priceType": "brand",
+    "url": "https://www.canmake.com/item/detail/quick-lash-curler-separate/",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/C02_109_col01_img_00.jpg"
+    ],
+    "shades": [
+      {
+        "code": "01",
+        "name": "クリア",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_109_col01_chip_01.jpg"
+      },
+      {
+        "code": "02",
+        "name": "ブラック",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_109_col02_chip_01.jpg"
+      },
+      {
+        "code": "03",
+        "name": "ブラウン",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_109_col03_chip_01.jpg"
+      }
+    ],
+    "note": "01 色為部分店舖販售。",
+    "aliases": [
+      "Quick Lash Curler Separate"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked"
+  },
+  {
+    "id": "quick-lash-curler-er",
+    "brand": "CANMAKE",
+    "name": "溫水卸除捲翹睫毛膏 ER",
+    "jp": "クイックラッシュカーラー ER",
+    "category": "睫毛膏",
+    "price": 748,
+    "priceType": "brand",
+    "url": "https://www.canmake.com/item/detail/quick-lash-curler-er/",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/C03_41_common_img_01.jpg"
+    ],
+    "shades": [
+      {
+        "code": "01",
+        "name": "クリア",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C03_41_col01_chip_01.jpg"
+      }
+    ],
+    "note": "單獨使用時可溫水卸除；刷頭陸續改版。",
+    "aliases": [
+      "Quick Lash Curler ER"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked"
   }
 ];

@@ -6,6 +6,11 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 
 **Website:** https://eugeneyip.github.io/ipc/
 
+## v1.7.0 — 2026-12-06
+- 85 detailed items, 151 shades, 12 brands; 19 separate listing-only discovery items (104 discoverable entries total). Prior 78 detailed records preserved. 100 detailed item target remains unmet.
+- Brand directory and search-integrated discovery; listing-only entries never enter cart. All seven new product photos and 20 new shade links opened from source.
+- Real-browser smoke test: `npm install --no-save --package-lock=false playwright@1.56.1`, `npx playwright install chromium webkit`, start `python3 -m http.server 8000`, then `node tests/browser.cjs`. It blocks external requests; does not test actual image delivery or camera. See docs/v1.7.md. CI result is separately tracked.
+
 ## v1.6.0 — 2026-12-06
 - 78 items, 131 shades, 12 brands, 12 verified JAN codes. Added Heroine Make (4), OPERA (1 series / 9 current shades), IPSA (1). Prior 72 records preserved.
 - Compact mobile tools with collapsible barcode and advanced filters. Native camera scanning on browsers supporting BarcodeDetector EAN formats; manual entry on unsupported browsers (including many Safari configurations). Explicit camera start; stops on close, background, scan or timeout; no frames uploaded. Not tested on a real camera.

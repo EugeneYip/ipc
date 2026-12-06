@@ -68,3 +68,7 @@ Remaining: CANMAKE full coverage, CEZANNE other categories, remaining Hada Labo 
 
 ## Phase VI — 2026-12-06
 78 items / 131 shades / 12 brands / 12 JAN codes. See [v1.6 evidence](v1.6.md). 100-item target remains unmet. Prior records preserved.
+
+
+## Phase VII — 2026-12-06
+85 detailed items / 151 shades / 12 brands, plus 19 separate official listing-only entries. Seven CANMAKE detail records added, all representative and shade URLs opened directly from official page links. Prior 78 records unchanged. Discovery entries not included in products.js or cart. Source category listings: https://www.canmake.com/item/category/cat03_02/ ; https://www.canmake.com/item/category/cat03_05/ ; https://www.canmake.com/item/category/cat03_04/. Full 100 detailed item target still unmet.
