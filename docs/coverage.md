@@ -129,3 +129,6 @@ Existing catalog unchanged; local scanner fallback. See [scanner](scanner-v2.4.m
 
 ## v2.6.3 — 2026-12-06
 177 records, 143 series cards, 246 shades, 355 selectable variants, 25 brands, 99 JANs. ESPRIQUE eyebrow 7/7 official listings represented; two series cards. No new JAN. Existing custom-domain CNAME preserved.
+
+## v2.6.4 — 2026-12-06
+184 records, 147 series cards, 263 shades, 372 selectable variants, 25 brands, 99 JANs. ESPRIQUE eye shadow 1/1, eyeliner 4/4, mascara 2/2 represented; four cards. CNAME unchanged.

@@ -261,6 +261,36 @@ const IPC_SERIES_GROUPS=[
     ],
     "basis": "official-product-page-finish-options",
     "review": "provisional"
+  },
+  {
+    "id": "esprique-beautiful-stay-liner-family",
+    "displayName": "Beautiful Stay 持色眼線液筆",
+    "productIds": [
+      "esprique-beautiful-stay-liquid-liner",
+      "esprique-beautiful-stay-liquid-liner-refill"
+    ],
+    "basis": "official-product-page-refill-options",
+    "review": "provisional"
+  },
+  {
+    "id": "esprique-gel-pencil-liner-family",
+    "displayName": "Gel Pencil 凝膠眼線筆",
+    "productIds": [
+      "esprique-gel-pencil-eyeliner",
+      "esprique-gel-pencil-eyeliner-refill"
+    ],
+    "basis": "official-product-page-refill-options",
+    "review": "provisional"
+  },
+  {
+    "id": "esprique-full-impression-mascara-family",
+    "displayName": "Full Impression 全效睫毛膏",
+    "productIds": [
+      "esprique-full-impression-mascara-waterproof",
+      "esprique-full-impression-mascara"
+    ],
+    "basis": "official-product-page-finish-options",
+    "review": "provisional"
   }
 ];
 function createCatalogMetadata(products,groups=IPC_SERIES_GROUPS){

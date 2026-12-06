@@ -11,3 +11,5 @@ for(const x of p.filter(x=>x.shadeChart)){assert.match(x.shadeChart,/^https:\/\/
 for(const x of p)for(const s of x.shades)if(s.productPhoto){assert.match(s.productPhoto,/^https:\/\/maison\.kose\.co\.jp\/img\/goods\/L\/[A-Z0-9]+_main\.png$/);assert.equal(s.imageType,'swatch');}
 
 for(const x of p.filter(x=>x.compatibleWith)){assert.equal(x.category,'彩妝工具');for(const id of x.compatibleWith){assert.ok(p.some(q=>q.id===id&&q.brand===x.brand&&q.id!==x.id));}}
+
+for(const x of p.filter(x=>x.imageRole==='official-packaging-reference')){assert.equal(x.package,'refill');assert.match(x.images[0],/^https:\/\/maison\.kose\.co\.jp\/img\/esprique\//);assert.ok(x.note.includes('現行'));}

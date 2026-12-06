@@ -6021,5 +6021,320 @@ const products=[
     ],
     "note": "溫水可卸的膜型染眉膏；BR31c 獨立商品照及正式色名未能確認，保留官方色號及色票。",
     "variantLabel": "眉色修飾款"
+  },
+  {
+    "id": "esprique-mellow-feeling-eyes",
+    "brand": "ESPRIQUE",
+    "name": "Mellow Feeling 柔彩四色眼影盤",
+    "jp": "メロウ フィーリング アイズ",
+    "category": "眼影",
+    "subtype": "眼影盤",
+    "price": 3080,
+    "volume": "5 g",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMHYU370/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MHYU370",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMHYU370/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MHYU370_main.png"
+    ],
+    "shades": [
+      {
+        "code": "BR370",
+        "name": "ピンクブラウン系",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHYU370_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHYU370_main.png"
+      },
+      {
+        "code": "BR371",
+        "name": "ナチュラルブラウン系",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHYU371_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHYU371_main.png"
+      },
+      {
+        "code": "BR372",
+        "name": "オレンジブラウン系",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHYU372_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHYU372_main.png"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "實體門市售價及庫存未確認。"
+  },
+  {
+    "id": "esprique-beautiful-stay-liquid-liner",
+    "brand": "ESPRIQUE",
+    "name": "Beautiful Stay 持色眼線液筆",
+    "jp": "ビューティフルステイ リキッドライナー",
+    "category": "眼線",
+    "subtype": "眼線液筆",
+    "price": 2310,
+    "volume": "0.45 mL",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMHIF001/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MHIF001",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMHIF001/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MHIF001_main.png"
+    ],
+    "shades": [
+      {
+        "code": "BK001",
+        "name": "ブラック",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHIF001_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHIF001_main.png"
+      },
+      {
+        "code": "BR300",
+        "name": "ダークブラウン",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHIF300_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHIF300_main.png"
+      },
+      {
+        "code": "BR301",
+        "name": "ライトブラウン",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHIF301_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "BR302",
+        "name": "バーガンディブラウン",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHIF302_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHIF302_main.png"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "防水筆型眼線液；替換芯另售。BR301 個別商品照未能確認，保留官方色票與系列代表照。",
+    "variantLabel": "正裝"
+  },
+  {
+    "id": "esprique-beautiful-stay-liquid-liner-refill",
+    "brand": "ESPRIQUE",
+    "name": "Beautiful Stay 持色眼線液筆（替換芯）",
+    "jp": "〖レフィル〗ビューティフルステイ リキッドライナー",
+    "category": "眼線",
+    "subtype": "眼線液筆",
+    "price": 770,
+    "volume": "0.45 mL",
+    "package": "refill",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMHIG001/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MHIG001",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMHIG001/",
+    "images": [
+      "https://maison.kose.co.jp/img/esprique/pointmake/images/13/eyes_13_img06.png"
+    ],
+    "shades": [
+      {
+        "code": "BK001",
+        "name": "ブラック",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHIF001_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "BR300",
+        "name": "ダークブラウン",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHIF300_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "BR301",
+        "name": "ライトブラウン",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHIF301_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "BR302",
+        "name": "バーガンディブラウン",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHIF302_tama.png",
+        "imageType": "swatch"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "僅替換芯。主圖為正裝官方頁所附替換芯包裝參考圖（圖中文字為 Prime Liquid Liner），現行各色獨立商品照未能確認；色票由替換芯官方頁直接提供。",
+    "variantLabel": "替換芯",
+    "imageRole": "official-packaging-reference"
+  },
+  {
+    "id": "esprique-gel-pencil-eyeliner",
+    "brand": "ESPRIQUE",
+    "name": "Gel Pencil 凝膠眼線筆",
+    "jp": "ジェルペンシル アイライナー",
+    "category": "眼線",
+    "subtype": "眼線膠筆",
+    "price": 2310,
+    "volume": "0.1 g",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMHIP001/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MHIP001",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMHIP001/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MHIP001_main.png"
+    ],
+    "shades": [
+      {
+        "code": "BK001",
+        "name": "漆黒ブラック",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHIP001_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHIP001_main.png"
+      },
+      {
+        "code": "BR300",
+        "name": "自然なブラウン",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHIP300_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHIP300_main.png"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "防水旋轉式眼線膠筆，筆芯可旋回；替換芯另售。",
+    "variantLabel": "正裝"
+  },
+  {
+    "id": "esprique-gel-pencil-eyeliner-refill",
+    "brand": "ESPRIQUE",
+    "name": "Gel Pencil 凝膠眼線筆（替換芯）",
+    "jp": "〖レフィル〗ジェルペンシル アイライナー",
+    "category": "眼線",
+    "subtype": "眼線膠筆",
+    "price": 990,
+    "volume": "0.1 g",
+    "package": "refill",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMHIQ001/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MHIQ001",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMHIQ001/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MHIQ001_main.png"
+    ],
+    "shades": [
+      {
+        "code": "BK001",
+        "name": "漆黒ブラック",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHIP001_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHIQ001_main.png"
+      },
+      {
+        "code": "BR300",
+        "name": "自然なブラウン",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHIP300_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHIQ300_main.png"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "僅替換芯，不含完整筆桿。",
+    "variantLabel": "替換芯"
+  },
+  {
+    "id": "esprique-full-impression-mascara-waterproof",
+    "brand": "ESPRIQUE",
+    "name": "Full Impression 全效睫毛膏（防水款）",
+    "jp": "フルインプレッション マスカラ （ウォータープルーフ）",
+    "category": "睫毛膏",
+    "subtype": "睫毛膏",
+    "price": 2200,
+    "volume": "7 g",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMHMW001/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MHMW001",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMHMW001/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MHMW001_main.png"
+    ],
+    "shades": [
+      {
+        "code": "BK001",
+        "name": "深みを与えるブラック",
+        "image": "https://maison.kose.co.jp/img/goods/L/MHMW001_main.png",
+        "imageType": "package"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "官方標示 BK001 黑色，主圖為商品及刷頭；無獨立色票。",
+    "variantLabel": "防水款"
+  },
+  {
+    "id": "esprique-full-impression-mascara",
+    "brand": "ESPRIQUE",
+    "name": "Full Impression 全效睫毛膏（溫水可卸款）",
+    "jp": "フルインプレッション マスカラ",
+    "category": "睫毛膏",
+    "subtype": "睫毛膏",
+    "price": 2200,
+    "volume": "7 g",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMHMN001/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MHMN001",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMHMN001/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MHMN001_main.png"
+    ],
+    "shades": [
+      {
+        "code": "BK001",
+        "name": "深みを与えるブラック",
+        "image": "https://maison.kose.co.jp/img/goods/L/MHMN001_main.png",
+        "imageType": "package"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "膜型纖維睫毛膏，溫水可卸。官方標示 BK001 黑色，無獨立色票。",
+    "variantLabel": "溫水可卸款"
   }
 ];

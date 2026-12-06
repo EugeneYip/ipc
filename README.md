@@ -6,6 +6,9 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 
 **Website:** https://eugeneyip.github.io/ipc/
 
+## v2.6.4 — 2026-12-06
+- ESPRIQUE eye makeup audit: one eye shadow, four eyeliner and two mascara listings; 17 coded variants, four cards. 184 records, 147 series, 263 shades, 99 JANs. Official packaging reference distinctly labeled for liquid liner refill. v2.6.3 CI and Pages passed. CNAME preserved; new CI/deployment pending. See docs/brand-audit-esprique.md.
+
 ## v2.6.3 — 2026-12-06
 - ESPRIQUE eyebrow category reconciled: all seven listings, 19 shades, two series cards; 177 records, 143 series cards, 246 shades, 99 JANs. Same shade retained across compatible family options where exact code matches. Original records and custom-domain CNAME preserved. v2.6.2 CI and Pages passed; new CI/deployment pending. See docs/brand-audit-esprique.md.
 
