@@ -5447,5 +5447,247 @@ const products=[
     ],
     "note": "僅補充蕊，粉盒另售；代表照片顯示搭配粉盒的外觀。",
     "shadeChart": "https://maison.kose.co.jp/img/esprique/basemake/images/24/foundation_24_img03.png"
+  },
+  {
+    "id": "esprique-silky-longstay-powder",
+    "brand": "ESPRIQUE",
+    "name": "Silky Long Stay 絲柔持妝蜜粉（補充包）",
+    "jp": "【レフィル】シルキーロングステイ パウダー",
+    "category": "蜜粉",
+    "subtype": "蜜粉",
+    "price": 1980,
+    "package": "refill",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMLDE000/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MLDE000",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMLDE000/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MLDE000_main.png"
+    ],
+    "shades": [
+      {
+        "code": "00",
+        "name": "ルーセント",
+        "jan": "4971710580778",
+        "janSource": "https://www.matsukiyococokara-online.com/store/catalog/product/view/id/4971710580778",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMLDE000/",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLDE000_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MLDE000_main.png"
+      },
+      {
+        "code": "01",
+        "name": "ベージュ",
+        "jan": "4971710580785",
+        "janSource": "https://www.matsukiyococokara-online.com/store/catalog/product/view/id/4971710580785",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMLDE001/",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLDE001_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MLDE001_main.png"
+      },
+      {
+        "code": "02",
+        "name": "ラベンダー",
+        "jan": "4971710580792",
+        "janSource": "https://www.matsukiyococokara-online.com/store/catalog/product/view/id/4971710580792",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMLDE002/",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLDE002_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MLDE002_main.png"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "散粉補充包；商品照顯示裝入粉盒後的樣貌，粉盒及粉撲另購。三色 JAN 由松本清／Cocokara Fine 商品頁核對。",
+    "volume": "6 g"
+  },
+  {
+    "id": "esprique-multi-cover-concealer",
+    "brand": "ESPRIQUE",
+    "name": "Multi Cover 多效遮瑕液",
+    "jp": "マルチカバー コンシーラー",
+    "category": "遮瑕",
+    "subtype": "遮瑕液",
+    "price": 2750,
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMLTC/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MLTC",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMLTC/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MLTC_main.png"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "官網未列獨立色號；JAN 由 @cosme 品牌提供或認可的商品資料核對。",
+    "volume": "6 mL",
+    "spf": "SPF35 / PA+++",
+    "jan": "4971710292992",
+    "janSource": "https://www.cosme.net/variations/1078075/"
+  },
+  {
+    "id": "esprique-face-powder-compact-case",
+    "brand": "ESPRIQUE",
+    "name": "蜜粉專用粉盒（附粉撲）",
+    "jp": "フェイスパウダー用 コンパクトケース",
+    "category": "彩妝工具",
+    "subtype": "粉盒",
+    "price": 1100,
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMLDF/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MLDF",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMLDF/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MLDF_main.png"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "附粉撲；不含蜜粉，適用 Silky Long Stay 絲柔持妝蜜粉補充包。",
+    "jan": "4971710581102",
+    "janSource": "https://www.matsukiyococokara-online.com/store/catalog/product/view/id/4971710581102",
+    "compatibleWith": [
+      "esprique-silky-longstay-powder"
+    ]
+  },
+  {
+    "id": "esprique-face-powder-puff-n",
+    "brand": "ESPRIQUE",
+    "name": "蜜粉專用粉撲 N",
+    "jp": "フェイスパウダー用 パフ N",
+    "category": "彩妝工具",
+    "subtype": "粉撲",
+    "price": 660,
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMLDG/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MLDG",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMLDG/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MLDG_main.png"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "散粉用粉撲；獨立販售，不含蜜粉及粉盒。",
+    "jan": "4971710581119",
+    "janSource": "https://www.matsukiyococokara-online.com/store/catalog/product/view/id/4971710581119",
+    "compatibleWith": [
+      "esprique-silky-longstay-powder",
+      "esprique-face-powder-compact-case"
+    ]
+  },
+  {
+    "id": "esprique-aquary-skinwear-case-b",
+    "brand": "ESPRIQUE",
+    "name": "Aquary Skinwear 氣墊粉餅專用粉盒 B",
+    "jp": "アクアリー スキンウェア用 ケース B",
+    "category": "彩妝工具",
+    "subtype": "粉盒",
+    "price": 1100,
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMLYP/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MLYP",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMLYP/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MLYP_main.png"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "自然款與遮瑕款氣墊粉餅補充蕊共用專用粉盒 B；不含粉底。",
+    "jan": "4971710637243",
+    "janSource": "https://shop.aeon.com/netsuper/01050000002870/010500000028704971710637243.html",
+    "compatibleWith": [
+      "esprique-aquary-skinwear",
+      "esprique-aquary-skinwear-cover"
+    ]
+  },
+  {
+    "id": "esprique-powder-foundation-case-c",
+    "brand": "ESPRIQUE",
+    "name": "粉餅專用粉盒 C",
+    "jp": "パウダーファンデーション用 ケース C",
+    "category": "彩妝工具",
+    "subtype": "粉盒",
+    "price": 1100,
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMLPH/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MLPH",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMLPH/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MLPH_main.png"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "粉餅補充蕊及海綿均另售。官方頁連結 Melty Serum Glow 粉餅。",
+    "jan": "4971710599893",
+    "janSource": "https://shop.aeon.com/netsuper/01050000041870/010500000418704971710599893.html",
+    "compatibleWith": [
+      "esprique-melty-serum-glow-powder"
+    ]
+  },
+  {
+    "id": "esprique-powder-foundation-sponge-c",
+    "brand": "ESPRIQUE",
+    "name": "粉餅專用海綿 C",
+    "jp": "パウダーファンデーション用 スポンジ C",
+    "category": "彩妝工具",
+    "subtype": "海綿",
+    "price": 550,
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMLPI/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MLPI",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMLPI/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MLPI_main.png"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "粉餅用海綿，可乾濕兩用；不含粉餅。",
+    "jan": "4971710598841",
+    "janSource": "https://shop.aeon.com/netsuper/01050000005010/010500000050104971710598841.html"
   }
 ];
