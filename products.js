@@ -8445,5 +8445,454 @@ const products=[
     "salePrice": 3887,
     "saleVerified": "2026-12-06",
     "priceBasis": "historical-list-price"
+  },
+  {
+    "id": "fancl-moist-refine-lotion-i-30",
+    "brand": "FANCL",
+    "name": "Moist Refine 保濕化妝水（I 清爽型・單瓶）",
+    "jp": "モイストリファイン 化粧液 I さっぱり 1本",
+    "category": "保養",
+    "subtype": "化妝水",
+    "price": 1540,
+    "volume": "30 mL",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3741c/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官網一般單次購買含稅售價，非定期便折扣。",
+    "sourceId": "3741-31",
+    "url": "https://www.fancl.co.jp/beauty/item/3741c/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3741-31.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "官網建議油性肌膚使用。每瓶約 30 日份；開封後 60 日內、未開封 2 年內使用。實體門市售價及庫存未確認。",
+    "variantLabel": "I 清爽型・單瓶",
+    "netQuantity": 30,
+    "netUnit": "mL"
+  },
+  {
+    "id": "fancl-moist-refine-lotion-i-double",
+    "brand": "FANCL",
+    "name": "Moist Refine 保濕化妝水（I 清爽型・雙瓶組）",
+    "jp": "モイストリファイン 化粧液 I さっぱり 2本",
+    "category": "保養",
+    "subtype": "化妝水",
+    "price": 2970,
+    "volume": "30 mL × 2",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3741c/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官網一般單次購買含稅售價，非定期便折扣。",
+    "sourceId": "3741-32",
+    "url": "https://www.fancl.co.jp/beauty/item/3741c/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3741-32.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "官網建議油性肌膚使用。每瓶約 30 日份；開封後 60 日內、未開封 2 年內使用。實體門市售價及庫存未確認。",
+    "variantLabel": "I 清爽型・雙瓶組",
+    "netQuantity": 60,
+    "netUnit": "mL",
+    "officialShopOffer": true
+  },
+  {
+    "id": "fancl-moist-refine-lotion-i-triple",
+    "brand": "FANCL",
+    "name": "Moist Refine 保濕化妝水（I 清爽型・三瓶組）",
+    "jp": "モイストリファイン 化粧液 I さっぱり 3本",
+    "category": "保養",
+    "subtype": "化妝水",
+    "price": 4290,
+    "volume": "30 mL × 3",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3741c/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官網一般單次購買含稅售價，非定期便折扣。",
+    "sourceId": "3741-33",
+    "url": "https://www.fancl.co.jp/beauty/item/3741c/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3741-33.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "官網建議油性肌膚使用。每瓶約 30 日份；開封後 60 日內、未開封 2 年內使用。實體門市售價及庫存未確認。",
+    "variantLabel": "I 清爽型・三瓶組",
+    "netQuantity": 90,
+    "netUnit": "mL",
+    "officialShopOffer": true
+  },
+  {
+    "id": "fancl-moist-refine-lotion-ii-30",
+    "brand": "FANCL",
+    "name": "Moist Refine 保濕化妝水（II 滋潤型・單瓶）",
+    "jp": "モイストリファイン 化粧液 II しっとり 1本",
+    "category": "保養",
+    "subtype": "化妝水",
+    "price": 1540,
+    "volume": "30 mL",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3742c/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官網一般單次購買含稅售價，非定期便折扣。",
+    "sourceId": "3742-31",
+    "url": "https://www.fancl.co.jp/beauty/item/3742c/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3742-31.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "官網建議一般、混合及乾燥肌膚使用。每瓶約 30 日份；開封後 60 日內、未開封 2 年內使用。實體門市售價及庫存未確認。",
+    "variantLabel": "II 滋潤型・單瓶",
+    "netQuantity": 30,
+    "netUnit": "mL"
+  },
+  {
+    "id": "fancl-moist-refine-lotion-ii-double",
+    "brand": "FANCL",
+    "name": "Moist Refine 保濕化妝水（II 滋潤型・雙瓶組）",
+    "jp": "モイストリファイン 化粧液 II しっとり 2本",
+    "category": "保養",
+    "subtype": "化妝水",
+    "price": 2970,
+    "volume": "30 mL × 2",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3742c/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官網一般單次購買含稅售價，非定期便折扣。",
+    "sourceId": "3742-32",
+    "url": "https://www.fancl.co.jp/beauty/item/3742c/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3742-32.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "官網建議一般、混合及乾燥肌膚使用。每瓶約 30 日份；開封後 60 日內、未開封 2 年內使用。實體門市售價及庫存未確認。",
+    "variantLabel": "II 滋潤型・雙瓶組",
+    "netQuantity": 60,
+    "netUnit": "mL",
+    "officialShopOffer": true
+  },
+  {
+    "id": "fancl-moist-refine-lotion-ii-triple",
+    "brand": "FANCL",
+    "name": "Moist Refine 保濕化妝水（II 滋潤型・三瓶組）",
+    "jp": "モイストリファイン 化粧液 II しっとり 3本",
+    "category": "保養",
+    "subtype": "化妝水",
+    "price": 4290,
+    "volume": "30 mL × 3",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3742c/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官網一般單次購買含稅售價，非定期便折扣。",
+    "sourceId": "3742-33",
+    "url": "https://www.fancl.co.jp/beauty/item/3742c/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3742-33.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "官網建議一般、混合及乾燥肌膚使用。每瓶約 30 日份；開封後 60 日內、未開封 2 年內使用。實體門市售價及庫存未確認。",
+    "variantLabel": "II 滋潤型・三瓶組",
+    "netQuantity": 90,
+    "netUnit": "mL",
+    "officialShopOffer": true
+  },
+  {
+    "id": "fancl-moist-refine-emulsion-i-30",
+    "brand": "FANCL",
+    "name": "Moist Refine 保濕乳液（I 清爽型・單瓶）",
+    "jp": "モイストリファイン 乳液 I さっぱり 1本",
+    "category": "保養",
+    "subtype": "乳液",
+    "price": 1540,
+    "volume": "30 mL",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3743c/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官網一般單次購買含稅售價，非定期便折扣。",
+    "sourceId": "3743-31",
+    "url": "https://www.fancl.co.jp/beauty/item/3743c/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3743-31.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "官網建議油性肌膚使用。每瓶約 30 日份；開封後 60 日內、未開封 2 年內使用。實體門市售價及庫存未確認。",
+    "variantLabel": "I 清爽型・單瓶",
+    "netQuantity": 30,
+    "netUnit": "mL"
+  },
+  {
+    "id": "fancl-moist-refine-emulsion-i-double",
+    "brand": "FANCL",
+    "name": "Moist Refine 保濕乳液（I 清爽型・雙瓶組）",
+    "jp": "モイストリファイン 乳液 I さっぱり 2本",
+    "category": "保養",
+    "subtype": "乳液",
+    "price": 2970,
+    "volume": "30 mL × 2",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3743c/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官網一般單次購買含稅售價，非定期便折扣。",
+    "sourceId": "3743-32",
+    "url": "https://www.fancl.co.jp/beauty/item/3743c/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3743-32.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "官網建議油性肌膚使用。每瓶約 30 日份；開封後 60 日內、未開封 2 年內使用。實體門市售價及庫存未確認。",
+    "variantLabel": "I 清爽型・雙瓶組",
+    "netQuantity": 60,
+    "netUnit": "mL",
+    "officialShopOffer": true
+  },
+  {
+    "id": "fancl-moist-refine-emulsion-i-triple",
+    "brand": "FANCL",
+    "name": "Moist Refine 保濕乳液（I 清爽型・三瓶組）",
+    "jp": "モイストリファイン 乳液 I さっぱり 3本",
+    "category": "保養",
+    "subtype": "乳液",
+    "price": 4290,
+    "volume": "30 mL × 3",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3743c/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官網一般單次購買含稅售價，非定期便折扣。",
+    "sourceId": "3743-33",
+    "url": "https://www.fancl.co.jp/beauty/item/3743c/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3743-33.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "官網建議油性肌膚使用。每瓶約 30 日份；開封後 60 日內、未開封 2 年內使用。實體門市售價及庫存未確認。",
+    "variantLabel": "I 清爽型・三瓶組",
+    "netQuantity": 90,
+    "netUnit": "mL",
+    "officialShopOffer": true
+  },
+  {
+    "id": "fancl-moist-refine-emulsion-ii-30",
+    "brand": "FANCL",
+    "name": "Moist Refine 保濕乳液（II 滋潤型・單瓶）",
+    "jp": "モイストリファイン 乳液 II しっとり 1本",
+    "category": "保養",
+    "subtype": "乳液",
+    "price": 1540,
+    "volume": "30 mL",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3744c/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官網一般單次購買含稅售價，非定期便折扣。",
+    "sourceId": "3744-31",
+    "url": "https://www.fancl.co.jp/beauty/item/3744c/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3744-31.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "官網建議一般、混合及乾燥肌膚使用。每瓶約 30 日份；開封後 60 日內、未開封 2 年內使用。實體門市售價及庫存未確認。",
+    "variantLabel": "II 滋潤型・單瓶",
+    "netQuantity": 30,
+    "netUnit": "mL"
+  },
+  {
+    "id": "fancl-moist-refine-emulsion-ii-double",
+    "brand": "FANCL",
+    "name": "Moist Refine 保濕乳液（II 滋潤型・雙瓶組）",
+    "jp": "モイストリファイン 乳液 II しっとり 2本",
+    "category": "保養",
+    "subtype": "乳液",
+    "price": 2970,
+    "volume": "30 mL × 2",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3744c/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官網一般單次購買含稅售價，非定期便折扣。",
+    "sourceId": "3744-32",
+    "url": "https://www.fancl.co.jp/beauty/item/3744c/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3744-32.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "官網建議一般、混合及乾燥肌膚使用。每瓶約 30 日份；開封後 60 日內、未開封 2 年內使用。實體門市售價及庫存未確認。",
+    "variantLabel": "II 滋潤型・雙瓶組",
+    "netQuantity": 60,
+    "netUnit": "mL",
+    "officialShopOffer": true
+  },
+  {
+    "id": "fancl-moist-refine-emulsion-ii-triple",
+    "brand": "FANCL",
+    "name": "Moist Refine 保濕乳液（II 滋潤型・三瓶組）",
+    "jp": "モイストリファイン 乳液 II しっとり 3本",
+    "category": "保養",
+    "subtype": "乳液",
+    "price": 4290,
+    "volume": "30 mL × 3",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3744c/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官網一般單次購買含稅售價，非定期便折扣。",
+    "sourceId": "3744-33",
+    "url": "https://www.fancl.co.jp/beauty/item/3744c/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3744-33.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "官網建議一般、混合及乾燥肌膚使用。每瓶約 30 日份；開封後 60 日內、未開封 2 年內使用。實體門市售價及庫存未確認。",
+    "variantLabel": "II 滋潤型・三瓶組",
+    "netQuantity": 90,
+    "netUnit": "mL",
+    "officialShopOffer": true
+  },
+  {
+    "id": "fancl-facial-massage-puff",
+    "brand": "FANCL",
+    "name": "洗顏按摩粉撲",
+    "jp": "洗顔マッサージパフ",
+    "category": "彩妝工具",
+    "subtype": "洗顏粉撲",
+    "price": 770,
+    "volume": "1 個",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3701-06/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官網一般單次購買含稅售價，非定期便折扣。",
+    "sourceId": "3701-06",
+    "url": "https://www.fancl.co.jp/beauty/item/3701-06/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3701-06.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "象牙色；8.8 × 7.0 × 2.7 cm。官網建議約 1–2 個月更換；肌膚敏感或有痘痘時建議以手洗臉。 實體門市售價及庫存未確認。"
+  },
+  {
+    "id": "fancl-foaming-ball",
+    "brand": "FANCL",
+    "name": "雙層起泡球",
+    "jp": "泡立てボール（2層式）",
+    "category": "彩妝工具",
+    "subtype": "起泡球",
+    "price": 110,
+    "volume": "1 個",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3988-01/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官網一般單次購買含稅售價，非定期便折扣。",
+    "sourceId": "3988-01",
+    "url": "https://www.fancl.co.jp/beauty/item/3988-01/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3988-01.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "直徑約 5 cm；官網建議約 2–3 個月更換。僅供起泡，不直接用球洗臉。 實體門市售價及庫存未確認。"
+  },
+  {
+    "id": "fancl-foaming-net",
+    "brand": "FANCL",
+    "name": "濃密雙層起泡網",
+    "jp": "濃密もっちり泡立てネット",
+    "category": "彩妝工具",
+    "subtype": "起泡網",
+    "price": 198,
+    "volume": "1 個",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3988-17/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官網一般單次購買含稅售價，非定期便折扣。",
+    "sourceId": "3988-17",
+    "url": "https://www.fancl.co.jp/beauty/item/3988-17/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3988-17.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "本體約 16 × 18 cm；吊繩約 4.5 cm。官網建議約 2–3 個月更換。 實體門市售價及庫存未確認。"
   }
 ];

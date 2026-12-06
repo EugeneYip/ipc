@@ -1,0 +1,73 @@
+{
+  "brand": "FANCL",
+  "verified": "2026-12-06",
+  "scope": "Two dedicated categories; regular one-time purchase order options, not independent retail barcodes",
+  "categories": [
+    {
+      "name": "Moist Refine",
+      "url": "https://www.fancl.co.jp/beauty/List/4600/?scid=oid-cli-adseo-sk-2412-03k",
+      "reportedTotal": 4,
+      "pageCount": 1,
+      "entries": [
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3741c/",
+          "orderIds": [
+            "fancl-moist-refine-lotion-i-30",
+            "fancl-moist-refine-lotion-i-double",
+            "fancl-moist-refine-lotion-i-triple"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3742c/",
+          "orderIds": [
+            "fancl-moist-refine-lotion-ii-30",
+            "fancl-moist-refine-lotion-ii-double",
+            "fancl-moist-refine-lotion-ii-triple"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3743c/",
+          "orderIds": [
+            "fancl-moist-refine-emulsion-i-30",
+            "fancl-moist-refine-emulsion-i-double",
+            "fancl-moist-refine-emulsion-i-triple"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3744c/",
+          "orderIds": [
+            "fancl-moist-refine-emulsion-ii-30",
+            "fancl-moist-refine-emulsion-ii-double",
+            "fancl-moist-refine-emulsion-ii-triple"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Face wash tools",
+      "url": "https://www.fancl.co.jp/beauty/List/4302/",
+      "reportedTotal": 3,
+      "pageCount": 1,
+      "entries": [
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3701-06/",
+          "orderIds": [
+            "fancl-facial-massage-puff"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3988-01/",
+          "orderIds": [
+            "fancl-foaming-ball"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3988-17/",
+          "orderIds": [
+            "fancl-foaming-net"
+          ]
+        }
+      ]
+    }
+  ]
+}

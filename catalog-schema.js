@@ -416,6 +416,34 @@ const IPC_SERIES_GROUPS=[
     ],
     "basis": "official-product-page-order-options",
     "review": "provisional"
+  },
+  {
+    "id": "fancl-moist-refine-lotion-family",
+    "displayName": "Moist Refine 保濕化妝水",
+    "productIds": [
+      "fancl-moist-refine-lotion-i-30",
+      "fancl-moist-refine-lotion-i-double",
+      "fancl-moist-refine-lotion-i-triple",
+      "fancl-moist-refine-lotion-ii-30",
+      "fancl-moist-refine-lotion-ii-double",
+      "fancl-moist-refine-lotion-ii-triple"
+    ],
+    "basis": "official-product-line-texture-and-order-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-moist-refine-emulsion-family",
+    "displayName": "Moist Refine 保濕乳液",
+    "productIds": [
+      "fancl-moist-refine-emulsion-i-30",
+      "fancl-moist-refine-emulsion-i-double",
+      "fancl-moist-refine-emulsion-i-triple",
+      "fancl-moist-refine-emulsion-ii-30",
+      "fancl-moist-refine-emulsion-ii-double",
+      "fancl-moist-refine-emulsion-ii-triple"
+    ],
+    "basis": "official-product-line-texture-and-order-options",
+    "review": "provisional"
   }
 ];
 function createCatalogMetadata(products,groups=IPC_SERIES_GROUPS){

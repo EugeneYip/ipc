@@ -6,6 +6,9 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 
 **Website:** https://eugeneyip.github.io/ipc/
 
+## v2.7.2 — 2026-12-06
+- FANCL Moist Refine 4/4 official listings (12 options), wash tools 3/3. Two texture-aware skincare families and three individual tool cards. 257 records, 177 cards, 314 shades, 101 JANs. v2.7.1 CI/Pages passed; new CI/deployment pending. See docs/fancl-moist-refine-inventory.json.
+
 ## v2.7.1 — 2026-12-06
 - FANCL dedicated face-wash category 9/9 families, 27 options; separate Deep Clear Z special-sale family, 2 options. 17 new records, 2 source-linked JANs; 242 records, 172 cards, 314 shades, 101 JANs. Sale snapshot distinct from historical reference price. Machine-readable audit docs/fancl-face-wash-inventory.json. v2.7.0 CI/Pages passed; new CI/deployment pending.
 

@@ -65,3 +65,22 @@ Dedicated category https://www.fancl.co.jp/beauty/List/4301/ (crawl 2 weeks befo
 - 3737-13: 泥ジェル洗顔 3本; 120 g × 3; ¥3762; https://www.fancl.co.jp/beauty/item/3737a/; https://www.fancl.co.jp/ItemImages/middle/3737-13.jpg.
 - 3738-21: ディープクリア洗顔パウダーZ 30個入×1箱; 30 顆; ¥2420 (historical; observed sale ¥2057); https://www.fancl.co.jp/beauty/item/3738f/; https://www.fancl.co.jp/ItemImages/middle/3738-21.jpg.
 - 3738-22: ディープクリア洗顔パウダーZ 30個入×2箱; 30 顆 × 2; ¥4573 (historical; observed sale ¥3887); https://www.fancl.co.jp/beauty/item/3738f/; https://www.fancl.co.jp/ItemImages/middle/3738-22.jpg.
+
+## v2.7.2 — Moist Refine and face wash tools
+Official Moist Refine category lists 4 formulations, one page; the dedicated tools category lists 3 products. All 7 listing identities mapped to 15 regular one-time order options, two presentation families (lotion, emulsion) and three single tool cards. All 15 order-row photos opened. Unit quantity for each moisturizer bottle is 30mL; 1/2/3 bottles cost ¥1540/2970/4290 across all four formulations. No new JAN: search results do not establish current order-code matches. Official use guidance transcribed in concise Chinese, no medical or store stock claim. See [inventory](fancl-moist-refine-inventory.json). Other skincare lines and trial kits not yet audited.
+
+- 3741-31: モイストリファイン 化粧液 I さっぱり 1本; 30 mL; ¥1540; https://www.fancl.co.jp/beauty/item/3741c/; https://www.fancl.co.jp/ItemImages/middle/3741-31.jpg.
+- 3741-32: モイストリファイン 化粧液 I さっぱり 2本; 30 mL × 2; ¥2970; https://www.fancl.co.jp/beauty/item/3741c/; https://www.fancl.co.jp/ItemImages/middle/3741-32.jpg.
+- 3741-33: モイストリファイン 化粧液 I さっぱり 3本; 30 mL × 3; ¥4290; https://www.fancl.co.jp/beauty/item/3741c/; https://www.fancl.co.jp/ItemImages/middle/3741-33.jpg.
+- 3742-31: モイストリファイン 化粧液 II しっとり 1本; 30 mL; ¥1540; https://www.fancl.co.jp/beauty/item/3742c/; https://www.fancl.co.jp/ItemImages/middle/3742-31.jpg.
+- 3742-32: モイストリファイン 化粧液 II しっとり 2本; 30 mL × 2; ¥2970; https://www.fancl.co.jp/beauty/item/3742c/; https://www.fancl.co.jp/ItemImages/middle/3742-32.jpg.
+- 3742-33: モイストリファイン 化粧液 II しっとり 3本; 30 mL × 3; ¥4290; https://www.fancl.co.jp/beauty/item/3742c/; https://www.fancl.co.jp/ItemImages/middle/3742-33.jpg.
+- 3743-31: モイストリファイン 乳液 I さっぱり 1本; 30 mL; ¥1540; https://www.fancl.co.jp/beauty/item/3743c/; https://www.fancl.co.jp/ItemImages/middle/3743-31.jpg.
+- 3743-32: モイストリファイン 乳液 I さっぱり 2本; 30 mL × 2; ¥2970; https://www.fancl.co.jp/beauty/item/3743c/; https://www.fancl.co.jp/ItemImages/middle/3743-32.jpg.
+- 3743-33: モイストリファイン 乳液 I さっぱり 3本; 30 mL × 3; ¥4290; https://www.fancl.co.jp/beauty/item/3743c/; https://www.fancl.co.jp/ItemImages/middle/3743-33.jpg.
+- 3744-31: モイストリファイン 乳液 II しっとり 1本; 30 mL; ¥1540; https://www.fancl.co.jp/beauty/item/3744c/; https://www.fancl.co.jp/ItemImages/middle/3744-31.jpg.
+- 3744-32: モイストリファイン 乳液 II しっとり 2本; 30 mL × 2; ¥2970; https://www.fancl.co.jp/beauty/item/3744c/; https://www.fancl.co.jp/ItemImages/middle/3744-32.jpg.
+- 3744-33: モイストリファイン 乳液 II しっとり 3本; 30 mL × 3; ¥4290; https://www.fancl.co.jp/beauty/item/3744c/; https://www.fancl.co.jp/ItemImages/middle/3744-33.jpg.
+- 3701-06: 洗顔マッサージパフ; 1 個; ¥770; https://www.fancl.co.jp/beauty/item/3701-06/; https://www.fancl.co.jp/ItemImages/middle/3701-06.jpg.
+- 3988-01: 泡立てボール（2層式）; 1 個; ¥110; https://www.fancl.co.jp/beauty/item/3988-01/; https://www.fancl.co.jp/ItemImages/middle/3988-01.jpg.
+- 3988-17: 濃密もっちり泡立てネット; 1 個; ¥198; https://www.fancl.co.jp/beauty/item/3988-17/; https://www.fancl.co.jp/ItemImages/middle/3988-17.jpg.
