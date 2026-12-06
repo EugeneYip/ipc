@@ -1,19 +1,6 @@
 /* Separate official-listing-only records; not purchasable entries. */
 const IPC_DISCOVERY=[
   {
-    "id": "discovery-cm-1",
-    "brand": "CANMAKE",
-    "name": "快速捲翹睫毛膏卸除液",
-    "jp": "クイックラッシュカーラーリムーバー",
-    "price": 550,
-    "category": "睫毛膏",
-    "url": "https://www.canmake.com/item/detail/quick-lash-curler-remover/",
-    "source": "https://www.canmake.com/item/category/cat03_02/",
-    "verified": "2026-12-06",
-    "status": "listing-only",
-    "limited": false
-  },
-  {
     "id": "discovery-cm-2",
     "brand": "CANMAKE",
     "name": "金屬梳睫毛膏",
@@ -35,71 +22,6 @@ const IPC_DISCOVERY=[
     "category": "睫毛膏",
     "url": "https://www.canmake.com/item/detail/gokubuto-mascara/",
     "source": "https://www.canmake.com/item/category/cat03_02/",
-    "verified": "2026-12-06",
-    "status": "listing-only",
-    "limited": false
-  },
-  {
-    "id": "discovery-cm-4",
-    "brand": "CANMAKE",
-    "name": "精準捲翹睫毛膏",
-    "jp": "カールスナイパーマスカラ",
-    "price": 792,
-    "category": "睫毛膏",
-    "url": "https://www.canmake.com/item/detail/curl-sniper-mascara/",
-    "source": "https://www.canmake.com/item/category/cat03_02/",
-    "verified": "2026-12-06",
-    "status": "listing-only",
-    "limited": false
-  },
-  {
-    "id": "discovery-cm-5",
-    "brand": "CANMAKE",
-    "name": "透明金屬梳睫毛膏",
-    "jp": "メタルックマスカラ～クリアルック～",
-    "price": 990,
-    "category": "睫毛膏",
-    "url": "https://www.canmake.com/item/detail/metalook-mascara-clear-look/",
-    "source": "https://www.canmake.com/item/category/cat03_02/",
-    "verified": "2026-12-06",
-    "status": "listing-only",
-    "limited": false
-  },
-  {
-    "id": "discovery-cm-6",
-    "brand": "CANMAKE",
-    "name": "三用極細陰影筆",
-    "jp": "3wayスリムシェードライナー",
-    "price": 770,
-    "category": "眼線",
-    "url": "https://www.canmake.com/item/category/cat03_05/",
-    "source": "https://www.canmake.com/item/category/cat03_05/",
-    "verified": "2026-12-06",
-    "status": "listing-only",
-    "limited": false
-  },
-  {
-    "id": "discovery-cm-7",
-    "brand": "CANMAKE",
-    "name": "極細液態眼線筆",
-    "jp": "スリムリキッドアイライナー",
-    "price": 990,
-    "category": "眼線",
-    "url": "https://www.canmake.com/item/detail/slim-liquid-eyeliner/",
-    "source": "https://www.canmake.com/item/category/cat03_05/",
-    "verified": "2026-12-06",
-    "status": "listing-only",
-    "limited": false
-  },
-  {
-    "id": "discovery-cm-8",
-    "brand": "CANMAKE",
-    "name": "持久液態眼線筆",
-    "jp": "ラスティングリキッドライナー",
-    "price": 990,
-    "category": "眼線",
-    "url": "https://www.canmake.com/item/detail/lasting-liquid-liner/",
-    "source": "https://www.canmake.com/item/category/cat03_05/",
     "verified": "2026-12-06",
     "status": "listing-only",
     "limited": false

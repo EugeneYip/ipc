@@ -1,4 +1,4 @@
-/* IPC v1.7: source-linked detailed catalog. */
+/* IPC v1.8: source-linked detailed catalog. */
 const products=[
   {
     "id": "cream-cheek",
@@ -2716,5 +2716,179 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "availability": "not-checked"
+  },
+  {
+    "id": "quick-lash-curler-remover",
+    "brand": "CANMAKE",
+    "name": "快速捲翹睫毛膏卸除液",
+    "jp": "クイックラッシュカーラーリムーバー",
+    "category": "保養",
+    "price": 550,
+    "priceType": "brand",
+    "url": "https://www.canmake.com/item/detail/quick-lash-curler-remover/",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/C03_104_common_img_01.jpg"
+    ],
+    "shades": [],
+    "note": "透明卸除液；梳頭陸續改版。",
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked",
+    "sourceListing": "https://www.canmake.com/item/category/cat03_02/"
+  },
+  {
+    "id": "curl-sniper-mascara",
+    "brand": "CANMAKE",
+    "name": "精準捲翹睫毛膏",
+    "jp": "カールスナイパーマスカラ",
+    "category": "睫毛膏",
+    "price": 792,
+    "priceType": "brand",
+    "url": "https://www.canmake.com/item/detail/curl-sniper-mascara/",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/C02_200_col01_img_00_01.jpg"
+    ],
+    "shades": [
+      {
+        "code": "01",
+        "name": "ブラック",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_200_col01_chip_01-1.jpg"
+      },
+      {
+        "code": "02",
+        "name": "ナチュラルブラウン",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/Curl-Sniper-Mascara-02.jpg"
+      },
+      {
+        "code": "03",
+        "name": "スウィートブラック",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/Curl-Sniper-Mascara-03.jpg"
+      }
+    ],
+    "note": "極細刷頭；無纖維。",
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked",
+    "sourceListing": "https://www.canmake.com/item/category/cat03_02/"
+  },
+  {
+    "id": "metalook-mascara-clear-look",
+    "brand": "CANMAKE",
+    "name": "透明金屬梳睫毛膏",
+    "jp": "メタルックマスカラ～クリアルック～",
+    "category": "睫毛膏",
+    "price": 990,
+    "priceType": "brand",
+    "url": "https://www.canmake.com/item/detail/metalook-mascara-clear-look/",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/12/MetalookMascara-Clear-Look-_BODY_RGB.jpg"
+    ],
+    "shades": [
+      {
+        "code": "C01",
+        "name": "クリア",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/E00_201_col00_chip_01.jpg"
+      }
+    ],
+    "note": "透明款；含金屬梳頭，金屬過敏者請留意。",
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked",
+    "sourceListing": "https://www.canmake.com/item/category/cat03_02/"
+  },
+  {
+    "id": "3way-slim-shade-liner",
+    "brand": "CANMAKE",
+    "name": "三用極細陰影筆",
+    "jp": "3wayスリムシェードライナー",
+    "category": "眼線",
+    "price": 770,
+    "priceType": "brand",
+    "url": "https://www.canmake.com/item/detail/3way-slim-shade-liner/",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/C04_115_col01_img_00.jpg"
+    ],
+    "shades": [
+      {
+        "code": "01",
+        "name": "ナチュラルブラウン",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_115_col01_chip_01.jpg"
+      },
+      {
+        "code": "02",
+        "name": "アッシュブラウン",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_115_col02_chip_01.jpg"
+      }
+    ],
+    "note": "可用於雙眼皮線、臥蠶陰影及眉妝。",
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked",
+    "sourceListing": "https://www.canmake.com/item/category/cat03_05/"
+  },
+  {
+    "id": "slim-liquid-eyeliner",
+    "brand": "CANMAKE",
+    "name": "極細液態眼線筆",
+    "jp": "スリムリキッドアイライナー",
+    "category": "眼線",
+    "price": 990,
+    "priceType": "brand",
+    "url": "https://www.canmake.com/item/detail/slim-liquid-eyeliner/",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/C05_116_col01_img_00.jpg"
+    ],
+    "shades": [
+      {
+        "code": "01",
+        "name": "ブラック",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_116_col01_chip_01.jpg"
+      },
+      {
+        "code": "02",
+        "name": "ブラウン",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_116_col02_chip_01.jpg"
+      }
+    ],
+    "note": "短毛極細筆。",
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked",
+    "sourceListing": "https://www.canmake.com/item/category/cat03_05/"
+  },
+  {
+    "id": "lasting-liquid-liner",
+    "brand": "CANMAKE",
+    "name": "持久液態眼線筆",
+    "jp": "ラスティングリキッドライナー",
+    "category": "眼線",
+    "price": 990,
+    "priceType": "brand",
+    "url": "https://www.canmake.com/item/detail/lasting-liquid-liner/",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/C05_39_col01_img_00.jpg"
+    ],
+    "shades": [
+      {
+        "code": "01",
+        "name": "ブラック",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_39_col01_chip_01.jpg"
+      },
+      {
+        "code": "02",
+        "name": "ビターチョコブラウン",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_39_col02_chip_01.jpg"
+      },
+      {
+        "code": "05",
+        "name": "グレージュ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_39_col05_chip_01.jpg"
+      }
+    ],
+    "note": "0.1 mm 極細筆；單獨使用可溫水卸除。",
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked",
+    "sourceListing": "https://www.canmake.com/item/category/cat03_05/"
   }
 ];

@@ -6,6 +6,11 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 
 **Website:** https://eugeneyip.github.io/ipc/
 
+## v1.8.0 — 2026-12-06
+- 91 detailed items, 162 shades, 12 brands, 13 listing-only discovery items; 6 promoted without duplicate entries. All 6 representative and 11 shade images opened from official sources. Prior 85 records unchanged.
+- Optional custom tax-inclusive JPY unit price per cart line; reference remains intact. Totals, TXT export and JSON backup incorporate custom prices; blank resets, zero supported. Marked purchased subtotal is estimated. Existing data format retained.
+- v1.7 browser CI succeeded on Chromium and WebKit. Updated browser smoke and DOM tests for v1.8 custom price and persistence. See docs/v1.8.md.
+
 ## v1.7.0 — 2026-12-06
 - 85 detailed items, 151 shades, 12 brands; 19 separate listing-only discovery items (104 discoverable entries total). Prior 78 detailed records preserved. 100 detailed item target remains unmet.
 - Brand directory and search-integrated discovery; listing-only entries never enter cart. All seven new product photos and 20 new shade links opened from source.
