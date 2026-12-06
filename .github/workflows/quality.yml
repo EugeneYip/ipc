@@ -25,6 +25,7 @@ jobs:
           node tests/retail-plan.cjs
           node --check retail-ui.js
           node --check workspace.js
+          node tests/ean-reader.cjs
           node --check scanner.js
       - name: Install browser test dependency
         run: |

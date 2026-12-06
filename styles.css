@@ -39,3 +39,5 @@
 
 /* v2.3 catalog provenance */
 .catalog-data-summary,.catalog-metadata{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px;margin:10px 0}.catalog-data-summary summary{cursor:pointer;min-height:36px;font-size:13px;font-weight:650;padding:8px 0}.catalog-data-summary #catalogDataSummary{font-size:13px;color:var(--ink);line-height:1.7}.catalog-metadata h3{font-size:16px;margin:0 0 8px}.catalog-metadata h4{font-size:14px;margin:12px 0 6px}.catalog-metadata dl{display:grid;grid-template-columns:minmax(105px,1fr) minmax(0,1.4fr);gap:7px 10px;font-size:12px}.catalog-metadata dt{color:var(--muted)}.catalog-metadata dd{margin:0;overflow-wrap:anywhere}.related-list{display:grid;gap:6px}.related-list button{min-height:44px;text-align:left;overflow-wrap:anywhere}.catalog-metadata .small{margin:8px 0 0}
+
+.scan-photo-label{display:inline-flex;align-items:center;justify-content:center;min-height:44px;cursor:pointer}.scan-photo-input{max-width:100%;font-size:12px}.scanner-actions{flex-wrap:wrap}
