@@ -127,6 +127,69 @@ const IPC_SERIES_GROUPS=[
     ],
     "basis": "official-product-page-size-options",
     "review": "provisional"
+  },
+  {
+    "id": "elixir-warm-cleanser-family",
+    "productIds": [
+      "elixir-warm-cleanser",
+      "elixir-warm-cleanser-refill"
+    ],
+    "basis": "official-product-page-size-options",
+    "review": "provisional"
+  },
+  {
+    "id": "elixir-advanced-lotion-i-family",
+    "productIds": [
+      "elixir-advanced-lotion-i",
+      "elixir-advanced-lotion-i-refill"
+    ],
+    "basis": "official-product-page-size-options",
+    "review": "provisional"
+  },
+  {
+    "id": "elixir-advanced-lotion-ii-family",
+    "productIds": [
+      "elixir-advanced-lotion-ii",
+      "elixir-advanced-lotion-ii-refill"
+    ],
+    "basis": "official-product-page-size-options",
+    "review": "provisional"
+  },
+  {
+    "id": "elixir-advanced-lotion-iii-family",
+    "productIds": [
+      "elixir-advanced-lotion-iii",
+      "elixir-advanced-lotion-iii-refill"
+    ],
+    "basis": "official-product-page-size-options",
+    "review": "provisional"
+  },
+  {
+    "id": "elixir-advanced-emulsion-i-family",
+    "productIds": [
+      "elixir-advanced-emulsion-i",
+      "elixir-advanced-emulsion-i-refill"
+    ],
+    "basis": "official-product-page-size-options",
+    "review": "provisional"
+  },
+  {
+    "id": "elixir-advanced-emulsion-ii-family",
+    "productIds": [
+      "elixir-advanced-emulsion-ii",
+      "elixir-advanced-emulsion-ii-refill"
+    ],
+    "basis": "official-product-page-size-options",
+    "review": "provisional"
+  },
+  {
+    "id": "elixir-advanced-emulsion-iii-family",
+    "productIds": [
+      "elixir-advanced-emulsion-iii",
+      "elixir-advanced-emulsion-iii-refill"
+    ],
+    "basis": "official-product-page-size-options",
+    "review": "provisional"
   }
 ];
 function createCatalogMetadata(products,groups=IPC_SERIES_GROUPS){

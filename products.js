@@ -3831,5 +3831,501 @@ const products=[
       "CareCera"
     ],
     "note": "開放定價；此為官方商店含稅參考價，實際店價及庫存未確認。"
+  },
+  {
+    "id": "elixir-reflet-mask",
+    "brand": "ELIXIR",
+    "name": "Reflet 平衡晚安面膜",
+    "jp": "エリクシール ルフレ バランシング おやすみマスク",
+    "category": "保養",
+    "price": 2420,
+    "priceType": "brand",
+    "priceSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "資生堂官方 2026-07-30 生效的含稅參考小售價格改定公告；另核對官方商品規格頁。",
+    "volume": "90 g",
+    "package": "standard",
+    "subtype": "面膜",
+    "jan": "4901872971169",
+    "janSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "sourceId": "4901872971169",
+    "url": "https://www.shiseido.co.jp/sw/onlinestore/products/E28601.html",
+    "images": [
+      "https://imagecdn.shiseido.co.jp/c!/a=0,f=webp:jpg/resources/sw/products/img/20190325/SHOHIN_PL_C1_E28601.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エリクシール",
+      "怡麗絲爾",
+      "ルフレ"
+    ],
+    "note": "官方含稅參考價（2026-07-30 起）；各店實際售價、庫存及販售狀態未確認。"
+  },
+  {
+    "id": "elixir-reflet-mizu-cream",
+    "brand": "ELIXIR",
+    "name": "Reflet 平衡保濕水凝霜",
+    "jp": "エリクシール ルフレ バランシング みずクリーム",
+    "category": "保養",
+    "price": 2420,
+    "priceType": "brand",
+    "priceSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "資生堂官方 2026-07-30 生效的含稅參考小售價格改定公告；另核對官方商品規格頁。",
+    "volume": "60 g",
+    "package": "standard",
+    "subtype": "乳霜",
+    "jan": "4909978998622",
+    "janSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "sourceId": "4909978998622",
+    "url": "https://www.shiseido.co.jp/elixir/reflet/products/mizu-cream/",
+    "images": [
+      "https://www.shiseido.co.jp/elixir/reflet/products/mizu-cream/assets/img/pc/product_img.png"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エリクシール",
+      "怡麗絲爾",
+      "ルフレ"
+    ],
+    "note": "官方含稅參考價（2026-07-30 起）；各店實際售價、庫存及販售狀態未確認。"
+  },
+  {
+    "id": "elixir-warm-cleanser",
+    "brand": "ELIXIR",
+    "name": "Advanced 溫感卸妝凝膠",
+    "jp": "エリクシール クリアホットクレンジングジェル AD",
+    "category": "保養",
+    "price": 2090,
+    "priceType": "brand",
+    "priceSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "資生堂官方 2026-07-30 生效的含稅參考小售價格改定公告；另核對官方商品規格頁。",
+    "volume": "180 mL",
+    "package": "standard",
+    "subtype": "卸妝",
+    "jan": "4909978123345",
+    "janSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "sourceId": "4909978123345",
+    "url": "https://www.shiseido.co.jp/elixir/advanced/products/clarifying-warm-cleanser/",
+    "images": [
+      "https://www.shiseido.co.jp/elixir/advanced/products/clarifying-warm-cleanser/assets/img/pc/producrs_image_s.png"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エリクシール",
+      "怡麗絲爾",
+      "アドバンスド"
+    ],
+    "note": "官方含稅參考價（2026-07-30 起）；各店實際售價、庫存及販售狀態未確認。"
+  },
+  {
+    "id": "elixir-warm-cleanser-refill",
+    "brand": "ELIXIR",
+    "name": "Advanced 溫感卸妝凝膠・補充包",
+    "jp": "エリクシール クリアホットクレンジングジェル AD（つめかえ用）",
+    "category": "保養",
+    "price": 1595,
+    "priceType": "brand",
+    "priceSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "資生堂官方 2026-07-30 生效的含稅參考小售價格改定公告；另核對官方商品規格頁。",
+    "volume": "160 mL",
+    "package": "refill",
+    "subtype": "卸妝",
+    "jan": "4909978123352",
+    "janSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "sourceId": "4909978123352",
+    "url": "https://www.shiseido.co.jp/elixir/advanced/products/clarifying-warm-cleanser/",
+    "images": [
+      "https://www.shiseido.co.jp/elixir/advanced/products/clarifying-warm-cleanser/assets/img/pc/producrs_image_ref_s.png"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エリクシール",
+      "怡麗絲爾",
+      "アドバンスド"
+    ],
+    "note": "官方含稅參考價（2026-07-30 起）；各店實際售價、庫存及販售狀態未確認。 補充包須搭配相同款式的適用容器。"
+  },
+  {
+    "id": "elixir-advanced-lotion-i",
+    "brand": "ELIXIR",
+    "name": "Advanced 化妝水 I・清爽",
+    "jp": "エリクシール アドバンスド ローション T Ⅰ",
+    "category": "保養",
+    "price": 4290,
+    "priceType": "brand",
+    "priceSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "資生堂官方 2026-07-30 生效的含稅參考小售價格改定公告；另核對官方商品規格頁。",
+    "volume": "170 mL",
+    "package": "standard",
+    "subtype": "化妝水",
+    "jan": "4901872976867",
+    "janSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "sourceId": "4901872976867",
+    "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&sweb_shohin_cd=4901872976881",
+    "images": [
+      "https://www.shiseido.co.jp/resources/sw/products/img/20191203/SHOHIN_PL_S1_E4040201.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エリクシール",
+      "怡麗絲爾",
+      "アドバンスド"
+    ],
+    "note": "官方含稅參考價（2026-07-30 起）；各店實際售價、庫存及販售狀態未確認。"
+  },
+  {
+    "id": "elixir-advanced-lotion-i-refill",
+    "brand": "ELIXIR",
+    "name": "Advanced 化妝水 I・清爽補充包",
+    "jp": "エリクシール アドバンスド ローション T Ⅰ（つめかえ用）",
+    "category": "保養",
+    "price": 3740,
+    "priceType": "brand",
+    "priceSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "資生堂官方 2026-07-30 生效的含稅參考小售價格改定公告；另核對官方商品規格頁。",
+    "volume": "150 mL",
+    "package": "refill",
+    "subtype": "化妝水",
+    "jan": "4901872976904",
+    "janSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "sourceId": "4901872976904",
+    "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&shohin_pl_c_cd=E40401",
+    "images": [
+      "https://www.shiseido.co.jp/resources/sw/products/img/20190624/SHOHIN_PL_S1_E4040101.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エリクシール",
+      "怡麗絲爾",
+      "アドバンスド"
+    ],
+    "note": "官方含稅參考價（2026-07-30 起）；各店實際售價、庫存及販售狀態未確認。 補充包須搭配相同款式的適用容器。"
+  },
+  {
+    "id": "elixir-advanced-lotion-ii",
+    "brand": "ELIXIR",
+    "name": "Advanced 化妝水 II・滋潤",
+    "jp": "エリクシール アドバンスド ローション T Ⅱ",
+    "category": "保養",
+    "price": 4290,
+    "priceType": "brand",
+    "priceSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "資生堂官方 2026-07-30 生效的含稅參考小售價格改定公告；另核對官方商品規格頁。",
+    "volume": "170 mL",
+    "package": "standard",
+    "subtype": "化妝水",
+    "jan": "4901872976881",
+    "janSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "sourceId": "4901872976881",
+    "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&sweb_shohin_cd=4901872976881",
+    "images": [
+      "https://www.shiseido.co.jp/resources/sw/products/img/20191203/SHOHIN_PL_S1_E4040202.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エリクシール",
+      "怡麗絲爾",
+      "アドバンスド"
+    ],
+    "note": "官方含稅參考價（2026-07-30 起）；各店實際售價、庫存及販售狀態未確認。"
+  },
+  {
+    "id": "elixir-advanced-lotion-ii-refill",
+    "brand": "ELIXIR",
+    "name": "Advanced 化妝水 II・滋潤補充包",
+    "jp": "エリクシール アドバンスド ローション T Ⅱ（つめかえ用）",
+    "category": "保養",
+    "price": 3740,
+    "priceType": "brand",
+    "priceSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "資生堂官方 2026-07-30 生效的含稅參考小售價格改定公告；另核對官方商品規格頁。",
+    "volume": "150 mL",
+    "package": "refill",
+    "subtype": "化妝水",
+    "jan": "4901872976928",
+    "janSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "sourceId": "4901872976928",
+    "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&shohin_pl_c_cd=E40401",
+    "images": [
+      "https://www.shiseido.co.jp/resources/sw/products/img/20190624/SHOHIN_PL_S1_E4040102.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エリクシール",
+      "怡麗絲爾",
+      "アドバンスド"
+    ],
+    "note": "官方含稅參考價（2026-07-30 起）；各店實際售價、庫存及販售狀態未確認。 補充包須搭配相同款式的適用容器。"
+  },
+  {
+    "id": "elixir-advanced-lotion-iii",
+    "brand": "ELIXIR",
+    "name": "Advanced 化妝水 III・高度滋潤",
+    "jp": "エリクシール アドバンスド ローション T Ⅲ",
+    "category": "保養",
+    "price": 4290,
+    "priceType": "brand",
+    "priceSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "資生堂官方 2026-07-30 生效的含稅參考小售價格改定公告；另核對官方商品規格頁。",
+    "volume": "170 mL",
+    "package": "standard",
+    "subtype": "化妝水",
+    "jan": "4901872976898",
+    "janSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "sourceId": "4901872976898",
+    "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&sweb_shohin_cd=4901872976881",
+    "images": [
+      "https://www.shiseido.co.jp/resources/sw/products/img/20191203/SHOHIN_PL_S1_E4040203.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エリクシール",
+      "怡麗絲爾",
+      "アドバンスド"
+    ],
+    "note": "官方含稅參考價（2026-07-30 起）；各店實際售價、庫存及販售狀態未確認。"
+  },
+  {
+    "id": "elixir-advanced-lotion-iii-refill",
+    "brand": "ELIXIR",
+    "name": "Advanced 化妝水 III・高度滋潤補充包",
+    "jp": "エリクシール アドバンスド ローション T Ⅲ（つめかえ用）",
+    "category": "保養",
+    "price": 3740,
+    "priceType": "brand",
+    "priceSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "資生堂官方 2026-07-30 生效的含稅參考小售價格改定公告；另核對官方商品規格頁。",
+    "volume": "150 mL",
+    "package": "refill",
+    "subtype": "化妝水",
+    "jan": "4901872976935",
+    "janSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "sourceId": "4901872976935",
+    "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&shohin_pl_c_cd=E40401",
+    "images": [
+      "https://www.shiseido.co.jp/resources/sw/products/img/20190624/SHOHIN_PL_S1_E4040103.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エリクシール",
+      "怡麗絲爾",
+      "アドバンスド"
+    ],
+    "note": "官方含稅參考價（2026-07-30 起）；各店實際售價、庫存及販售狀態未確認。 補充包須搭配相同款式的適用容器。"
+  },
+  {
+    "id": "elixir-advanced-emulsion-i",
+    "brand": "ELIXIR",
+    "name": "Advanced 乳液 I・清爽",
+    "jp": "エリクシール アドバンスド エマルジョン T Ⅰ",
+    "category": "保養",
+    "price": 5060,
+    "priceType": "brand",
+    "priceSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "資生堂官方 2026-07-30 生效的含稅參考小售價格改定公告；另核對官方商品規格頁。",
+    "volume": "130 mL",
+    "package": "standard",
+    "subtype": "乳液",
+    "jan": "4901872976942",
+    "janSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "sourceId": "4901872976942",
+    "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&sweb_shohin_cd=4901872976959",
+    "images": [
+      "https://www.shiseido.co.jp/resources/sw/products/img/20191203/SHOHIN_PL_S1_E4050201.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エリクシール",
+      "怡麗絲爾",
+      "アドバンスド"
+    ],
+    "note": "官方含稅參考價（2026-07-30 起）；各店實際售價、庫存及販售狀態未確認。"
+  },
+  {
+    "id": "elixir-advanced-emulsion-i-refill",
+    "brand": "ELIXIR",
+    "name": "Advanced 乳液 I・清爽補充包",
+    "jp": "エリクシール アドバンスド エマルジョン T Ⅰ（つめかえ用）",
+    "category": "保養",
+    "price": 4180,
+    "priceType": "brand",
+    "priceSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "資生堂官方 2026-07-30 生效的含稅參考小售價格改定公告；另核對官方商品規格頁。",
+    "volume": "110 mL",
+    "package": "refill",
+    "subtype": "乳液",
+    "jan": "4901872976973",
+    "janSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "sourceId": "4901872976973",
+    "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&sweb_shohin_cd=4901872976973",
+    "images": [
+      "https://www.shiseido.co.jp/resources/sw/products/img/20190624/SHOHIN_PL_S1_E4050101.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エリクシール",
+      "怡麗絲爾",
+      "アドバンスド"
+    ],
+    "note": "官方含稅參考價（2026-07-30 起）；各店實際售價、庫存及販售狀態未確認。 補充包須搭配相同款式的適用容器。"
+  },
+  {
+    "id": "elixir-advanced-emulsion-ii",
+    "brand": "ELIXIR",
+    "name": "Advanced 乳液 II・滋潤",
+    "jp": "エリクシール アドバンスド エマルジョン T Ⅱ",
+    "category": "保養",
+    "price": 5060,
+    "priceType": "brand",
+    "priceSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "資生堂官方 2026-07-30 生效的含稅參考小售價格改定公告；另核對官方商品規格頁。",
+    "volume": "130 mL",
+    "package": "standard",
+    "subtype": "乳液",
+    "jan": "4901872976959",
+    "janSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "sourceId": "4901872976959",
+    "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&sweb_shohin_cd=4901872976959",
+    "images": [
+      "https://www.shiseido.co.jp/resources/sw/products/img/20191203/SHOHIN_PL_S1_E4050202.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エリクシール",
+      "怡麗絲爾",
+      "アドバンスド"
+    ],
+    "note": "官方含稅參考價（2026-07-30 起）；各店實際售價、庫存及販售狀態未確認。"
+  },
+  {
+    "id": "elixir-advanced-emulsion-ii-refill",
+    "brand": "ELIXIR",
+    "name": "Advanced 乳液 II・滋潤補充包",
+    "jp": "エリクシール アドバンスド エマルジョン T Ⅱ（つめかえ用）",
+    "category": "保養",
+    "price": 4180,
+    "priceType": "brand",
+    "priceSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "資生堂官方 2026-07-30 生效的含稅參考小售價格改定公告；另核對官方商品規格頁。",
+    "volume": "110 mL",
+    "package": "refill",
+    "subtype": "乳液",
+    "jan": "4901872976980",
+    "janSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "sourceId": "4901872976980",
+    "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&sweb_shohin_cd=4901872976973",
+    "images": [
+      "https://www.shiseido.co.jp/resources/sw/products/img/20190624/SHOHIN_PL_S1_E4050102.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エリクシール",
+      "怡麗絲爾",
+      "アドバンスド"
+    ],
+    "note": "官方含稅參考價（2026-07-30 起）；各店實際售價、庫存及販售狀態未確認。 補充包須搭配相同款式的適用容器。"
+  },
+  {
+    "id": "elixir-advanced-emulsion-iii",
+    "brand": "ELIXIR",
+    "name": "Advanced 乳液 III・高度滋潤",
+    "jp": "エリクシール アドバンスド エマルジョン T Ⅲ",
+    "category": "保養",
+    "price": 5060,
+    "priceType": "brand",
+    "priceSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "資生堂官方 2026-07-30 生效的含稅參考小售價格改定公告；另核對官方商品規格頁。",
+    "volume": "130 mL",
+    "package": "standard",
+    "subtype": "乳液",
+    "jan": "4901872976966",
+    "janSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "sourceId": "4901872976966",
+    "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&sweb_shohin_cd=4901872976959",
+    "images": [
+      "https://www.shiseido.co.jp/resources/sw/products/img/20191203/SHOHIN_PL_S1_E4050203.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エリクシール",
+      "怡麗絲爾",
+      "アドバンスド"
+    ],
+    "note": "官方含稅參考價（2026-07-30 起）；各店實際售價、庫存及販售狀態未確認。"
+  },
+  {
+    "id": "elixir-advanced-emulsion-iii-refill",
+    "brand": "ELIXIR",
+    "name": "Advanced 乳液 III・高度滋潤補充包",
+    "jp": "エリクシール アドバンスド エマルジョン T Ⅲ（つめかえ用）",
+    "category": "保養",
+    "price": 4180,
+    "priceType": "brand",
+    "priceSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "資生堂官方 2026-07-30 生效的含稅參考小售價格改定公告；另核對官方商品規格頁。",
+    "volume": "110 mL",
+    "package": "refill",
+    "subtype": "乳液",
+    "jan": "4901872976997",
+    "janSource": "https://www.shiseido.co.jp/elixir/announcement08/",
+    "sourceId": "4901872976997",
+    "url": "https://www.shiseido.co.jp/sw/products/auth/SWFG070410.seam?online_shohin_ctlg_kbn=2&sweb_shohin_cd=4901872976973",
+    "images": [
+      "https://www.shiseido.co.jp/resources/sw/products/img/20190624/SHOHIN_PL_S1_E4050103.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エリクシール",
+      "怡麗絲爾",
+      "アドバンスド"
+    ],
+    "note": "官方含稅參考價（2026-07-30 起）；各店實際售價、庫存及販售狀態未確認。 補充包須搭配相同款式的適用容器。"
   }
 ];
