@@ -132,3 +132,6 @@ Existing catalog unchanged; local scanner fallback. See [scanner](scanner-v2.4.m
 
 ## v2.6.4 — 2026-12-06
 184 records, 147 series cards, 263 shades, 372 selectable variants, 25 brands, 99 JANs. ESPRIQUE eye shadow 1/1, eyeliner 4/4, mascara 2/2 represented; four cards. CNAME unchanged.
+
+## v2.6.5 — 2026-12-06
+189 records, 152 series cards, 303 shades, 412 selectable variants, 25 brands, 99 JANs. ESPRIQUE lip category 5/5, all 40 official shade codes. 23 shade photo mappings. CNAME unchanged.

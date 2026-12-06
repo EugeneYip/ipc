@@ -6,6 +6,9 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 
 **Website:** https://eugeneyip.github.io/ipc/
 
+## v2.6.5 — 2026-12-06
+- ESPRIQUE lip category complete: five listings, 40 coded variants, 23 shade-specific product photos, two official Vinyl Glow charts. 189 records, 152 series, 303 shades, 99 JANs. Solid lipstick filter excludes liquid lips; representative shade code explicitly labeled. v2.6.4 CI and Pages passed. CNAME preserved; new CI/deployment pending. See docs/brand-audit-esprique.md.
+
 ## v2.6.4 — 2026-12-06
 - ESPRIQUE eye makeup audit: one eye shadow, four eyeliner and two mascara listings; 17 coded variants, four cards. 184 records, 147 series, 263 shades, 99 JANs. Official packaging reference distinctly labeled for liquid liner refill. v2.6.3 CI and Pages passed. CNAME preserved; new CI/deployment pending. See docs/brand-audit-esprique.md.
 

@@ -6336,5 +6336,415 @@ const products=[
     ],
     "note": "膜型纖維睫毛膏，溫水可卸。官方標示 BK001 黑色，無獨立色票。",
     "variantLabel": "溫水可卸款"
+  },
+  {
+    "id": "esprique-chiffon-matte-rouge",
+    "brand": "ESPRIQUE",
+    "name": "Chiffon Matte 絲絨霧面唇釉",
+    "jp": "シフォンマット ルージュ",
+    "category": "唇彩",
+    "subtype": "唇釉",
+    "price": 2530,
+    "volume": "6 g",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMHYW210/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MHYW210",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMHYW210/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MHYW210_main.png"
+    ],
+    "representativeShade": "OR210",
+    "shades": [
+      {
+        "code": "OR210",
+        "name": "オレンジ系",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHYW210_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHYW210_main.png"
+      },
+      {
+        "code": "BE310",
+        "name": "BE310",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHYW310_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "RD410",
+        "name": "RD410",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHYW410_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "RD411",
+        "name": "RD411",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHYW411_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "RO610",
+        "name": "RO610",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHYW610_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "PK810",
+        "name": "PK810",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHYW810_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHYW810_main.png"
+      },
+      {
+        "code": "PK811",
+        "name": "PK811",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHYW811_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "PK812",
+        "name": "PK812",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHYW812_tama.png",
+        "imageType": "swatch"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "霧面液態唇彩。其餘七色未取得明確描述性名稱，保留官方色號。"
+  },
+  {
+    "id": "esprique-vinyl-glow-rouge",
+    "brand": "ESPRIQUE",
+    "name": "Vinyl Glow 水光染色唇釉",
+    "jp": "ヴィニルグロウ ルージュ",
+    "category": "唇彩",
+    "subtype": "唇釉",
+    "price": 2530,
+    "volume": "6 g",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMHOR800/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MHOR800",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMHOR800/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MHOR800_main.png"
+    ],
+    "representativeShade": "PK800",
+    "shades": [
+      {
+        "code": "SP001",
+        "name": "ほんのり色づくクリアなピンク",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHOR001_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHOR001_main.png"
+      },
+      {
+        "code": "SP002",
+        "name": "パールがきらめくクリアタイプ",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHOR002_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "OR200",
+        "name": "ヘルシーなブラウンオレンジ",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHOR200_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "BE300",
+        "name": "肌になじむコーラルベージュ",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHOR300_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHOR300_main.png"
+      },
+      {
+        "code": "BE301",
+        "name": "モードなブラウンベージュ",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHOR301_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHOR301_main.png"
+      },
+      {
+        "code": "RD400",
+        "name": "鮮やかなピュアレッド",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHOR400_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHOR400_main.png"
+      },
+      {
+        "code": "RD401",
+        "name": "深みのあるソフトレッド",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHOR401_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHOR401_main.png"
+      },
+      {
+        "code": "RO600",
+        "name": "やわらかなピンクローズ",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHOR600_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHOR600_main.png"
+      },
+      {
+        "code": "RO601",
+        "name": "ダークなカシスローズ",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHOR601_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "PK800",
+        "name": "落ち着いたレディッシュピンク",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHOR800_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHOR800_main.png"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "八色染色型及兩色透明型（SP001、SP002）；皆為同系列液態唇彩。",
+    "shadeChart": "https://maison.kose.co.jp/img/goods/other/Lip_01.jpg",
+    "shadeChartExtra": "https://maison.kose.co.jp/img/goods/other/Lip_02.jpg"
+  },
+  {
+    "id": "esprique-prime-tint-rouge",
+    "brand": "ESPRIQUE",
+    "name": "Prime Tint 精華染色唇膏",
+    "jp": "プライムティント ルージュ",
+    "category": "唇彩",
+    "subtype": "唇膏",
+    "price": 2530,
+    "volume": "2.2 g",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMHVL250/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MHVL250",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMHVL250/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MHVL250_main.png"
+    ],
+    "representativeShade": "OR250",
+    "shades": [
+      {
+        "code": "OR250",
+        "name": "透明感のあるアプリコットオレンジ",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHVL250_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHVL250_main.png"
+      },
+      {
+        "code": "BE350",
+        "name": "深みのレディッシュベージュ",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHVL350_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHVL350_main.png"
+      },
+      {
+        "code": "BE352",
+        "name": "深みのあるブラウンベージュ",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHVL352_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHVL352_main.png"
+      },
+      {
+        "code": "RD450",
+        "name": "肌なじみのよいメルティレッド",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHVL450_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHVL450_main.png"
+      },
+      {
+        "code": "RD451",
+        "name": "クリアなカメリアレッド",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHVL451_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "RD452",
+        "name": "黄みのオレンジレッド",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHVL452_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "RO650",
+        "name": "落ち着いたカレンズローズ",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHVL650_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "RO651",
+        "name": "澄んだアメジストローズ",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHVL651_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHVL651_main.png"
+      },
+      {
+        "code": "RO652",
+        "name": "落ち着いたピンクローズ",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHVL652_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHVL652_main.png"
+      },
+      {
+        "code": "BE850",
+        "name": "肌になじむコーラルピンク",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHVL850_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHVL850_main.png"
+      },
+      {
+        "code": "PK851",
+        "name": "華やいだブロッサムピンク",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHVL851_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "PK852",
+        "name": "やわらかいフェアリーピンク",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHVL852_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "PK853",
+        "name": "鮮やかなプラムピンク",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHVL853_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHVL853_main.png"
+      },
+      {
+        "code": "PK856",
+        "name": "やわらかなベージュピンク",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHVL856_tama.png",
+        "imageType": "swatch"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "細管固態染色唇膏。BE850 為官網標示的色號，未改為 PK850。"
+  },
+  {
+    "id": "esprique-lip-treatment-liquid",
+    "brand": "ESPRIQUE",
+    "name": "Lip Treatment 液態護唇蜜",
+    "jp": "リップトリートメント リキッド",
+    "category": "唇彩",
+    "subtype": "唇蜜",
+    "price": 1760,
+    "volume": "6 g",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMHQL002/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MHQL002",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMHQL002/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MHQL001_main.png"
+    ],
+    "representativeShade": "001",
+    "shades": [
+      {
+        "code": "001",
+        "name": "クリア",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHQL001_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHQL001_main.png"
+      },
+      {
+        "code": "002",
+        "name": "クリアピンク",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHQL002_tama.png",
+        "imageType": "swatch"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "日本官方標示醫藥部外品，可作唇彩打底、唇蜜或夜間護唇；002 略帶粉色。"
+  },
+  {
+    "id": "esprique-rich-fondue-rouge",
+    "brand": "ESPRIQUE",
+    "name": "Rich Fondue 柔融滋潤唇膏",
+    "jp": "リッチフォンデュ ルージュ",
+    "category": "唇彩",
+    "subtype": "唇膏",
+    "price": 2750,
+    "volume": "4 g",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMHDL464/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MHDL464",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMHDL464/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MHDL362_main.png"
+    ],
+    "representativeShade": "BE362",
+    "shades": [
+      {
+        "code": "BE362",
+        "name": "おだやかなブラウンベージュ",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHDL362_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHDL362_main.png"
+      },
+      {
+        "code": "RD464",
+        "name": "おだやかなメルティレッド",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHDL464_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "RO660",
+        "name": "落ちついたディープローズ",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHDL660_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHDL660_main.png"
+      },
+      {
+        "code": "RO661",
+        "name": "やわらかなアップルローズ",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHDL661_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHDL661_main.png"
+      },
+      {
+        "code": "RO665",
+        "name": "澄んだアメジストローズ",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHDL665_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHDL665_main.png"
+      },
+      {
+        "code": "PK860",
+        "name": "肌なじみのよいサニーピンク",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHDL860_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHDL860_main.png"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "柔軟固態唇膏，官網建議每次旋出約 3 mm 使用。"
   }
 ];
