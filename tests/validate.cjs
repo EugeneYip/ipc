@@ -4,7 +4,7 @@ const discovery=vm.runInNewContext(fs.readFileSync('discovery.js','utf8')+'\nIPC
 for(const x of p)if(x.priceSource){assert.match(x.priceSource,/^https:\/\/[a-z0-9.-]+\//i);assert.equal(x.priceSource.match(/^https:\/\/([^/]+)\//)[1],x.url.match(/^https:\/\/([^/]+)\//)[1])}
 for(const x of p)if(x.janSource){assert.ok(x.jan);assert.match(x.janSource,/^https:\/\/(?:www\.daiichisankyo-hc\.co\.jp|jp\.rohto\.com|www\.shiseido\.co\.jp|ainz-tulpe\.jp|www\.askul\.co\.jp|www\.matsukiyococokara-online\.com|www\.cosme\.com|www\.cosme\.net|shop\.aeon\.com)\//);assert.ok(x.priceVerified);}
 
-const fancl=p.filter(x=>x.brand==='FANCL');assert.equal(fancl.length,5);for(const x of fancl){assert.match(x.janSource,/^https:\/\/www\.cosme\.com\/products\/detail\.php\?product_id=\d+$/);assert.match(x.url,/^https:\/\/www\.fancl\.co\.jp\/beauty\/item\//);assert.ok(x.images[0].endsWith('/'+x.sourceId+'.jpg'));}
+const fancl=p.filter(x=>x.brand==='FANCL');assert.equal(fancl.length,32);for(const x of fancl){if(x.jan)assert.match(x.janSource,/^https:\/\/www\.cosme\.com\/products\/detail\.php\?product_id=\d+$/);assert.match(x.url,/^https:\/\/www\.fancl\.co\.jp\/beauty\/item\//);assert.ok(x.images[0].endsWith('/'+x.sourceId+'.jpg'));}
 
 for(const x of p.filter(x=>x.shadeChart)){assert.match(x.shadeChart,/^https:\/\/maison\.kose\.co\.jp\/img\/(?:esprique\/|goods\/other\/Lip_01\.jpg$)/);assert.equal(x.shades.length,x.id==='esprique-vinyl-glow-rouge'?10:7)}
 
@@ -16,4 +16,6 @@ for(const x of p.filter(x=>x.imageRole==='official-packaging-reference')){assert
 
 for(const x of p.filter(x=>x.representativeShade)){const s=x.shades.find(s=>s.code===x.representativeShade);assert.ok(s);assert.equal(x.images[0],s.productPhoto);if(x.shadeChartExtra)assert.equal(x.shadeChartExtra,'https://maison.kose.co.jp/img/goods/other/Lip_02.jpg');}
 
-const inventory=JSON.parse(fs.readFileSync('docs/esprique-inventory.json','utf8'));const manifestIds=inventory.pages.flatMap(x=>x.productIds);assert.equal(manifestIds.length,45);assert.equal(new Set(manifestIds).size,45);assert.deepEqual([...manifestIds].sort(),p.filter(x=>x.brand==='ESPRIQUE').map(x=>x.id).sort());for(const page of inventory.pages){assert.equal(page.productIds.length,page.last-page.first+1);assert.equal(page.reportedTotal,45);}
+const inventory=JSON.parse(fs.readFileSync('docs/esprique-inventory.json','utf8'));const manifestIds=inventory.pages.flatMap(x=>x.productIds);assert.equal(manifestIds.length,45);assert.equal(new Set(manifestIds).size,45);assert.deepEqual([...manifestIds].sort(),Array.from(p.filter(x=>x.brand==='ESPRIQUE'),x=>x.id).sort());for(const page of inventory.pages){assert.equal(page.productIds.length,page.last-page.first+1);assert.equal(page.reportedTotal,45);}
+
+assert.equal(new Set(fancl.map(x=>x.sourceId)).size,32);for(const x of fancl.filter(x=>x.netQuantity)){assert.ok(Number.isFinite(x.netQuantity)&&x.netQuantity>0);assert.ok(['g','mL'].includes(x.netUnit));}for(const x of fancl.filter(x=>x.officialShopOffer)){assert.ok(!x.jan);}

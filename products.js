@@ -7074,5 +7074,832 @@ const products=[
       "エスプリーク"
     ],
     "note": "大型多用途海綿，適用各類粉底。"
+  },
+  {
+    "id": "fancl-mild-cleansing-oil-limited-kit",
+    "brand": "FANCL",
+    "name": "溫和卸妝油（限定增量瓶＋補充包兩袋）",
+    "jp": "マイルドクレンジング オイル 増量ボトル つめかえ2回分セット",
+    "category": "保養",
+    "subtype": "卸妝",
+    "price": 5410,
+    "volume": "140 mL＋115 mL × 2",
+    "package": "standard",
+    "variantLabel": "限定增量瓶＋補充包兩袋",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3727b/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價。",
+    "sourceId": "3726-65",
+    "url": "https://www.fancl.co.jp/beauty/item/3727b/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3726-65.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "FANCL 日本官網單次購買含稅參考價；不含定期便折扣，實體門市售價及庫存未確認。 官網列為數量限定增量規格。",
+    "netQuantity": 370,
+    "netUnit": "mL",
+    "limited": true,
+    "lifecycleVerified": "2026-12-06",
+    "officialShopOffer": true
+  },
+  {
+    "id": "fancl-mild-cleansing-oil-limited-double",
+    "brand": "FANCL",
+    "name": "溫和卸妝油（限定增量雙瓶組）",
+    "jp": "マイルドクレンジング オイル 増量ボトル 2本",
+    "category": "保養",
+    "subtype": "卸妝",
+    "price": 3740,
+    "volume": "140 mL × 2",
+    "package": "standard",
+    "variantLabel": "限定增量雙瓶組",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3727b/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價。",
+    "sourceId": "3726-64",
+    "url": "https://www.fancl.co.jp/beauty/item/3727b/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3726-64.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "FANCL 日本官網單次購買含稅參考價；不含定期便折扣，實體門市售價及庫存未確認。 官網列為數量限定增量規格。",
+    "netQuantity": 280,
+    "netUnit": "mL",
+    "limited": true,
+    "lifecycleVerified": "2026-12-06",
+    "officialShopOffer": true
+  },
+  {
+    "id": "fancl-mild-cleansing-oil-limited-140",
+    "brand": "FANCL",
+    "name": "溫和卸妝油（限定增量瓶）",
+    "jp": "マイルドクレンジング オイル 増量ボトル 1本",
+    "category": "保養",
+    "subtype": "卸妝",
+    "price": 1980,
+    "volume": "140 mL",
+    "package": "large",
+    "variantLabel": "限定增量瓶",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3727b/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價。",
+    "sourceId": "3726-63",
+    "url": "https://www.fancl.co.jp/beauty/item/3727b/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3726-63.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "FANCL 日本官網單次購買含稅參考價；不含定期便折扣，實體門市售價及庫存未確認。 官網列為數量限定增量規格。",
+    "netQuantity": 140,
+    "netUnit": "mL",
+    "limited": true,
+    "lifecycleVerified": "2026-12-06",
+    "officialShopOffer": true
+  },
+  {
+    "id": "fancl-mild-cleansing-oil-kit",
+    "brand": "FANCL",
+    "name": "溫和卸妝油（正裝＋補充包兩袋）",
+    "jp": "マイルドクレンジング オイル つめかえ2回分セット",
+    "category": "保養",
+    "subtype": "卸妝",
+    "price": 5410,
+    "volume": "120 mL＋115 mL × 2",
+    "package": "standard",
+    "variantLabel": "正裝＋補充包兩袋",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3727b/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價。",
+    "sourceId": "3727-43",
+    "url": "https://www.fancl.co.jp/beauty/item/3727b/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3727-43.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "FANCL 日本官網單次購買含稅參考價；不含定期便折扣，實體門市售價及庫存未確認。 官網註明增量活動期間可能以 140 mL 增量瓶出貨；此處保留一般規格，勿視為現場可取得增量瓶的保證。",
+    "netQuantity": 350,
+    "netUnit": "mL",
+    "officialShopOffer": true
+  },
+  {
+    "id": "fancl-mild-cleansing-oil-refill-double",
+    "brand": "FANCL",
+    "name": "溫和卸妝油（補充包兩袋）",
+    "jp": "マイルドクレンジング オイル つめかえ用 2袋",
+    "category": "保養",
+    "subtype": "卸妝",
+    "price": 3542,
+    "volume": "115 mL × 2",
+    "package": "refill",
+    "variantLabel": "補充包兩袋",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3727b/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價。",
+    "sourceId": "3727-42",
+    "url": "https://www.fancl.co.jp/beauty/item/3727b/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3727-42.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "FANCL 日本官網單次購買含稅參考價；不含定期便折扣，實體門市售價及庫存未確認。",
+    "netQuantity": 230,
+    "netUnit": "mL",
+    "officialShopOffer": true
+  },
+  {
+    "id": "fancl-mild-cleansing-oil-double",
+    "brand": "FANCL",
+    "name": "溫和卸妝油（正裝雙瓶組）",
+    "jp": "マイルドクレンジング オイル 2本",
+    "category": "保養",
+    "subtype": "卸妝",
+    "price": 3740,
+    "volume": "120 mL × 2",
+    "package": "standard",
+    "variantLabel": "正裝雙瓶組",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3727b/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價。",
+    "sourceId": "3727-32",
+    "url": "https://www.fancl.co.jp/beauty/item/3727b/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3727-32.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "FANCL 日本官網單次購買含稅參考價；不含定期便折扣，實體門市售價及庫存未確認。 官網註明增量活動期間可能以 140 mL 增量瓶出貨；此處保留一般規格，勿視為現場可取得增量瓶的保證。",
+    "netQuantity": 240,
+    "netUnit": "mL",
+    "officialShopOffer": true
+  },
+  {
+    "id": "fancl-mild-cleansing-oil-sachets",
+    "brand": "FANCL",
+    "name": "溫和卸妝油（旅行分裝）",
+    "jp": "マイルドクレンジング オイル 10包",
+    "category": "保養",
+    "subtype": "卸妝",
+    "price": 583,
+    "volume": "10 包",
+    "package": "standard",
+    "variantLabel": "旅行分裝",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3727b/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價。",
+    "sourceId": "3727-34",
+    "url": "https://www.fancl.co.jp/beauty/item/3727b/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3727-34.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "FANCL 日本官網單次購買含稅參考價；不含定期便折扣，實體門市售價及庫存未確認。",
+    "officialShopOffer": true
+  },
+  {
+    "id": "fancl-black-smooth-cleansing-oil-limited-kit",
+    "brand": "FANCL",
+    "name": "黑色毛孔卸妝油（限定增量瓶＋補充包兩袋）",
+    "jp": "マイルドクレンジング オイル＜ブラック＆スムース＞ 増量ボトル つめかえ2回分セット",
+    "category": "保養",
+    "subtype": "卸妝",
+    "price": 5740,
+    "volume": "140 mL＋115 mL × 2",
+    "package": "standard",
+    "variantLabel": "限定增量瓶＋補充包兩袋",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3728b/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價。",
+    "sourceId": "3726-68",
+    "url": "https://www.fancl.co.jp/beauty/item/3728b/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3726-68.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "FANCL 日本官網單次購買含稅參考價；不含定期便折扣，實體門市售價及庫存未確認。 官網列為數量限定增量規格。",
+    "netQuantity": 370,
+    "netUnit": "mL",
+    "limited": true,
+    "lifecycleVerified": "2026-12-06",
+    "officialShopOffer": true
+  },
+  {
+    "id": "fancl-black-smooth-cleansing-oil-limited-double",
+    "brand": "FANCL",
+    "name": "黑色毛孔卸妝油（限定增量雙瓶組）",
+    "jp": "マイルドクレンジング オイル＜ブラック＆スムース＞ 増量ボトル 2本",
+    "category": "保養",
+    "subtype": "卸妝",
+    "price": 3960,
+    "volume": "140 mL × 2",
+    "package": "standard",
+    "variantLabel": "限定增量雙瓶組",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3728b/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價。",
+    "sourceId": "3726-67",
+    "url": "https://www.fancl.co.jp/beauty/item/3728b/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3726-67.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "FANCL 日本官網單次購買含稅參考價；不含定期便折扣，實體門市售價及庫存未確認。 官網列為數量限定增量規格。",
+    "netQuantity": 280,
+    "netUnit": "mL",
+    "limited": true,
+    "lifecycleVerified": "2026-12-06",
+    "officialShopOffer": true
+  },
+  {
+    "id": "fancl-black-smooth-cleansing-oil-limited-140",
+    "brand": "FANCL",
+    "name": "黑色毛孔卸妝油（限定增量瓶）",
+    "jp": "マイルドクレンジング オイル＜ブラック＆スムース＞ 増量ボトル 1本",
+    "category": "保養",
+    "subtype": "卸妝",
+    "price": 2090,
+    "volume": "140 mL",
+    "package": "large",
+    "variantLabel": "限定增量瓶",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3728b/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價。",
+    "sourceId": "3726-66",
+    "url": "https://www.fancl.co.jp/beauty/item/3728b/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3726-66.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "FANCL 日本官網單次購買含稅參考價；不含定期便折扣，實體門市售價及庫存未確認。 官網列為數量限定增量規格。",
+    "netQuantity": 140,
+    "netUnit": "mL",
+    "limited": true,
+    "lifecycleVerified": "2026-12-06",
+    "officialShopOffer": true
+  },
+  {
+    "id": "fancl-black-smooth-cleansing-oil-kit",
+    "brand": "FANCL",
+    "name": "黑色毛孔卸妝油（正裝＋補充包兩袋）",
+    "jp": "マイルドクレンジング オイル＜ブラック＆スムース＞ つめかえ2回分セット",
+    "category": "保養",
+    "subtype": "卸妝",
+    "price": 5740,
+    "volume": "120 mL＋115 mL × 2",
+    "package": "standard",
+    "variantLabel": "正裝＋補充包兩袋",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3728b/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價。",
+    "sourceId": "3728-43",
+    "url": "https://www.fancl.co.jp/beauty/item/3728b/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3728-43.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "FANCL 日本官網單次購買含稅參考價；不含定期便折扣，實體門市售價及庫存未確認。 官網註明增量活動期間可能以 140 mL 增量瓶出貨；此處保留一般規格，勿視為現場可取得增量瓶的保證。",
+    "netQuantity": 350,
+    "netUnit": "mL",
+    "officialShopOffer": true
+  },
+  {
+    "id": "fancl-black-smooth-cleansing-oil-refill-double",
+    "brand": "FANCL",
+    "name": "黑色毛孔卸妝油（補充包兩袋）",
+    "jp": "マイルドクレンジング オイル＜ブラック＆スムース＞ つめかえ用 2袋",
+    "category": "保養",
+    "subtype": "卸妝",
+    "price": 3762,
+    "volume": "115 mL × 2",
+    "package": "refill",
+    "variantLabel": "補充包兩袋",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3728b/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價。",
+    "sourceId": "3728-42",
+    "url": "https://www.fancl.co.jp/beauty/item/3728b/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3728-42.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "FANCL 日本官網單次購買含稅參考價；不含定期便折扣，實體門市售價及庫存未確認。",
+    "netQuantity": 230,
+    "netUnit": "mL",
+    "officialShopOffer": true
+  },
+  {
+    "id": "fancl-black-smooth-cleansing-oil-double",
+    "brand": "FANCL",
+    "name": "黑色毛孔卸妝油（正裝雙瓶組）",
+    "jp": "マイルドクレンジング オイル＜ブラック＆スムース＞ 2本",
+    "category": "保養",
+    "subtype": "卸妝",
+    "price": 3960,
+    "volume": "120 mL × 2",
+    "package": "standard",
+    "variantLabel": "正裝雙瓶組",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3728b/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價。",
+    "sourceId": "3728-32",
+    "url": "https://www.fancl.co.jp/beauty/item/3728b/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3728-32.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "FANCL 日本官網單次購買含稅參考價；不含定期便折扣，實體門市售價及庫存未確認。 官網註明增量活動期間可能以 140 mL 增量瓶出貨；此處保留一般規格，勿視為現場可取得增量瓶的保證。",
+    "netQuantity": 240,
+    "netUnit": "mL",
+    "officialShopOffer": true
+  },
+  {
+    "id": "fancl-treatment-cleansing-gel-120",
+    "brand": "FANCL",
+    "name": "整肌保濕卸妝凝膠（正裝）",
+    "jp": "整肌クレンジング ジェル 1本",
+    "category": "保養",
+    "subtype": "卸妝",
+    "price": 1870,
+    "volume": "120 g",
+    "package": "standard",
+    "variantLabel": "正裝",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3725a/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價。",
+    "sourceId": "3725-11",
+    "url": "https://www.fancl.co.jp/beauty/item/3725a/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3725-11.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "FANCL 日本官網單次購買含稅參考價；不含定期便折扣，實體門市售價及庫存未確認。",
+    "netQuantity": 120,
+    "netUnit": "g"
+  },
+  {
+    "id": "fancl-treatment-cleansing-gel-double",
+    "brand": "FANCL",
+    "name": "整肌保濕卸妝凝膠（雙瓶組）",
+    "jp": "整肌クレンジング ジェル 2本",
+    "category": "保養",
+    "subtype": "卸妝",
+    "price": 3520,
+    "volume": "120 g × 2",
+    "package": "standard",
+    "variantLabel": "雙瓶組",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3725a/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價。",
+    "sourceId": "3725-12",
+    "url": "https://www.fancl.co.jp/beauty/item/3725a/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3725-12.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "FANCL 日本官網單次購買含稅參考價；不含定期便折扣，實體門市售價及庫存未確認。",
+    "netQuantity": 240,
+    "netUnit": "g"
+  },
+  {
+    "id": "fancl-pure-moist-foaming-wash-150",
+    "brand": "FANCL",
+    "name": "Pure Moist 保濕洗顏慕斯（正裝）",
+    "jp": "ピュアモイスト 泡洗顔料 1本",
+    "category": "保養",
+    "subtype": "洗面乳",
+    "price": 1320,
+    "volume": "150 mL",
+    "package": "standard",
+    "variantLabel": "正裝",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3730b/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價。",
+    "sourceId": "3730-41",
+    "url": "https://www.fancl.co.jp/beauty/item/3730b/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3730-41.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "FANCL 日本官網單次購買含稅參考價；不含定期便折扣，實體門市售價及庫存未確認。",
+    "netQuantity": 150,
+    "netUnit": "mL"
+  },
+  {
+    "id": "fancl-pure-moist-foaming-wash-refill",
+    "brand": "FANCL",
+    "name": "Pure Moist 保濕洗顏慕斯（補充包）",
+    "jp": "ピュアモイスト 泡洗顔料 つめかえ用 1袋",
+    "category": "保養",
+    "subtype": "洗面乳",
+    "price": 1078,
+    "volume": "130 mL",
+    "package": "refill",
+    "variantLabel": "補充包",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3730b/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價。",
+    "sourceId": "3730-51",
+    "url": "https://www.fancl.co.jp/beauty/item/3730b/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3730-51.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "FANCL 日本官網單次購買含稅參考價；不含定期便折扣，實體門市售價及庫存未確認。 補充包適用官網指定同款容器；補充兩次後更換新瓶。",
+    "netQuantity": 130,
+    "netUnit": "mL"
+  },
+  {
+    "id": "fancl-pure-moist-foaming-wash-double",
+    "brand": "FANCL",
+    "name": "Pure Moist 保濕洗顏慕斯（雙瓶組）",
+    "jp": "ピュアモイスト 泡洗顔料 2本",
+    "category": "保養",
+    "subtype": "洗面乳",
+    "price": 2552,
+    "volume": "150 mL × 2",
+    "package": "standard",
+    "variantLabel": "雙瓶組",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3730b/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價。",
+    "sourceId": "3730-42",
+    "url": "https://www.fancl.co.jp/beauty/item/3730b/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3730-42.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "FANCL 日本官網單次購買含稅參考價；不含定期便折扣，實體門市售價及庫存未確認。",
+    "netQuantity": 300,
+    "netUnit": "mL"
+  },
+  {
+    "id": "fancl-pure-moist-foaming-wash-refill-double",
+    "brand": "FANCL",
+    "name": "Pure Moist 保濕洗顏慕斯（補充包兩袋）",
+    "jp": "ピュアモイスト 泡洗顔料 つめかえ用 2袋",
+    "category": "保養",
+    "subtype": "洗面乳",
+    "price": 2090,
+    "volume": "130 mL × 2",
+    "package": "refill",
+    "variantLabel": "補充包兩袋",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3730b/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價。",
+    "sourceId": "3730-52",
+    "url": "https://www.fancl.co.jp/beauty/item/3730b/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3730-52.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "FANCL 日本官網單次購買含稅參考價；不含定期便折扣，實體門市售價及庫存未確認。 補充包適用官網指定同款容器；補充兩次後更換新瓶。",
+    "netQuantity": 260,
+    "netUnit": "mL"
+  },
+  {
+    "id": "fancl-pure-moist-foaming-wash-kit",
+    "brand": "FANCL",
+    "name": "Pure Moist 保濕洗顏慕斯（正裝＋補充包兩袋）",
+    "jp": "ピュアモイスト 泡洗顔料 つめかえ2回分セット",
+    "category": "保養",
+    "subtype": "洗面乳",
+    "price": 3365,
+    "volume": "150 mL＋130 mL × 2",
+    "package": "standard",
+    "variantLabel": "正裝＋補充包兩袋",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3730b/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價。",
+    "sourceId": "3730-46",
+    "url": "https://www.fancl.co.jp/beauty/item/3730b/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3730-46.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "FANCL 日本官網單次購買含稅參考價；不含定期便折扣，實體門市售價及庫存未確認。",
+    "netQuantity": 410,
+    "netUnit": "mL"
+  },
+  {
+    "id": "fancl-facial-washing-powder-50",
+    "brand": "FANCL",
+    "name": "Facial Washing 潔顏粉（正裝）",
+    "jp": "洗顔パウダー 1本",
+    "category": "保養",
+    "subtype": "洗顏粉",
+    "price": 1320,
+    "volume": "50 g",
+    "package": "standard",
+    "variantLabel": "正裝",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3733a/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價。",
+    "sourceId": "3733-01",
+    "url": "https://www.fancl.co.jp/beauty/item/3733a/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3733-01.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "FANCL 日本官網單次購買含稅參考價；不含定期便折扣，實體門市售價及庫存未確認。",
+    "netQuantity": 50,
+    "netUnit": "g"
+  },
+  {
+    "id": "fancl-facial-washing-powder-double",
+    "brand": "FANCL",
+    "name": "Facial Washing 潔顏粉（雙瓶組）",
+    "jp": "洗顔パウダー 2本",
+    "category": "保養",
+    "subtype": "洗顏粉",
+    "price": 2525,
+    "volume": "50 g × 2",
+    "package": "standard",
+    "variantLabel": "雙瓶組",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3733a/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價。",
+    "sourceId": "3733-02",
+    "url": "https://www.fancl.co.jp/beauty/item/3733a/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3733-02.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "FANCL 日本官網單次購買含稅參考價；不含定期便折扣，實體門市售價及庫存未確認。",
+    "netQuantity": 100,
+    "netUnit": "g"
+  },
+  {
+    "id": "fancl-facial-washing-powder-triple",
+    "brand": "FANCL",
+    "name": "Facial Washing 潔顏粉（三瓶組）",
+    "jp": "洗顔パウダー 3本",
+    "category": "保養",
+    "subtype": "洗顏粉",
+    "price": 3625,
+    "volume": "50 g × 3",
+    "package": "standard",
+    "variantLabel": "三瓶組",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3733a/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價。",
+    "sourceId": "3733-03",
+    "url": "https://www.fancl.co.jp/beauty/item/3733a/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3733-03.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "FANCL 日本官網單次購買含稅參考價；不含定期便折扣，實體門市售價及庫存未確認。",
+    "netQuantity": 150,
+    "netUnit": "g"
+  },
+  {
+    "id": "fancl-facial-washing-powder-sachets",
+    "brand": "FANCL",
+    "name": "Facial Washing 潔顏粉（獨立分裝）",
+    "jp": "洗顔パウダー 50包",
+    "category": "保養",
+    "subtype": "洗顏粉",
+    "price": 1477,
+    "volume": "50 包",
+    "package": "standard",
+    "variantLabel": "獨立分裝",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3733a/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價。",
+    "sourceId": "3733-15",
+    "url": "https://www.fancl.co.jp/beauty/item/3733a/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3733-15.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "FANCL 日本官網單次購買含稅參考價；不含定期便折扣，實體門市售價及庫存未確認。"
+  },
+  {
+    "id": "fancl-softening-milk-wash-120",
+    "brand": "FANCL",
+    "name": "Softening Milk 晨間柔膚洗顏乳（正裝）",
+    "jp": "やわ肌ミルク洗顔＜朝用ミルク状洗顔料＞ 1本",
+    "category": "保養",
+    "subtype": "洗面乳",
+    "price": 1650,
+    "volume": "120 mL",
+    "package": "standard",
+    "variantLabel": "正裝",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3734a/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價。",
+    "sourceId": "3734-01",
+    "url": "https://www.fancl.co.jp/beauty/item/3734a/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3734-01.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "FANCL 日本官網單次購買含稅參考價；不含定期便折扣，實體門市售價及庫存未確認。",
+    "netQuantity": 120,
+    "netUnit": "mL"
+  },
+  {
+    "id": "fancl-deep-clear-washing-powder-30",
+    "brand": "FANCL",
+    "name": "Deep Clear 深層酵素潔顏粉（單盒）",
+    "jp": "ディープクリア洗顔パウダー 30個入×1箱",
+    "category": "保養",
+    "subtype": "洗顏粉",
+    "price": 1980,
+    "volume": "30 顆",
+    "package": "standard",
+    "variantLabel": "單盒",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3738a/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價。",
+    "sourceId": "3738-11",
+    "url": "https://www.fancl.co.jp/beauty/item/3738a/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3738-11.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "FANCL 日本官網單次購買含稅參考價；不含定期便折扣，實體門市售價及庫存未確認。"
+  },
+  {
+    "id": "fancl-deep-clear-washing-powder-double",
+    "brand": "FANCL",
+    "name": "Deep Clear 深層酵素潔顏粉（雙盒組）",
+    "jp": "ディープクリア洗顔パウダー 30個入×2箱",
+    "category": "保養",
+    "subtype": "洗顏粉",
+    "price": 3740,
+    "volume": "30 顆 × 2",
+    "package": "standard",
+    "variantLabel": "雙盒組",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3738a/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價。",
+    "sourceId": "3738-12",
+    "url": "https://www.fancl.co.jp/beauty/item/3738a/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3738-12.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル"
+    ],
+    "note": "FANCL 日本官網單次購買含稅參考價；不含定期便折扣，實體門市售價及庫存未確認。"
   }
 ];

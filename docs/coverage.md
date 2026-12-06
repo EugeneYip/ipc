@@ -138,3 +138,6 @@ Existing catalog unchanged; local scanner fallback. See [scanner](scanner-v2.4.m
 
 ## v2.6.6 — 2026-12-06
 198 records, 161 series cards, 314 shades, 429 selectable variants, 25 brands, 99 JANs. ESPRIQUE current official list identities 45/45 reconciled, 34 cards. See docs/esprique-inventory.json. CNAME unchanged.
+
+## v2.7.0 — 2026-12-06
+225 records, 166 series cards, 314 shades, 456 selectable variants, 25 brands, 99 JANs. FANCL 32 order options across 7 families; cleansing 3/3 families, face wash 4/9 observed list families. ESPRIQUE manifest comparison fixed for cross-realm Node arrays; CNAME retained.

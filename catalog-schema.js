@@ -196,19 +196,34 @@ const IPC_SERIES_GROUPS=[
     "productIds": [
       "fancl-mild-cleansing-oil-120",
       "fancl-mild-cleansing-oil-refill",
-      "fancl-mild-cleansing-oil-60"
+      "fancl-mild-cleansing-oil-60",
+      "fancl-mild-cleansing-oil-limited-kit",
+      "fancl-mild-cleansing-oil-limited-double",
+      "fancl-mild-cleansing-oil-limited-140",
+      "fancl-mild-cleansing-oil-kit",
+      "fancl-mild-cleansing-oil-refill-double",
+      "fancl-mild-cleansing-oil-double",
+      "fancl-mild-cleansing-oil-sachets"
     ],
-    "basis": "official-product-page-size-options",
-    "review": "provisional"
+    "basis": "official-product-page-order-options",
+    "review": "provisional",
+    "displayName": "溫和卸妝油"
   },
   {
     "id": "fancl-black-smooth-cleansing-oil-family",
     "productIds": [
       "fancl-black-smooth-cleansing-oil-120",
-      "fancl-black-smooth-cleansing-oil-refill"
+      "fancl-black-smooth-cleansing-oil-refill",
+      "fancl-black-smooth-cleansing-oil-limited-kit",
+      "fancl-black-smooth-cleansing-oil-limited-double",
+      "fancl-black-smooth-cleansing-oil-limited-140",
+      "fancl-black-smooth-cleansing-oil-kit",
+      "fancl-black-smooth-cleansing-oil-refill-double",
+      "fancl-black-smooth-cleansing-oil-double"
     ],
-    "basis": "official-product-page-size-options",
-    "review": "provisional"
+    "basis": "official-product-page-order-options",
+    "review": "provisional",
+    "displayName": "黑色毛孔卸妝油"
   },
   {
     "id": "esprique-lasting-serum-base-family",
@@ -290,6 +305,51 @@ const IPC_SERIES_GROUPS=[
       "esprique-full-impression-mascara"
     ],
     "basis": "official-product-page-finish-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-treatment-cleansing-gel-family",
+    "displayName": "整肌保濕卸妝凝膠",
+    "productIds": [
+      "fancl-treatment-cleansing-gel-120",
+      "fancl-treatment-cleansing-gel-double"
+    ],
+    "basis": "official-product-page-order-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-pure-moist-foaming-wash-family",
+    "displayName": "Pure Moist 保濕洗顏慕斯",
+    "productIds": [
+      "fancl-pure-moist-foaming-wash-150",
+      "fancl-pure-moist-foaming-wash-refill",
+      "fancl-pure-moist-foaming-wash-double",
+      "fancl-pure-moist-foaming-wash-refill-double",
+      "fancl-pure-moist-foaming-wash-kit"
+    ],
+    "basis": "official-product-page-order-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-facial-washing-powder-family",
+    "displayName": "Facial Washing 潔顏粉",
+    "productIds": [
+      "fancl-facial-washing-powder-50",
+      "fancl-facial-washing-powder-double",
+      "fancl-facial-washing-powder-triple",
+      "fancl-facial-washing-powder-sachets"
+    ],
+    "basis": "official-product-page-order-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-deep-clear-washing-powder-family",
+    "displayName": "Deep Clear 深層酵素潔顏粉",
+    "productIds": [
+      "fancl-deep-clear-washing-powder-30",
+      "fancl-deep-clear-washing-powder-double"
+    ],
+    "basis": "official-product-page-order-options",
     "review": "provisional"
   }
 ];

@@ -6,6 +6,9 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 
 **Website:** https://eugeneyip.github.io/ipc/
 
+## v2.7.0 — 2026-12-06
+- FANCL cleansing category and four face-wash families: 27 additional official order options, 7 family cards total, 32 FANCL records. 225 records, 166 cards, 314 shades, 99 JANs. Multipack unit prices use verified total quantities. Fixed cross-realm ESPRIQUE manifest equality failure in v2.6.6 CI; new CI/deployment pending. See docs/brand-audit-fancl.md.
+
 ## v2.6.6 — 2026-12-06
 - ESPRIQUE official unfiltered list reconciliation: 45/45 distinct current listing identities across two pages, nine new records, 11 coded shades, 34 brand cards. 198 records, 161 cards, 314 shades, 99 JANs. Separate kits, compatible face-color case, unavailable online label; no stock claim. Machine-readable audit docs/esprique-inventory.json. v2.6.5 CI and Pages passed; new CI and deployment pending.
 
