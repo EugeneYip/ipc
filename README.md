@@ -6,6 +6,10 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 
 **Website:** https://eugeneyip.github.io/ipc/
 
+## v2.5.0 — 2026-12-06
+- Expansion batch A: 15 new official-source entries, four brands, 15 explicit JANs; totals 115 entries, 169 shades, 16 brands, 33 JANs. All 100 previous records unchanged. Three provisional package/size groups. See docs/expansion-v2.5.md.
+- Guard stale dialog close event, extend browser regression checks. 300/25/150 targets remain unmet.
+
 ## v2.4.0 — 2026-12-06
 - Local EAN-8/13 scanline fallback, still-photo input, native detector when available, camera cleanup and manual lookup. No external library or upload. Synthetic tests only for decoding; physical iPhone not verified.
 - WebKit close-route test waits for asynchronous navigation. Existing catalog and JAN coverage unchanged.

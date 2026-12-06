@@ -72,6 +72,33 @@ const IPC_SERIES_GROUPS=[
     ],
     "basis": "existing-catalog-name-and-packaging",
     "review": "provisional"
+  },
+  {
+    "id": "obagi-c10",
+    "productIds": [
+      "obagi-c10-12",
+      "obagi-c10-26"
+    ],
+    "basis": "official-product-page-size-options",
+    "review": "provisional"
+  },
+  {
+    "id": "obagi-c-lotion-family",
+    "productIds": [
+      "obagi-c-lotion",
+      "obagi-c-lotion-refill"
+    ],
+    "basis": "official-product-page-size-options",
+    "review": "provisional"
+  },
+  {
+    "id": "skin-aqua-gel",
+    "productIds": [
+      "skin-aqua-gel-110",
+      "skin-aqua-gel-140"
+    ],
+    "basis": "official-product-page-size-options",
+    "review": "provisional"
   }
 ];
 function createCatalogMetadata(products,groups=IPC_SERIES_GROUPS){

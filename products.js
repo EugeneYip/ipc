@@ -1,4 +1,3 @@
-/* IPC v1.9 detailed catalog */
 const products=[
   {
     "id": "cream-cheek",
@@ -3159,5 +3158,435 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "availability": "not-checked"
+  },
+  {
+    "id": "obagi-c5",
+    "brand": "Obagi",
+    "name": "C5 維他命 C 精華液",
+    "jp": "オバジC5セラム",
+    "category": "保養",
+    "price": 3300,
+    "priceType": "brand",
+    "priceSource": "https://jp.rohto.com/obagi/c5",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "官方商品資訊頁明列含稅希望小售價格及對應容量與 JAN。",
+    "volume": "12 mL",
+    "package": "standard",
+    "subtype": "精華液",
+    "jan": "4987241199921",
+    "sourceId": "4987241199921",
+    "url": "https://jp.rohto.com/obagi/c5",
+    "images": [
+      "https://www.shop.rohto.co.jp/on/demandware.static/-/Sites-all-master-catalog/default/dw910cbe14/images/product/17_obagi/199921_1.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "オバジ"
+    ],
+    "note": "日本官方建議含稅售價；實際店價與販售狀態未確認。 官方標示航空危險物，搭機前應向航空公司查核。"
+  },
+  {
+    "id": "obagi-c10-12",
+    "brand": "Obagi",
+    "name": "C10 維他命 C 精華液",
+    "jp": "オバジC10セラム（レギュラーサイズ）",
+    "category": "保養",
+    "price": 4400,
+    "priceType": "brand",
+    "priceSource": "https://jp.rohto.com/obagi/c10",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "官方商品資訊頁明列含稅希望小售價格及對應容量與 JAN。",
+    "volume": "12 mL",
+    "package": "standard",
+    "subtype": "精華液",
+    "jan": "4987241199938",
+    "sourceId": "4987241199938",
+    "url": "https://jp.rohto.com/obagi/c10",
+    "images": [
+      "https://jp.rohto.com/-/media/com/obagi/c10/img_199938_01.jpg?sc_lang=ja-jp"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "オバジ"
+    ],
+    "note": "日本官方建議含稅售價；實際店價與販售狀態未確認。 官方標示航空危險物，搭機前應向航空公司查核。"
+  },
+  {
+    "id": "obagi-c10-26",
+    "brand": "Obagi",
+    "name": "C10 維他命 C 精華液・大容量",
+    "jp": "オバジC10セラム（ラージサイズ）",
+    "category": "保養",
+    "price": 7700,
+    "priceType": "brand",
+    "priceSource": "https://jp.rohto.com/obagi/c10_l",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "官方商品資訊頁明列含稅希望小售價格及對應容量與 JAN。",
+    "volume": "26 mL",
+    "package": "large",
+    "subtype": "精華液",
+    "jan": "4987241199914",
+    "sourceId": "4987241199914",
+    "url": "https://jp.rohto.com/obagi/c10_l",
+    "images": [
+      "https://www.shop.rohto.co.jp/on/demandware.static/-/Sites-all-master-catalog/default/dw322e2d85/images/product/17_obagi/199914_BC.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "オバジ"
+    ],
+    "note": "日本官方建議含稅售價；實際店價與販售狀態未確認。 官方標示航空危險物，搭機前應向航空公司查核。"
+  },
+  {
+    "id": "obagi-c20",
+    "brand": "Obagi",
+    "name": "C20 維他命 C 精華液",
+    "jp": "オバジC20セラム",
+    "category": "保養",
+    "price": 8800,
+    "priceType": "brand",
+    "priceSource": "https://jp.rohto.com/obagi/c20/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "官方商品資訊頁明列含稅希望小售價格及對應容量與 JAN。",
+    "volume": "15 mL",
+    "package": "standard",
+    "subtype": "精華液",
+    "jan": "4987241199907",
+    "sourceId": "4987241199907",
+    "url": "https://jp.rohto.com/obagi/c20/",
+    "images": [
+      "https://www.shop.rohto.co.jp/on/demandware.static/-/Sites-all-master-catalog/default/dwabb5d956/images/product/17_obagi/199907_1.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "オバジ"
+    ],
+    "note": "日本官方建議含稅售價；實際店價與販售狀態未確認。"
+  },
+  {
+    "id": "obagi-c25",
+    "brand": "Obagi",
+    "name": "C25 NEO 維他命 C 精華液",
+    "jp": "オバジC25セラム ネオ",
+    "category": "保養",
+    "price": 11000,
+    "priceType": "brand",
+    "priceSource": "https://jp.rohto.com/obagi/c25",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "官方商品資訊頁明列含稅希望小售價格及對應容量與 JAN。",
+    "volume": "12 mL",
+    "package": "standard",
+    "subtype": "精華液",
+    "jan": "4987241199891",
+    "sourceId": "4987241199891",
+    "url": "https://jp.rohto.com/obagi/c25",
+    "images": [
+      "https://www.shop.rohto.co.jp/on/demandware.static/-/Sites-all-master-catalog/default/dw2005e2db/images/product/17_obagi/199891_BC.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "オバジ"
+    ],
+    "note": "日本官方建議含稅售價；實際店價與販售狀態未確認。"
+  },
+  {
+    "id": "obagi-c-lotion",
+    "brand": "Obagi",
+    "name": "C 透亮化妝水",
+    "jp": "オバジC クリアアドバンスドローション",
+    "category": "保養",
+    "price": 4950,
+    "priceType": "brand",
+    "priceSource": "https://jp.rohto.com/obagi/c-clearadvanced-lotion/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "官方商品資訊頁明列含稅希望小售價格及對應容量與 JAN。",
+    "volume": "150 mL",
+    "package": "standard",
+    "subtype": "化妝水",
+    "jan": "4987241195749",
+    "sourceId": "4987241195749",
+    "url": "https://jp.rohto.com/obagi/c-clearadvanced-lotion/",
+    "images": [
+      "https://www.shop.rohto.co.jp/on/demandware.static/-/Sites-all-master-catalog/default/dw6d23b2f5/images/product/17_obagi/195749_1.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "オバジ"
+    ],
+    "note": "日本官方建議含稅售價；實際店價與販售狀態未確認。"
+  },
+  {
+    "id": "obagi-c-lotion-refill",
+    "brand": "Obagi",
+    "name": "C 透亮化妝水・補充包",
+    "jp": "オバジC クリアアドバンスドローション つめかえ用",
+    "category": "保養",
+    "price": 4400,
+    "priceType": "brand",
+    "priceSource": "https://jp.rohto.com/obagi/c-clearadvanced-lotion/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "官方商品資訊頁明列含稅希望小售價格及對應容量與 JAN。",
+    "volume": "140 mL",
+    "package": "refill",
+    "subtype": "化妝水",
+    "jan": "4987241195756",
+    "sourceId": "4987241195756",
+    "url": "https://jp.rohto.com/obagi/c-clearadvanced-lotion/",
+    "images": [
+      "https://jp.rohto.com/-/media/com/obagi/c-clearadvanced-lotion/img_195756_01.jpg?sc_lang=ja-jp"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "オバジ"
+    ],
+    "note": "日本官方建議含稅售價；實際店價與販售狀態未確認。"
+  },
+  {
+    "id": "obagi-c-gel",
+    "brand": "Obagi",
+    "name": "C 保養凝膠",
+    "jp": "オバジC セラムゲル",
+    "category": "保養",
+    "price": 4400,
+    "priceType": "brand",
+    "priceSource": "https://jp.rohto.com/obagi/c-serum-gel/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "官方商品資訊頁明列含稅希望小售價格及對應容量與 JAN。",
+    "volume": "80 g",
+    "package": "standard",
+    "subtype": "凝膠",
+    "jan": "4987241165179",
+    "sourceId": "4987241165179",
+    "url": "https://jp.rohto.com/obagi/c-serum-gel/",
+    "images": [
+      "https://jp.rohto.com/-/media/com/obagi/c-serum-gel/img_165179_01.jpg?sc_lang=ja-jp"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "オバジ"
+    ],
+    "note": "日本官方建議含稅售價；實際店價與販售狀態未確認。 官方標示航空危險物，搭機前應向航空公司查核。"
+  },
+  {
+    "id": "skin-aqua-gel-110",
+    "brand": "Skin Aqua",
+    "name": "超保濕防曬凝膠",
+    "jp": "スキンアクア スーパーモイスチャーUVジェル",
+    "category": "防曬",
+    "price": 1155,
+    "priceType": "brand",
+    "priceSource": "https://jp.rohto.com/skin-aqua/super-moisture",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "官方商品資訊頁明列含稅希望小售價格及對應容量與 JAN。",
+    "volume": "110 g",
+    "package": "standard",
+    "subtype": "防曬凝膠",
+    "jan": "4987241190850",
+    "sourceId": "4987241190850",
+    "url": "https://jp.rohto.com/skin-aqua/super-moisture",
+    "images": [
+      "https://www.shop.rohto.co.jp/on/demandware.static/-/Sites-all-master-catalog/default/dwc366f0a4/images/product/46_skin-aqua/190850_1.png"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "スキンアクア",
+      "Skin Aqua",
+      "水潤肌"
+    ],
+    "note": "日本官方建議含稅售價；實際店價與販售狀態未確認。",
+    "spf": "SPF50+ PA++++ UV耐水性★★"
+  },
+  {
+    "id": "skin-aqua-gel-140",
+    "brand": "Skin Aqua",
+    "name": "超保濕防曬凝膠・按壓瓶",
+    "jp": "スキンアクア スーパーモイスチャーUVジェル ポンプ",
+    "category": "防曬",
+    "price": 1375,
+    "priceType": "brand",
+    "priceSource": "https://jp.rohto.com/skin-aqua/super-moisture",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "官方商品資訊頁明列含稅希望小售價格及對應容量與 JAN。",
+    "volume": "140 g",
+    "package": "large",
+    "subtype": "防曬凝膠",
+    "jan": "4987241190867",
+    "sourceId": "4987241190867",
+    "url": "https://jp.rohto.com/skin-aqua/super-moisture",
+    "images": [
+      "https://jp.rohto.com/-/media/com/skin-aqua/super-moisture/img_190867_01.jpg?sc_lang=ja-jp"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "スキンアクア",
+      "Skin Aqua",
+      "水潤肌"
+    ],
+    "note": "日本官方建議含稅售價；實際店價與販售狀態未確認。",
+    "spf": "SPF50+ PA++++ UV耐水性★★"
+  },
+  {
+    "id": "skin-aqua-serum",
+    "brand": "Skin Aqua",
+    "name": "玻尿酸防曬精華",
+    "jp": "スキンアクア ヒアルロンセラムUV",
+    "category": "防曬",
+    "price": 1320,
+    "priceType": "brand",
+    "priceSource": "https://jp.rohto.com/skin-aqua/serum",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "官方商品資訊頁明列含稅希望小售價格及對應容量與 JAN。",
+    "volume": "70 g",
+    "package": "standard",
+    "subtype": "防曬精華",
+    "jan": "4987241196401",
+    "sourceId": "4987241196401",
+    "url": "https://jp.rohto.com/skin-aqua/serum",
+    "images": [
+      "https://www.shop.rohto.co.jp/on/demandware.static/-/Sites-all-master-catalog/default/dw4b3a74f2/images/product/46_skin-aqua/196401_2.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "スキンアクア",
+      "Skin Aqua",
+      "水潤肌"
+    ],
+    "note": "日本官方建議含稅售價；實際店價與販售狀態未確認。",
+    "spf": "SPF50+ PA++++ UV耐水性★★"
+  },
+  {
+    "id": "bloomio-serum",
+    "brand": "Bloomio",
+    "name": "深層前導精華液",
+    "jp": "ブルーミオ ディープブーストセラム",
+    "category": "保養",
+    "price": 3850,
+    "priceType": "brand",
+    "priceSource": "https://jp.rohto.com/bloomio/serum",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "官方商品資訊頁明列含稅希望小售價格及對應容量與 JAN。",
+    "volume": "50 g",
+    "package": "standard",
+    "subtype": "精華液",
+    "jan": "4987241198702",
+    "sourceId": "4987241198702",
+    "url": "https://jp.rohto.com/bloomio/serum",
+    "images": [
+      "https://jp.rohto.com/-/media/com/bloomio/serum/img_198702_03.jpg?sc_lang=ja-jp"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ブルーミオ"
+    ],
+    "note": "官方圖同時展示舊版及新版；本紀錄對應右側新版包裝與配方。 日本官方建議含稅售價；實際店價與販售狀態未確認。"
+  },
+  {
+    "id": "bloomio-lotion",
+    "brand": "Bloomio",
+    "name": "深層保濕化妝水",
+    "jp": "ブルーミオ ディープモイストローション",
+    "category": "保養",
+    "price": 3520,
+    "priceType": "brand",
+    "priceSource": "https://jp.rohto.com/bloomio/lotion",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "官方商品資訊頁明列含稅希望小售價格及對應容量與 JAN。",
+    "volume": "145 mL",
+    "package": "standard",
+    "subtype": "化妝水",
+    "jan": "4987241192809",
+    "sourceId": "4987241192809",
+    "url": "https://jp.rohto.com/bloomio/lotion",
+    "images": [
+      "https://jp.rohto.com/-/media/com/bloomio/lotion/img_192809_01.jpg?sc_lang=ja-jp"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ブルーミオ"
+    ],
+    "note": "日本官方建議含稅售價；實際店價與販售狀態未確認。"
+  },
+  {
+    "id": "bloomio-cream",
+    "brand": "Bloomio",
+    "name": "保濕修護乳霜",
+    "jp": "ブルーミオ モイストリペアクリーム",
+    "category": "保養",
+    "price": 4400,
+    "priceType": "brand",
+    "priceSource": "https://jp.rohto.com/bloomio/cream",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "官方商品資訊頁明列含稅希望小售價格及對應容量與 JAN。",
+    "volume": "30 g",
+    "package": "standard",
+    "subtype": "乳霜",
+    "jan": "4987241174560",
+    "sourceId": "4987241174560",
+    "url": "https://jp.rohto.com/bloomio/cream",
+    "images": [
+      "https://jp.rohto.com/-/media/com/bloomio/cream/img_174560_01.jpg?sc_lang=ja-jp"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ブルーミオ"
+    ],
+    "note": "日本官方建議含稅售價；實際店價與販售狀態未確認。"
+  },
+  {
+    "id": "skio-vc-uv",
+    "brand": "SKIO",
+    "name": "VC 潤色防曬精華",
+    "jp": "SKIO VCトーンアップUVエッセンス",
+    "category": "防曬",
+    "price": 3300,
+    "priceType": "brand",
+    "priceSource": "https://jp.rohto.com/skio/uv-essence",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "官方商品資訊頁明列含稅希望小售價格及對應容量與 JAN。",
+    "volume": "30 g",
+    "package": "standard",
+    "subtype": "防曬精華",
+    "jan": "4987241169887",
+    "sourceId": "4987241169887",
+    "url": "https://jp.rohto.com/skio/uv-essence",
+    "images": [
+      "https://www.shop.rohto.co.jp/on/demandware.static/-/Sites-all-master-catalog/default/dw4f38386b/images/product/37_skio/169887_1.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "スキオ"
+    ],
+    "note": "官方標示網路專售（EC専用），不預期一般實體門市供應。 日本官方建議含稅售價；實際店價與販售狀態未確認。",
+    "spf": "SPF50+ PA++++"
   }
 ];
