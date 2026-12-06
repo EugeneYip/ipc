@@ -6,6 +6,12 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 
 **Website:** https://eugeneyip.github.io/ipc/
 
+## v1.6.0 — 2026-12-06
+- 78 items, 131 shades, 12 brands, 12 verified JAN codes. Added Heroine Make (4), OPERA (1 series / 9 current shades), IPSA (1). Prior 72 records preserved.
+- Compact mobile tools with collapsible barcode and advanced filters. Native camera scanning on browsers supporting BarcodeDetector EAN formats; manual entry on unsupported browsers (including many Safari configurations). Explicit camera start; stops on close, background, scan or timeout; no frames uploaded. Not tested on a real camera.
+- Manual link audit: `node scripts/audit-links.cjs` (Node 20+, network). Produces source-audit.json. HTTP status and MIME are not proof of data correctness, permission or live hotlink display. Audit not executed against all URLs in this session.
+- Source evidence: docs/v1.6.md.
+
 ## v1.5.0 — 2026-12-06
 - 72 items, 116 shades, 9 brands; added Curél (3), DECORTÉ (4), KATE Lip Monster (one series, four verified shades). Earlier 64 product records unchanged.
 - Exact JAN lookup for seven manufacturer-confirmed codes; checksum, fullwidth normalization, shade selection; no camera scanning or inferred JANs.

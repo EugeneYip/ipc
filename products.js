@@ -1,4 +1,4 @@
-/* IPC v1.5: source-linked catalog; JANs only when manufacturer explicitly confirms. */
+/* IPC v1.6: source-linked catalog. */
 const products=[
   {
     "id": "cream-cheek",
@@ -2219,5 +2219,247 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "availability": "not-checked"
+  },
+  {
+    "priceType": "brand",
+    "package": "standard",
+    "availability": "not-checked",
+    "shades": [
+      {
+        "code": "01",
+        "name": "ブラック",
+        "jan": "4901433127233",
+        "image": "https://www.isehan.co.jp/heroine/wp-content/uploads/2025/02/swpL_color01.png",
+        "url": "https://onlinestore.isehangroup.jp/products/000000000220"
+      },
+      {
+        "code": "02",
+        "name": "ブラウン",
+        "jan": "4901433127240",
+        "image": "https://www.isehan.co.jp/heroine/wp-content/uploads/2025/02/swpL_color02.png",
+        "url": "https://onlinestore.isehangroup.jp/products/000000000220"
+      },
+      {
+        "code": "03",
+        "name": "グレーブラック",
+        "jan": "4901433127257",
+        "image": "https://www.isehan.co.jp/heroine/wp-content/uploads/2025/02/swpL_color03.jpg",
+        "url": "https://onlinestore.isehangroup.jp/products/000000000220"
+      }
+    ],
+    "verified": "2026-12-06",
+    "aliases": [
+      "KISSME",
+      "花漾美姬",
+      "ヒロインメイク",
+      "Long UP Mascara"
+    ],
+    "id": "heroine-long-up-wp-n",
+    "brand": "Heroine Make",
+    "name": "超耐久纖長防水睫毛膏 N",
+    "jp": "ロングUPマスカラ スーパーWP N",
+    "category": "睫毛膏",
+    "price": 1320,
+    "volume": "6 g",
+    "url": "https://www.isehan.co.jp/heroine/product/mascara/longcurlmascarasuperwp/",
+    "images": [
+      "https://www.isehan.co.jp/heroine/wp-content/uploads/2025/02/swpL_slide_01_01_v3.png"
+    ],
+    "note": "2026 年改版 N。條碼來自伊勢半官方商店各色號資料；非門市庫存。"
+  },
+  {
+    "priceType": "official-store",
+    "package": "standard",
+    "availability": "not-checked",
+    "shades": [
+      {
+        "code": "01",
+        "name": "ブラック",
+        "jan": "4901433127271",
+        "image": "https://onlinestore.isehangroup.jp/cdn/shop/files/HM_027448-01_package.jpg?v=1772414536",
+        "imageType": "package",
+        "url": "https://onlinestore.isehangroup.jp/products/000000000221/"
+      }
+    ],
+    "verified": "2026-12-06",
+    "aliases": [
+      "KISSME",
+      "花漾美姬",
+      "ヒロインメイク",
+      "Volume UP Mascara"
+    ],
+    "id": "heroine-volume-up-wp-n",
+    "brand": "Heroine Make",
+    "name": "超耐久濃密防水睫毛膏 N",
+    "jp": "ボリュームUPマスカラ スーパーWP N",
+    "category": "睫毛膏",
+    "price": 1320,
+    "sourceId": "000000000221",
+    "volume": "6 g",
+    "url": "https://onlinestore.isehangroup.jp/products/000000000221/",
+    "images": [
+      "https://onlinestore.isehangroup.jp/cdn/shop/files/HM_027448-01_package.jpg?v=1772414536"
+    ],
+    "note": "官方商店列示一色；色號圖片為包裝。"
+  },
+  {
+    "priceType": "brand",
+    "package": "standard",
+    "availability": "not-checked",
+    "shades": [],
+    "verified": "2026-12-06",
+    "aliases": [
+      "KISSME",
+      "花漾美姬",
+      "ヒロインメイク",
+      "Speedy Mascara Remover"
+    ],
+    "id": "heroine-speedy-remover",
+    "brand": "Heroine Make",
+    "name": "快速睫毛膏卸除液",
+    "jp": "スピーディーマスカラリムーバー",
+    "category": "保養",
+    "subtype": "卸妝",
+    "price": 924,
+    "volume": "6.6 mL",
+    "jan": "4901433081641",
+    "url": "https://www.isehan.co.jp/heroine/product/care_remover/speedymascararemover/",
+    "images": [
+      "https://www.isehan.co.jp/heroine/wp-content/uploads/2025/02/remover_slide_01_01-1.png"
+    ],
+    "note": "一般水藍色瓶裝；條碼來源為伊勢半官方商店。"
+  },
+  {
+    "priceType": "brand",
+    "package": "standard",
+    "availability": "not-checked",
+    "shades": [
+      {
+        "code": "01",
+        "name": "ゼリーブラック",
+        "image": "https://www.isehan.co.jp/heroine/wp-content/uploads/2026/11/lashlift_color01.jpg",
+        "limited": true
+      },
+      {
+        "code": "02",
+        "name": "濃ゼリーブラック",
+        "image": "https://www.isehan.co.jp/heroine/wp-content/uploads/2026/11/lashlift_color02.jpg",
+        "limited": true
+      }
+    ],
+    "verified": "2026-12-06",
+    "aliases": [
+      "KISSME",
+      "花漾美姬",
+      "ヒロインメイク",
+      "Lash Lift"
+    ],
+    "id": "heroine-lash-lift",
+    "brand": "Heroine Make",
+    "name": "提拉捲翹睫毛膏",
+    "jp": "ラッシュリフトマスカラ",
+    "category": "睫毛膏",
+    "price": 1540,
+    "volume": "5.5 g",
+    "url": "https://www.isehan.co.jp/heroine/product/mascara/lashliftmascara/",
+    "images": [
+      "https://www.isehan.co.jp/heroine/wp-content/uploads/2026/11/lashlift_slide_02_01.png"
+    ],
+    "limited": true,
+    "note": "2026-11-27 數量限定上市，01 不在官方網路商店販售；現場庫存未確認。"
+  },
+  {
+    "priceType": "brand",
+    "package": "standard",
+    "availability": "not-checked",
+    "shades": [
+      {
+        "code": "05",
+        "name": "コーラルピンク",
+        "image": "https://www.imju.jp/img/goods/L/4903335261473.jpg"
+      },
+      {
+        "code": "06",
+        "name": "ピンクレッド",
+        "image": "https://www.imju.jp/img/goods/L/4903335261466.jpg"
+      },
+      {
+        "code": "09",
+        "name": "テラコッタ",
+        "image": "https://www.imju.jp/img/goods/L/4903335261497.jpg"
+      },
+      {
+        "code": "10",
+        "name": "ボルドーブラウン",
+        "image": "https://www.imju.jp/img/goods/L/4903335261503.jpg"
+      },
+      {
+        "code": "11",
+        "name": "フィグ",
+        "image": "https://www.imju.jp/img/goods/L/4903335261510.jpg"
+      },
+      {
+        "code": "15",
+        "name": "ヌードオレンジ",
+        "image": "https://www.imju.jp/img/goods/L/4903335261534.jpg"
+      },
+      {
+        "code": "16",
+        "name": "シアーブラウン",
+        "image": "https://www.imju.jp/img/goods/L/4903335261541.jpg"
+      },
+      {
+        "code": "20",
+        "name": "ブライトピンク",
+        "image": "https://www.imju.jp/img/goods/L/4903335261596.jpg"
+      },
+      {
+        "code": "21",
+        "name": "ダスティローズ",
+        "image": "https://www.imju.jp/img/goods/L/4903335261664.jpg"
+      }
+    ],
+    "verified": "2026-12-06",
+    "aliases": [
+      "オペラ",
+      "Lip Tint"
+    ],
+    "id": "opera-lip-tint-n",
+    "brand": "OPERA",
+    "name": "透亮染色唇膏 N",
+    "jp": "オペラ リップティント N",
+    "category": "唇彩",
+    "subtype": "唇膏",
+    "price": 1760,
+    "url": "https://www.opera-net.jp/item/liptint/?guid=ON",
+    "images": [
+      "https://www.imju.jp/img/goods/L/4903335261473.jpg"
+    ],
+    "note": "以品牌現行九色清單為準；官方商店仍列舊色 19，未納入。色號圖取自官方商店。圖片檔名不視作 JAN 證據。"
+  },
+  {
+    "priceType": "brand",
+    "package": "standard",
+    "availability": "not-checked",
+    "shades": [],
+    "verified": "2026-12-06",
+    "aliases": [
+      "イプサ",
+      "The Time R Aqua",
+      "流金水"
+    ],
+    "id": "ipsa-time-r-aqua-e-200",
+    "brand": "IPSA",
+    "name": "流金水 e 新版",
+    "jp": "ザ・タイムR アクア e",
+    "category": "保養",
+    "subtype": "化妝水",
+    "price": 5500,
+    "volume": "200 mL",
+    "url": "https://www.ipsa.co.jp/products/skincare/toner/AQ2604A.html?pid=43828&size=100mL",
+    "images": [
+      "https://img.ipsa.co.jp/products/43827_01_l.jpg"
+    ],
+    "note": "2026 年改版；200 mL 官網分類定價 ¥5,500。詳情頁網址容量參數與頁面商品標題不一致，以商品標題及分類清單為準，購買前請再次確認容量。日本分類：醫藥部外品。"
   }
 ];

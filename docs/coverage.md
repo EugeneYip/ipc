@@ -64,3 +64,7 @@ Remaining: CANMAKE full coverage, CEZANNE other categories, remaining Hada Labo 
 
 ## Phase V — 2026-12-06
 72 items, 116 shades, 9 brands. See [identification evidence](identification.md). Prior 64 records preserved; target 100 items remains unmet.
+
+
+## Phase VI — 2026-12-06
+78 items / 131 shades / 12 brands / 12 JAN codes. See [v1.6 evidence](v1.6.md). 100-item target remains unmet. Prior records preserved.
