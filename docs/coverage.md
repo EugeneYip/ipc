@@ -114,3 +114,6 @@ Existing catalog unchanged; local scanner fallback. See [scanner](scanner-v2.4.m
 
 ## v2.5 batch E
 150 entries, 192 shades, 24 brands, 85 JANs, 10 discovery entries. See [expansion evidence](expansion-v2.5-e.md).
+
+## Batch F — 2026-12-06
+155 detailed entries; 129 provisional/ungrouped series; 25 brands; 192 shades; 294 selectable variants; 90 source-linked JANs (30.6%); 55 dated price records. Five FANCL 2026 renewed cleansing-oil SKUs, including refill and travel size, were added without modifying prior entries. See [Batch F evidence](expansion-v2.5-f.md). Previous push CI passed; Pages and new browser QA must be independently checked.

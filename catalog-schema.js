@@ -190,6 +190,25 @@ const IPC_SERIES_GROUPS=[
     ],
     "basis": "official-product-page-size-options",
     "review": "provisional"
+  },
+  {
+    "id": "fancl-mild-cleansing-oil-family",
+    "productIds": [
+      "fancl-mild-cleansing-oil-120",
+      "fancl-mild-cleansing-oil-refill",
+      "fancl-mild-cleansing-oil-60"
+    ],
+    "basis": "official-product-page-size-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-black-smooth-cleansing-oil-family",
+    "productIds": [
+      "fancl-black-smooth-cleansing-oil-120",
+      "fancl-black-smooth-cleansing-oil-refill"
+    ],
+    "basis": "official-product-page-size-options",
+    "review": "provisional"
   }
 ];
 function createCatalogMetadata(products,groups=IPC_SERIES_GROUPS){

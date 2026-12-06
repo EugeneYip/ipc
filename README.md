@@ -6,6 +6,10 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 
 **Website:** https://eugeneyip.github.io/ipc/
 
+## v2.5.5 — 2026-12-06
+- Batch F: FANCL 2026 renewal, five independent cleansing-oil SKUs, five @cosme SHOPPING-corroborated JANs, two provisional package families. Totals 155 items, 129 series, 25 brands, 192 shades, 90 JANs. All previous 150 records unchanged. See docs/expansion-v2.5-f.md.
+- v2.5.4 push quality checks succeeded; Pages deployment not independently confirmed. Updated source wording and cache version; new CI and live deployment pending.
+
 ## v2.5.4 — 2026-12-06
 - Batch E: six entries, Visee/FASIO/ESPRIQUE, eight shades, eleven retailer-corroborated JANs. Totals 150 items, 192 shades, 24 brands, 85 JANs. See docs/expansion-v2.5-e.md.
 - Previous 144 entries unchanged; v2.5.3 browser CI and deployment passed.

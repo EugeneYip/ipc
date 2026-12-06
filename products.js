@@ -4854,5 +4854,160 @@ const products=[
       "エスプリーク"
     ],
     "note": "官方商店含稅參考價；色號圖為商品外觀，非實際試色。JAN 由松本清／Cocokara Fine 商品頁核對。"
+  },
+  {
+    "id": "fancl-mild-cleansing-oil-120",
+    "brand": "FANCL",
+    "name": "溫和卸妝油",
+    "jp": "マイルドクレンジング オイル",
+    "category": "保養",
+    "subtype": "卸妝",
+    "price": 1980,
+    "volume": "120 mL",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3727b/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價，非定期便或促銷價。",
+    "sourceId": "3727-31",
+    "url": "https://www.fancl.co.jp/beauty/item/3727b/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3727-31.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル",
+      "卸妝油",
+      "マイクレ"
+    ],
+    "note": "2026 年改版商品；JAN 由 @cosme SHOPPING 對應規格明列資料核對。非限量增量包裝，實際門市售價、庫存及圖片授權未確認。",
+    "jan": "4908049688790",
+    "janSource": "https://www.cosme.com/products/detail.php?product_id=395038"
+  },
+  {
+    "id": "fancl-mild-cleansing-oil-refill",
+    "brand": "FANCL",
+    "name": "溫和卸妝油補充包",
+    "jp": "マイルドクレンジング オイル つめかえ用",
+    "category": "保養",
+    "subtype": "卸妝",
+    "price": 1870,
+    "volume": "115 mL",
+    "package": "refill",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3727b/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價，非定期便或促銷價。",
+    "sourceId": "3727-41",
+    "url": "https://www.fancl.co.jp/beauty/item/3727b/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3727-41.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル",
+      "卸妝油",
+      "マイクレ"
+    ],
+    "note": "2026 年改版商品；JAN 由 @cosme SHOPPING 對應規格明列資料核對。非限量增量包裝，實際門市售價、庫存及圖片授權未確認。 補充包須搭配官方指定同款新版容器。",
+    "jan": "4908049688837",
+    "janSource": "https://www.cosme.com/products/detail.php?product_id=395036"
+  },
+  {
+    "id": "fancl-mild-cleansing-oil-60",
+    "brand": "FANCL",
+    "name": "溫和卸妝油旅行容量",
+    "jp": "マイルドクレンジング オイル ハーフサイズ",
+    "category": "保養",
+    "subtype": "卸妝",
+    "price": 1188,
+    "volume": "60 mL",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3727b/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價，非定期便或促銷價。",
+    "sourceId": "3727-33",
+    "url": "https://www.fancl.co.jp/beauty/item/3727b/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3727-33.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル",
+      "卸妝油",
+      "マイクレ"
+    ],
+    "note": "2026 年改版商品；JAN 由 @cosme SHOPPING 對應規格明列資料核對。非限量增量包裝，實際門市售價、庫存及圖片授權未確認。",
+    "jan": "4908049688813",
+    "janSource": "https://www.cosme.com/products/detail.php?product_id=395034"
+  },
+  {
+    "id": "fancl-black-smooth-cleansing-oil-120",
+    "brand": "FANCL",
+    "name": "黑色毛孔卸妝油",
+    "jp": "マイルドクレンジング オイル ブラック＆スムース",
+    "category": "保養",
+    "subtype": "卸妝",
+    "price": 2090,
+    "volume": "120 mL",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3728b/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價，非定期便或促銷價。",
+    "sourceId": "3728-31",
+    "url": "https://www.fancl.co.jp/beauty/item/3728b/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3728-31.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル",
+      "卸妝油",
+      "マイクレ"
+    ],
+    "note": "2026 年改版商品；JAN 由 @cosme SHOPPING 對應規格明列資料核對。非限量增量包裝，實際門市售價、庫存及圖片授權未確認。",
+    "jan": "4908049688943",
+    "janSource": "https://www.cosme.com/products/detail.php?product_id=395032"
+  },
+  {
+    "id": "fancl-black-smooth-cleansing-oil-refill",
+    "brand": "FANCL",
+    "name": "黑色毛孔卸妝油補充包",
+    "jp": "マイルドクレンジング オイル ブラック＆スムース つめかえ用",
+    "category": "保養",
+    "subtype": "卸妝",
+    "price": 1980,
+    "volume": "115 mL",
+    "package": "refill",
+    "priceType": "official-store",
+    "priceSource": "https://www.fancl.co.jp/beauty/item/3728b/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "FANCL 日本官方商店一般單次購買含稅售價，非定期便或促銷價。",
+    "sourceId": "3728-41",
+    "url": "https://www.fancl.co.jp/beauty/item/3728b/",
+    "images": [
+      "https://www.fancl.co.jp/ItemImages/middle/3728-41.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ファンケル",
+      "卸妝油",
+      "マイクレ"
+    ],
+    "note": "2026 年改版商品；JAN 由 @cosme SHOPPING 對應規格明列資料核對。非限量增量包裝，實際門市售價、庫存及圖片授權未確認。 補充包須搭配官方指定同款新版容器。",
+    "jan": "4908049688974",
+    "janSource": "https://www.cosme.com/products/detail.php?product_id=395030"
   }
 ];
