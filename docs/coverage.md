@@ -76,3 +76,7 @@ Remaining: CANMAKE full coverage, CEZANNE other categories, remaining Hada Labo 
 
 ## Phase VIII — 2026-12-06
 91 detailed items / 162 shades / 13 discovery records. Six promotions. See [v1.8](v1.8.md). Target 100 detailed items remains unmet.
+
+
+## Phase IX — 2026-12-06
+100 detailed entries / 169 shades / 10 discovery entries. Six Curél SKUs and three CANMAKE promotions; first 100-item milestone. See [v1.9](v1.9.md).

@@ -1,4 +1,4 @@
-/* Separate official-listing-only records; not purchasable entries. */
+/* Listing-only entries */
 const IPC_DISCOVERY=[
   {
     "id": "discovery-cm-2",
@@ -66,19 +66,6 @@ const IPC_DISCOVERY=[
     "limited": false
   },
   {
-    "id": "discovery-cm-12",
-    "brand": "CANMAKE",
-    "name": "輕透延伸眼線筆",
-    "jp": "エアリーエクステンションライナー",
-    "price": 792,
-    "category": "眼線",
-    "url": "https://www.canmake.com/item/category/cat03_05/",
-    "source": "https://www.canmake.com/item/category/cat03_05/",
-    "verified": "2026-12-06",
-    "status": "listing-only",
-    "limited": false
-  },
-  {
     "id": "discovery-cm-13",
     "brand": "CANMAKE",
     "name": "貼合造型眉筆",
@@ -123,32 +110,6 @@ const IPC_DISCOVERY=[
     "name": "三合一眉妝",
     "jp": "3in1アイブロウ",
     "price": 990,
-    "category": "眉妝",
-    "url": "https://www.canmake.com/item/category/cat03_04/",
-    "source": "https://www.canmake.com/item/category/cat03_04/",
-    "verified": "2026-12-06",
-    "status": "listing-only",
-    "limited": false
-  },
-  {
-    "id": "discovery-cm-17",
-    "brand": "CANMAKE",
-    "name": "輕盈自然眉筆",
-    "jp": "パーフェクトエアリーアイブロウ",
-    "price": 495,
-    "category": "眉妝",
-    "url": "https://www.canmake.com/item/category/cat03_04/",
-    "source": "https://www.canmake.com/item/category/cat03_04/",
-    "verified": "2026-12-06",
-    "status": "listing-only",
-    "limited": false
-  },
-  {
-    "id": "discovery-cm-18",
-    "brand": "CANMAKE",
-    "name": "迷你染眉膏",
-    "jp": "スマートミニアイブロウカラー",
-    "price": 660,
     "category": "眉妝",
     "url": "https://www.canmake.com/item/category/cat03_04/",
     "source": "https://www.canmake.com/item/category/cat03_04/",

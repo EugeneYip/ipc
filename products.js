@@ -1,4 +1,4 @@
-/* IPC v1.8: source-linked detailed catalog. */
+/* IPC v1.9 detailed catalog */
 const products=[
   {
     "id": "cream-cheek",
@@ -2890,5 +2890,274 @@ const products=[
     "imageVerified": "2026-12-06",
     "availability": "not-checked",
     "sourceListing": "https://www.canmake.com/item/category/cat03_05/"
+  },
+  {
+    "id": "perfect-airy-eyebrow",
+    "brand": "CANMAKE",
+    "name": "輕盈自然眉筆",
+    "jp": "パーフェクトエアリーアイブロウ",
+    "category": "眉妝",
+    "price": 495,
+    "priceType": "brand",
+    "url": "https://www.canmake.com/item/detail/perfect-airy-eyebrow/",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/Perfect-Airy-Eyebrow-01_RGB-1.jpg"
+    ],
+    "shades": [
+      {
+        "code": "01",
+        "name": "ビターブラウン",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_120_col01_chip_01.jpg"
+      },
+      {
+        "code": "02",
+        "name": "ナチュラルブラウン",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_120_col02_chip_01.jpg"
+      },
+      {
+        "code": "03",
+        "name": "シナモンブラウン",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_120_col03_chip_01.jpg"
+      }
+    ],
+    "note": "橢圓形旋轉筆芯，附眉刷；包裝陸續更新。",
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked",
+    "sourceListing": "https://www.canmake.com/item/category/cat03_04/"
+  },
+  {
+    "id": "smart-mini-eyebrow-color",
+    "brand": "CANMAKE",
+    "name": "迷你染眉膏",
+    "jp": "スマートミニアイブロウカラー",
+    "category": "眉妝",
+    "price": 660,
+    "priceType": "brand",
+    "url": "https://www.canmake.com/item/detail/smart-mini-eyebrow-color/",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/C02_146_col02_img_01.jpg"
+    ],
+    "shades": [
+      {
+        "code": "02",
+        "name": "やわらかアッシュ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_146_col02_chip_01.jpg"
+      },
+      {
+        "code": "03",
+        "name": "さくらブラウン",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_146_col03_chip_01.jpg"
+      }
+    ],
+    "note": "迷你刷頭；單獨使用可溫水卸除。",
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked",
+    "sourceListing": "https://www.canmake.com/item/category/cat03_04/"
+  },
+  {
+    "id": "airy-extension-liner",
+    "brand": "CANMAKE",
+    "name": "輕透延伸眼線筆",
+    "jp": "エアリーエクステンションライナー",
+    "category": "眼線",
+    "price": 792,
+    "priceType": "brand",
+    "url": "https://www.canmake.com/item/detail/airy-extension-liner/",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2026/07/Airy-Extension-Liner-01_RGB.jpg"
+    ],
+    "shades": [
+      {
+        "code": "01",
+        "name": "メイプルパンケーキ",
+        "image": "https://www.canmake.com/wp-content/uploads/2026/07/2a13ddd3757c3d7ed60ba17d07151669.jpg"
+      },
+      {
+        "code": "02",
+        "name": "ブルーベリースモア",
+        "image": "https://www.canmake.com/wp-content/uploads/2026/07/c863836000348b052f790e0d8b8f2f36.jpg"
+      }
+    ],
+    "note": "1 × 3 mm 斜切筆芯；品牌公告曾列 LOFT、PLAZA 先行販售日期，不代表現時門市庫存。",
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked",
+    "sourceListing": "https://www.canmake.com/item/category/cat03_05/"
+  },
+  {
+    "id": "curel-lotion-i",
+    "brand": "Curél",
+    "name": "珂潤潤浸保濕化妝水 I 清爽型",
+    "jp": "キュレル 潤浸保湿 化粧水 Ⅰややしっとり 150ml",
+    "category": "保養",
+    "subtype": "化妝水",
+    "price": 2090,
+    "priceType": "official-store",
+    "priceSource": "https://www.kao-kirei.com/ja/news/information/2023/20230601-01/",
+    "volume": "150 mL",
+    "package": "standard",
+    "jan": "4901301236043",
+    "sourceId": "4901301236043",
+    "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236043/",
+    "images": [
+      "https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3A5169672d-f0ed-4ea6-9d90-f07a79b72b1b/as/GG01.jpg?auto-format=false&t=1"
+    ],
+    "shades": [],
+    "aliases": [
+      "珂潤",
+      "Curel",
+      "キュレル"
+    ],
+    "note": "日本醫藥部外品。參考價來自花王官方商店清單或價格公告；商品頁動態價格及現時販售狀態未確認。",
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked"
+  },
+  {
+    "id": "curel-lotion-ii",
+    "brand": "Curél",
+    "name": "珂潤潤浸保濕化妝水 II 滋潤型",
+    "jp": "キュレル 潤浸保湿 化粧水 Ⅱしっとり 150ml",
+    "category": "保養",
+    "subtype": "化妝水",
+    "price": 2090,
+    "priceType": "official-store",
+    "priceSource": "https://www.kao-kirei.com/ja/",
+    "volume": "150 mL",
+    "package": "standard",
+    "jan": "4901301236197",
+    "sourceId": "4901301236197",
+    "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236197/",
+    "images": [
+      "https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3A5914e3e6-4cb0-4616-9373-ee7d099801d5/as/GG01.jpg?auto-format=false&t=1"
+    ],
+    "shades": [],
+    "aliases": [
+      "珂潤",
+      "Curel",
+      "キュレル"
+    ],
+    "note": "日本醫藥部外品。參考價來自花王官方商店清單或價格公告；商品頁動態價格及現時販售狀態未確認。",
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked"
+  },
+  {
+    "id": "curel-lotion-iii",
+    "brand": "Curél",
+    "name": "珂潤潤浸保濕化妝水 III 高滋潤型",
+    "jp": "キュレル 潤浸保湿 化粧水 Ⅲとてもしっとり 150ml",
+    "category": "保養",
+    "subtype": "化妝水",
+    "price": 2090,
+    "priceType": "official-store",
+    "priceSource": "https://www.kao-kirei.com/ja/",
+    "volume": "150 mL",
+    "package": "standard",
+    "jan": "4901301236180",
+    "sourceId": "4901301236180",
+    "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236180/",
+    "images": [
+      "https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3A62b9709a-3f6a-432e-88e6-cd02454dfbce/as/GG01.jpg?auto-format=false&t=1"
+    ],
+    "shades": [],
+    "aliases": [
+      "珂潤",
+      "Curel",
+      "キュレル"
+    ],
+    "note": "日本醫藥部外品。參考價來自花王官方商店清單或價格公告；商品頁動態價格及現時販售狀態未確認。",
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked"
+  },
+  {
+    "id": "curel-aging-lotion",
+    "brand": "Curél",
+    "name": "珂潤熟齡保養化妝水",
+    "jp": "キュレル エイジングケアシリーズ 化粧水 140ml",
+    "category": "保養",
+    "subtype": "化妝水",
+    "price": 2530,
+    "priceType": "official-store",
+    "priceSource": "https://www.kao-kirei.com/ja/recommend/?brand=kirei&inStock=1&isOutlet=0&modelId=411&rc=001&specifyUser=1",
+    "volume": "140 mL",
+    "package": "standard",
+    "jan": "4901301334510",
+    "sourceId": "4901301334510",
+    "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301334510/",
+    "images": [
+      "https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3Aaff7dd38-ef49-4714-b86d-8ceffe3d949f/as/GG01.jpg?auto-format=false&t=1"
+    ],
+    "shades": [],
+    "aliases": [
+      "珂潤",
+      "Curel",
+      "キュレル"
+    ],
+    "note": "日本醫藥部外品。參考價來自花王官方商店清單或價格公告；商品頁動態價格及現時販售狀態未確認。",
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked"
+  },
+  {
+    "id": "curel-sebum-lotion",
+    "brand": "Curél",
+    "name": "珂潤皮脂調理化妝水",
+    "jp": "キュレル 皮脂トラブルケア 化粧水 150ml",
+    "category": "保養",
+    "subtype": "化妝水",
+    "price": 2090,
+    "priceType": "official-store",
+    "priceSource": "https://www.kao-kirei.com/ja/news/information/2025/20250325-01/",
+    "volume": "150 mL",
+    "package": "standard",
+    "jan": "4901301264343",
+    "sourceId": "4901301264343",
+    "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301264343/",
+    "images": [
+      "https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3A66b699bc-decc-4102-b6b7-6fe089c3d63d/as/GG01.jpg?auto-format=false&t=1"
+    ],
+    "shades": [],
+    "aliases": [
+      "珂潤",
+      "Curel",
+      "キュレル"
+    ],
+    "note": "日本醫藥部外品。參考價來自花王官方商店清單或價格公告；商品頁動態價格及現時販售狀態未確認。",
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked"
+  },
+  {
+    "id": "curel-deep-moisture-spray-250",
+    "brand": "Curél",
+    "name": "珂潤深層保濕噴霧・大容量",
+    "jp": "キュレル ディープモイスチャースプレー 250g",
+    "category": "保養",
+    "subtype": "化妝水",
+    "price": 2750,
+    "priceType": "official-store",
+    "priceSource": "https://www.kao-kirei.com/ja/",
+    "volume": "250 g",
+    "package": "large",
+    "jan": "4901301379924",
+    "sourceId": "4901301379924",
+    "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301379924/",
+    "images": [
+      "https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3A925481d5-075f-4df9-bf12-ed1814c458ac/as/25992302_01.jpg?auto-format=false&t=1"
+    ],
+    "shades": [],
+    "aliases": [
+      "珂潤",
+      "Curel",
+      "キュレル"
+    ],
+    "note": "日本醫藥部外品。參考價來自花王官方商店清單或價格公告；商品頁動態價格及現時販售狀態未確認。 加壓噴霧，攜帶規定請另向航空公司確認。",
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked"
   }
 ];
