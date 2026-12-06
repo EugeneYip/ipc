@@ -99,6 +99,34 @@ const IPC_SERIES_GROUPS=[
     ],
     "basis": "official-product-page-size-options",
     "review": "provisional"
+  },
+  {
+    "id": "minon-acne-lotion",
+    "productIds": [
+      "minon-acne-lotion",
+      "minon-acne-lotion-refill"
+    ],
+    "basis": "official-product-page-size-options",
+    "review": "provisional"
+  },
+  {
+    "id": "carecera-body-milk",
+    "productIds": [
+      "carecera-body-milk-200",
+      "carecera-body-milk-400",
+      "carecera-body-milk-refill"
+    ],
+    "basis": "official-product-page-size-options",
+    "review": "provisional"
+  },
+  {
+    "id": "carecera-pre-milk",
+    "productIds": [
+      "carecera-pre-milk",
+      "carecera-pre-milk-refill"
+    ],
+    "basis": "official-product-page-size-options",
+    "review": "provisional"
   }
 ];
 function createCatalogMetadata(products,groups=IPC_SERIES_GROUPS){
@@ -110,7 +138,7 @@ function createCatalogMetadata(products,groups=IPC_SERIES_GROUPS){
  for(const p of products){
    if(!membership.has(p.id)){const id='single-'+p.id;if(families.has(id))throw Error('Family ID collision');membership.set(p.id,id);families.set(id,{id,productIds:[p.id],brand:p.brand,basis:'ungrouped',review:'unassessed'})}
    const slots=p.shades.length?p.shades:[null];
-   for(const s of slots){const key=p.id+'::'+(s?.code||'');if(variants.has(key))throw Error('Duplicate variant '+key);variants.set(key,{key,productId:p.id,seriesId:membership.get(p.id),shadeCode:s?.code??null,shadeName:s?.name??null,jan:s?s.jan??null:p.jan??null,janSource:s?.jan?s.url??null:p.jan?p.url:null,limited:s?.limited===true||p.limited===true})}
+   for(const s of slots){const key=p.id+'::'+(s?.code||'');if(variants.has(key))throw Error('Duplicate variant '+key);variants.set(key,{key,productId:p.id,seriesId:membership.get(p.id),shadeCode:s?.code??null,shadeName:s?.name??null,jan:s?s.jan??null:p.jan??null,janSource:(s?.jan?s.url??null:p.jan?p.url:null),limited:s?.limited===true||p.limited===true})}
    const flags=[];
    if(!dateOK(p.priceVerified))flags.push('price-date-unconfirmed');
    if(!p.priceType)flags.push('price-type-unspecified');

@@ -3588,5 +3588,248 @@ const products=[
     ],
     "note": "官方標示網路專售（EC専用），不預期一般實體門市供應。 日本官方建議含稅售價；實際店價與販售狀態未確認。",
     "spf": "SPF50+ PA++++"
+  },
+  {
+    "id": "minon-milky-cleansing",
+    "brand": "MINON",
+    "name": "胺基酸保濕卸妝乳霜",
+    "jp": "ミノン アミノモイスト モイストミルキィ クレンジング",
+    "category": "保養",
+    "price": 1650,
+    "priceType": "official-store",
+    "priceSource": "https://online.daiichisankyo-hc.co.jp/shop/g/g670182/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "製造商官方商店明列單次購買含稅價格；商品採開放定價。",
+    "volume": "100 g",
+    "package": "standard",
+    "subtype": "卸妝",
+    "jan": "4987107670182",
+    "janSource": "https://www.daiichisankyo-hc.co.jp/products/details/minon-aminomoist_cleansing/",
+    "sourceId": "4987107670182",
+    "url": "https://online.daiichisankyo-hc.co.jp/shop/g/g670182/",
+    "images": [
+      "https://www.daiichisankyo-hc.co.jp/library/content/img_library/image/minon-aminomoist_cleansing_8C210_main.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ミノン",
+      "Amino Moist",
+      "蜜濃"
+    ],
+    "note": "開放定價；此為官方商店含稅參考價，實際店價及庫存未確認。"
+  },
+  {
+    "id": "minon-acne-lotion",
+    "brand": "MINON",
+    "name": "藥用淨痘保濕化妝水",
+    "jp": "ミノン アミノモイスト 薬用アクネケア ローション",
+    "category": "保養",
+    "price": 2090,
+    "priceType": "official-store",
+    "priceSource": "https://online.daiichisankyo-hc.co.jp/shop/g/g624871/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "製造商官方商店明列單次購買含稅價格；商品採開放定價。",
+    "volume": "150 mL",
+    "package": "standard",
+    "subtype": "化妝水",
+    "jan": "4987107624871",
+    "janSource": "https://www.daiichisankyo-hc.co.jp/products/details/minon-aminomoist_cb_acne_lotion/",
+    "sourceId": "4987107624871",
+    "url": "https://online.daiichisankyo-hc.co.jp/shop/g/g624871/",
+    "images": [
+      "https://www.daiichisankyo-hc.co.jp/library/content/img_library/image/minon-aminomoist_acne_lotion_8C500_main.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ミノン",
+      "Amino Moist",
+      "蜜濃"
+    ],
+    "note": "開放定價；此為官方商店含稅參考價，實際店價及庫存未確認。"
+  },
+  {
+    "id": "minon-acne-lotion-refill",
+    "brand": "MINON",
+    "name": "藥用淨痘保濕化妝水・補充包",
+    "jp": "ミノン アミノモイスト 薬用アクネケア ローション（つめかえ用）",
+    "category": "保養",
+    "price": 1650,
+    "priceType": "official-store",
+    "priceSource": "https://online.daiichisankyo-hc.co.jp/shop/g/g626875/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "製造商官方商店明列單次購買含稅價格；商品採開放定價。",
+    "volume": "130 mL",
+    "package": "refill",
+    "subtype": "化妝水",
+    "jan": "4987107626875",
+    "janSource": "https://www.daiichisankyo-hc.co.jp/products/details/minon-aminomoist_cb_acne_lotion/",
+    "sourceId": "4987107626875",
+    "url": "https://online.daiichisankyo-hc.co.jp/shop/g/g626875/",
+    "images": [
+      "https://www.daiichisankyo-hc.co.jp/library/content/img_library/image/minon-aminomoist_acne_lotion_8C500_other1.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ミノン",
+      "Amino Moist",
+      "蜜濃"
+    ],
+    "note": "開放定價；此為官方商店含稅參考價，實際店價及庫存未確認。"
+  },
+  {
+    "id": "carecera-body-milk-200",
+    "brand": "CareCera",
+    "name": "AP 臉部及身體保濕乳液",
+    "jp": "ケアセラ APフェイス＆ボディ乳液",
+    "category": "保養",
+    "price": 1320,
+    "priceType": "official-store",
+    "priceSource": "https://www.shop.rohto.co.jp/category/skincare/carecera/155620.html",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "製造商官方商店明列單次購買含稅價格；商品採開放定價。",
+    "volume": "200 mL",
+    "package": "standard",
+    "subtype": "乳液",
+    "jan": "4987241155620",
+    "janSource": "https://jp.rohto.com/carecera/body-milk/",
+    "sourceId": "4987241155620",
+    "url": "https://www.shop.rohto.co.jp/category/skincare/carecera/155620.html",
+    "images": [
+      "https://www.shop.rohto.co.jp/on/demandware.static/-/Sites-all-master-catalog/default/dw7c12f61f/images/product/40_carecera/155620_1.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ケアセラ",
+      "CareCera"
+    ],
+    "note": "開放定價；此為官方商店含稅參考價，實際店價及庫存未確認。"
+  },
+  {
+    "id": "carecera-body-milk-400",
+    "brand": "CareCera",
+    "name": "AP 臉部及身體保濕乳液・大容量",
+    "jp": "ケアセラ APフェイス＆ボディ乳液(大容量)",
+    "category": "保養",
+    "price": 2420,
+    "priceType": "official-store",
+    "priceSource": "https://www.shop.rohto.co.jp/category/skincare/carecera/192687.html",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "製造商官方商店明列單次購買含稅價格；商品採開放定價。",
+    "volume": "400 mL",
+    "package": "large",
+    "subtype": "乳液",
+    "jan": "4987241192687",
+    "janSource": "https://jp.rohto.com/carecera/body-milk/",
+    "sourceId": "4987241192687",
+    "url": "https://www.shop.rohto.co.jp/category/skincare/carecera/192687.html",
+    "images": [
+      "https://www.shop.rohto.co.jp/on/demandware.static/-/Sites-all-master-catalog/default/dw16a1fdc0/images/product/40_carecera/192687_1.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ケアセラ",
+      "CareCera"
+    ],
+    "note": "開放定價；此為官方商店含稅參考價，實際店價及庫存未確認。 查核時官方網店標示待補貨，不代表其他門市庫存。"
+  },
+  {
+    "id": "carecera-body-milk-refill",
+    "brand": "CareCera",
+    "name": "AP 臉部及身體保濕乳液・補充包",
+    "jp": "ケアセラ APフェイス＆ボディ乳液(大容量) つめかえ",
+    "category": "保養",
+    "price": 1980,
+    "priceType": "official-store",
+    "priceSource": "https://www.shop.rohto.co.jp/category/skincare/carecera/192694.html",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "製造商官方商店明列單次購買含稅價格；商品採開放定價。",
+    "volume": "370 mL",
+    "package": "refill",
+    "subtype": "乳液",
+    "jan": "4987241192694",
+    "janSource": "https://jp.rohto.com/carecera/body-milk/",
+    "sourceId": "4987241192694",
+    "url": "https://www.shop.rohto.co.jp/category/skincare/carecera/192694.html",
+    "images": [
+      "https://www.shop.rohto.co.jp/on/demandware.static/-/Sites-all-master-catalog/default/dw0bb18dde/images/product/40_carecera/192694_1.jpg"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ケアセラ",
+      "CareCera"
+    ],
+    "note": "開放定價；此為官方商店含稅參考價，實際店價及庫存未確認。"
+  },
+  {
+    "id": "carecera-pre-milk",
+    "brand": "CareCera",
+    "name": "AP 高保濕前導乳液",
+    "jp": "ケアセラ AP高保湿先行バリア乳液",
+    "category": "保養",
+    "price": 1870,
+    "priceType": "official-store",
+    "priceSource": "https://www.shop.rohto.co.jp/category/skincare/carecera/195206.html",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "製造商官方商店明列單次購買含稅價格；商品採開放定價。",
+    "volume": "130 mL",
+    "package": "standard",
+    "subtype": "乳液",
+    "jan": "4987241195206",
+    "janSource": "https://jp.rohto.com/carecera/milk/",
+    "sourceId": "4987241195206",
+    "url": "https://www.shop.rohto.co.jp/category/skincare/carecera/195206.html",
+    "images": [
+      "https://jp.rohto.com/-/media/com/carecera/milk/img_195206_01.jpg?sc_lang=ja-jp"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ケアセラ",
+      "CareCera"
+    ],
+    "note": "開放定價；此為官方商店含稅參考價，實際店價及庫存未確認。 查核時官方網店標示待補貨，不代表其他門市庫存。"
+  },
+  {
+    "id": "carecera-pre-milk-refill",
+    "brand": "CareCera",
+    "name": "AP 高保濕前導乳液・補充包",
+    "jp": "ケアセラ AP高保湿先行バリア乳液 つめかえ用",
+    "category": "保養",
+    "price": 1650,
+    "priceType": "official-store",
+    "priceSource": "https://www.shop.rohto.co.jp/category/skincare/carecera/195237.html",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "製造商官方商店明列單次購買含稅價格；商品採開放定價。",
+    "volume": "130 mL",
+    "package": "refill",
+    "subtype": "乳液",
+    "jan": "4987241195237",
+    "janSource": "https://jp.rohto.com/carecera/milk/",
+    "sourceId": "4987241195237",
+    "url": "https://www.shop.rohto.co.jp/category/skincare/carecera/195237.html",
+    "images": [
+      "https://jp.rohto.com/-/media/com/carecera/milk/img_195237_01.jpg?sc_lang=ja-jp"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "ケアセラ",
+      "CareCera"
+    ],
+    "note": "開放定價；此為官方商店含稅參考價，實際店價及庫存未確認。"
   }
 ];

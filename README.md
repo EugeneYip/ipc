@@ -6,6 +6,10 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 
 **Website:** https://eugeneyip.github.io/ipc/
 
+## v2.5.1 — 2026-12-06
+- Expansion batch B: 8 entries, MINON and CareCera, 8 explicit JANs. Totals 123 entries, 169 shades, 18 brands, 41 JANs. Distinct price and JAN sources recorded; three additional provisional size/package groups. See docs/expansion-v2.5-b.md.
+- Prior v2.5.0 deployment and browser CI succeeded. 300/25/150 targets remain unmet.
+
 ## v2.5.0 — 2026-12-06
 - Expansion batch A: 15 new official-source entries, four brands, 15 explicit JANs; totals 115 entries, 169 shades, 16 brands, 33 JANs. All 100 previous records unchanged. Three provisional package/size groups. See docs/expansion-v2.5.md.
 - Guard stale dialog close event, extend browser regression checks. 300/25/150 targets remain unmet.
