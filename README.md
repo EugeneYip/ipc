@@ -4,7 +4,13 @@ Interactive product catalog
 # IPC｜日本彩妝與保養
 Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese interface, Japanese product names and yen prices.
 
-**Website:** https://eugeneyip.github.io/ipc/ (requires GitHub Pages activation)
+**Website:** https://eugeneyip.github.io/ipc/
+
+## v1.2.0 — 2026-12-06
+- 29 entries, 102 shades, 2 brands, 8 categories. Added 3 CANMAKE concealers and 3 CEZANNE eye/face products, with source-linked official image URLs.
+- Category chips, enlarged selected-shade preview, aliases, additional sort, JSON backup/import with replacement confirmation and strict validation, copy unpurchased list; adding quantity resets purchased status for that line.
+- Prior 23 products preserved with stable IDs and shade codes. All external images remain remote; no image license implied.
+- Live Pages v1.1 deployment confirmed via Actions; direct public HTTP/mobile verification remains outstanding. Current release must be confirmed separately.
 
 ## v1.1.0 — 2026-12-06
 - 23 catalog entries, 79 shades, 2 brands, 5 categories. Selective coverage only.
@@ -21,3 +27,6 @@ Run `python3 -m http.server 8000` from repository root. Open http://localhost:80
 
 ## Maintenance
 Edit products.js as the canonical dataset. Keep IDs and shade codes stable; verify official pages and image URLs, date each entry, avoid fabricated stock, prices or shade pictures. Increment service-worker cache version for each release. Use official sources [CANMAKE](https://www.canmake.com/item/) and [CEZANNE](https://www.cezanne.co.jp/lineup/). New categories/brands appear automatically. Do not bulk scrape or redistribute images without checking applicable terms.
+
+## v1.2 validation
+Run `node tests/validate.cjs` and `node tests/functional.cjs`. The functional test uses a minimal DOM stub, not a real browser. See `docs/coverage.md` for verified additions and pending coverage. Backups contain local personal shopping preferences, not credentials; import replaces local data only after confirmation.

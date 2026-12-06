@@ -1,4 +1,4 @@
-/* Source data: Japanese official product pages; no third-party screenshots. */
+/* IPC v1.2: official Japanese product references; selective coverage. */
 const products=[
   {
     "id": "cream-cheek",
@@ -765,6 +765,241 @@ const products=[
     ],
     "shades": [],
     "note": "360 mL；可用於臉部、身體及頭皮。",
-    "verified": "2026-12-06"
+    "verified": "2026-12-06",
+    "volume": "360 mL"
+  },
+  {
+    "id": "color-mixing-concealer",
+    "brand": "CANMAKE",
+    "name": "三色調色遮瑕盤",
+    "jp": "カラーミキシングコンシーラー",
+    "category": "遮瑕",
+    "price": 825,
+    "url": "https://www.canmake.com/item/detail/color-mixing-concealer/",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/A01_52_col01_img_01.jpg"
+    ],
+    "shades": [
+      {
+        "code": "01",
+        "name": "ライトベージュ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A01_52_col01_chip.jpg"
+      },
+      {
+        "code": "02",
+        "name": "ナチュラルベージュ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A01_52_col02_chip.jpg"
+      },
+      {
+        "code": "03",
+        "name": "オレンジベージュ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A01_52_col03_chip.jpg"
+      },
+      {
+        "code": "04",
+        "name": "レッドベージュ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A01_52_col04_chip.jpg"
+      }
+    ],
+    "note": "附鏡及雙頭刷具、調色區。",
+    "verified": "2026-12-06",
+    "spf": "SPF50+ PA++++",
+    "aliases": [
+      "Color Mixing Concealer",
+      "遮瑕膏"
+    ]
+  },
+  {
+    "id": "color-stick-concealer",
+    "brand": "CANMAKE",
+    "name": "旋轉式遮瑕棒",
+    "jp": "カラースティックコンシーラー",
+    "category": "遮瑕",
+    "price": 715,
+    "url": "https://www.canmake.com/item/detail/color-stick-concealer/",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/A01_113_col01_img_00.jpg"
+    ],
+    "shades": [
+      {
+        "code": "01",
+        "name": "ナチュラルベージュ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A01_113_col01_chip.jpg"
+      },
+      {
+        "code": "02",
+        "name": "ベージュオークル",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A01_113_col02_chip.jpg"
+      }
+    ],
+    "note": "棒狀遮瑕。",
+    "verified": "2026-12-06",
+    "aliases": [
+      "Color Stick Concealer"
+    ]
+  },
+  {
+    "id": "eye-bags-concealer",
+    "brand": "CANMAKE",
+    "name": "臥蠶遮瑕筆",
+    "jp": "アイバッグコンシーラー",
+    "category": "遮瑕",
+    "price": 715,
+    "url": "https://www.canmake.com/item/detail/eye-bags-concealer/",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/A01_142_col01_img_00.jpg"
+    ],
+    "shades": [
+      {
+        "code": "01",
+        "name": "イエローベージュ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A01_142_col01_chip_01.jpg"
+      },
+      {
+        "code": "02",
+        "name": "ピンクベージュ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A01_142_col02_chip_01.jpg"
+      },
+      {
+        "code": "04",
+        "name": "フォギーローズ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A01_142_col04_chip_01.jpg"
+      }
+    ],
+    "note": "3 mm 細芯；旋出後無法轉回。",
+    "verified": "2026-12-06",
+    "aliases": [
+      "Eye Bags Concealer",
+      "臥蠶筆"
+    ]
+  },
+  {
+    "id": "cezanne-super-slim-eyebrow",
+    "brand": "CEZANNE",
+    "name": "超細芯眉筆",
+    "jp": "超細芯アイブロウ",
+    "category": "眉妝",
+    "price": 550,
+    "url": "https://www.cezanne.co.jp/lineup/4939553040903/",
+    "images": [
+      "https://www.cezanne.co.jp/uploads/lineup/4939553040903/img1_01.png"
+    ],
+    "shades": [
+      {
+        "code": "01",
+        "name": "ライトブラウン",
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553040903/img3_01.png"
+      },
+      {
+        "code": "02",
+        "name": "オリーブブラウン",
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553040903/img2_02.png"
+      },
+      {
+        "code": "03",
+        "name": "ナチュラルブラウン",
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553040903/img2_03.png"
+      },
+      {
+        "code": "04",
+        "name": "ディープブラウン",
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553040903/img2_04.png"
+      },
+      {
+        "code": "05",
+        "name": "ナチュラルグレー",
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553040903/img2_05.png"
+      },
+      {
+        "code": "06",
+        "name": "ベリーブラウン",
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553040903/img2_06.png"
+      },
+      {
+        "code": "07",
+        "name": "モーヴブラウン",
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553040903/img2_07.png"
+      },
+      {
+        "code": "08",
+        "name": "ビターグレージュ",
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553040903/img2_08.png"
+      }
+    ],
+    "note": "0.9 mm 圓芯；色號照片為眉部示意。",
+    "verified": "2026-12-06",
+    "aliases": [
+      "Super Slim Eyebrow",
+      "眉毛"
+    ]
+  },
+  {
+    "id": "cezanne-beige-tone-eye-shadow",
+    "brand": "CEZANNE",
+    "name": "米色調四色眼影盤",
+    "jp": "ベージュトーンアイシャドウ",
+    "category": "眼影",
+    "price": 748,
+    "url": "https://www.cezanne.co.jp/lineup/4939553042334/",
+    "images": [
+      "https://www.cezanne.co.jp/uploads/lineup/4939553042334/img1_01.png"
+    ],
+    "shades": [
+      {
+        "code": "01",
+        "name": "ナッツベージュ",
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042334/img2_01.png"
+      },
+      {
+        "code": "02",
+        "name": "ロージーベージュ",
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042334/img2_02.png"
+      },
+      {
+        "code": "04",
+        "name": "ミモザベージュ",
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042334/img2_04.png"
+      },
+      {
+        "code": "06",
+        "name": "ピーチベージュ",
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042334/img2_06.png"
+      }
+    ],
+    "note": "含亮片、珠光及霧面三種質地；附雙頭眼影棒。",
+    "verified": "2026-12-06",
+    "aliases": [
+      "Beige Tone Eye Shadow"
+    ]
+  },
+  {
+    "id": "cezanne-pearl-glow-highlight-n",
+    "brand": "CEZANNE",
+    "name": "珠光打亮餅 N",
+    "jp": "パールグロウハイライトN",
+    "category": "打亮",
+    "price": 748,
+    "url": "https://www.cezanne.co.jp/lineup/4939553530817/",
+    "images": [
+      "https://www.cezanne.co.jp/uploads/lineup/4939553530817/img1_01.png"
+    ],
+    "shades": [
+      {
+        "code": "03",
+        "name": "オーロラミント",
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553530817/img2_01.png"
+      },
+      {
+        "code": "05",
+        "name": "ムーンベージュ",
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553530817/img2_02.png"
+      }
+    ],
+    "note": "附刷具。官網目前列示 03 與 05 色。",
+    "verified": "2026-12-06",
+    "aliases": [
+      "Pearl Glow Highlight N",
+      "提亮"
+    ]
   }
 ];
