@@ -1,0 +1,9 @@
+# IPC v2.2 — personal multi-store shopping plan (2026-12-06)
+
+One personal shopping list, up to 30 user-created visits with unique normalized names. Each product/shade cart line assigned to at most one visit, not split by quantity. Unassigned bucket prevents loss or double counting. Removing a visit returns items to unassigned. Deleting a cart line removes its assignment. Purchased remains an entire-line marker. Store subtotals use explicit custom or reference price; not receipts. No route optimization or real-time stock.
+
+Existing @cosme Tokyo series evidence (10 series) unchanged. Official directories: https://www.cosme.net/store/shop/ ; https://www.loft.co.jp/shop_list/ ; https://www.plazastyle.com/contents/store/brand/plaza ; https://www.matsukiyococokara-online.com/map/ ; https://www.sundrug.co.jp/ (official homepage with store search). Links are chain-level entrypoints, not branch-specific availability. No new retailer-product relationship asserted.
+
+For same product/shade key, retain latest valid nonzero observation per normalized store name; 0 means not recorded. Sorting is price only, not a recommendation. Dates and promotion terms can differ. Explicit confirmation applies observed price to cart; does not assign store or mark purchased. Local-only visit plan included in optional schema 1 backup; importing old backups clears plan after warning. Recent and comparison preferences remain outside backup. No accounts or analytics.
+
+retail-plan.js pure validation and grouping; retail-ui.js view controller; app.js cart and backup integration; workspace.js route refresh. New TXT export. Browser CI blocks external requests; physical phone/camera, live imagery and rights remain outstanding. v2.1 CI succeeded (47659237379). Catalog and awards unchanged.

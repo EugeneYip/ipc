@@ -88,3 +88,7 @@ Remaining: CANMAKE full coverage, CEZANNE other categories, remaining Hada Labo 
 
 ## v2.1 awards — 2026-12-06
 100 detailed items, 169 shades, 12 brands, 18 JANs and 10 discovery entries unchanged. 16 source-linked awards / 5 series / 6 catalog items. See [award evidence](awards-v2.1.md).
+
+
+## v2.2 — 2026-12-06
+Catalog and award data unchanged. Personal multi-store plan and official retailer directories. See [retail planning](retail-v2.2.md).

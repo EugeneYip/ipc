@@ -20,6 +20,8 @@ jobs:
           node tests/functional.cjs
           node tests/catalog.cjs
           node tests/awards.cjs
+          node tests/retail-plan.cjs
+          node --check retail-ui.js
           node --check workspace.js
           node --check scanner.js
       - name: Install browser test dependency

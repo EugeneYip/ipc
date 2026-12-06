@@ -6,6 +6,11 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 
 **Website:** https://eugeneyip.github.io/ipc/
 
+## v2.2.0 — 2026-12-06
+- Personal multi-store plan, per-cart-line assignment, unassigned bucket, per-store totals, store-plan TXT and explicit application of same-SKU personal observed prices.
+- Official matsukiyo/cocokara and SUNDRUG directory entrypoints; no new inventory claims. Existing catalog and awards preserved.
+- Local visit plan included in optional schema 1 JSON backup. Old backups clear plan after warning. See docs/retail-v2.2.md.
+
 ## v2.1.0 — 2026-12-06
 - Verified @cosme award index: 16 award records, 5 series, 6 linked catalog entries. Year and award-kind filters, product-level evidence links, award directory, distinct sales awards, no live ranks or scores. Original IPSA and current e version not conflated.
 - Existing 100 products, 169 shades, 12 brands, 18 JANs, 10 listing-only entries and shopping data unchanged.

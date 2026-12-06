@@ -23,7 +23,7 @@
     for(const id of routes)$('page-'+id).hidden=id!==route;
     document.querySelectorAll('[data-route]').forEach(a=>{if(a.dataset.route===route)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
     if(route==='store'){$('shopControls').hidden=false;$('shopToggle').setAttribute('aria-expanded','true')}
-    refresh();
+    refresh();globalThis.IPC_RETAIL_UI?.refresh();
     document.title='IPC｜'+({catalog:'探索商品',brands:'品牌目錄',store:'實體店購物',mine:'我的美妝清單'}[route]);
   }
   function readRoute(){
