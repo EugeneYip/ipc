@@ -1,4 +1,4 @@
-/* IPC v1.2: official Japanese product references; selective coverage. */
+/* IPC v1.3: official Japanese product references; packaging SKUs counted separately. */
 const products=[
   {
     "id": "cream-cheek",
@@ -1001,5 +1001,755 @@ const products=[
       "Pearl Glow Highlight N",
       "提亮"
     ]
+  },
+  {
+    "id": "cezanne-moist-cleansing-balm",
+    "brand": "CEZANNE",
+    "name": "保濕卸妝膏",
+    "jp": "うるオフクレンジングバーム",
+    "category": "保養",
+    "subtype": "卸妝",
+    "price": 1089,
+    "priceType": "brand",
+    "volume": "90 g",
+    "url": "https://www.cezanne.co.jp/lineup/4939553043416/",
+    "images": [
+      "https://www.cezanne.co.jp/uploads/lineup/4939553043416/img1_01.png"
+    ],
+    "shades": [],
+    "note": "附挖勺。",
+    "aliases": [
+      "Moist Cleansing Balm"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "sourceId": "4939553043416",
+    "availability": "not-checked"
+  },
+  {
+    "id": "cezanne-make-fix-mist",
+    "brand": "CEZANNE",
+    "name": "定妝噴霧",
+    "jp": "メイクフィックスミスト",
+    "category": "保養",
+    "subtype": "定妝噴霧",
+    "price": 638,
+    "priceType": "brand",
+    "volume": "48 mL",
+    "url": "https://www.cezanne.co.jp/lineup/4939553042044/",
+    "images": [
+      "https://www.cezanne.co.jp/uploads/lineup/4939553042044/img1.png"
+    ],
+    "shades": [],
+    "note": "",
+    "aliases": [
+      "Make Fix Mist"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "sourceId": "4939553042044",
+    "availability": "not-checked"
+  },
+  {
+    "id": "cezanne-natural-balancing-cream",
+    "brand": "CEZANNE",
+    "name": "魚腥草保濕凝霜",
+    "jp": "ナチュラルバランシングクリーム",
+    "category": "保養",
+    "subtype": "乳霜",
+    "price": 715,
+    "priceType": "brand",
+    "volume": "70 g",
+    "url": "https://www.cezanne.co.jp/lineup/4939553043171/",
+    "images": [
+      "https://www.cezanne.co.jp/uploads/lineup/4939553043171/img1_01.png"
+    ],
+    "shades": [],
+    "note": "",
+    "aliases": [
+      "Natural Balancing Cream"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "sourceId": "4939553043171",
+    "availability": "not-checked"
+  },
+  {
+    "id": "cezanne-skin-conditioner",
+    "brand": "CEZANNE",
+    "name": "薏仁化妝水",
+    "jp": "スキンコンディショナー",
+    "category": "保養",
+    "subtype": "化妝水",
+    "price": 715,
+    "priceType": "brand",
+    "volume": "500 mL",
+    "url": "https://www.cezanne.co.jp/lineup/4939553013501/",
+    "images": [
+      "https://www.cezanne.co.jp/uploads/lineup/4939553013501/img1.png"
+    ],
+    "shades": [],
+    "note": "指定店舖販售。",
+    "aliases": [
+      "Skin Conditioner"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "sourceId": "4939553013501",
+    "availability": "selected-stores"
+  },
+  {
+    "id": "cezanne-skin-conditioner-high-moist",
+    "brand": "CEZANNE",
+    "name": "高保濕神經醯胺化妝水",
+    "jp": "スキンコンディショナー高保湿",
+    "category": "保養",
+    "subtype": "化妝水",
+    "price": 715,
+    "priceType": "brand",
+    "volume": "500 mL",
+    "url": "https://www.cezanne.co.jp/lineup/4939553040019/",
+    "images": [
+      "https://www.cezanne.co.jp/uploads/lineup/4939553040019/img1.png"
+    ],
+    "shades": [],
+    "note": "指定店舖販售。",
+    "aliases": [
+      "Skin Conditioner High Moist"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "sourceId": "4939553040019",
+    "availability": "selected-stores"
+  },
+  {
+    "id": "cezanne-deep-moisture-skin-conditioner",
+    "brand": "CEZANNE",
+    "name": "濃潤神經醯胺化妝水",
+    "jp": "濃密スキンコンディショナー",
+    "category": "保養",
+    "subtype": "化妝水",
+    "price": 638,
+    "priceType": "brand",
+    "volume": "410 mL",
+    "url": "https://www.cezanne.co.jp/lineup/4939553041917/",
+    "images": [
+      "https://www.cezanne.co.jp/uploads/lineup/4939553041917/img1.png"
+    ],
+    "shades": [],
+    "note": "",
+    "aliases": [
+      "Deep Moisture Skin Conditioner"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "sourceId": "4939553041917",
+    "availability": "not-checked"
+  },
+  {
+    "id": "cezanne-deep-moisture-skin-conditioner-milk",
+    "brand": "CEZANNE",
+    "name": "濃潤神經醯胺乳液",
+    "jp": "濃密スキンコンディショナー ミルク",
+    "category": "保養",
+    "subtype": "乳液",
+    "price": 638,
+    "priceType": "brand",
+    "volume": "280 mL",
+    "url": "https://www.cezanne.co.jp/lineup/4939553042198/",
+    "images": [
+      "https://www.cezanne.co.jp/uploads/lineup/4939553042198/img1.png"
+    ],
+    "shades": [],
+    "note": "",
+    "aliases": [
+      "Deep Moisture Skin Conditioner Milk"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "sourceId": "4939553042198",
+    "availability": "not-checked"
+  },
+  {
+    "id": "cezanne-deep-moisture-hydro-mask",
+    "brand": "CEZANNE",
+    "name": "濃潤保濕面膜",
+    "jp": "濃密ハイドロマスク",
+    "category": "保養",
+    "subtype": "面膜",
+    "price": 660,
+    "priceType": "brand",
+    "volume": "7 片（130 mL）",
+    "url": "https://www.cezanne.co.jp/lineup/4939553530213/",
+    "images": [
+      "https://www.cezanne.co.jp/uploads/lineup/4939553530213/img1_01.png"
+    ],
+    "shades": [],
+    "note": "指定店舖販售。",
+    "aliases": [
+      "Deep Moisture Hydro Mask"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "sourceId": "4939553530213",
+    "availability": "selected-stores"
+  },
+  {
+    "id": "cezanne-natural-clear-mask",
+    "brand": "CEZANNE",
+    "name": "魚腥草淨膚面膜",
+    "jp": "ナチュラルクリアマスク",
+    "category": "保養",
+    "subtype": "面膜",
+    "price": 660,
+    "priceType": "brand",
+    "volume": "7 片（130 mL）",
+    "url": "https://www.cezanne.co.jp/lineup/4939553530718/",
+    "images": [
+      "https://www.cezanne.co.jp/uploads/lineup/4939553530718/img1_01.png"
+    ],
+    "shades": [],
+    "note": "指定店舖販售。",
+    "aliases": [
+      "Natural Clear Mask"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "sourceId": "4939553530718",
+    "availability": "selected-stores"
+  },
+  {
+    "id": "cezanne-brightening-clear-serum",
+    "brand": "CEZANNE",
+    "name": "維他命 C 藥用精華液",
+    "jp": "薬用クリアセラム",
+    "category": "保養",
+    "subtype": "精華液",
+    "price": 990,
+    "priceType": "brand",
+    "volume": "30 mL",
+    "url": "https://www.cezanne.co.jp/lineup/4939553530183/",
+    "images": [
+      "https://www.cezanne.co.jp/uploads/lineup/4939553530183/img1_01.png"
+    ],
+    "shades": [],
+    "note": "日本分類：醫藥部外品。",
+    "aliases": [
+      "Brightening Clear Serum"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "sourceId": "4939553530183",
+    "availability": "not-checked"
+  },
+  {
+    "id": "cezanne-wrinkle-white-eye-cream",
+    "brand": "CEZANNE",
+    "name": "藥用眼霜",
+    "jp": "リンクルホワイトアイクリーム",
+    "category": "保養",
+    "subtype": "眼霜",
+    "price": 990,
+    "priceType": "brand",
+    "volume": "20 g",
+    "url": "https://www.cezanne.co.jp/lineup/4939553042570/",
+    "images": [
+      "https://www.cezanne.co.jp/uploads/lineup/4939553042570/img1.png"
+    ],
+    "shades": [],
+    "note": "日本分類：醫藥部外品。",
+    "aliases": [
+      "Wrinkle White Eye Cream"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "sourceId": "4939553042570",
+    "availability": "not-checked"
+  },
+  {
+    "id": "hadalabo-173884",
+    "brand": "肌研",
+    "name": "極潤頂級玻尿酸眼霜",
+    "jp": "肌ラボ 極潤プレミアム ヒアルロンアイクリーム",
+    "category": "保養",
+    "subtype": "眼霜",
+    "price": 1100,
+    "priceType": "official-store",
+    "volume": "20 g",
+    "package": "standard",
+    "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun-premium-eyecream/173884.html",
+    "images": [
+      "https://www.shop.rohto.co.jp/on/demandware.static/-/Sites-all-master-catalog/default/dw74d0d789/images/product/43_hadalabo/173884_1.jpg"
+    ],
+    "shades": [],
+    "note": "",
+    "aliases": [
+      "Hada Labo",
+      "肌ラボ",
+      "Gokujyun Premium Eye Cream"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "sourceId": "173884",
+    "availability": "not-checked"
+  },
+  {
+    "id": "hadalabo-167012",
+    "brand": "肌研",
+    "name": "極潤頂級玻尿酸化妝水",
+    "jp": "肌ラボ 極潤プレミアム ヒアルロン液",
+    "category": "保養",
+    "subtype": "化妝水",
+    "price": 1100,
+    "priceType": "official-store",
+    "volume": "170 mL",
+    "package": "standard",
+    "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun-premium/167012.html",
+    "images": [
+      "https://www.shop.rohto.co.jp/on/demandware.static/-/Sites-all-master-catalog/default/dwca9cdd6a/images/product/43_hadalabo/167012_1.jpg"
+    ],
+    "shades": [],
+    "note": "",
+    "aliases": [
+      "Hada Labo",
+      "肌ラボ",
+      "Gokujyun Premium Lotion"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "sourceId": "167012",
+    "availability": "not-checked"
+  },
+  {
+    "id": "hadalabo-167463",
+    "brand": "肌研",
+    "name": "極潤頂級玻尿酸化妝水・補充包",
+    "jp": "肌ラボ 極潤プレミアム ヒアルロン液 つめかえ",
+    "category": "保養",
+    "subtype": "化妝水",
+    "price": 979,
+    "priceType": "official-store",
+    "volume": "170 mL",
+    "package": "refill",
+    "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun-premium/167463.html",
+    "images": [
+      "https://www.shop.rohto.co.jp/on/demandware.static/-/Sites-all-master-catalog/default/dw62f507fe/images/product/43_hadalabo/167463_1.jpg"
+    ],
+    "shades": [],
+    "note": "",
+    "aliases": [
+      "Hada Labo",
+      "肌ラボ",
+      "Gokujyun Premium Lotion Refill"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "sourceId": "167463",
+    "availability": "not-checked"
+  },
+  {
+    "id": "hadalabo-168446",
+    "brand": "肌研",
+    "name": "白潤頂級藥用美白化妝水",
+    "jp": "肌ラボ 白潤プレミアム 薬用浸透美白化粧水",
+    "category": "保養",
+    "subtype": "化妝水",
+    "price": 1100,
+    "priceType": "official-store",
+    "volume": "170 mL",
+    "package": "standard",
+    "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/shirojyun-premium/168446.html",
+    "images": [
+      "https://www.shop.rohto.co.jp/on/demandware.static/-/Sites-all-master-catalog/default/dw692963fc/images/product/43_hadalabo/168446_1.jpg"
+    ],
+    "shades": [],
+    "note": "日本分類：醫藥部外品。",
+    "aliases": [
+      "Hada Labo",
+      "肌ラボ",
+      "Shirojyun Premium Lotion"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "sourceId": "168446",
+    "availability": "not-checked"
+  },
+  {
+    "id": "hadalabo-168460",
+    "brand": "肌研",
+    "name": "白潤頂級藥用美白化妝水・補充包",
+    "jp": "肌ラボ 白潤プレミアム 薬用浸透美白化粧水 つめかえ",
+    "category": "保養",
+    "subtype": "化妝水",
+    "price": 979,
+    "priceType": "official-store",
+    "volume": "170 mL",
+    "package": "refill",
+    "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/shirojyun-premium/168460.html",
+    "images": [
+      "https://www.shop.rohto.co.jp/on/demandware.static/-/Sites-all-master-catalog/default/dw8dea6a45/images/product/43_hadalabo/168460_1.jpg"
+    ],
+    "shades": [],
+    "note": "日本分類：醫藥部外品。",
+    "aliases": [
+      "Hada Labo",
+      "肌ラボ",
+      "Shirojyun Premium Lotion Refill"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "sourceId": "168460",
+    "availability": "not-checked"
+  },
+  {
+    "id": "hadalabo-168507",
+    "brand": "肌研",
+    "name": "白潤頂級藥用美白乳液",
+    "jp": "肌ラボ 白潤プレミアム 薬用浸透美白乳液",
+    "category": "保養",
+    "subtype": "乳液",
+    "price": 1100,
+    "priceType": "official-store",
+    "volume": "140 mL",
+    "package": "standard",
+    "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/shirojyun-premium/168507.html",
+    "images": [
+      "https://www.shop.rohto.co.jp/on/demandware.static/-/Sites-all-master-catalog/default/dw7e529412/images/product/43_hadalabo/168507_1.jpg"
+    ],
+    "shades": [],
+    "note": "日本分類：醫藥部外品。",
+    "aliases": [
+      "Hada Labo",
+      "肌ラボ",
+      "Shirojyun Premium Milk"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "sourceId": "168507",
+    "availability": "not-checked"
+  },
+  {
+    "id": "hadalabo-168484",
+    "brand": "肌研",
+    "name": "白潤頂級藥用美白乳液・補充包",
+    "jp": "肌ラボ 白潤プレミアム 薬用浸透美白乳液 つめかえ",
+    "category": "保養",
+    "subtype": "乳液",
+    "price": 979,
+    "priceType": "official-store",
+    "volume": "140 mL",
+    "package": "refill",
+    "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/168484.html",
+    "images": [
+      "https://www.shop.rohto.co.jp/on/demandware.static/-/Sites-all-master-catalog/default/dw16a60139/images/product/43_hadalabo/168484_1.jpg"
+    ],
+    "shades": [],
+    "note": "日本分類：醫藥部外品。",
+    "aliases": [
+      "Hada Labo",
+      "肌ラボ",
+      "Shirojyun Premium Milk Refill"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "sourceId": "168484",
+    "availability": "not-checked"
+  },
+  {
+    "id": "hadalabo-155767",
+    "brand": "肌研",
+    "name": "極潤玻尿酸化妝水・大容量按壓瓶",
+    "jp": "肌ラボ 極潤ヒアルロン液 大容量ポンプタイプ",
+    "category": "保養",
+    "subtype": "化妝水",
+    "price": 1694,
+    "priceType": "official-store",
+    "volume": "400 mL",
+    "package": "large",
+    "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun/155767.html",
+    "images": [
+      "https://www.shop.rohto.co.jp/on/demandware.static/-/Sites-all-master-catalog/default/dweaa44d99/images/product/43_hadalabo/155767_1.jpg"
+    ],
+    "shades": [],
+    "note": "",
+    "aliases": [
+      "Hada Labo",
+      "肌ラボ",
+      "Gokujyun Lotion Pump"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "sourceId": "155767",
+    "availability": "not-checked"
+  },
+  {
+    "id": "hadalabo-155712",
+    "brand": "肌研",
+    "name": "極潤玻尿酸化妝水",
+    "jp": "肌ラボ 極潤ヒアルロン液",
+    "category": "保養",
+    "subtype": "化妝水",
+    "price": 902,
+    "priceType": "official-store",
+    "volume": "170 mL",
+    "package": "standard",
+    "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun/155712.html",
+    "images": [
+      "https://www.shop.rohto.co.jp/on/demandware.static/-/Sites-all-master-catalog/default/dwc7b6e3f3/images/product/43_hadalabo/155712_1.jpg"
+    ],
+    "shades": [],
+    "note": "",
+    "aliases": [
+      "Hada Labo",
+      "肌ラボ",
+      "Gokujyun Lotion"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "sourceId": "155712",
+    "availability": "not-checked"
+  },
+  {
+    "id": "hadalabo-155729",
+    "brand": "肌研",
+    "name": "極潤玻尿酸化妝水・補充包",
+    "jp": "肌ラボ 極潤ヒアルロン液 つめかえ",
+    "category": "保養",
+    "subtype": "化妝水",
+    "price": 781,
+    "priceType": "official-store",
+    "volume": "170 mL",
+    "package": "refill",
+    "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun/155729.html",
+    "images": [
+      "https://www.shop.rohto.co.jp/on/demandware.static/-/Sites-all-master-catalog/default/dw934fe7ec/images/product/43_hadalabo/155729.jpg"
+    ],
+    "shades": [],
+    "note": "",
+    "aliases": [
+      "Hada Labo",
+      "肌ラボ",
+      "Gokujyun Lotion Refill"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "sourceId": "155729",
+    "availability": "not-checked"
+  },
+  {
+    "id": "hadalabo-127054",
+    "brand": "肌研",
+    "name": "極潤玻尿酸乳液",
+    "jp": "肌ラボ 極潤 ヒアルロン乳液",
+    "category": "保養",
+    "subtype": "乳液",
+    "price": 902,
+    "priceType": "official-store",
+    "volume": "140 mL",
+    "package": "standard",
+    "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun/127054.html",
+    "images": [
+      "https://www.shop.rohto.co.jp/on/demandware.static/-/Sites-all-master-catalog/default/dw03d3d146/images/product/43_hadalabo/127054_1.jpg"
+    ],
+    "shades": [],
+    "note": "",
+    "aliases": [
+      "Hada Labo",
+      "肌ラボ",
+      "Gokujyun Milk"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "sourceId": "127054",
+    "availability": "not-checked"
+  },
+  {
+    "id": "hadalabo-127061",
+    "brand": "肌研",
+    "name": "極潤玻尿酸乳液・補充包",
+    "jp": "肌ラボ 極潤 ヒアルロン乳液 つめかえ用",
+    "category": "保養",
+    "subtype": "乳液",
+    "price": 781,
+    "priceType": "official-store",
+    "volume": "140 mL",
+    "package": "refill",
+    "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun/127061.html",
+    "images": [
+      "https://www.shop.rohto.co.jp/on/demandware.static/-/Sites-all-master-catalog/default/dw1636e2b0/images/product/43_hadalabo/127061_1.jpg"
+    ],
+    "shades": [],
+    "note": "",
+    "aliases": [
+      "Hada Labo",
+      "肌ラボ",
+      "Gokujyun Milk Refill"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "sourceId": "127061",
+    "availability": "not-checked"
+  },
+  {
+    "id": "melanocc-173242",
+    "brand": "Melano CC",
+    "name": "深層淨透酵素洗面乳",
+    "jp": "メラノCC ディープクリア酵素洗顔",
+    "category": "保養",
+    "subtype": "洗面乳",
+    "price": 787,
+    "priceType": "official-store",
+    "volume": "130 g",
+    "package": "standard",
+    "url": "https://www.shop.rohto.co.jp/category/skincare/melanocc/173242.html",
+    "images": [
+      "https://www.shop.rohto.co.jp/on/demandware.static/-/Sites-all-master-catalog/default/dw79dcf56c/images/product/42_melanocc/173242_1.jpg"
+    ],
+    "shades": [],
+    "note": "",
+    "aliases": [
+      "メラノCC",
+      "Deep Clear Enzyme Face Wash",
+      "樂敦"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "sourceId": "173242",
+    "availability": "not-checked"
+  },
+  {
+    "id": "melanocc-191048",
+    "brand": "Melano CC",
+    "name": "日間防曬乳液",
+    "jp": "メラノCC ディープデイケアUV乳液",
+    "category": "防曬",
+    "subtype": "防曬乳",
+    "price": 1210,
+    "priceType": "official-store",
+    "volume": "50 g",
+    "package": "standard",
+    "url": "https://www.shop.rohto.co.jp/category/skincare/melanocc/191048.html",
+    "images": [
+      "https://www.shop.rohto.co.jp/on/demandware.static/-/Sites-all-master-catalog/default/dwad77e285/images/product/42_melanocc/191048_1.jpg"
+    ],
+    "shades": [],
+    "note": "SPF50+ PA++++；UV 耐水性★★。",
+    "aliases": [
+      "メラノCC",
+      "Deep Day Care UV Milk",
+      "樂敦"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "sourceId": "191048",
+    "availability": "not-checked"
+  },
+  {
+    "id": "melanocc-168583",
+    "brand": "Melano CC",
+    "name": "高濃度維他命 C 藥用精華液",
+    "jp": "メラノCC 薬用しみ 集中対策 プレミアム美容液",
+    "category": "保養",
+    "subtype": "精華液",
+    "price": 1628,
+    "priceType": "official-store",
+    "volume": "20 mL",
+    "package": "standard",
+    "url": "https://www.shop.rohto.co.jp/category/skincare/melanocc/168583.html",
+    "images": [
+      "https://www.shop.rohto.co.jp/on/demandware.static/-/Sites-all-master-catalog/default/dwc2028a7a/images/product/42_melanocc/168583_01.jpg"
+    ],
+    "shades": [],
+    "note": "日本分類：醫藥部外品。",
+    "aliases": [
+      "メラノCC",
+      "Premium Essence",
+      "樂敦"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "sourceId": "168583",
+    "availability": "not-checked"
+  },
+  {
+    "id": "melanocc-169658",
+    "brand": "Melano CC",
+    "name": "維他命 C 藥用精華液",
+    "jp": "メラノCC 薬用 しみ 集中対策 美容液",
+    "category": "保養",
+    "subtype": "精華液",
+    "price": 1210,
+    "priceType": "official-store",
+    "volume": "20 mL",
+    "package": "standard",
+    "url": "https://www.shop.rohto.co.jp/category/skincare/melanocc/169658.html",
+    "images": [
+      "https://www.shop.rohto.co.jp/on/demandware.static/-/Sites-all-master-catalog/default/dw84c5585e/images/product/42_melanocc/169658_01.png"
+    ],
+    "shades": [],
+    "note": "日本分類：醫藥部外品。",
+    "aliases": [
+      "メラノCC",
+      "Essence",
+      "樂敦"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "sourceId": "169658",
+    "availability": "not-checked"
+  },
+  {
+    "id": "melanocc-188833",
+    "brand": "Melano CC",
+    "name": "藥用美白乳液",
+    "jp": "メラノCC 薬用しみ対策美白乳液",
+    "category": "保養",
+    "subtype": "乳液",
+    "price": 990,
+    "priceType": "official-store",
+    "volume": "120 mL",
+    "package": "standard",
+    "url": "https://www.shop.rohto.co.jp/category/skincare/melanocc/188833.html",
+    "images": [
+      "https://www.shop.rohto.co.jp/on/demandware.static/-/Sites-all-master-catalog/default/dwce870f96/images/product/42_melanocc/188833_1.jpg"
+    ],
+    "shades": [],
+    "note": "日本分類：醫藥部外品。",
+    "aliases": [
+      "メラノCC",
+      "Brightening Milk",
+      "樂敦"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "sourceId": "188833",
+    "availability": "not-checked"
+  },
+  {
+    "id": "melanocc-169702",
+    "brand": "Melano CC",
+    "name": "藥用保濕凝膠",
+    "jp": "メラノCC 薬用しみ対策美白ジェル",
+    "category": "保養",
+    "subtype": "凝膠",
+    "price": 1210,
+    "priceType": "official-store",
+    "volume": "100 g",
+    "package": "standard",
+    "url": "https://www.shop.rohto.co.jp/category/skincare/melanocc/169702.html",
+    "images": [
+      "https://www.shop.rohto.co.jp/on/demandware.static/-/Sites-all-master-catalog/default/dw21bae546/images/product/42_melanocc/169702_1.jpg"
+    ],
+    "shades": [],
+    "note": "日本分類：醫藥部外品。",
+    "aliases": [
+      "メラノCC",
+      "Brightening Gel",
+      "樂敦"
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "sourceId": "169702",
+    "availability": "not-checked"
   }
 ];

@@ -6,6 +6,12 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 
 **Website:** https://eugeneyip.github.io/ipc/
 
+## v1.3.0 — 2026-12-06
+- 58 catalog entries, 102 shades, 4 brands, 9 categories. Added 29 entries: CEZANNE skincare (+11, complete official skincare listing), Hada Labo (+12), Melano CC (+6), including separately sold refill and large packaging SKUs.
+- Subtype and packaging filters, capacity on cards, explicit brand list price versus official store price. No price or stock guarantee.
+- All new representative image links opened successfully at source; no third-party image bytes committed. Existing 29 records unchanged.
+- Expanded schema validation and regression tests. Public Pages browser verification still pending.
+
 ## v1.2.0 — 2026-12-06
 - 29 entries, 102 shades, 2 brands, 8 categories. Added 3 CANMAKE concealers and 3 CEZANNE eye/face products, with source-linked official image URLs.
 - Category chips, enlarged selected-shade preview, aliases, additional sort, JSON backup/import with replacement confirmation and strict validation, copy unpurchased list; adding quantity resets purchased status for that line.
