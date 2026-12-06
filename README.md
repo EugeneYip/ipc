@@ -6,6 +6,12 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 
 **Website:** https://eugeneyip.github.io/ipc/
 
+## v1.4.0 — 2026-12-06
+- 64 items, 112 shades, 6 brands, 10 categories. Added ANESSA (3) and excel (3, including 10 shade variants). Prior 58 records unchanged.
+- Store companion: official store links (Tokyo, Osaka, Nagoya), Tokyo floor map and brand listings, ten exact catalog series verified on Tokyo retailer lists (not real-time stock); optional filter. No unverified store availability claims.
+- Per-product/shade personal shop observations with tax-inclusive price, date, tester state, notes and difference from reference price; store locally, include in JSON backup, no automatic budget change. Japanese staff question and cart detail navigation.
+- Store sources are in stores.js and docs/retail.md. External image display and physical browser testing remain pending.
+
 ## v1.3.0 — 2026-12-06
 - 58 catalog entries, 102 shades, 4 brands, 9 categories. Added 29 entries: CEZANNE skincare (+11, complete official skincare listing), Hada Labo (+12), Melano CC (+6), including separately sold refill and large packaging SKUs.
 - Subtype and packaging filters, capacity on cards, explicit brand list price versus official store price. No price or stock guarantee.

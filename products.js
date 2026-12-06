@@ -1,4 +1,4 @@
-/* IPC v1.3: official Japanese product references; packaging SKUs counted separately. */
+/* IPC v1.4: source-linked product data. */
 const products=[
   {
     "id": "cream-cheek",
@@ -1751,5 +1751,217 @@ const products=[
     "imageVerified": "2026-12-06",
     "sourceId": "169702",
     "availability": "not-checked"
+  },
+  {
+    "id": "anessa-perfect-uv-milk-na",
+    "brand": "ANESSA",
+    "name": "安耐曬金鑽高效防曬乳 NA",
+    "jp": "アネッサ パーフェクトUV スキンケアミルク NA",
+    "category": "防曬",
+    "subtype": "防曬乳",
+    "price": 3058,
+    "priceType": "brand",
+    "url": "https://www.shiseido.co.jp/anessa/products/suncare/perfect_uv_sm/",
+    "images": [
+      "https://www.shiseido.co.jp/anessa/products/suncare/common/img/new/cv-modal/gold-milk.png"
+    ],
+    "volume": "60 mL",
+    "aliases": [
+      "安耐曬",
+      "アネッサ",
+      "Perfect UV Skincare Milk"
+    ],
+    "note": "SPF50+ PA++++；UV 耐水性★★。",
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked",
+    "package": "standard",
+    "sourceId": "anessa-perfect-uv-milk-na"
+  },
+  {
+    "id": "anessa-perfect-uv-spray-na",
+    "brand": "ANESSA",
+    "name": "安耐曬高效防曬噴霧 NA",
+    "jp": "アネッサ パーフェクトUV スキンケアスプレー NA",
+    "category": "防曬",
+    "subtype": "防曬噴霧",
+    "price": 1958,
+    "priceType": "brand",
+    "url": "https://www.shiseido.co.jp/anessa/products/suncare/perfect_uv_spray_a_sk/",
+    "images": [
+      "https://www.shiseido.co.jp/anessa/products/suncare/common/img/new/cv-modal/gold-spray.png"
+    ],
+    "volume": "60 g",
+    "aliases": [
+      "安耐曬",
+      "アネッサ",
+      "Perfect UV Skincare Spray"
+    ],
+    "note": "SPF50+ PA++++；UV 耐水性★★。以商品詳情頁重量 60 g 為準。",
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked",
+    "package": "standard",
+    "sourceId": "anessa-perfect-uv-spray-na"
+  },
+  {
+    "id": "anessa-perfect-uv-mild-milk-na",
+    "brand": "ANESSA",
+    "name": "安耐曬敏感肌防曬乳 NA",
+    "jp": "アネッサ パーフェクトUV マイルドミルク NA",
+    "category": "防曬",
+    "subtype": "防曬乳",
+    "price": 3058,
+    "priceType": "brand",
+    "url": "https://www.shiseido.co.jp/anessa/products/suncare/perfect_uv_mild/",
+    "images": [
+      "https://www.shiseido.co.jp/anessa/products/suncare/common/img/new/cv-modal/mild-milk.png"
+    ],
+    "volume": "60 mL",
+    "aliases": [
+      "安耐曬",
+      "アネッサ",
+      "Perfect UV Mild Milk"
+    ],
+    "note": "SPF50+ PA++++；UV 耐水性★★。",
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked",
+    "package": "standard",
+    "sourceId": "anessa-perfect-uv-mild-milk-na"
+  },
+  {
+    "id": "excel-spring-power-curler",
+    "brand": "excel",
+    "name": "彈力睫毛夾",
+    "jp": "スプリングパワーカーラー",
+    "category": "彩妝工具",
+    "subtype": "睫毛夾",
+    "price": 880,
+    "priceType": "official-store",
+    "url": "https://noevirgroup.jp/excel/g/g78142/",
+    "images": [
+      "https://noevirgroup.jp/img/goods/L/78142.jpg"
+    ],
+    "volume": "",
+    "aliases": [
+      "エクセル",
+      "Spring Power Curler"
+    ],
+    "note": "新版設計；官網列示含稅售價。",
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked",
+    "package": "standard",
+    "sourceId": "excel-spring-power-curler"
+  },
+  {
+    "id": "excel-serum-oil-cleanse",
+    "brand": "excel",
+    "name": "美容精華卸妝油",
+    "jp": "セラムオイルクレンズ",
+    "category": "保養",
+    "subtype": "卸妝",
+    "price": 1980,
+    "priceType": "official-store",
+    "url": "https://noevirgroup.jp/excel/g/g78107/",
+    "images": [
+      "https://noevirgroup.jp/img/goods/L/78107.jpg"
+    ],
+    "volume": "195 mL",
+    "aliases": [
+      "エクセル",
+      "Serum Oil Cleanse"
+    ],
+    "note": "官網列示含稅售價。",
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked",
+    "package": "standard",
+    "sourceId": "excel-serum-oil-cleanse"
+  },
+  {
+    "id": "excel-skinny-rich-shadow-n",
+    "brand": "excel",
+    "name": "裸色漸層四色眼影 N",
+    "jp": "スキニーリッチシャドウ N",
+    "category": "眼影",
+    "subtype": "四色眼影",
+    "price": 1650,
+    "priceType": "official-store",
+    "url": "https://noevirgroup.jp/excel/g/g78335/",
+    "images": [
+      "https://noevirgroup.jp/img/goods/L/78335.jpg"
+    ],
+    "volume": "",
+    "aliases": [
+      "エクセル",
+      "Skinny Rich Shadow"
+    ],
+    "note": "新版 N；SK10、SK11 為官網列示限定色。代表圖為 SK10。官網商品頁不代表門市販售。",
+    "shades": [
+      {
+        "code": "SK01",
+        "name": "トゥルーブラウン",
+        "image": "https://noevirgroup.jp/img/goods/9/78303.png"
+      },
+      {
+        "code": "SK02",
+        "name": "フォギーブラウン",
+        "image": "https://noevirgroup.jp/img/goods/9/78304.png"
+      },
+      {
+        "code": "SK03",
+        "name": "ロイヤルブラウン",
+        "image": "https://noevirgroup.jp/img/goods/9/78305.png"
+      },
+      {
+        "code": "SK04",
+        "name": "ベージュブラウン",
+        "image": "https://noevirgroup.jp/img/goods/9/78306.png"
+      },
+      {
+        "code": "SK05",
+        "name": "アプリコットブラウン",
+        "image": "https://noevirgroup.jp/img/goods/9/78307.png"
+      },
+      {
+        "code": "SK06",
+        "name": "センシュアルブラウン",
+        "image": "https://noevirgroup.jp/img/goods/9/78308.png"
+      },
+      {
+        "code": "SK07",
+        "name": "ピオニーブラウン",
+        "image": "https://noevirgroup.jp/img/goods/9/78309.png"
+      },
+      {
+        "code": "SK08",
+        "name": "カシミヤブラウン",
+        "image": "https://noevirgroup.jp/img/goods/9/78310.png"
+      },
+      {
+        "code": "SK10",
+        "name": "ラブオアライク",
+        "image": "https://noevirgroup.jp/img/goods/9/78335.jpg",
+        "limited": true
+      },
+      {
+        "code": "SK11",
+        "name": "ロマンスムード",
+        "image": "https://noevirgroup.jp/img/goods/9/78336.jpg",
+        "limited": true
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "availability": "not-checked",
+    "package": "standard",
+    "sourceId": "excel-skinny-rich-shadow-n"
   }
 ];

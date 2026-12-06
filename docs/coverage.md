@@ -57,3 +57,6 @@ Current scope: 58 catalog entries, 102 shades, 4 brands, 9 categories. Prior 29 
 - Melano CC | メラノCC 薬用しみ対策美白ジェル | 100 g | ¥1210 | official-store | https://www.shop.rohto.co.jp/category/skincare/melanocc/169702.html | https://www.shop.rohto.co.jp/on/demandware.static/-/Sites-all-master-catalog/default/dw21bae546/images/product/42_melanocc/169702_1.jpg
 
 Remaining: CANMAKE full coverage, CEZANNE other categories, remaining Hada Labo and Melano CC entries, more makeup brands, live browser QA. No unverified image URL added for Airy Cover Fit Concealer. Target 100 entries / 5 brands remains unmet.
+
+## Phase IV — 2026-12-06
+64 items / 112 shades / 6 brands / 10 categories; six new official source-linked products and 10 shades. See [retail evidence](retail.md). Prior 58 product records unchanged. Not a comprehensive catalog. 100-item target remains unmet.
