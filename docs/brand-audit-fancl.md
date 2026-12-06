@@ -44,3 +44,24 @@
 ### Deep Clear 深層酵素潔顏粉 — [official page](https://www.fancl.co.jp/beauty/item/3738a/)
 - 3738-11: 30個入×1箱, 30 顆, ¥1980, [official photo](https://www.fancl.co.jp/ItemImages/middle/3738-11.jpg).
 - 3738-12: 30個入×2箱, 30 顆 × 2, ¥3740, [official photo](https://www.fancl.co.jp/ItemImages/middle/3738-12.jpg).
+
+## v2.7.1 — dedicated face wash reconciliation
+Dedicated category https://www.fancl.co.jp/beauty/List/4301/ (crawl 2 weeks before 2026-12-06) and current all-cosmetics directory https://www.fancl.co.jp/shopping/all_beauty.html?sc_intcmp=glonavi agree on nine families. All nine represented, 27 one-time options. Older slashless snapshot lists Deep Clear Z instead of Rich Moisture; the official Z special-sale detail https://www.fancl.co.jp/beauty/item/3738f/ (crawl 6 days before review) confirms two additional options, distinct from standard Deep Clear, regular-price period ended 2026-11-02, observed sale 2057/3887 yen and manufacturing month April 2026. Regular price retained as historical budget reference, sale separately labeled; no current stock claim. Seventeen official order-row image links opened, including all multipacks. ASKUL model 373661 maps JAN 4908049697792; a different retailer code is not merged. @cosme Shopping 120g Mud Gel JAN 4908049587598. Both single packages only; no multipack JAN inference. Scope excludes wash tools and other brand-line cleansers outside dedicated list. Machine-readable mapping docs/fancl-face-wash-inventory.json. Remaining categories not counted as complete.
+
+- 3733-41: 洗顔パウダー リッチモイスチャー 1本; 50 g; ¥1595; https://www.fancl.co.jp/beauty/item/3733e/; https://www.fancl.co.jp/ItemImages/middle/3733-41.jpg.
+- 3733-42: 洗顔パウダー リッチモイスチャー 2本; 50 g × 2; ¥3094; https://www.fancl.co.jp/beauty/item/3733e/; https://www.fancl.co.jp/ItemImages/middle/3733-42.jpg.
+- 3733-43: 洗顔パウダー リッチモイスチャー 3本; 50 g × 3; ¥4546; https://www.fancl.co.jp/beauty/item/3733e/; https://www.fancl.co.jp/ItemImages/middle/3733-43.jpg.
+- 3735-51: ブライトニング 洗顔パウダーC+ 1本; 50 g; ¥1595; https://www.fancl.co.jp/beauty/item/3735d/; https://www.fancl.co.jp/ItemImages/middle/3735-51.jpg.
+- 3735-52: ブライトニング 洗顔パウダーC+ 2本; 50 g × 2; ¥3094; https://www.fancl.co.jp/beauty/item/3735d/; https://www.fancl.co.jp/ItemImages/middle/3735-52.jpg.
+- 3735-53: ブライトニング 洗顔パウダーC+ 3本; 50 g × 3; ¥4546; https://www.fancl.co.jp/beauty/item/3735d/; https://www.fancl.co.jp/ItemImages/middle/3735-53.jpg.
+- 3736-51: スキンコンディショニング洗顔（クリーム状洗顔料） 1本; 90 g; ¥1595; https://www.fancl.co.jp/beauty/item/3736d/; https://www.fancl.co.jp/ItemImages/middle/3736-51.jpg.
+- 3736-52: スキンコンディショニング洗顔（クリーム状洗顔料） 2本; 90 g × 2; ¥3094; https://www.fancl.co.jp/beauty/item/3736d/; https://www.fancl.co.jp/ItemImages/middle/3736-52.jpg.
+- 3736-53: スキンコンディショニング洗顔（クリーム状洗顔料） 3本; 90 g × 3; ¥4545; https://www.fancl.co.jp/beauty/item/3736d/; https://www.fancl.co.jp/ItemImages/middle/3736-53.jpg.
+- 3736-61: スキンコンディショニング洗顔＜ブラック＆スムース＞（クリーム状洗顔料） 1本; 90 g; ¥1694; https://www.fancl.co.jp/beauty/item/3736e/; https://www.fancl.co.jp/ItemImages/middle/3736-61.jpg; JAN 4908049697792 https://www.askul.co.jp/p/JAA6767/.
+- 3736-62: スキンコンディショニング洗顔＜ブラック＆スムース＞（クリーム状洗顔料） 2本; 90 g × 2; ¥3286; https://www.fancl.co.jp/beauty/item/3736e/; https://www.fancl.co.jp/ItemImages/middle/3736-62.jpg.
+- 3736-63: スキンコンディショニング洗顔＜ブラック＆スムース＞（クリーム状洗顔料） 3本; 90 g × 3; ¥4828; https://www.fancl.co.jp/beauty/item/3736e/; https://www.fancl.co.jp/ItemImages/middle/3736-63.jpg.
+- 3737-11: 泥ジェル洗顔 1本; 120 g; ¥1320; https://www.fancl.co.jp/beauty/item/3737a/; https://www.fancl.co.jp/ItemImages/middle/3737-11.jpg; JAN 4908049587598 https://www.cosme.com/products/detail.php?product_id=264749.
+- 3737-12: 泥ジェル洗顔 2本; 120 g × 2; ¥2552; https://www.fancl.co.jp/beauty/item/3737a/; https://www.fancl.co.jp/ItemImages/middle/3737-12.jpg.
+- 3737-13: 泥ジェル洗顔 3本; 120 g × 3; ¥3762; https://www.fancl.co.jp/beauty/item/3737a/; https://www.fancl.co.jp/ItemImages/middle/3737-13.jpg.
+- 3738-21: ディープクリア洗顔パウダーZ 30個入×1箱; 30 顆; ¥2420 (historical; observed sale ¥2057); https://www.fancl.co.jp/beauty/item/3738f/; https://www.fancl.co.jp/ItemImages/middle/3738-21.jpg.
+- 3738-22: ディープクリア洗顔パウダーZ 30個入×2箱; 30 顆 × 2; ¥4573 (historical; observed sale ¥3887); https://www.fancl.co.jp/beauty/item/3738f/; https://www.fancl.co.jp/ItemImages/middle/3738-22.jpg.

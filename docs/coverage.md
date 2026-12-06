@@ -141,3 +141,6 @@ Existing catalog unchanged; local scanner fallback. See [scanner](scanner-v2.4.m
 
 ## v2.7.0 — 2026-12-06
 225 records, 166 series cards, 314 shades, 456 selectable variants, 25 brands, 99 JANs. FANCL 32 order options across 7 families; cleansing 3/3 families, face wash 4/9 observed list families. ESPRIQUE manifest comparison fixed for cross-realm Node arrays; CNAME retained.
+
+## v2.7.1 — 2026-12-06
+242 records, 172 series cards, 314 shades, 473 selectable variants, 25 brands, 101 JANs. FANCL 49 options / 13 families; 9/9 dedicated face wash families (27 options), plus separate Z sale (2 options). CNAME unchanged.

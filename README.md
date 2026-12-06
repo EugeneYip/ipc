@@ -6,6 +6,9 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 
 **Website:** https://eugeneyip.github.io/ipc/
 
+## v2.7.1 — 2026-12-06
+- FANCL dedicated face-wash category 9/9 families, 27 options; separate Deep Clear Z special-sale family, 2 options. 17 new records, 2 source-linked JANs; 242 records, 172 cards, 314 shades, 101 JANs. Sale snapshot distinct from historical reference price. Machine-readable audit docs/fancl-face-wash-inventory.json. v2.7.0 CI/Pages passed; new CI/deployment pending.
+
 ## v2.7.0 — 2026-12-06
 - FANCL cleansing category and four face-wash families: 27 additional official order options, 7 family cards total, 32 FANCL records. 225 records, 166 cards, 314 shades, 99 JANs. Multipack unit prices use verified total quantities. Fixed cross-realm ESPRIQUE manifest equality failure in v2.6.6 CI; new CI/deployment pending. See docs/brand-audit-fancl.md.
 

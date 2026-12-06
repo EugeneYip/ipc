@@ -1,0 +1,97 @@
+{
+  "brand": "FANCL",
+  "verified": "2026-12-06",
+  "category": "無添加洗顔 / 洗顔料",
+  "scope": "Official dedicated category and all cosmetics directory, nine listed families; supplementary special sale separately",
+  "sources": [
+    "https://www.fancl.co.jp/beauty/List/4301/",
+    "https://www.fancl.co.jp/shopping/all_beauty.html?sc_intcmp=glonavi"
+  ],
+  "reportedTotal": 9,
+  "pageCount": 1,
+  "entries": [
+    {
+      "url": "https://www.fancl.co.jp/beauty/item/3730b/",
+      "orderIds": [
+        "fancl-pure-moist-foaming-wash-150",
+        "fancl-pure-moist-foaming-wash-refill",
+        "fancl-pure-moist-foaming-wash-double",
+        "fancl-pure-moist-foaming-wash-refill-double",
+        "fancl-pure-moist-foaming-wash-kit"
+      ]
+    },
+    {
+      "url": "https://www.fancl.co.jp/beauty/item/3733a/",
+      "orderIds": [
+        "fancl-facial-washing-powder-50",
+        "fancl-facial-washing-powder-double",
+        "fancl-facial-washing-powder-triple",
+        "fancl-facial-washing-powder-sachets"
+      ]
+    },
+    {
+      "url": "https://www.fancl.co.jp/beauty/item/3734a/",
+      "orderIds": [
+        "fancl-softening-milk-wash-120"
+      ]
+    },
+    {
+      "url": "https://www.fancl.co.jp/beauty/item/3738a/",
+      "orderIds": [
+        "fancl-deep-clear-washing-powder-30",
+        "fancl-deep-clear-washing-powder-double"
+      ]
+    },
+    {
+      "url": "https://www.fancl.co.jp/beauty/item/3733e/",
+      "orderIds": [
+        "fancl-rich-moisture-washing-powder-50",
+        "fancl-rich-moisture-washing-powder-double",
+        "fancl-rich-moisture-washing-powder-triple"
+      ]
+    },
+    {
+      "url": "https://www.fancl.co.jp/beauty/item/3735d/",
+      "orderIds": [
+        "fancl-brightening-c-plus-washing-powder-50",
+        "fancl-brightening-c-plus-washing-powder-double",
+        "fancl-brightening-c-plus-washing-powder-triple"
+      ]
+    },
+    {
+      "url": "https://www.fancl.co.jp/beauty/item/3736d/",
+      "orderIds": [
+        "fancl-skin-conditioning-cream-wash-90",
+        "fancl-skin-conditioning-cream-wash-double",
+        "fancl-skin-conditioning-cream-wash-triple"
+      ]
+    },
+    {
+      "url": "https://www.fancl.co.jp/beauty/item/3736e/",
+      "orderIds": [
+        "fancl-skin-conditioning-black-smooth-90",
+        "fancl-skin-conditioning-black-smooth-double",
+        "fancl-skin-conditioning-black-smooth-triple"
+      ]
+    },
+    {
+      "url": "https://www.fancl.co.jp/beauty/item/3737a/",
+      "orderIds": [
+        "fancl-mud-gel-wash-120",
+        "fancl-mud-gel-wash-double",
+        "fancl-mud-gel-wash-triple"
+      ]
+    }
+  ],
+  "supplementary": [
+    {
+      "url": "https://www.fancl.co.jp/beauty/item/3738f/",
+      "orderIds": [
+        "fancl-deep-clear-washing-powder-z-30",
+        "fancl-deep-clear-washing-powder-z-double"
+      ],
+      "reason": "Official sale page still lists order options; not present in latest dedicated nine-family snapshot."
+    }
+  ],
+  "excluded": "Other skincare-line cleansers, wash tools and retailer-specific exclusive items are outside this category audit."
+}

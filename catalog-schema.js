@@ -351,6 +351,71 @@ const IPC_SERIES_GROUPS=[
     ],
     "basis": "official-product-page-order-options",
     "review": "provisional"
+  },
+  {
+    "id": "fancl-rich-moisture-washing-powder-family",
+    "displayName": "Rich Moisture 濃密保濕潔顏粉",
+    "productIds": [
+      "fancl-rich-moisture-washing-powder-50",
+      "fancl-rich-moisture-washing-powder-double",
+      "fancl-rich-moisture-washing-powder-triple"
+    ],
+    "basis": "official-product-page-order-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-brightening-c-plus-washing-powder-family",
+    "displayName": "Brightening C+ 亮膚潔顏粉",
+    "productIds": [
+      "fancl-brightening-c-plus-washing-powder-50",
+      "fancl-brightening-c-plus-washing-powder-double",
+      "fancl-brightening-c-plus-washing-powder-triple"
+    ],
+    "basis": "official-product-page-order-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-skin-conditioning-cream-wash-family",
+    "displayName": "Skin Conditioning 保水洗顏霜",
+    "productIds": [
+      "fancl-skin-conditioning-cream-wash-90",
+      "fancl-skin-conditioning-cream-wash-double",
+      "fancl-skin-conditioning-cream-wash-triple"
+    ],
+    "basis": "official-product-page-order-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-skin-conditioning-black-smooth-family",
+    "displayName": "Skin Conditioning Black & Smooth 毛孔淨化洗顏霜",
+    "productIds": [
+      "fancl-skin-conditioning-black-smooth-90",
+      "fancl-skin-conditioning-black-smooth-double",
+      "fancl-skin-conditioning-black-smooth-triple"
+    ],
+    "basis": "official-product-page-order-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-mud-gel-wash-family",
+    "displayName": "Mud Gel 泥狀洗顏凝膠",
+    "productIds": [
+      "fancl-mud-gel-wash-120",
+      "fancl-mud-gel-wash-double",
+      "fancl-mud-gel-wash-triple"
+    ],
+    "basis": "official-product-page-order-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-deep-clear-washing-powder-z-family",
+    "displayName": "Deep Clear Z 深層酵素潔顏粉",
+    "productIds": [
+      "fancl-deep-clear-washing-powder-z-30",
+      "fancl-deep-clear-washing-powder-z-double"
+    ],
+    "basis": "official-product-page-order-options",
+    "review": "provisional"
   }
 ];
 function createCatalogMetadata(products,groups=IPC_SERIES_GROUPS){
