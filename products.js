@@ -6746,5 +6746,333 @@ const products=[
       "エスプリーク"
     ],
     "note": "柔軟固態唇膏，官網建議每次旋出約 3 mm 使用。"
+  },
+  {
+    "id": "esprique-aquary-skinwear-kit-2",
+    "brand": "ESPRIQUE",
+    "name": "Aquary Skinwear 精華氣墊粉餅（限定套組 2）",
+    "jp": "アクアリー スキンウェア 限定キット 2",
+    "category": "底妝",
+    "subtype": "氣墊粉餅",
+    "price": 3300,
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMLYA010/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MLYA010",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMLYA010/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MLYA010_main.png"
+    ],
+    "shades": [
+      {
+        "code": "C10",
+        "name": "ウォームピンク",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLYA010_tama.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MLYA010_main.png"
+      },
+      {
+        "code": "C20",
+        "name": "ラベンダー",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLYA020_tama.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MLYA020_main.png"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "限定套組含 13 g 補充蕊、粉撲及粉盒 B。獨立販售套組，不與補充蕊合併。",
+    "volume": "13 g＋粉盒 B",
+    "limited": true
+  },
+  {
+    "id": "esprique-melty-serum-glow-powder-kit-ii",
+    "brand": "ESPRIQUE",
+    "name": "Melty Serum Glow 精華光澤粉餅（限定套組 II）",
+    "jp": "メルティセラム グロウパウダー 限定キット Ⅱ",
+    "category": "底妝",
+    "subtype": "粉餅",
+    "price": 3300,
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMLPR405/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MLPR405",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMLPR405/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MLPR405_main.png"
+    ],
+    "shades": [
+      {
+        "code": "OC-405",
+        "name": "オークル",
+        "image": "https://maison.kose.co.jp/img/goods/S/MLPR405_sub.png",
+        "imageType": "package"
+      },
+      {
+        "code": "OC-410",
+        "name": "オークル",
+        "image": "https://maison.kose.co.jp/img/goods/S/MLPR410_sub.png",
+        "imageType": "package"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "含粉餅、限定粉盒及粉紅米色妝前乳一次試用量。日本官網本次查閱顯示目前不可購買；實體門市庫存未確認。",
+    "volume": "9 g＋粉盒＋妝前乳試用包",
+    "limited": true,
+    "officialShopStatus": "unavailable",
+    "lifecycleVerified": "2026-12-06"
+  },
+  {
+    "id": "esprique-purely-veil-cheek",
+    "brand": "ESPRIQUE",
+    "name": "Purely Veil 柔透雙色腮紅（補充蕊）",
+    "jp": "〖レフィル〗ピュアリーベール チーク",
+    "category": "腮紅",
+    "subtype": "粉狀腮紅",
+    "price": 1430,
+    "package": "refill",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMHCQ001/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MHCQ001",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMHCQ001/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MHCQ001_main.png"
+    ],
+    "shades": [
+      {
+        "code": "PK-1",
+        "name": "クリームピンク",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHCQ001_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHCQ001_main.png"
+      },
+      {
+        "code": "PK-2c",
+        "name": "コーラルピンク",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHCQ02_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHCQ002_main.png"
+      },
+      {
+        "code": "PK-3c",
+        "name": "フラワーピンク",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHCQ003_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHCQ003_main.png"
+      },
+      {
+        "code": "OR-4c",
+        "name": "アプリコットオレンジ",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHCQ004_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHCQ004_main.png"
+      },
+      {
+        "code": "RD-5",
+        "name": "ピーチレッド",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHCQ005_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHCQ005_main.png"
+      },
+      {
+        "code": "RD-6",
+        "name": "リキュールレッド",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHCQ006_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHCQ006_main.png"
+      },
+      {
+        "code": "RO-7c",
+        "name": "モデレートローズ",
+        "image": "https://maison.kose.co.jp/img/goods/9/MHCQ007_tama.png",
+        "imageType": "swatch"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "粉盒與刷具另購；商品照為裝入專用粉盒的外觀。PK-2c、PK-3c、OR-4c、RO-7c 為柔霧顯色款；PK-1、RD-5、RD-6 為光澤款。RO-7c 使用已確認的官方粉蕊色票與系列代表照。",
+    "volume": "3.3 g",
+    "representativeShade": "PK-1",
+    "shadeChart": "https://maison.kose.co.jp/img/esprique/pointmake/images/02/face_color_02_img11.png"
+  },
+  {
+    "id": "esprique-highlight-shading",
+    "brand": "ESPRIQUE",
+    "name": "Highlight & Shading 雙色打亮修容（補充蕊）",
+    "jp": "〖レフィル〗ハイライト＆シェーディング",
+    "category": "打亮",
+    "subtype": "打亮修容盤",
+    "price": 1430,
+    "package": "refill",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMHCW000/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MHCW000",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMHCW000/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MHCW000_main.png"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "同一盤含打亮色與修容色，非兩個獨立販售色號。粉盒與刷具另購；商品照為搭配粉盒的外觀。",
+    "volume": "4.5 g"
+  },
+  {
+    "id": "esprique-face-color-case",
+    "brand": "ESPRIQUE",
+    "name": "腮紅及打亮修容專用粉盒（附刷具）",
+    "jp": "フェイスカラー ケース",
+    "category": "彩妝工具",
+    "subtype": "粉盒",
+    "price": 1100,
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMHCX/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MHCX",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMHCX/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MHCX_main.png"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "附刷具；適用 Purely Veil 腮紅與 Highlight & Shading 打亮修容補充蕊，不含彩妝。",
+    "compatibleWith": [
+      "esprique-purely-veil-cheek",
+      "esprique-highlight-shading"
+    ]
+  },
+  {
+    "id": "esprique-emulsion-compact-puff",
+    "brand": "ESPRIQUE",
+    "name": "Aquary Skinwear 專用粉撲",
+    "jp": "エマルジョン コンパクト用 パフ",
+    "category": "彩妝工具",
+    "subtype": "粉撲",
+    "price": 440,
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMLYG/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MLYG",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMLYG/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MLYG_main.png"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "日本官網明確列出適用 Aquary Skinwear 氣墊粉餅。",
+    "compatibleWith": [
+      "esprique-aquary-skinwear"
+    ]
+  },
+  {
+    "id": "esprique-liquid-foundation-sponge",
+    "brand": "ESPRIQUE",
+    "name": "粉底液專用海綿",
+    "jp": "リキッドファンデーション用 スポンジ",
+    "category": "彩妝工具",
+    "subtype": "海綿",
+    "price": 440,
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMLLY/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MLLY",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMLLY/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MLLY_main_x.png"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "弧形粉底液專用海綿，便於鼻翼及眼周上妝。"
+  },
+  {
+    "id": "esprique-foundation-brush",
+    "brand": "ESPRIQUE",
+    "name": "粉底專用刷",
+    "jp": "ファンデーションブラシ",
+    "category": "彩妝工具",
+    "subtype": "刷具",
+    "price": 1320,
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMLAB/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MLAB",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMLAB/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MLAB_main.png"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "適用粉餅、粉底液及粉霜等不同類型粉底。"
+  },
+  {
+    "id": "esprique-multi-use-makeup-sponge",
+    "brand": "ESPRIQUE",
+    "name": "多用途彩妝海綿",
+    "jp": "メイクアップスポンジ （マルチユース）",
+    "category": "彩妝工具",
+    "subtype": "海綿",
+    "price": 660,
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMLKZ/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MLKZ",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMLKZ/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MLKZ_main.png"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "大型多用途海綿，適用各類粉底。"
   }
 ];

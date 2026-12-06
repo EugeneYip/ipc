@@ -135,3 +135,6 @@ Existing catalog unchanged; local scanner fallback. See [scanner](scanner-v2.4.m
 
 ## v2.6.5 — 2026-12-06
 189 records, 152 series cards, 303 shades, 412 selectable variants, 25 brands, 99 JANs. ESPRIQUE lip category 5/5, all 40 official shade codes. 23 shade photo mappings. CNAME unchanged.
+
+## v2.6.6 — 2026-12-06
+198 records, 161 series cards, 314 shades, 429 selectable variants, 25 brands, 99 JANs. ESPRIQUE current official list identities 45/45 reconciled, 34 cards. See docs/esprique-inventory.json. CNAME unchanged.

@@ -15,3 +15,5 @@ for(const x of p.filter(x=>x.compatibleWith)){assert.equal(x.category,'彩妝工
 for(const x of p.filter(x=>x.imageRole==='official-packaging-reference')){assert.equal(x.package,'refill');assert.match(x.images[0],/^https:\/\/maison\.kose\.co\.jp\/img\/esprique\//);assert.ok(x.note.includes('現行'));}
 
 for(const x of p.filter(x=>x.representativeShade)){const s=x.shades.find(s=>s.code===x.representativeShade);assert.ok(s);assert.equal(x.images[0],s.productPhoto);if(x.shadeChartExtra)assert.equal(x.shadeChartExtra,'https://maison.kose.co.jp/img/goods/other/Lip_02.jpg');}
+
+const inventory=JSON.parse(fs.readFileSync('docs/esprique-inventory.json','utf8'));const manifestIds=inventory.pages.flatMap(x=>x.productIds);assert.equal(manifestIds.length,45);assert.equal(new Set(manifestIds).size,45);assert.deepEqual([...manifestIds].sort(),p.filter(x=>x.brand==='ESPRIQUE').map(x=>x.id).sort());for(const page of inventory.pages){assert.equal(page.productIds.length,page.last-page.first+1);assert.equal(page.reportedTotal,45);}

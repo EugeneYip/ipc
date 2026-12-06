@@ -1,0 +1,75 @@
+{
+  "brand": "ESPRIQUE",
+  "verified": "2026-12-06",
+  "scope": "Maison KOSÉ Japan unfiltered all-products list; listing identities, not store inventory or all historical products",
+  "pages": [
+    {
+      "url": "https://maison.kose.co.jp/site/esprique/c/c05/",
+      "reportedTotal": 45,
+      "first": 1,
+      "last": 24,
+      "productIds": [
+        "esprique-aquary-skinwear",
+        "esprique-aquary-skinwear-cover",
+        "esprique-aquary-skinwear-kit-2",
+        "esprique-aquary-skinwear-case-b",
+        "esprique-melty-serum-glow-powder-kit-ii",
+        "esprique-lasting-serum-base",
+        "esprique-lasting-serum-base-mini",
+        "esprique-melty-serum-glow-powder",
+        "esprique-powder-foundation-case-c",
+        "esprique-powder-foundation-sponge-c",
+        "esprique-lasting-serum-liquid",
+        "esprique-triple-moisture-primer",
+        "esprique-speed-finish-serum-bb-natural",
+        "esprique-speed-finish-serum-bb-cover",
+        "esprique-silky-longstay-powder",
+        "esprique-face-powder-compact-case",
+        "esprique-face-powder-puff-n",
+        "esprique-nude-cover-longstay-pact",
+        "esprique-w-eyebrow-pencil-refill",
+        "esprique-w-eyebrow-liquid-refill",
+        "esprique-w-eyebrow-powder-refill",
+        "esprique-w-eyebrow-liquid-powder",
+        "esprique-w-eyebrow-pencil-powder",
+        "esprique-emulsion-compact-puff"
+      ]
+    },
+    {
+      "url": "https://maison.kose.co.jp/site/esprique/c/c05_p2/?ps=24",
+      "reportedTotal": 45,
+      "first": 25,
+      "last": 45,
+      "productIds": [
+        "esprique-chiffon-matte-rouge",
+        "esprique-mellow-feeling-eyes",
+        "esprique-multi-cover-concealer",
+        "esprique-vinyl-glow-rouge",
+        "esprique-beautiful-stay-liquid-liner",
+        "esprique-beautiful-stay-liquid-liner-refill",
+        "esprique-prime-tint-rouge",
+        "esprique-lip-treatment-liquid",
+        "esprique-purely-veil-cheek",
+        "esprique-highlight-shading",
+        "esprique-face-color-case",
+        "esprique-gel-pencil-eyeliner",
+        "esprique-gel-pencil-eyeliner-refill",
+        "esprique-liquid-foundation-sponge",
+        "esprique-styling-eyebrow-mascara-volume",
+        "esprique-styling-eyebrow-mascara-cover",
+        "esprique-rich-fondue-rouge",
+        "esprique-foundation-brush",
+        "esprique-multi-use-makeup-sponge",
+        "esprique-full-impression-mascara-waterproof",
+        "esprique-full-impression-mascara"
+      ]
+    }
+  ],
+  "historicalExcluded": [
+    {
+      "jp": "シンクロフィット リキッド ＵＶ",
+      "url": "https://maison.kose.co.jp/site/esprique/g/gMLBL300/",
+      "reason": "Prior detail marked 販売終了; not listed in current 45 entries."
+    }
+  ]
+}
