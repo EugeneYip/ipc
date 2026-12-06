@@ -5190,5 +5190,262 @@ const products=[
     "limited": true,
     "officialShopStatus": "unavailable",
     "lifecycleVerified": "2026-12-06"
+  },
+  {
+    "id": "esprique-aquary-skinwear-cover",
+    "brand": "ESPRIQUE",
+    "name": "Aquary Skinwear 精華氣墊粉餅・遮瑕款（補充蕊）",
+    "jp": "【レフィル】アクアリー スキンウェア カバー",
+    "category": "底妝",
+    "subtype": "氣墊粉餅",
+    "price": 3300,
+    "volume": "13 g",
+    "package": "refill",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMLYL000/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MLYL000",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMLYL000/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MLYL000_main.png"
+    ],
+    "shades": [
+      {
+        "code": "00",
+        "name": "ピンクベージュ",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLYL000_tama.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MLYL000_main.png"
+      },
+      {
+        "code": "01",
+        "name": "ライトベージュ",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLYE001_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MLYL001_main.png"
+      },
+      {
+        "code": "02",
+        "name": "ナチュラルベージュ",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLYE002_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MLYL002_main.png"
+      },
+      {
+        "code": "03",
+        "name": "ミディアムベージュ",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLYE003_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MLYL003_main.png"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "補充蕊附粉撲，粉盒 B 另售；官方氣墊系列的自然款與遮瑕款可共用粉盒 B。",
+    "variantLabel": "遮瑕款",
+    "spf": "SPF50 / PA++++"
+  },
+  {
+    "id": "esprique-aquary-skinwear",
+    "brand": "ESPRIQUE",
+    "name": "Aquary Skinwear 精華氣墊粉餅・自然款（補充蕊）",
+    "jp": "【レフィル】アクアリー スキンウェア",
+    "category": "底妝",
+    "subtype": "氣墊粉餅",
+    "price": 3300,
+    "volume": "13 g",
+    "package": "refill",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMLYE010/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MLYE010",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMLYE010/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MLYE010_main.png"
+    ],
+    "shades": [
+      {
+        "code": "01",
+        "name": "ライトベージュ",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLYE001_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "02",
+        "name": "ナチュラルベージュ",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLYE002_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "C10",
+        "name": "ウォームピンク",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLYA010_tama.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MLYE010_main.png"
+      },
+      {
+        "code": "C20",
+        "name": "ラベンダー",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLYA020_tama.jpg",
+        "imageType": "swatch"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "補充蕊附粉撲，粉盒 B 另售。代表照片為 C10；其他三色的獨立商品照片未能確認，保留官網色票。",
+    "variantLabel": "自然款",
+    "spf": "SPF50 / PA++++"
+  },
+  {
+    "id": "esprique-speed-finish-serum-bb-cover",
+    "brand": "ESPRIQUE",
+    "name": "Speed Finish Serum BB 霜・遮瑕款",
+    "jp": "スピードフィニッシュ セラム BB カバー",
+    "category": "底妝",
+    "subtype": "BB 霜",
+    "price": 3080,
+    "volume": "30 g",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMLEM001/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MLEM001",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMLEM001/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MLEM001_main.png"
+    ],
+    "shades": [
+      {
+        "code": "01",
+        "name": "ライトベージュ",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLEM001_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MLEM001_main.png"
+      },
+      {
+        "code": "02",
+        "name": "ベージュ",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLEM002_tama.png",
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MLEM002_main.png"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "日本官方商店含稅參考價；實際門市售價及庫存未確認。",
+    "variantLabel": "遮瑕款",
+    "spf": "SPF50+ / PA++++"
+  },
+  {
+    "id": "esprique-speed-finish-serum-bb-natural",
+    "brand": "ESPRIQUE",
+    "name": "Speed Finish Serum BB 霜・自然款",
+    "jp": "スピードフィニッシュ セラム BB ナチュラル",
+    "category": "底妝",
+    "subtype": "BB 霜",
+    "price": 3080,
+    "volume": "30 g",
+    "package": "standard",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMLDM/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MLDM",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMLDM/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MLDM_main.png"
+    ],
+    "shades": [],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "官網標示單一ヌードカラー（自然米色），未標示色號，故不自訂色號。",
+    "variantLabel": "自然款",
+    "spf": "SPF50+ / PA++++"
+  },
+  {
+    "id": "esprique-nude-cover-longstay-pact",
+    "brand": "ESPRIQUE",
+    "name": "Nude Cover Long Stay 持妝遮瑕粉餅（補充蕊）",
+    "jp": "【レフィル】ヌードカバー ロングステイ パクト",
+    "category": "底妝",
+    "subtype": "粉餅",
+    "price": 3080,
+    "volume": "9 g",
+    "package": "refill",
+    "priceType": "official-store",
+    "priceSource": "https://maison.kose.co.jp/site/esprique/g/gMLED205/",
+    "priceVerified": "2026-12-06",
+    "priceEvidence": "Maison KOSÉ 日本官方商店含稅參考售價。",
+    "sourceId": "MLED205",
+    "url": "https://maison.kose.co.jp/site/esprique/g/gMLED205/",
+    "images": [
+      "https://maison.kose.co.jp/img/goods/L/MLED205_main.png"
+    ],
+    "shades": [
+      {
+        "code": "PO-205",
+        "name": "ピンクオークル",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLIC205_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "BO-305",
+        "name": "ベージュオークル",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLIC305_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "BO-310",
+        "name": "ベージュオークル",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLIC310_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "OC-400",
+        "name": "オークル",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLIC400_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "OC-405",
+        "name": "オークル",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLIC405_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "OC-410",
+        "name": "オークル",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLIC410_tama.png",
+        "imageType": "swatch"
+      },
+      {
+        "code": "OC-415",
+        "name": "オークル",
+        "image": "https://maison.kose.co.jp/img/goods/9/MLIC415_tama.png",
+        "imageType": "swatch"
+      }
+    ],
+    "verified": "2026-12-06",
+    "imageVerified": "2026-12-06",
+    "aliases": [
+      "エスプリーク"
+    ],
+    "note": "僅補充蕊，粉盒另售；代表照片顯示搭配粉盒的外觀。",
+    "shadeChart": "https://maison.kose.co.jp/img/esprique/basemake/images/24/foundation_24_img03.png"
   }
 ];

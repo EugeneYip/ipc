@@ -6,6 +6,9 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 
 **Website:** https://eugeneyip.github.io/ipc/
 
+## v2.6.1 — 2026-12-06
+- ESPRIQUE foundation audit: five additional product records, 17 coded shades, seven non-discontinued official listings represented, one discontinued listing excluded. Two finish families; 163 records, 134 series cards, 224 shades, 90 JANs. Shade-specific product photos and graceful shade-chart fallback. v2.6.0 browser CI failed on blocked external chart; regression now checks both blocked and mocked successful loads. New CI and deployment pending. See docs/brand-audit-esprique.md.
+
 ## v2.6.0 — 2026-12-06
 - Series-first catalog cards; independent SKU/variant identity retained. Sticky mobile category chips, cross-brand 粉底/面膜/口紅 filters, compact product detail, shade charts and package switching. 158 records, 131 series, 207 shades, 25 brands, 90 JANs. ESPRIQUE official list audit (45 vs 46 across snapshots); two full foundation ranges and one mini primer. See docs/v2.6.md and docs/brand-audit-esprique.md.
 - v2.5.5 CI and Pages succeeded; new CI and deployment pending.

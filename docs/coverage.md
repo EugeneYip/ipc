@@ -120,3 +120,6 @@ Existing catalog unchanged; local scanner fallback. See [scanner](scanner-v2.4.m
 
 ## v2.6 — 2026-12-06
 158 records, 131 series, 207 shades, 25 brands, 90 JANs. See [brand audit](brand-audit-esprique.md) and [release](v2.6.md). Existing records preserved; brand-wide completeness remains unverified.
+
+## v2.6.1 — 2026-12-06
+163 records, 134 series cards, 224 coded shades, 327 selectable variants, 25 brands, 90 JANs. ESPRIQUE foundation listing reconciled: 7 represented, 1 discontinued; see brand-audit-esprique.md. No new JANs.

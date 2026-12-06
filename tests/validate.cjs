@@ -7,3 +7,5 @@ for(const x of p)if(x.janSource){assert.ok(x.jan);assert.match(x.janSource,/^htt
 const fancl=p.filter(x=>x.brand==='FANCL');assert.equal(fancl.length,5);for(const x of fancl){assert.match(x.janSource,/^https:\/\/www\.cosme\.com\/products\/detail\.php\?product_id=\d+$/);assert.match(x.url,/^https:\/\/www\.fancl\.co\.jp\/beauty\/item\//);assert.ok(x.images[0].endsWith('/'+x.sourceId+'.jpg'));}
 
 for(const x of p.filter(x=>x.shadeChart)){assert.match(x.shadeChart,/^https:\/\/maison\.kose\.co\.jp\/img\/esprique\//);assert.equal(x.shades.length,7)}
+
+for(const x of p)for(const s of x.shades)if(s.productPhoto){assert.match(s.productPhoto,/^https:\/\/maison\.kose\.co\.jp\/img\/goods\/L\/[A-Z0-9]+_main\.png$/);assert.equal(s.imageType,'swatch');}
