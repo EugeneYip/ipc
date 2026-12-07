@@ -8,7 +8,7 @@ const fancl=p.filter(x=>x.brand==='FANCL');assert.equal(fancl.length,135);for(co
 
 for(const x of p.filter(x=>x.shadeChart)){assert.match(x.shadeChart,/^https:\/\/maison\.kose\.co\.jp\/img\/(?:esprique\/|goods\/other\/Lip_01\.jpg$)/);assert.equal(x.shades.length,x.id==='esprique-vinyl-glow-rouge'?10:7)}
 
-for(const x of p)for(const s of x.shades)if(s.productPhoto){assert.match(s.productPhoto,/^https:\/\/maison\.kose\.co\.jp\/img\/goods\/L\/[A-Z0-9]+_main\.png$/);assert.equal(s.imageType,'swatch');}
+for(const x of p)for(const s of x.shades)if(s.productPhoto){if(x.brand==='Clé de Peau Beauté')assert.match(s.productPhoto,/^https:\/\/www\.cledepeau-beaute\.com\/dw\/image\/v2\/BBSC_PRD\//);else assert.match(s.productPhoto,/^https:\/\/maison\.kose\.co\.jp\/img\/goods\/L\/[A-Z0-9]+_main\.png$/);assert.equal(s.imageType,'swatch');}
 
 for(const x of p.filter(x=>x.compatibleWith)){assert.equal(x.category,'彩妝工具');for(const id of x.compatibleWith){assert.ok(p.some(q=>q.id===id&&q.brand===x.brand&&q.id!==x.id));}}
 
@@ -142,3 +142,25 @@ assert.equal(brushEntry.recommendationSource,stickEntry.url);
 assert.equal(concealerBrush.shades.length,0);
 assert.ok(!concealerBrush.jan);
 console.log('CPB concealer directory reconciled: 2 products, 9 shades, 5 explicit shade JANs, 1 optional brush');
+
+// Full official CPB directory and source snapshots, including every selected package and shade.
+require('./cpb-inventory.cjs');
+const purchaseGuides=vm.runInNewContext(fs.readFileSync('products.js','utf8')+'\n'+fs.readFileSync('catalog-schema.js','utf8')+'\nIPC_PURCHASE_GUIDES');
+assert.equal(Object.keys(purchaseGuides).length,13);
+for(const [id,guide] of Object.entries(purchaseGuides)){
+ const product=p.find(x=>x.id===id);
+ assert.ok(product&&product.brand==='Clé de Peau Beauté',id);
+ assert.ok(guide.note&&guide.sources.includes(product.url),id);
+ assert.ok(!(guide.requiredIds?.length&&guide.alternativeIds?.length),id);
+ for(const relatedId of [...guide.requiredIds||[],...guide.alternativeIds||[]]){
+  const related=p.find(x=>x.id===relatedId);
+  assert.ok(related&&related.brand===product.brand&&related.id!==id,relatedId);
+  assert.ok(guide.sources.includes(related.url),relatedId);
+  if(guide.requiredIds?.includes(relatedId)){
+   assert.equal(related.category,'彩妝工具');
+   assert.ok(related.compatibleWith?.includes(id),id+' must have official accessory compatibility');
+  }else assert.notEqual(related.package,'refill',relatedId+' must be a complete-product alternative');
+ }
+ for(const source of guide.sources)assert.match(source,/^https:\/\/www\.(?:cledepeau-beaute\.com|shiseido\.co\.jp)\//);
+}
+console.log('13 official-source purchase guides validated; required accessories and complete-product alternatives remain distinct');

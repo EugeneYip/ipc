@@ -6,6 +6,17 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 
 **Website:** https://ipc.bellafoxy.com
 
+## v2.9.0 | 2026-12-07
+
+- Completed the current CPB Japan catalog in one release: **143 additional product records and 153 additional official shade identities**. The site now contains **496 records, 325 series cards, 531 shades, 905 selectable shopping variants, 26 brands, and 112 corroborated JANs**.
+- Reconciled **all 43 official directories**, following their actual pagination and cross-listings. The complete union contains **56 skincare and 78 makeup listing identities**. CPB now has **168 records, 117 series cards, 217 shades, and 346 shopping variants**. The F473 master listing and its directly listed child reuse the same two shopping records, preventing duplicate products.
+- Added the remaining skincare, face powders, highlighters, blush, lips, eyes, and accessories. Separate sizes, refills, minis, and limited packaging retain independent shopping identities within 34 additional series groups. All previous 353 product records remain unchanged.
+- Individually checked the Japanese product headings, official tax-inclusive prices, actual variant selectors, product photographs, swatches, and Taiwan name sources. The 150 new makeup shades have both an official swatch and a matching product photo; the three tinted-UV shades deliberately retain the shared tube image. Explicit translation notes identify products or packaging without a matched Taiwan official name.
+- Added **13 source-linked purchase guides**. Required cases and holders show the combined reference cost; existing-container refills link to complete-product alternatives. Included applicators, holiday packaging, and optional replacements are distinguished, without automatically adding accessories to the shopping list.
+- Preserved the literal Japanese shade identity `ニュートラルピンク`. Tests cover its shared link and reload, skincare and powder package switching, shade-specific photography, independent custom prices, the liquid-liner refill/body relationship, and included holiday cases. No JANs were inferred from URLs, source IDs, or image filenames.
+- Browser checks now use the official Playwright **1.56.1** container with the matching package and a dependency-free Node static server. Release gates retain the full data checks and both Chromium and WebKit before advancing main, followed by Pages and public-file verification.
+- [Release checks](https://github.com/EugeneYip/ipc/actions/workflows/quality.yml) · [Complete official-source inventory](docs/cpb-inventory.json) · [CPB audit](docs/brand-audit-cpb.md) · [Coverage definitions](docs/coverage.md).
+
 ## v2.8.1 | 2026-12-07
 
 - Added Concealer n and its optional Concealer Brush n: **353 records, 232 series cards, 378 official shade labels, 638 selectable variants, 26 brands, and 112 corroborated JANs**.

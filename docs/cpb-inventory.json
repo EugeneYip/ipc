@@ -1,0 +1,3517 @@
+{
+  "brand": "Clé de Peau Beauté",
+  "version": "2.9.0",
+  "verified": "2026-12-07",
+  "scope": "日本官方現行完整商品導覽：保養、彩妝、工具，以及各自的限定、新品與系列目錄。依實際分頁核對刊載識別碼，並展開可購買規格。",
+  "listingIdentityCount": 134,
+  "categoryCount": 43,
+  "catalogRecordCount": 168,
+  "newRecordCount": 143,
+  "preservedRecordCount": 25,
+  "shadeCount": 217,
+  "selectableVariantCount": 346,
+  "navigationSource": "https://www.cledepeau-beaute.com/jp/products/",
+  "navigationHtmlSha256": "3a6cec37ffddd57d3bb904a22b0f0f2d12e72e70779975188b2ccba016a6aafa",
+  "sourceInventories": [
+    "docs/cpb-skincare-inventory.json",
+    "docs/cpb-face-lips-inventory.json",
+    "docs/cpb-eyes-tools-inventory.json"
+  ],
+  "priorInventories": [
+    "docs/cpb-primer-inventory.json",
+    "docs/cpb-foundation-inventory.json",
+    "docs/cpb-concealer-inventory.json"
+  ],
+  "categories": [
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/",
+      "labels": [
+        "商品情報"
+      ],
+      "reportedTotal": 11,
+      "listedTotal": 11,
+      "pageCount": 2,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/",
+          "count": 8,
+          "sourceIds": [
+            "4514254251171",
+            "F471",
+            "H083",
+            "F472",
+            "F475",
+            "F473",
+            "F474",
+            "F477"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/?start=8&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "3a6cec37ffddd57d3bb904a22b0f0f2d12e72e70779975188b2ccba016a6aafa"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/?start=8&sz=8&format=page-element",
+          "count": 3,
+          "sourceIds": [
+            "4514254976753",
+            "4514254030738",
+            "4514254140185"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "bb1fca6b5e58293254f33f9d43c5d4fb9a8a7989a9ecdb83e6568fd11888f9a5"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/moisturizers/",
+      "labels": [
+        "乳液・エマルジョン"
+      ],
+      "reportedTotal": 7,
+      "listedTotal": 7,
+      "pageCount": 1,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/skincare/moisturizers/",
+          "count": 7,
+          "sourceIds": [
+            "H727",
+            "H728",
+            "H729",
+            "H730",
+            "F473",
+            "F474",
+            "F475"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "df84d8a2d0d570813e925bb2227cc5d429e1ccd5f14c8ea301497fee105988ca"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/lotions/",
+      "labels": [
+        "化粧水"
+      ],
+      "reportedTotal": 4,
+      "listedTotal": 4,
+      "pageCount": 1,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/skincare/lotions/",
+          "count": 4,
+          "sourceIds": [
+            "4514254253922",
+            "H725",
+            "H726",
+            "F472"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "ac9a8695d4ac2c428e40d94cc06648dec7ae671d3a47fed56cbda3bfa902579e"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/serums/",
+      "labels": [
+        "美容液"
+      ],
+      "reportedTotal": 14,
+      "listedTotal": 14,
+      "pageCount": 2,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/skincare/serums/",
+          "count": 8,
+          "sourceIds": [
+            "4514254253915",
+            "H386",
+            "J014",
+            "H892",
+            "G804",
+            "G612",
+            "H544",
+            "F474"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/skincare/serums/?start=8&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "272ccef9a8f53c40810bab229e01113c17273c97afe73220879d836cfb63030b"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/skincare/serums/?start=8&sz=8&format=page-element",
+          "count": 6,
+          "sourceIds": [
+            "4514254099926",
+            "7475",
+            "4514254020166",
+            "4514254976685",
+            "F475",
+            "F473"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "da263f5e924c8b26b071de36ed2047e14c7ad1c30aebf3070d6585fc47bb6c89"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/masks/",
+      "labels": [
+        "フェイシャルマスク"
+      ],
+      "reportedTotal": 6,
+      "listedTotal": 6,
+      "pageCount": 1,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/skincare/masks/",
+          "count": 6,
+          "sourceIds": [
+            "6619",
+            "4514254677780",
+            "4514254952092",
+            "4514254227497",
+            "4514254140185",
+            "4514254978115"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "103fe24bed95b223427d573ea79f5ffdfd7633d4f97420e9b76d4b244ed42554"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/creams/",
+      "labels": [
+        "クリーム"
+      ],
+      "reportedTotal": 7,
+      "listedTotal": 7,
+      "pageCount": 1,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/skincare/creams/",
+          "count": 7,
+          "sourceIds": [
+            "4514254253939",
+            "J066",
+            "H071",
+            "H072",
+            "H083",
+            "F477",
+            "H893"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "5c95e0012e408ee876e54e7334d591b916342c1cb8305a1789945731bd1f0e85"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/cleansermakeupremover/",
+      "labels": [
+        "メイク落とし・洗顔フォーム"
+      ],
+      "reportedTotal": 9,
+      "listedTotal": 9,
+      "pageCount": 2,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/skincare/cleansermakeupremover/",
+          "count": 8,
+          "sourceIds": [
+            "F471",
+            "4514254993590",
+            "4514254133682",
+            "4514254993286",
+            "4514254993279",
+            "4514254210284",
+            "4514254035979",
+            "4514254993293"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/skincare/cleansermakeupremover/?start=8&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "26f2657f73b380f779fa4b9e7caed5b0ee654574dc7ba0baba2d0018c0b1ba57"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/skincare/cleansermakeupremover/?start=8&sz=8&format=page-element",
+          "count": 1,
+          "sourceIds": [
+            "4514254993255"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "353e915da1089477e3a8c31b9cef0ee68415c225cdf86c0b9aa244bc72749942"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/massage/",
+      "labels": [
+        "マッサージクリーム"
+      ],
+      "reportedTotal": 1,
+      "listedTotal": 1,
+      "pageCount": 1,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/skincare/massage/",
+          "count": 1,
+          "sourceIds": [
+            "4514254267899"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "5a57908cc9788fbbc9bc42cb8d29175f3c93c3f7bf8aad0cd588c3f54fee315c"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/bodycare/",
+      "labels": [
+        "ボディケア"
+      ],
+      "reportedTotal": 7,
+      "listedTotal": 7,
+      "pageCount": 1,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/skincare/bodycare/",
+          "count": 7,
+          "sourceIds": [
+            "4514254209769",
+            "7475",
+            "F759",
+            "4514254672495",
+            "4514254976753",
+            "4514254030738",
+            "4514254251171"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "3fe5bb507461d8893ea0cdd880552a3d1c14a283c8010f1769005d578a7edaf8"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products-skincare-facialcare-uv/",
+      "labels": [
+        "UVケア"
+      ],
+      "reportedTotal": 4,
+      "listedTotal": 4,
+      "pageCount": 1,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products-skincare-facialcare-uv/",
+          "count": 4,
+          "sourceIds": [
+            "4514254129333",
+            "764701",
+            "G613",
+            "4514254146194"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "10ef6b58c4d3e939e0591987a190fa19f4c669157534685e2858e8a770f23096"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products-skincare-accessory/",
+      "labels": [
+        "アクセサリー"
+      ],
+      "reportedTotal": 1,
+      "listedTotal": 1,
+      "pageCount": 1,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products-skincare-accessory/",
+          "count": 1,
+          "sourceIds": [
+            "4514254215197"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "2fec1c49221a780741f8eef883505031a5533a727fc1d3f80fd325ef4bd7f790"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/new-arrivals/",
+      "labels": [
+        "新着商品"
+      ],
+      "reportedTotal": 6,
+      "listedTotal": 6,
+      "pageCount": 1,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/skincare/new-arrivals/",
+          "count": 6,
+          "sourceIds": [
+            "4514254253915",
+            "4514254253922",
+            "4514254253939",
+            "H892",
+            "4514254251171",
+            "J066"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "f1ef4ceb58a3fd8df4d37f123998a095a2acd25037143e4df5b3237f8a030be9"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/limited-editions/",
+      "labels": [
+        "限定商品"
+      ],
+      "reportedTotal": 3,
+      "listedTotal": 3,
+      "pageCount": 1,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/skincare/limited-editions/",
+          "count": 3,
+          "sourceIds": [
+            "4514254253915",
+            "4514254253922",
+            "4514254253939"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "66881d7ad86d4f523579317cc09065a79a640de87175bfa361779244e38917f1"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/key-radiance-care/",
+      "labels": [
+        "キーラディアンスケア"
+      ],
+      "reportedTotal": 9,
+      "listedTotal": 9,
+      "pageCount": 2,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/skincare/key-radiance-care/",
+          "count": 8,
+          "sourceIds": [
+            "4514254253915",
+            "4514254253922",
+            "H386",
+            "H725",
+            "H726",
+            "H727",
+            "H729",
+            "H728"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/skincare/key-radiance-care/?start=8&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "8d121ca86ad4abc7e50aed80ea4aea1c23dcd16c6a3654167130b62980fd3890"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/skincare/key-radiance-care/?start=8&sz=8&format=page-element",
+          "count": 1,
+          "sourceIds": [
+            "H730"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "ed8df1c3bf300049eb8c7ed098434f386bb7a7e633f3fcf3905f0438645cbf8b"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/supreme-age-artisans/",
+      "labels": [
+        "シュプリーム"
+      ],
+      "reportedTotal": 8,
+      "listedTotal": 8,
+      "pageCount": 1,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/skincare/supreme-age-artisans/",
+          "count": 8,
+          "sourceIds": [
+            "J014",
+            "H892",
+            "4514254253939",
+            "4514254952092",
+            "H893",
+            "J066",
+            "H072",
+            "G804"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "2027568dbcc5c5b34261b7017c67e57495b9b9df8013ba64f3468177f1af19b8"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/synactif/",
+      "labels": [
+        "シナクティフ"
+      ],
+      "reportedTotal": 11,
+      "listedTotal": 11,
+      "pageCount": 2,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/skincare/synactif/",
+          "count": 8,
+          "sourceIds": [
+            "4514254251171",
+            "F471",
+            "F474",
+            "F472",
+            "4514254030738",
+            "4514254140185",
+            "F477",
+            "H083"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/skincare/synactif/?start=8&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "8df9d17bba9efec25ae5e9c511ce779c46ca53b839cecfc3b0becc3405d668ec"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/skincare/synactif/?start=8&sz=8&format=page-element",
+          "count": 3,
+          "sourceIds": [
+            "F475",
+            "4514254976753",
+            "F473"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "75813a18f5d18cf1636554a4745995ab363253ede94891147af4ea6c58adbd18"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/explore/new-arrivals/",
+      "labels": [
+        "新着商品"
+      ],
+      "reportedTotal": 7,
+      "listedTotal": 7,
+      "pageCount": 1,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/explore/new-arrivals/",
+          "count": 7,
+          "sourceIds": [
+            "4514254253946",
+            "J12101",
+            "J09101",
+            "J09201",
+            "4514254225011",
+            "H91901",
+            "F69601"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "8d85146c45671b137589c8ba39ddc830dd2424a08e384e3b5eea5a907e022371"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/explore/limited-editions/",
+      "labels": [
+        "限定商品"
+      ],
+      "reportedTotal": 4,
+      "listedTotal": 4,
+      "pageCount": 1,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/explore/limited-editions/",
+          "count": 4,
+          "sourceIds": [
+            "4514254253946",
+            "J12101",
+            "J09101",
+            "J09201"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "395589b9ee0c72f6e395cf7a04d70a00834ebadd4163eef896e7848fce0746a0"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/concealer/",
+      "labels": [
+        "コンシーラー"
+      ],
+      "reportedTotal": 2,
+      "listedTotal": 2,
+      "pageCount": 1,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/concealer/",
+          "count": 2,
+          "sourceIds": [
+            "H70201",
+            "G12301"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "398442d8d5fdb82774d1882b82718e849763638c8bb355a5e363c34a08dc12b0"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/primers/",
+      "labels": [
+        "化粧下地"
+      ],
+      "reportedTotal": 6,
+      "listedTotal": 6,
+      "pageCount": 1,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/primers/",
+          "count": 6,
+          "sourceIds": [
+            "4514254253946",
+            "4514254210802",
+            "4514254212066",
+            "4514254106112",
+            "4514254971901",
+            "4514254971895"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "f21861c29a79b2d84f144bbbdc1646611f2cc4321846eaf240b43ab695e3e281"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/face-highlighters/",
+      "labels": [
+        "フェイスカラー＆ハイライト"
+      ],
+      "reportedTotal": 3,
+      "listedTotal": 3,
+      "pageCount": 1,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/face-highlighters/",
+          "count": 3,
+          "sourceIds": [
+            "J12101",
+            "G27302",
+            "G27301"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "b5b2265f6d0bb647a75bcdefa79f19700b2861b582bb460d0e988d08c67a637b"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/refill/",
+      "labels": [
+        "レフィル"
+      ],
+      "reportedTotal": 8,
+      "listedTotal": 8,
+      "pageCount": 1,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/refill/",
+          "count": 8,
+          "sourceIds": [
+            "G61901",
+            "4514254147887",
+            "G12501",
+            "G27301",
+            "155301",
+            "H62201",
+            "691301",
+            "H31801"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "8e75c9e2a91ef40049470145464fe09c892ad10102f0abd324ff7d8667929a7b"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/face-powders/",
+      "labels": [
+        "フェイスパウダー"
+      ],
+      "reportedTotal": 6,
+      "listedTotal": 6,
+      "pageCount": 1,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/face-powders/",
+          "count": 6,
+          "sourceIds": [
+            "H62202",
+            "H91901",
+            "4514254147870",
+            "4514254147887",
+            "4514254181522",
+            "H62201"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "525df1790331bfe819d77b77e430ce456361b85efe98e3592520574746d93ed8"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/",
+      "labels": [
+        "ファンデーション"
+      ],
+      "reportedTotal": 9,
+      "listedTotal": 9,
+      "pageCount": 2,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/",
+          "count": 8,
+          "sourceIds": [
+            "F76001",
+            "F55001",
+            "H07901",
+            "G61901",
+            "H70201",
+            "G12501",
+            "155301",
+            "H31801"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/?start=8&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "dcdc5cf82d1c871a4b3de751cea54303acff0fa15d5ca4292c7153a175b8c8eb"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/?start=8&sz=8&format=page-element",
+          "count": 1,
+          "sourceIds": [
+            "F04301"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "c8ca09529fd999ccb28434ab68043919ce07f4ceb5dddf16002b9854a1bdcbe4"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/cheekcolor/",
+      "labels": [
+        "チークカラー"
+      ],
+      "reportedTotal": 1,
+      "listedTotal": 1,
+      "pageCount": 1,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/cheekcolor/",
+          "count": 1,
+          "sourceIds": [
+            "691301"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "79efb2dab45f1d6cefd843ad4a53153214b13e81936ff4db8b8e675a17cfa901"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyeshadow/",
+      "labels": [
+        "アイシャドウ"
+      ],
+      "reportedTotal": 3,
+      "listedTotal": 3,
+      "pageCount": 1,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyeshadow/",
+          "count": 3,
+          "sourceIds": [
+            "J09101",
+            "H23201",
+            "G73401"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "ed883071d1c3fe2ecb9fc141a06db1fbfdffa5a3e44f20a01614f98f04a4b977"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyeliner/",
+      "labels": [
+        "アイライナー"
+      ],
+      "reportedTotal": 4,
+      "listedTotal": 4,
+      "pageCount": 1,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyeliner/",
+          "count": 4,
+          "sourceIds": [
+            "H70301",
+            "H70401",
+            "H70501",
+            "625501"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "eb95e60e9ce1f0a6600dc1deb4e62137d6c9b92550df944de20611b04ee187fb"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/",
+      "labels": [
+        "すべてのスキンケア"
+      ],
+      "reportedTotal": 56,
+      "listedTotal": 56,
+      "pageCount": 7,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/skincare/",
+          "count": 8,
+          "sourceIds": [
+            "4514254253915",
+            "4514254253922",
+            "4514254253939",
+            "4514254209769",
+            "4514254267899",
+            "H892",
+            "4514254129333",
+            "F474"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/skincare/?start=8&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "46c1cdf75ff68d9f1461dcfa79e1d868740b8d7ed42bd431eb2757489a7c86af"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/skincare/?start=8&sz=8&format=page-element",
+          "count": 8,
+          "sourceIds": [
+            "4514254677780",
+            "4514254099926",
+            "4514254146194",
+            "4514254993279",
+            "4514254952092",
+            "G613",
+            "H726",
+            "7475"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/skincare/?start=16&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "2c427484298fbfdb05da10c2da85259eb85084f1d94e6de8b0ab3a87450218bd"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/skincare/?start=16&sz=8&format=page-element",
+          "count": 8,
+          "sourceIds": [
+            "764701",
+            "F472",
+            "J014",
+            "4514254993286",
+            "4514254133682",
+            "H386",
+            "4514254030738",
+            "4514254251171"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/skincare/?start=24&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "2bb08a1d7887b6f8b51971a332186992d5dac2b1d4e9d4c75b5bd3442e942fe8"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/skincare/?start=24&sz=8&format=page-element",
+          "count": 8,
+          "sourceIds": [
+            "F471",
+            "F759",
+            "H893",
+            "H728",
+            "4514254227497",
+            "H725",
+            "4514254140185",
+            "4514254215197"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/skincare/?start=32&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "1f97d2756464881e0cfcbcbd8cbd0289c27b2a4a53179a1c21c83b4c3dc795da"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/skincare/?start=32&sz=8&format=page-element",
+          "count": 8,
+          "sourceIds": [
+            "4514254020166",
+            "4514254672495",
+            "F477",
+            "H083",
+            "H730",
+            "J066",
+            "4514254210284",
+            "4514254976685"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/skincare/?start=40&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "971a749a6157127ca112fc0f2902165ff3d3ed3ae66db0d652a30143952b3d4f"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/skincare/?start=40&sz=8&format=page-element",
+          "count": 8,
+          "sourceIds": [
+            "H071",
+            "F475",
+            "H729",
+            "H727",
+            "6619",
+            "4514254035979",
+            "G612",
+            "H072"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/skincare/?start=48&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "50065dfa9da9b26b8e8d20186cef690db798d4f9d9fc2f40ada33f5c093531df"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/skincare/?start=48&sz=8&format=page-element",
+          "count": 8,
+          "sourceIds": [
+            "G804",
+            "H544",
+            "4514254993590",
+            "4514254976753",
+            "4514254978115",
+            "4514254993293",
+            "4514254993255",
+            "F473"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "ebb15ba00d09393f42bee6a2bde37c8250c3bd5d12872ca4ba99004e74c0e8d3"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/mascara/",
+      "labels": [
+        "マスカラ"
+      ],
+      "reportedTotal": 1,
+      "listedTotal": 1,
+      "pageCount": 1,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/mascara/",
+          "count": 1,
+          "sourceIds": [
+            "666001"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "428833ca040964bad53b2c2a4c57f2e24029aca2d2a2f011438bae3bfd27234d"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/refill/",
+      "labels": [
+        "レフィル"
+      ],
+      "reportedTotal": 2,
+      "listedTotal": 2,
+      "pageCount": 1,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/refill/",
+          "count": 2,
+          "sourceIds": [
+            "H23201",
+            "G73401"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "cc13ddd5ba4c2eaabf96af02db27b42ce82292b4911675fa289864f9a60afe59"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/",
+      "labels": [
+        "すべてのフェイスメイク"
+      ],
+      "reportedTotal": 26,
+      "listedTotal": 26,
+      "pageCount": 4,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/",
+          "count": 8,
+          "sourceIds": [
+            "4514254253946",
+            "J12101",
+            "4514254212066",
+            "H07901",
+            "G61901",
+            "F55001",
+            "F76001",
+            "4514254210802"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/makeup/face/?start=8&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "e1aed7821f747d6689eddd568f6464b835eb37cacef354ac81321117a175c7c3"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/?start=8&sz=8&format=page-element",
+          "count": 8,
+          "sourceIds": [
+            "G27302",
+            "4514254147870",
+            "H62202",
+            "H70201",
+            "4514254147887",
+            "G12501",
+            "G27301",
+            "155301"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/makeup/face/?start=16&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "194fce6b122532ee6d48989133408d798d0baf0e0864cbfc92d4fc4c507d86a5"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/?start=16&sz=8&format=page-element",
+          "count": 8,
+          "sourceIds": [
+            "G12301",
+            "4514254181522",
+            "H62201",
+            "691301",
+            "H31801",
+            "4514254106112",
+            "4514254971895",
+            "F04301"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/makeup/face/?start=24&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "2ad94c31fcabf11f97e3ff06e7d8459462181735755a97a440b858a8c1f950fd"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/?start=24&sz=8&format=page-element",
+          "count": 2,
+          "sourceIds": [
+            "H91901",
+            "4514254971901"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "25bb38cd1b83223478960d783611d1e5be9c595f1b898b6861f35e2a7216809b"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyebrow/",
+      "labels": [
+        "アイブロウ"
+      ],
+      "reportedTotal": 1,
+      "listedTotal": 1,
+      "pageCount": 1,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyebrow/",
+          "count": 1,
+          "sourceIds": [
+            "625601"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "a35b69e7620751b0c03d25df8179e3940f213eb44940e0a8fdf25419eb8945b5"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/lips/lipstick/",
+      "labels": [
+        "リップスティック"
+      ],
+      "reportedTotal": 8,
+      "listedTotal": 8,
+      "pageCount": 1,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/lips/lipstick/",
+          "count": 8,
+          "sourceIds": [
+            "J09201",
+            "F69401",
+            "F69601",
+            "E67301",
+            "F69501",
+            "H23101",
+            "H23001",
+            "F69701"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "bb0d50c38a02185ea1da65e83974b969fae21b66a66add19d27896a95bbec88f"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/",
+      "labels": [
+        "すべてのアイメイク"
+      ],
+      "reportedTotal": 9,
+      "listedTotal": 9,
+      "pageCount": 2,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/",
+          "count": 8,
+          "sourceIds": [
+            "J09101",
+            "H70301",
+            "H23201",
+            "H70501",
+            "666001",
+            "G73401",
+            "625601",
+            "625501"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/?start=8&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "de7a22e500d3d6dc4bf090d901deef84628dd62f5d1de1c30cb072b77597e81c"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/?start=8&sz=8&format=page-element",
+          "count": 1,
+          "sourceIds": [
+            "H70401"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "5da4e40a912e1147ad633a7d8d447ec2370c33040076440bd376a46a5da8b3ba"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/lips/liplinerpencil/",
+      "labels": [
+        "リップライナー"
+      ],
+      "reportedTotal": 1,
+      "listedTotal": 1,
+      "pageCount": 1,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/lips/liplinerpencil/",
+          "count": 1,
+          "sourceIds": [
+            "F69801"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "2f1ce2ee13d6a2db6cb34b001bc7a1b8d1c39f5036e0bbb2a150996f2246c7c6"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/lips/lipcare/",
+      "labels": [
+        "リップケア"
+      ],
+      "reportedTotal": 1,
+      "listedTotal": 1,
+      "pageCount": 1,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/lips/lipcare/",
+          "count": 1,
+          "sourceIds": [
+            "E67301"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "406a6a730754c460ee0713bea0fd451d132d5174433b0c04b6f45292605e8cb0"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/lips/liquidrouge/",
+      "labels": [
+        "リキッドルージュ"
+      ],
+      "reportedTotal": 3,
+      "listedTotal": 3,
+      "pageCount": 1,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/lips/liquidrouge/",
+          "count": 3,
+          "sourceIds": [
+            "G63601",
+            "G63701",
+            "G63801"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "48245ddc2935319d6cd27e4b26a07ca874cf2760699c2b5a6a133e790910e439"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/lips/refill/",
+      "labels": [
+        "レフィル"
+      ],
+      "reportedTotal": 2,
+      "listedTotal": 2,
+      "pageCount": 1,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/lips/refill/",
+          "count": 2,
+          "sourceIds": [
+            "H23101",
+            "F69801"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "85312d838ceb42fe831e65dc3e3f8d9eed91f9ff3741e2521a13b067d95ca9f4"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/lips/",
+      "labels": [
+        "すべてのリップメイク"
+      ],
+      "reportedTotal": 12,
+      "listedTotal": 12,
+      "pageCount": 2,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/lips/",
+          "count": 8,
+          "sourceIds": [
+            "J09201",
+            "E67301",
+            "F69501",
+            "H23101",
+            "F69401",
+            "G63701",
+            "G63801",
+            "F69801"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/makeup/lips/?start=8&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "acc9c63cc5d29b74f55b4026aed60958f53a8d69148ce95d842c03edf096f8ea"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/lips/?start=8&sz=8&format=page-element",
+          "count": 4,
+          "sourceIds": [
+            "H23001",
+            "F69701",
+            "G63601",
+            "F69601"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "8a1d7738b60cc98978728f1e104311b404de753f3fb95d092b17e31dc8443695"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/",
+      "labels": [
+        "ケース＆ホルダー"
+      ],
+      "reportedTotal": 10,
+      "listedTotal": 10,
+      "pageCount": 2,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/",
+          "count": 8,
+          "sourceIds": [
+            "4514254200131",
+            "4514254141694",
+            "4514254141977",
+            "4514254131350",
+            "4514254110034",
+            "4514254995655",
+            "4514254181966",
+            "4514254216064"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/?start=8&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "b80fa05d3ce7a7d850dbe0e92f16607cb87f5e815b3ae932e2cb35f5fa4b48c0"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/?start=8&sz=8&format=page-element",
+          "count": 2,
+          "sourceIds": [
+            "4514254679074",
+            "4514254216071"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "56d5cafe7bd6bea91a63007562cd9e87c22574622d63fae8b29492d7b7bf730d"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/",
+      "labels": [
+        "ブラシ＆パフ＆スポンジ＆チップ"
+      ],
+      "reportedTotal": 21,
+      "listedTotal": 21,
+      "pageCount": 3,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/",
+          "count": 8,
+          "sourceIds": [
+            "4514254200148",
+            "4514254200155",
+            "4514254147894",
+            "4514254141984",
+            "4514254141991",
+            "4514254125878",
+            "4514254121757",
+            "4514254110027"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/?start=8&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "6329482e2122f0ccb7cd5e63139d43c85aaca37fc7f41d87544baf08aa0cbfee"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/?start=8&sz=8&format=page-element",
+          "count": 8,
+          "sourceIds": [
+            "4514254996881",
+            "4514254996850",
+            "4514254971949",
+            "4514254971918",
+            "4514254971925",
+            "4514254971932",
+            "4514254971956",
+            "4514254047491"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/?start=16&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "27480b31247098d5b2e8e7ca8042f5610da252c470389c1de8a59e546696ba86"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/?start=16&sz=8&format=page-element",
+          "count": 5,
+          "sourceIds": [
+            "4514254162521",
+            "4514254089330",
+            "4514254181973",
+            "4514254679081",
+            "4514254225011"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "a6835c8095eec7cf913b33cdd024c2115334e0e6c6e031c60e9e786b9076c487"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+      "labels": [
+        "すべてのアクセサリー",
+        "アクセサリー"
+      ],
+      "reportedTotal": 31,
+      "listedTotal": 31,
+      "pageCount": 4,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+          "count": 8,
+          "sourceIds": [
+            "4514254141694",
+            "4514254200148",
+            "4514254200155",
+            "4514254141984",
+            "4514254200131",
+            "4514254216064",
+            "4514254679074",
+            "4514254089330"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/?start=8&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "367df3fd9786ece7666193200ab8ae9bd7c01a7ed6254f05cef7064d64580d76"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/?start=8&sz=8&format=page-element",
+          "count": 8,
+          "sourceIds": [
+            "4514254121757",
+            "4514254110027",
+            "4514254216071",
+            "4514254131350",
+            "4514254110034",
+            "4514254147894",
+            "4514254971949",
+            "4514254971932"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/?start=16&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "8bb48dd22b3ef55a4a29df5f9a65d1bfb215309f080bd90936e018f3f8a5a931"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/?start=16&sz=8&format=page-element",
+          "count": 8,
+          "sourceIds": [
+            "4514254679081",
+            "4514254225011",
+            "4514254141977",
+            "4514254181966",
+            "4514254971918",
+            "4514254995655",
+            "4514254047491",
+            "4514254141991"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/?start=24&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "553f0370e313ccd43abbb675f60f37aaee134e0fb4f7b7183397048ddea657c8"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/?start=24&sz=8&format=page-element",
+          "count": 7,
+          "sourceIds": [
+            "4514254996881",
+            "4514254162521",
+            "4514254996850",
+            "4514254181973",
+            "4514254971925",
+            "4514254125878",
+            "4514254971956"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "9f444519ea4f2264988474994339b49248fcbc294e6a6a80888e688d4e177ff5"
+        }
+      ]
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/",
+      "labels": [
+        "すべてのメイクアップ"
+      ],
+      "reportedTotal": 78,
+      "listedTotal": 78,
+      "pageCount": 10,
+      "reconciled": true,
+      "pages": [
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/",
+          "count": 8,
+          "sourceIds": [
+            "4514254253946",
+            "J12101",
+            "J09101",
+            "J09201",
+            "4514254141694",
+            "4514254212066",
+            "H07901",
+            "G61901"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/makeup/?start=8&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "6e7ccc0bb83a32905ebcc35b25b62367fbcb46da8ea023a58c4a6441d1e5b432"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/?start=8&sz=8&format=page-element",
+          "count": 8,
+          "sourceIds": [
+            "F55001",
+            "F76001",
+            "4514254210802",
+            "E67301",
+            "H70301",
+            "F69501",
+            "H23201",
+            "H23101"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/makeup/?start=16&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "a6f5a917d1cf45cd6cb07d8712eea7b3cfd0cdac7000560444acf307dab176ed"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/?start=16&sz=8&format=page-element",
+          "count": 8,
+          "sourceIds": [
+            "G27302",
+            "4514254147870",
+            "4514254200148",
+            "4514254200155",
+            "4514254141984",
+            "F69401",
+            "H70501",
+            "4514254200131"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/makeup/?start=24&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "59b386f6b804db106dd9b59fea1cd8e1f9c21888a1397b953f760b6ff3044763"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/?start=24&sz=8&format=page-element",
+          "count": 8,
+          "sourceIds": [
+            "4514254216064",
+            "666001",
+            "H62202",
+            "4514254679074",
+            "4514254089330",
+            "H70201",
+            "G73401",
+            "4514254147887"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/makeup/?start=32&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "32137cc1676f2cf0d371c08ceba490dcd1bcb86778a0bd9a9448377ea846a281"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/?start=32&sz=8&format=page-element",
+          "count": 8,
+          "sourceIds": [
+            "G12501",
+            "4514254121757",
+            "4514254110027",
+            "625601",
+            "G63701",
+            "4514254216071",
+            "4514254131350",
+            "4514254110034"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/makeup/?start=40&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "707de15011cac0680e63d4efe6a0f7f7e795d7b1394b2232d1b057792c387568"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/?start=40&sz=8&format=page-element",
+          "count": 8,
+          "sourceIds": [
+            "4514254147894",
+            "4514254971949",
+            "4514254971932",
+            "G27301",
+            "4514254679081",
+            "4514254225011",
+            "4514254141977",
+            "4514254181966"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/makeup/?start=48&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "d5ee369dd4546e0475d5d963fe4f59b85a750cfcf82d2b730633abd60f143c0c"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/?start=48&sz=8&format=page-element",
+          "count": 8,
+          "sourceIds": [
+            "155301",
+            "G12301",
+            "4514254181522",
+            "H62201",
+            "G63801",
+            "4514254971918",
+            "F69801",
+            "H23001"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/makeup/?start=56&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "1e4919cd5e4468c83b3a23cf898b58b1dd55d43e46fd5b32e389c9a16680871a"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/?start=56&sz=8&format=page-element",
+          "count": 8,
+          "sourceIds": [
+            "4514254995655",
+            "4514254047491",
+            "691301",
+            "H31801",
+            "4514254141991",
+            "4514254996881",
+            "4514254106112",
+            "4514254971895"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/makeup/?start=64&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "78d87d01b53549c90c5d7c873673dd7654fffa9c08aac4e10b5ae4a12a53f626"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/?start=64&sz=8&format=page-element",
+          "count": 8,
+          "sourceIds": [
+            "625501",
+            "F04301",
+            "H70401",
+            "H91901",
+            "4514254162521",
+            "4514254996850",
+            "F69701",
+            "G63601"
+          ],
+          "nextUrls": [
+            "https://www.cledepeau-beaute.com/jp/products/makeup/?start=72&sz=8&format=page-element"
+          ],
+          "viewMoreButtonCount": 1,
+          "htmlSha256": "14b272f6c09583a22659d63ec484c1e47bac98abfc59a28b7b9248de00114b16"
+        },
+        {
+          "url": "https://www.cledepeau-beaute.com/jp/products/makeup/?start=72&sz=8&format=page-element",
+          "count": 6,
+          "sourceIds": [
+            "F69601",
+            "4514254181973",
+            "4514254971925",
+            "4514254125878",
+            "4514254971956",
+            "4514254971901"
+          ],
+          "nextUrls": [],
+          "viewMoreButtonCount": 0,
+          "htmlSha256": "4b4182708b6da09e2baff45e2ad95711557c9193ecec041b96892f8d645221ae"
+        }
+      ]
+    }
+  ],
+  "listings": [
+    {
+      "sourceId": "4514254251171",
+      "name": "クレームコール",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/bodycare/4514254251171.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/bodycare/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/new-arrivals/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/synactif/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-4514254251171-195g"
+      ]
+    },
+    {
+      "sourceId": "F471",
+      "name": "サボンｎ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/cleansermakeupremover/F471.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/cleansermakeupremover/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/synactif/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-f471-100g-refill",
+        "cpb-skincare-f471-100g"
+      ]
+    },
+    {
+      "sourceId": "H083",
+      "name": "クレームｎ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/creams/H083.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/creams/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/synactif/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-h083-40g",
+        "cpb-skincare-h083-40g-refill"
+      ]
+    },
+    {
+      "sourceId": "F472",
+      "name": "ローションイドラタントｎ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/lotions/F472.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/lotions/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/synactif/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-f472-125ml-refill",
+        "cpb-skincare-f472-125ml"
+      ]
+    },
+    {
+      "sourceId": "F475",
+      "name": "イドラタンニュイｎ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/serums/F475.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/moisturizers/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/serums/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/synactif/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-f475-40ml",
+        "cpb-skincare-f475-40ml-refill"
+      ]
+    },
+    {
+      "sourceId": "F473",
+      "name": "イドラタンジュールｎ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/serums/F473.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/moisturizers/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/serums/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/synactif/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-f473-20ml",
+        "cpb-skincare-f473-20ml-refill"
+      ]
+    },
+    {
+      "sourceId": "F474",
+      "name": "イドラタンジュール アンリシｎ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/serums/F474.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/moisturizers/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/serums/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/synactif/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-f474-20g",
+        "cpb-skincare-f474-20g-refill"
+      ]
+    },
+    {
+      "sourceId": "F477",
+      "name": "クレームイユーｎ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/creams/F477.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/creams/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/synactif/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-f477-20g",
+        "cpb-skincare-f477-20g-refill"
+      ]
+    },
+    {
+      "sourceId": "4514254976753",
+      "name": "クレームクーエデコルテｎ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/bodycare/4514254976753.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/bodycare/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/synactif/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-4514254976753-75g"
+      ]
+    },
+    {
+      "sourceId": "4514254030738",
+      "name": "ローズシナクティフ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/bodycare/4514254030738.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/bodycare/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/synactif/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-4514254030738-50ml"
+      ]
+    },
+    {
+      "sourceId": "4514254140185",
+      "name": "マスクイユーｎ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/masks/4514254140185.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/masks/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/synactif/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-4514254140185-7-1g-6-12"
+      ]
+    },
+    {
+      "sourceId": "H727",
+      "name": "エマルションプロテクトゥリス（ジュール）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/moisturizers/H727.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/moisturizers/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/key-radiance-care/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-h727-125ml",
+        "cpb-skincare-h727-125ml-refill",
+        "cpb-skincare-h727-30ml"
+      ]
+    },
+    {
+      "sourceId": "H728",
+      "name": "クレームプロテクトゥリスＲ（ジュール）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/moisturizers/H728.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/moisturizers/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/key-radiance-care/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-h728-50g",
+        "cpb-skincare-h728-50g-refill",
+        "cpb-skincare-h728-12g"
+      ]
+    },
+    {
+      "sourceId": "H729",
+      "name": "エマルションアンタンシヴ（ニュイ）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/moisturizers/H729.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/moisturizers/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/key-radiance-care/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-h729-125ml",
+        "cpb-skincare-h729-125ml-refill",
+        "cpb-skincare-h729-30ml"
+      ]
+    },
+    {
+      "sourceId": "H730",
+      "name": "クレームアンタンシヴＲ（ニュイ）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/moisturizers/H730.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/moisturizers/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/key-radiance-care/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-h730-50g",
+        "cpb-skincare-h730-50g-refill",
+        "cpb-skincare-h730-12g"
+      ]
+    },
+    {
+      "sourceId": "4514254253922",
+      "name": "ローションエサンシエルＡ ＨＯＬＩＤＡＹ ２０２６",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/lotions/4514254253922.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/lotions/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/new-arrivals/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/limited-editions/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/key-radiance-care/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-4514254253922-170ml"
+      ]
+    },
+    {
+      "sourceId": "H725",
+      "name": "ローションエサンシエルＡ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/lotions/H725.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/lotions/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/key-radiance-care/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-h725-170ml",
+        "cpb-skincare-h725-170ml-refill",
+        "cpb-skincare-h725-75ml"
+      ]
+    },
+    {
+      "sourceId": "H726",
+      "name": "ローションエサンシエルＣ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/lotions/H726.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/lotions/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/key-radiance-care/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-h726-170ml",
+        "cpb-skincare-h726-170ml-refill",
+        "cpb-skincare-h726-75ml"
+      ]
+    },
+    {
+      "sourceId": "4514254253915",
+      "name": "ル・セラムⅡ ＨＯＬＩＤＡＹ ２０２６",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/serums/4514254253915.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/serums/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/new-arrivals/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/limited-editions/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/key-radiance-care/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-4514254253915-50ml"
+      ]
+    },
+    {
+      "sourceId": "H386",
+      "name": "ル・セラムⅡ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/serums/H386.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/serums/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/key-radiance-care/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-h386-30ml",
+        "cpb-skincare-h386-50ml",
+        "cpb-skincare-h386-50ml-refill",
+        "cpb-skincare-h386-75ml",
+        "cpb-skincare-h386-75ml-refill"
+      ]
+    },
+    {
+      "sourceId": "J014",
+      "name": "セラムリッサーリッズＳ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/serums/J014.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/serums/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/supreme-age-artisans/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-j014-20g",
+        "cpb-skincare-j014-20g-refill"
+      ]
+    },
+    {
+      "sourceId": "H892",
+      "name": "セラムエクラＳ Ⅱ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/serums/H892.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/serums/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/new-arrivals/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/supreme-age-artisans/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-h892-40ml",
+        "cpb-skincare-h892-40ml-refill"
+      ]
+    },
+    {
+      "sourceId": "G804",
+      "name": "セラムラフェルミサンＳ ｎ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/serums/G804.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/serums/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/supreme-age-artisans/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-g804-40g",
+        "cpb-skincare-g804-40g-refill"
+      ]
+    },
+    {
+      "sourceId": "G612",
+      "name": "セラムコンサントレエクレルシサンｎ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/serums/G612.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/serums/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-g612-40ml",
+        "cpb-skincare-g612-40ml-refill"
+      ]
+    },
+    {
+      "sourceId": "H544",
+      "name": "セラムヴィタリテオープレシュー",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/serums/H544.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/serums/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-h544-40ml",
+        "cpb-skincare-h544-40ml-refill"
+      ]
+    },
+    {
+      "sourceId": "4514254099926",
+      "name": "コレクチュールエサンシエルｎ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/serums/4514254099926.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/serums/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-4514254099926-170ml"
+      ]
+    },
+    {
+      "sourceId": "7475",
+      "name": "ユイルレパラトゥリス",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/serums/7475.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/serums/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/bodycare/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-7475-75ml",
+        "cpb-skincare-7475-75ml-refill"
+      ]
+    },
+    {
+      "sourceId": "4514254020166",
+      "name": "セラムプールレレーブル",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/serums/4514254020166.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/serums/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-4514254020166-15g"
+      ]
+    },
+    {
+      "sourceId": "4514254976685",
+      "name": "イドラタンジュールｎ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/serums/4514254976685.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/serums/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-f473-20ml",
+        "cpb-skincare-f473-20ml-refill"
+      ],
+      "duplicateOf": "F473"
+    },
+    {
+      "sourceId": "6619",
+      "name": "コンサントレイリュミナトゥール",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/masks/6619.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/masks/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-6619-1sets",
+        "cpb-skincare-6619-6sets"
+      ]
+    },
+    {
+      "sourceId": "4514254677780",
+      "name": "マスクエクレルシサン",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/masks/4514254677780.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/masks/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-4514254677780-6"
+      ]
+    },
+    {
+      "sourceId": "4514254952092",
+      "name": "マスクイユー レジェネランＳ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/masks/4514254952092.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/masks/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/supreme-age-artisans/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-4514254952092-15ml-6"
+      ]
+    },
+    {
+      "sourceId": "4514254227497",
+      "name": "ソワンマスクエクラＳ Ⅱ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/masks/4514254227497.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/masks/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-4514254227497-6sets"
+      ]
+    },
+    {
+      "sourceId": "4514254978115",
+      "name": "マスクヴィタリテオープレシュー",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/masks/4514254978115.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/masks/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-4514254978115-75g"
+      ]
+    },
+    {
+      "sourceId": "4514254253939",
+      "name": "クレームイユーＳ ＨＯＬＩＤＡＹ ２０２６",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/creams/4514254253939.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/creams/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/new-arrivals/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/limited-editions/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/supreme-age-artisans/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-4514254253939-15g"
+      ]
+    },
+    {
+      "sourceId": "J066",
+      "name": "クレームレストラトゥリスＳ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/creams/J066.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/creams/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/new-arrivals/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/supreme-age-artisans/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-j066-50g-refill",
+        "cpb-skincare-j066-50g"
+      ]
+    },
+    {
+      "sourceId": "H071",
+      "name": "ラ・クレーム",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/creams/H071.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/creams/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-h071-30g",
+        "cpb-skincare-h071-30g-refill"
+      ]
+    },
+    {
+      "sourceId": "H072",
+      "name": "クレームイユーＳ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/creams/H072.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/creams/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/supreme-age-artisans/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-h072-15g",
+        "cpb-skincare-h072-15g-refill"
+      ]
+    },
+    {
+      "sourceId": "H893",
+      "name": "クレームヴォリュミザントＳ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/creams/H893.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/creams/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/supreme-age-artisans/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-h893-50g",
+        "cpb-skincare-h893-50g-refill"
+      ]
+    },
+    {
+      "sourceId": "4514254993590",
+      "name": "ランジェットデマキアントヴィサージュ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/cleansermakeupremover/4514254993590.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/cleansermakeupremover/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-4514254993590-50"
+      ]
+    },
+    {
+      "sourceId": "4514254133682",
+      "name": "ユイルデマキアントヴィサージュ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/cleansermakeupremover/4514254133682.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/cleansermakeupremover/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-4514254133682-200ml"
+      ]
+    },
+    {
+      "sourceId": "4514254993286",
+      "name": "ムースネトワイアントＣ ｎ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/cleansermakeupremover/4514254993286.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/cleansermakeupremover/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-4514254993286-140g"
+      ]
+    },
+    {
+      "sourceId": "4514254993279",
+      "name": "ムースネトワイアントＡ ｎ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/cleansermakeupremover/4514254993279.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/cleansermakeupremover/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-4514254993279-140g"
+      ]
+    },
+    {
+      "sourceId": "4514254210284",
+      "name": "デマキアンＹＬ Ｍ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/cleansermakeupremover/4514254210284.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/cleansermakeupremover/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-4514254210284-125ml"
+      ]
+    },
+    {
+      "sourceId": "4514254035979",
+      "name": "クレームデマキアント",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/cleansermakeupremover/4514254035979.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/cleansermakeupremover/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-4514254035979-125g"
+      ]
+    },
+    {
+      "sourceId": "4514254993293",
+      "name": "ゴマージュアフィナン",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/cleansermakeupremover/4514254993293.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/cleansermakeupremover/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-4514254993293-100g"
+      ]
+    },
+    {
+      "sourceId": "4514254993255",
+      "name": "オーミセラーデマキアントヴィサージュ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/cleansermakeupremover/4514254993255.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/cleansermakeupremover/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-4514254993255-200ml"
+      ]
+    },
+    {
+      "sourceId": "4514254267899",
+      "name": "クレームドマッサージュｓ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/massage/4514254267899.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/massage/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-4514254267899-100g"
+      ]
+    },
+    {
+      "sourceId": "4514254209769",
+      "name": "クレームプールルコール",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/bodycare/4514254209769.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/bodycare/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-4514254209769-200g"
+      ]
+    },
+    {
+      "sourceId": "F759",
+      "name": "ジェルネトワイアンプールレマン",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/bodycare/F759.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/bodycare/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-f759-50ml"
+      ]
+    },
+    {
+      "sourceId": "4514254672495",
+      "name": "クレームプールレマン",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/bodycare/4514254672495.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/skincare/bodycare/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-4514254672495-75g"
+      ]
+    },
+    {
+      "sourceId": "4514254129333",
+      "name": "クレームＵＶ ｎ",
+      "url": "https://www.cledepeau-beaute.com/jp/products-skincare-facialcare-uv/4514254129333.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products-skincare-facialcare-uv/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-4514254129333-50g"
+      ]
+    },
+    {
+      "sourceId": "764701",
+      "name": "クレームタンテＵＶ",
+      "url": "https://www.cledepeau-beaute.com/jp/products-skincare-facialcare-uv/764701.html?dwvar_764701_color=%E3%82%A2%E3%82%A4%E3%83%9C%E3%83%AA%E3%83%BC&cgid=products-skincare-facialcare-uv",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products-skincare-facialcare-uv/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-764701-30ml"
+      ]
+    },
+    {
+      "sourceId": "G613",
+      "name": "ソワンプロテクトゥールレーブル",
+      "url": "https://www.cledepeau-beaute.com/jp/products/skincare/uvcare/G613.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products-skincare-facialcare-uv/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-g613-4g",
+        "cpb-skincare-g613-4g-refill"
+      ]
+    },
+    {
+      "sourceId": "4514254146194",
+      "name": "エマルションＵＶコールｎ",
+      "url": "https://www.cledepeau-beaute.com/jp/products-skincare-facialcare-uv/4514254146194.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products-skincare-facialcare-uv/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-4514254146194-100ml"
+      ]
+    },
+    {
+      "sourceId": "4514254215197",
+      "name": "ル・コトンⅡ",
+      "url": "https://www.cledepeau-beaute.com/jp/products-skincare-accessory/4514254215197.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products-skincare-accessory/",
+        "https://www.cledepeau-beaute.com/jp/products/skincare/"
+      ],
+      "recordIds": [
+        "cpb-skincare-4514254215197-120"
+      ]
+    },
+    {
+      "sourceId": "4514254253946",
+      "name": "ヴォワールコレクチュールｎ ＨＯＬＩＤＡＹ ２０２６",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/primers/4514254253946.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/explore/new-arrivals/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/explore/limited-editions/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/primers/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-correcting-cream-veil-n-holiday-2026"
+      ]
+    },
+    {
+      "sourceId": "J12101",
+      "name": "ル・レオスールデクラ ＨＯＬＩＤＡＹ ２０２６",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/face-highlighters/J12101.html?dwvar_J12101_color=112&cgid=products-makeup-explore-new-arrivals",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/explore/new-arrivals/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/explore/limited-editions/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/face-highlighters/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-luminizing-face-enhancer-holiday-2026"
+      ]
+    },
+    {
+      "sourceId": "J09101",
+      "name": "オンブルクルールクアドリ ＨＯＬＩＤＡＹ ２０２６",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyeshadow/J09101.html?dwvar_J09101_color=506&cgid=products-makeup-explore-new-arrivals",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/explore/new-arrivals/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/explore/limited-editions/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyeshadow/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-eye-color-quad-holiday-2026"
+      ]
+    },
+    {
+      "sourceId": "J09201",
+      "name": "ルージュアレーブル ＨＯＬＩＤＡＹ ２０２６",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/lips/lipstick/J09201.html?dwvar_J09201_color=528&cgid=products-makeup-explore-new-arrivals",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/explore/new-arrivals/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/explore/limited-editions/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/lips/lipstick/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/lips/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-lipstick-holiday-2026"
+      ]
+    },
+    {
+      "sourceId": "4514254225011",
+      "name": "パフ（プードルトランスパラントｎ Ｍ）（スモール）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254225011.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/explore/new-arrivals/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-translucent-loose-powder-n-m-mini-puff"
+      ]
+    },
+    {
+      "sourceId": "H91901",
+      "name": "プードルトランスパラントｎ Ｍ （スモール）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/face-powders/H91901.html?dwvar_H91901_color=1&cgid=products-makeup-explore-new-arrivals",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/explore/new-arrivals/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/face-powders/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-translucent-loose-powder-n-m-mini"
+      ]
+    },
+    {
+      "sourceId": "F69601",
+      "name": "ルージュアレーブル ブリアン",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/lips/lipstick/F69601.html?dwvar_F69601_color=210&cgid=products-makeup-explore-new-arrivals",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/explore/new-arrivals/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/lips/lipstick/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/lips/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-lipstick-shine"
+      ]
+    },
+    {
+      "sourceId": "H70201",
+      "name": "コレクチュールエクラプールレジュー",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/concealer/H70201.html?dwvar_H70201_color=NO&cgid=products-makeup-face-concealer",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/concealer/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-radiant-corrector-for-eyes"
+      ]
+    },
+    {
+      "sourceId": "G12301",
+      "name": "コレクチュールヴィサージュ ｎ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/concealer/G12301.html?dwvar_G12301_color=NO&cgid=products-makeup-face-concealer",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/concealer/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-concealer-n"
+      ]
+    },
+    {
+      "sourceId": "4514254210802",
+      "name": "アンベリスールデクラ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/primers/4514254210802.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/primers/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-skin-beauty-enhancer"
+      ]
+    },
+    {
+      "sourceId": "4514254212066",
+      "name": "ヴォワールコレクチュールｎ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/primers/4514254212066.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/primers/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-correcting-cream-veil-n"
+      ]
+    },
+    {
+      "sourceId": "4514254106112",
+      "name": "ヴォワールルミヌ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/primers/4514254106112.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/primers/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-brightening-enhancer-veil"
+      ]
+    },
+    {
+      "sourceId": "4514254971901",
+      "name": "ヴォワールマティフィアンリサン",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/primers/4514254971901.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/primers/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-pore-refining-mattifying-veil"
+      ]
+    },
+    {
+      "sourceId": "4514254971895",
+      "name": "ヴォワールイドラタンロングトゥニュ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/primers/4514254971895.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/primers/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-long-lasting-hydrating-veil"
+      ]
+    },
+    {
+      "sourceId": "G27302",
+      "name": "ル・レオスールデクラ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/face-highlighters/G27302.html?dwvar_G27302_color=17&cgid=products-makeup-face-highlighters",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/face-highlighters/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-luminizing-face-enhancer"
+      ]
+    },
+    {
+      "sourceId": "G27301",
+      "name": "ル・レオスールデクラ（レフィル）",
+      "url": "https://www.cledepeau-beaute.com/jp/products-makeup-all/G27301.html?dwvar_G27301_color=17&cgid=products-makeup-face-highlighters",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/face-highlighters/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/refill/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-luminizing-face-enhancer-refill"
+      ]
+    },
+    {
+      "sourceId": "G61901",
+      "name": "タンクッションエクラ ルミヌ（レフィル）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/G61901.html?dwvar_G61901_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB10&cgid=products-makeup-face-refill",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/refill/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-radiant-cushion-dewy-refill"
+      ]
+    },
+    {
+      "sourceId": "4514254147887",
+      "name": "プードルコンパクトエサンシエルｎ（レフィル）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/face-powders/4514254147887.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/refill/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/face-powders/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-pressed-powder-n-refill"
+      ]
+    },
+    {
+      "sourceId": "G12501",
+      "name": "タンクッションエクラ ナチュレル （レフィル）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/G12501.html?dwvar_G12501_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB10&cgid=products-makeup-face-refill",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/refill/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-radiant-cushion-natural-refill"
+      ]
+    },
+    {
+      "sourceId": "155301",
+      "name": "タンナチュレールプードルブラン（レフィル）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/155301.html?dwvar_155301_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB10&cgid=products-makeup-face-refill",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/refill/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-brightening-powder-foundation-refill"
+      ]
+    },
+    {
+      "sourceId": "H62201",
+      "name": "プードルトランスパラントｎ Ｍ（レフィル）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/face-powders/H62201.html?dwvar_H62201_color=1&cgid=products-makeup-face-refill",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/refill/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/face-powders/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-translucent-loose-powder-n-m-refill"
+      ]
+    },
+    {
+      "sourceId": "691301",
+      "name": "ブラッシュデュオプードル（レフィル）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/cheekcolor/691301.html?dwvar_691301_color=101&cgid=products-makeup-face-refill",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/refill/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/cheekcolor/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-powder-blush-duo-refill"
+      ]
+    },
+    {
+      "sourceId": "H31801",
+      "name": "タンプードルエクラⅡ（レフィル）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/H31801.html?dwvar_H31801_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB10&cgid=products-makeup-face-refill",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/refill/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-radiant-powder-foundation-ii-refill"
+      ]
+    },
+    {
+      "sourceId": "H62202",
+      "name": "プードルトランスパラントｎ Ｍ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/face-powders/H62202.html?dwvar_H62202_color=1&cgid=products-makeup-face-powders",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/face-powders/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-translucent-loose-powder-n-m"
+      ]
+    },
+    {
+      "sourceId": "4514254147870",
+      "name": "プードルコンパクトエサンシエルｎ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/face-powders/4514254147870.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/face-powders/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-pressed-powder-n"
+      ]
+    },
+    {
+      "sourceId": "4514254181522",
+      "name": "プードルコンパクトエサンシエルｎ（エレガントスリム）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/face-powders/4514254181522.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/face-powders/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-pressed-powder-n-elegant-slim"
+      ]
+    },
+    {
+      "sourceId": "F76001",
+      "name": "タンクレームエクラｎ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/F76001.html?dwvar_F76001_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB10&cgid=products-makeup-face-foundations",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-radiant-cream-foundation-n"
+      ]
+    },
+    {
+      "sourceId": "F55001",
+      "name": "タンフリュイドエクラ ナチュレル",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/F55001.html?dwvar_F55001_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB10&cgid=products-makeup-face-foundations",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-radiant-fluid-foundation-natural"
+      ]
+    },
+    {
+      "sourceId": "H07901",
+      "name": "ル・フォンドゥタンｎ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/H07901.html?dwvar_H07901_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB10&cgid=products-makeup-face-foundations",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-the-foundation-n"
+      ]
+    },
+    {
+      "sourceId": "F04301",
+      "name": "タンフリュイドエクラ マット",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/F04301.html?dwvar_F04301_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB10&cgid=products-makeup-face-foundations",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/face/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-radiant-fluid-foundation-matte"
+      ]
+    },
+    {
+      "sourceId": "H23201",
+      "name": "オンブルクルールソロ（レフィル）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyeshadow/H23201.html?dwvar_H23201_color=101&cgid=products-makeup-eye-eyeshadow",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyeshadow/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/refill/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-eye-color-solo-refill"
+      ]
+    },
+    {
+      "sourceId": "G73401",
+      "name": "オンブルクルールクアドリ（レフィル）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyeshadow/G73401.html?dwvar_G73401_color=8&cgid=products-makeup-eye-eyeshadow",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyeshadow/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/refill/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-eye-color-quad-refill"
+      ]
+    },
+    {
+      "sourceId": "H70301",
+      "name": "ライナーリキッドアンタンス",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyeliner/H70301.html?dwvar_H70301_color=1&cgid=products-makeup-eye-eyeliner",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyeliner/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-intensifying-liquid-eyeliner"
+      ]
+    },
+    {
+      "sourceId": "H70401",
+      "name": "ライナーリキッドアンタンス ブラシ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyeliner/H70401.html?dwvar_H70401_color=1&cgid=products-makeup-eye-eyeliner",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyeliner/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-intensifying-liquid-eyeliner-brush-refill"
+      ]
+    },
+    {
+      "sourceId": "H70501",
+      "name": "ライナーリキッドアンタンス チップ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyeliner/H70501.html?dwvar_H70501_color=1&cgid=products-makeup-eye-eyeliner",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyeliner/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-intensifying-liquid-eyeliner-tip-refill"
+      ]
+    },
+    {
+      "sourceId": "625501",
+      "name": "スティロアイライナー（カートリッジ）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyeliner/625501.html?dwvar_625501_color=202&cgid=products-makeup-eye-eyeliner",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyeliner/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-eyeliner-pencil-refill"
+      ]
+    },
+    {
+      "sourceId": "666001",
+      "name": "マスカラシルエトフェ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/mascara/666001.html?dwvar_666001_color=1&cgid=products-makeup-eye-mascara",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/mascara/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-perfect-lash-mascara"
+      ]
+    },
+    {
+      "sourceId": "625601",
+      "name": "スティロスルシル（カートリッジ）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyebrow/625601.html?dwvar_625601_color=201&cgid=products-makeup-eye-eyebrow",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyebrow/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-eyebrow-pencil-refill"
+      ]
+    },
+    {
+      "sourceId": "F69401",
+      "name": "ルージュアレーブル",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/lips/lipstick/F69401.html?dwvar_F69401_color=5&cgid=products-makeup-lip-lipstick",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/lips/lipstick/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/lips/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-lipstick"
+      ]
+    },
+    {
+      "sourceId": "E67301",
+      "name": "マニフィカトゥールレーブルｎ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/lips/lipstick/E67301.html?dwvar_E67301_color=1&cgid=products-makeup-lip-lipstick",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/lips/lipstick/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/lips/lipcare/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/lips/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-lip-glorifier-n"
+      ]
+    },
+    {
+      "sourceId": "F69501",
+      "name": "ルージュアレーブル マット",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/lips/lipstick/F69501.html?dwvar_F69501_color=111&cgid=products-makeup-lip-lipstick",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/lips/lipstick/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/lips/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-lipstick-matte"
+      ]
+    },
+    {
+      "sourceId": "H23101",
+      "name": "ル・ルージュプレシュー（レフィル）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/lips/lipstick/H23101.html?dwvar_H23101_color=2&cgid=products-makeup-lip-lipstick",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/lips/lipstick/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/lips/refill/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/lips/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-precious-lipstick-refill"
+      ]
+    },
+    {
+      "sourceId": "H23001",
+      "name": "ル・ルージュプレシュー",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/lips/lipstick/H23001.html?dwvar_H23001_color=2&cgid=products-makeup-lip-lipstick",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/lips/lipstick/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/lips/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-precious-lipstick"
+      ]
+    },
+    {
+      "sourceId": "F69701",
+      "name": "ルージュアレーブル エブルイサン",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/lips/lipstick/F69701.html?dwvar_F69701_color=311&cgid=products-makeup-lip-lipstick",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/lips/lipstick/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/lips/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-lipstick-shimmer"
+      ]
+    },
+    {
+      "sourceId": "F69801",
+      "name": "スティロレーブルｎ（カートリッジ）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/lips/liplinerpencil/F69801.html?dwvar_F69801_color=3&cgid=products-makeup-lip-liplinerpencil",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/lips/liplinerpencil/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/lips/refill/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/lips/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-lip-liner-pencil-n-refill"
+      ]
+    },
+    {
+      "sourceId": "G63601",
+      "name": "ルージュクレーム ブリアン",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/lips/liquidrouge/G63601.html?dwvar_G63601_color=206&cgid=products-makeup-lip-liquidrouge",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/lips/liquidrouge/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/lips/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-cream-rouge-shine"
+      ]
+    },
+    {
+      "sourceId": "G63701",
+      "name": "ルージュクレーム マット",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/lips/liquidrouge/G63701.html?dwvar_G63701_color=103&cgid=products-makeup-lip-liquidrouge",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/lips/liquidrouge/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/lips/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-cream-rouge-matte"
+      ]
+    },
+    {
+      "sourceId": "G63801",
+      "name": "ルージュクレーム エタンスラン",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/lips/liquidrouge/G63801.html?dwvar_G63801_color=303&cgid=products-makeup-lip-liquidrouge",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/lips/liquidrouge/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/lips/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-cream-rouge-sparkles"
+      ]
+    },
+    {
+      "sourceId": "4514254200131",
+      "name": "ケース（タンプードルエクラⅡ）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254200131.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-radiant-powder-ii-case"
+      ]
+    },
+    {
+      "sourceId": "4514254141694",
+      "name": "ケース（オンブルクルールソロ）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254141694.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-eye-color-solo-case"
+      ]
+    },
+    {
+      "sourceId": "4514254141977",
+      "name": "ケース（オンブルクルールクアドリ）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254141977.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-eye-color-quad-case"
+      ]
+    },
+    {
+      "sourceId": "4514254131350",
+      "name": "ケース（タンクッションエクラ ルミヌ）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254131350.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-radiant-cushion-dewy-case"
+      ]
+    },
+    {
+      "sourceId": "4514254110034",
+      "name": "ケース （タンクッションエクラ ナチュレル）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254110034.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-radiant-cushion-natural-case"
+      ]
+    },
+    {
+      "sourceId": "4514254995655",
+      "name": "ホルダー（スティロレーブル）ｎ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254995655.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-lip-liner-pencil-n-holder"
+      ]
+    },
+    {
+      "sourceId": "4514254181966",
+      "name": "ケース（タンナチュレールプードルブラン）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254181966.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-brightening-powder-case"
+      ]
+    },
+    {
+      "sourceId": "4514254216064",
+      "name": "ホルダー（スティロアイライナー）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254216064.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-eyeliner-pencil-holder"
+      ]
+    },
+    {
+      "sourceId": "4514254679074",
+      "name": "ケース（ブラッシュデュオプードル）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254679074.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-powder-blush-duo-case"
+      ]
+    },
+    {
+      "sourceId": "4514254216071",
+      "name": "ホルダー（スティロスルシル）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254216071.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-eyebrow-pencil-holder"
+      ]
+    },
+    {
+      "sourceId": "4514254200148",
+      "name": "スポンジ（タンプードルエクラⅡ）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254200148.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-radiant-powder-ii-sponge"
+      ]
+    },
+    {
+      "sourceId": "4514254200155",
+      "name": "パンソー（タンプードル）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254200155.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-powder-foundation-brush"
+      ]
+    },
+    {
+      "sourceId": "4514254147894",
+      "name": "パフ（プードルコンパクトエサンシエルｎ）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254147894.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-pressed-powder-n-puff"
+      ]
+    },
+    {
+      "sourceId": "4514254141984",
+      "name": "チップ（オンブルクルールクアドリ）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254141984.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-eye-color-quad-tip"
+      ]
+    },
+    {
+      "sourceId": "4514254141991",
+      "name": "チップ＆ブラシ（オンブルクルールクアドリ）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254141991.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-eye-color-quad-tip-brush"
+      ]
+    },
+    {
+      "sourceId": "4514254125878",
+      "name": "ブラシ（ル・レオスールデクラ）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254125878.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-luminizing-face-enhancer-brush"
+      ]
+    },
+    {
+      "sourceId": "4514254121757",
+      "name": "パンソーポルターブル",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254121757.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-portable-foundation-brush"
+      ]
+    },
+    {
+      "sourceId": "4514254110027",
+      "name": "パフ （タンクッションエクラ）ｎ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254110027.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-radiant-cushion-puff-n"
+      ]
+    },
+    {
+      "sourceId": "4514254996881",
+      "name": "パンソー（プードル）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254996881.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-powder-brush"
+      ]
+    },
+    {
+      "sourceId": "4514254996850",
+      "name": "パフ（プードルトランスパラント）ｎ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254996850.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-translucent-loose-powder-n-puff"
+      ]
+    },
+    {
+      "sourceId": "4514254971949",
+      "name": "レポンジュ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254971949.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-makeup-sponge"
+      ]
+    },
+    {
+      "sourceId": "4514254971918",
+      "name": "パンソーＬ（タンフリュイド＆クレーム）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254971918.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-light-coverage-foundation-brush"
+      ]
+    },
+    {
+      "sourceId": "4514254971925",
+      "name": "パンソーＨ（タンフリュイド＆クレーム）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254971925.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-high-coverage-foundation-brush"
+      ]
+    },
+    {
+      "sourceId": "4514254971932",
+      "name": "パンソー（コレクチュール）ｎ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254971932.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-concealer-brush-n"
+      ]
+    },
+    {
+      "sourceId": "4514254971956",
+      "name": "ソワンネトワイヤンパンソー",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254971956.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-brush-cleaner"
+      ]
+    },
+    {
+      "sourceId": "4514254047491",
+      "name": "パンソー（ブラッシュプードル＆クレーム）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254047491.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-cheek-brush"
+      ]
+    },
+    {
+      "sourceId": "4514254162521",
+      "name": "クリームファンデーションスポンジ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254162521.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-cream-foundation-sponges"
+      ]
+    },
+    {
+      "sourceId": "4514254089330",
+      "name": "スポンジ（タンプードルクレームエクラ）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254089330.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-cream-powder-foundation-sponge"
+      ]
+    },
+    {
+      "sourceId": "4514254181973",
+      "name": "スポンジ（タンナチュレールプードルブラン）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254181973.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-brightening-powder-sponge"
+      ]
+    },
+    {
+      "sourceId": "4514254679081",
+      "name": "ブラシ（ブラッシュデュオプードル）",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254679081.html",
+      "categories": [
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/",
+        "https://www.cledepeau-beaute.com/jp/products/makeup/"
+      ],
+      "recordIds": [
+        "cpb-powder-blush-duo-brush"
+      ]
+    }
+  ],
+  "limitations": [
+    "商品總入口 /jp/products/ 目前僅列 11 個 SYNACTIF 相關項目，不是全品牌總數；完整聯集為保養 56 個與彩妝 78 個刊載識別碼。",
+    "分類間有交叉刊載；134 個刊載識別碼、168 筆商品紀錄與可選規格數是不同統計。F473 與其單一規格刊載 4514254976685 有意對應相同兩筆購買紀錄。",
+    "既有 25 筆 CPB 商品完整保留，細部證據沿用先前三份清單；本輪新建 143 筆的所選規格、價格與照片另行核對。",
+    "中文採可核對的臺灣官方系列名稱；日本規格、版本及色號獨立保留。按摩乳霜 s、手部酒精清潔凝膠、SYNACTIF 身體乳霜為明示暫譯，優雅薄型蜜粉餅的日本包裝版名亦為明示翻譯。",
+    "未從識別碼、圖片檔名或網址推算任何新 JAN；原有具明列欄位佐證的 JAN 予以保留。",
+    "日本官方含稅參考價及目錄刊載不保證實體門市售價或庫存；外部品牌圖片已查驗，未宣稱取得轉載授權。"
+  ],
+  "catalogCardCount": 117
+}

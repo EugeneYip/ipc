@@ -683,8 +683,498 @@ const IPC_SERIES_GROUPS=[
     ],
     "basis": "official-product-page-limited-packaging-options",
     "review": "provisional"
+  },
+  {
+    "id": "cpb-skincare-h386",
+    "displayName": "精萃光采激光晶露",
+    "productIds": [
+      "cpb-skincare-h386-30ml",
+      "cpb-skincare-h386-50ml",
+      "cpb-skincare-h386-50ml-refill",
+      "cpb-skincare-h386-75ml",
+      "cpb-skincare-h386-75ml-refill",
+      "cpb-skincare-4514254253915-50ml"
+    ],
+    "basis": "official-product-page-size-refill-and-limited-packaging-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-skincare-h725",
+    "displayName": "精萃光采柔潤保濕修護露II",
+    "productIds": [
+      "cpb-skincare-h725-170ml",
+      "cpb-skincare-h725-170ml-refill",
+      "cpb-skincare-h725-75ml",
+      "cpb-skincare-4514254253922-170ml"
+    ],
+    "basis": "official-product-page-size-refill-and-limited-packaging-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-skincare-h072",
+    "displayName": "塑妍逆齡煥活眼霜",
+    "productIds": [
+      "cpb-skincare-h072-15g",
+      "cpb-skincare-h072-15g-refill",
+      "cpb-skincare-4514254253939-15g"
+    ],
+    "basis": "official-product-page-size-refill-and-limited-packaging-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-skincare-h892",
+    "displayName": "彩虹藻鑽光精華",
+    "productIds": [
+      "cpb-skincare-h892-40ml",
+      "cpb-skincare-h892-40ml-refill"
+    ],
+    "basis": "official-product-page-size-refill-and-limited-packaging-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-skincare-f474",
+    "displayName": "創生‧極致防護乳（潤澤型）",
+    "productIds": [
+      "cpb-skincare-f474-20g",
+      "cpb-skincare-f474-20g-refill"
+    ],
+    "basis": "official-product-page-size-refill-and-limited-packaging-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-skincare-g613",
+    "displayName": "逆齡光采防曬護唇膏",
+    "productIds": [
+      "cpb-skincare-g613-4g",
+      "cpb-skincare-g613-4g-refill"
+    ],
+    "basis": "official-product-page-size-refill-and-limited-packaging-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-skincare-h726",
+    "displayName": "精萃光采淨透保濕修護露II",
+    "productIds": [
+      "cpb-skincare-h726-170ml",
+      "cpb-skincare-h726-170ml-refill",
+      "cpb-skincare-h726-75ml"
+    ],
+    "basis": "official-product-page-size-refill-and-limited-packaging-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-skincare-7475",
+    "displayName": "光采修護菁華油",
+    "productIds": [
+      "cpb-skincare-7475-75ml",
+      "cpb-skincare-7475-75ml-refill"
+    ],
+    "basis": "official-product-page-size-refill-and-limited-packaging-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-skincare-f472",
+    "displayName": "創生‧極致淨白露",
+    "productIds": [
+      "cpb-skincare-f472-125ml-refill",
+      "cpb-skincare-f472-125ml"
+    ],
+    "basis": "official-product-page-size-refill-and-limited-packaging-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-skincare-j014",
+    "displayName": "抗皺逆齡菁萃",
+    "productIds": [
+      "cpb-skincare-j014-20g",
+      "cpb-skincare-j014-20g-refill"
+    ],
+    "basis": "official-product-page-size-refill-and-limited-packaging-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-skincare-f471",
+    "displayName": "創生‧極致洗顏皂",
+    "productIds": [
+      "cpb-skincare-f471-100g-refill",
+      "cpb-skincare-f471-100g"
+    ],
+    "basis": "official-product-page-size-refill-and-limited-packaging-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-skincare-h893",
+    "displayName": "塑妍逆齡彈潤乳霜",
+    "productIds": [
+      "cpb-skincare-h893-50g",
+      "cpb-skincare-h893-50g-refill"
+    ],
+    "basis": "official-product-page-size-refill-and-limited-packaging-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-skincare-h728",
+    "displayName": "精萃光采防護精華霜II",
+    "productIds": [
+      "cpb-skincare-h728-50g",
+      "cpb-skincare-h728-50g-refill",
+      "cpb-skincare-h728-12g"
+    ],
+    "basis": "official-product-page-size-refill-and-limited-packaging-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-skincare-f477",
+    "displayName": "創生‧極致修護眼霜",
+    "productIds": [
+      "cpb-skincare-f477-20g",
+      "cpb-skincare-f477-20g-refill"
+    ],
+    "basis": "official-product-page-size-refill-and-limited-packaging-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-skincare-h083",
+    "displayName": "創生‧極致乳霜",
+    "productIds": [
+      "cpb-skincare-h083-40g",
+      "cpb-skincare-h083-40g-refill"
+    ],
+    "basis": "official-product-page-size-refill-and-limited-packaging-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-skincare-h730",
+    "displayName": "精萃光采修護精華霜II",
+    "productIds": [
+      "cpb-skincare-h730-50g",
+      "cpb-skincare-h730-50g-refill",
+      "cpb-skincare-h730-12g"
+    ],
+    "basis": "official-product-page-size-refill-and-limited-packaging-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-skincare-j066",
+    "displayName": "塑妍逆引再生乳霜",
+    "productIds": [
+      "cpb-skincare-j066-50g-refill",
+      "cpb-skincare-j066-50g"
+    ],
+    "basis": "official-product-page-size-refill-and-limited-packaging-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-skincare-h071",
+    "displayName": "精質乳霜",
+    "productIds": [
+      "cpb-skincare-h071-30g",
+      "cpb-skincare-h071-30g-refill"
+    ],
+    "basis": "official-product-page-size-refill-and-limited-packaging-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-skincare-f475",
+    "displayName": "創生‧極致夜間精華乳",
+    "productIds": [
+      "cpb-skincare-f475-40ml",
+      "cpb-skincare-f475-40ml-refill"
+    ],
+    "basis": "official-product-page-size-refill-and-limited-packaging-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-skincare-h729",
+    "displayName": "精萃光采修護精華乳II",
+    "productIds": [
+      "cpb-skincare-h729-125ml",
+      "cpb-skincare-h729-125ml-refill",
+      "cpb-skincare-h729-30ml"
+    ],
+    "basis": "official-product-page-size-refill-and-limited-packaging-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-skincare-h727",
+    "displayName": "精萃光采防護精華乳II",
+    "productIds": [
+      "cpb-skincare-h727-125ml",
+      "cpb-skincare-h727-125ml-refill",
+      "cpb-skincare-h727-30ml"
+    ],
+    "basis": "official-product-page-size-refill-and-limited-packaging-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-skincare-6619",
+    "displayName": "激光甦活修護組",
+    "productIds": [
+      "cpb-skincare-6619-1sets",
+      "cpb-skincare-6619-6sets"
+    ],
+    "basis": "official-product-page-size-refill-and-limited-packaging-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-skincare-g612",
+    "displayName": "激光鑽白菁萃",
+    "productIds": [
+      "cpb-skincare-g612-40ml",
+      "cpb-skincare-g612-40ml-refill"
+    ],
+    "basis": "official-product-page-size-refill-and-limited-packaging-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-skincare-g804",
+    "displayName": "塑妍逆引煥活菁萃",
+    "productIds": [
+      "cpb-skincare-g804-40g",
+      "cpb-skincare-g804-40g-refill"
+    ],
+    "basis": "official-product-page-size-refill-and-limited-packaging-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-skincare-h544",
+    "displayName": "24K黃金精華",
+    "productIds": [
+      "cpb-skincare-h544-40ml",
+      "cpb-skincare-h544-40ml-refill"
+    ],
+    "basis": "official-product-page-size-refill-and-limited-packaging-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-skincare-f473",
+    "displayName": "創生‧極致防護乳（調理型）",
+    "productIds": [
+      "cpb-skincare-f473-20ml",
+      "cpb-skincare-f473-20ml-refill"
+    ],
+    "basis": "official-product-page-size-refill-and-limited-packaging-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-luminizing-face-enhancer-family",
+    "displayName": "精質光耀幻妍餅",
+    "productIds": [
+      "cpb-luminizing-face-enhancer",
+      "cpb-luminizing-face-enhancer-refill",
+      "cpb-luminizing-face-enhancer-holiday-2026"
+    ],
+    "basis": "official-product-page-refill-and-limited-packaging-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-translucent-loose-powder-n-m-family",
+    "displayName": "光采柔焦蜜粉",
+    "productIds": [
+      "cpb-translucent-loose-powder-n-m",
+      "cpb-translucent-loose-powder-n-m-mini",
+      "cpb-translucent-loose-powder-n-m-refill"
+    ],
+    "basis": "official-product-page-size-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-pressed-powder-n-family",
+    "displayName": "光采蜜粉餅",
+    "productIds": [
+      "cpb-pressed-powder-n",
+      "cpb-pressed-powder-n-refill",
+      "cpb-pressed-powder-n-elegant-slim"
+    ],
+    "basis": "official-product-page-refill-and-packaging-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-lipstick-family",
+    "displayName": "奢潤唇膏 經典",
+    "productIds": [
+      "cpb-lipstick",
+      "cpb-lipstick-holiday-2026"
+    ],
+    "basis": "official-product-page-limited-packaging-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-precious-lipstick-family",
+    "displayName": "精質光耀唇膏",
+    "productIds": [
+      "cpb-precious-lipstick",
+      "cpb-precious-lipstick-refill"
+    ],
+    "basis": "official-product-page-refill-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-intensifying-liquid-eyeliner-family",
+    "displayName": "完美訂製眼線液",
+    "productIds": [
+      "cpb-intensifying-liquid-eyeliner",
+      "cpb-intensifying-liquid-eyeliner-brush-refill",
+      "cpb-intensifying-liquid-eyeliner-tip-refill"
+    ],
+    "basis": "official-product-page-refill-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-eye-color-quad-family",
+    "displayName": "星鑽光采四色眼影",
+    "productIds": [
+      "cpb-eye-color-quad-refill",
+      "cpb-eye-color-quad-holiday-2026"
+    ],
+    "basis": "official-product-page-refill-and-limited-packaging-options",
+    "review": "provisional"
+  },
+  {
+    "id": "cpb-translucent-loose-powder-puff-family",
+    "displayName": "光采蜜粉撲",
+    "productIds": [
+      "cpb-translucent-loose-powder-n-puff",
+      "cpb-translucent-loose-powder-n-m-mini-puff"
+    ],
+    "basis": "official-taiwan-product-page-size-options-and-japanese-separate-skus",
+    "review": "provisional"
   }
 ];
+/* Official packaging guidance. Required accessories and complete-product alternatives remain separate purchases. */
+const IPC_PURCHASE_GUIDES={
+  "cpb-eye-color-solo-refill": {
+    "requiredIds": [
+      "cpb-eye-color-solo-case"
+    ],
+    "note": "此為單色眼影補充蕊。首次購買且尚無專用盒時，需另購專用盒。",
+    "sources": [
+      "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyeshadow/H23201.html",
+      "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254141694.html"
+    ]
+  },
+  "cpb-eye-color-quad-refill": {
+    "requiredIds": [
+      "cpb-eye-color-quad-case"
+    ],
+    "note": "此為四色眼影補充蕊。首次購買且尚無適用盒時，需另購專用盒；盒內已附眼影棒及眼影棒／刷具，替換工具可按需要另購。",
+    "sources": [
+      "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyeshadow/G73401.html",
+      "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254141977.html"
+    ]
+  },
+  "cpb-eyebrow-pencil-refill": {
+    "requiredIds": [
+      "cpb-eyebrow-pencil-holder"
+    ],
+    "note": "此為眉筆補充蕊。尚無專用筆管時需另購；筆管已附眉刷。",
+    "sources": [
+      "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyebrow/625601.html",
+      "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254216071.html"
+    ]
+  },
+  "cpb-eyeliner-pencil-refill": {
+    "requiredIds": [
+      "cpb-eyeliner-pencil-holder"
+    ],
+    "note": "此為眼線筆補充蕊。尚無專用筆管時需另購；筆管已附眼線暈染頭。",
+    "sources": [
+      "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyeliner/625501.html",
+      "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254216064.html"
+    ]
+  },
+  "cpb-powder-blush-duo-refill": {
+    "requiredIds": [
+      "cpb-powder-blush-duo-case"
+    ],
+    "note": "此為腮紅補充蕊。尚無專用粉盒時需另購；粉盒已附小刷，無須再為首次購買加買替換小刷。",
+    "sources": [
+      "https://www.cledepeau-beaute.com/jp/products/makeup/face/cheekcolor/691301.html",
+      "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254679074.html"
+    ]
+  },
+  "cpb-lip-liner-pencil-n-refill": {
+    "requiredIds": [
+      "cpb-lip-liner-pencil-n-holder"
+    ],
+    "note": "此為唇線筆補充蕊。尚無專用筆管時需另購；筆管已附唇刷。",
+    "sources": [
+      "https://www.cledepeau-beaute.com/jp/products/makeup/lips/liplinerpencil/F69801.html",
+      "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254995655.html"
+    ]
+  },
+  "cpb-luminizing-face-enhancer-refill": {
+    "alternativeIds": [
+      "cpb-luminizing-face-enhancer"
+    ],
+    "note": "補充蕊需放入同系列本體粉盒。若尚無適用粉盒，可選含盒正裝；替換刷不含粉盒。",
+    "sources": [
+      "https://www.cledepeau-beaute.com/jp/products-makeup-all/G27301.html",
+      "https://www.cledepeau-beaute.com/jp/products/makeup/face/face-highlighters/G27302.html"
+    ]
+  },
+  "cpb-translucent-loose-powder-n-m-refill": {
+    "alternativeIds": [
+      "cpb-translucent-loose-powder-n-m",
+      "cpb-translucent-loose-powder-n-m-mini"
+    ],
+    "note": "補充蕊不含粉撲與網篩，需沿用同系列本體容器。尚無容器時可選正裝或迷你版；兩款替換粉撲的尺寸分別對應各自粉盒。",
+    "sources": [
+      "https://www.cledepeau-beaute.com/jp/products/makeup/face/face-powders/H62201.html",
+      "https://www.cledepeau-beaute.com/jp/products/makeup/face/face-powders/H62202.html",
+      "https://www.cledepeau-beaute.com/jp/products/makeup/face/face-powders/H91901.html"
+    ]
+  },
+  "cpb-pressed-powder-n-refill": {
+    "alternativeIds": [
+      "cpb-pressed-powder-n",
+      "cpb-pressed-powder-n-elegant-slim"
+    ],
+    "note": "補充蕊需沿用同系列粉盒。尚無適用粉盒時，可選標準盒裝或優雅薄型版。",
+    "sources": [
+      "https://www.cledepeau-beaute.com/jp/products/makeup/face/face-powders/4514254147887.html",
+      "https://www.cledepeau-beaute.com/jp/products/makeup/face/face-powders/4514254147870.html",
+      "https://www.cledepeau-beaute.com/jp/products/makeup/face/face-powders/4514254181522.html"
+    ]
+  },
+  "cpb-precious-lipstick-refill": {
+    "alternativeIds": [
+      "cpb-precious-lipstick"
+    ],
+    "note": "補充蕊需沿用同系列專用筆管。官網未列獨立空筆管；首次購買可選完整正裝。",
+    "sources": [
+      "https://www.cledepeau-beaute.com/jp/products/makeup/lips/lipstick/H23101.html",
+      "https://www.cledepeau-beaute.com/jp/products/makeup/lips/lipstick/H23001.html"
+    ]
+  },
+  "cpb-intensifying-liquid-eyeliner-brush-refill": {
+    "alternativeIds": [
+      "cpb-intensifying-liquid-eyeliner"
+    ],
+    "note": "此為雙頭眼線液其中一端的 0.4 mL 補充裝，需沿用同系列雙頭本體。首次購買可選 0.8 mL 完整正裝；眼線筆的另售筆管不適用。",
+    "sources": [
+      "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyeliner/H70401.html",
+      "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyeliner/H70301.html"
+    ]
+  },
+  "cpb-intensifying-liquid-eyeliner-tip-refill": {
+    "alternativeIds": [
+      "cpb-intensifying-liquid-eyeliner"
+    ],
+    "note": "此為雙頭眼線液其中一端的 0.4 mL 補充裝，需沿用同系列雙頭本體。首次購買可選 0.8 mL 完整正裝；眼線筆的另售筆管不適用。",
+    "sources": [
+      "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyeliner/H70501.html",
+      "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyeliner/H70301.html"
+    ]
+  },
+  "cpb-eye-color-quad-holiday-2026": {
+    "note": "此限定眼影已含限定粉盒與工具，可直接使用；首次購買無須另加一般空盒。",
+    "sources": [
+      "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyeshadow/J09101.html",
+      "https://www.shiseido.co.jp/sw/onlinestore/products/J09101.html?event_modal=01&sweb_shohin_cd=4514254251997"
+    ]
+  }
+};
 function createCatalogMetadata(products,groups=IPC_SERIES_GROUPS){
  const byId=new Map(products.map(p=>[p.id,p])), membership=new Map(), families=new Map(), variants=new Map(), records=new Map();
  if(byId.size!==products.length)throw Error('Duplicate catalog ID');
