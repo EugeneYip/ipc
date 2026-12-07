@@ -32,8 +32,44 @@ const st=JSON.parse(fs.readFileSync('docs/fancl-sensitive-toiro-inventory.json',
 
 const cpb=JSON.parse(fs.readFileSync('docs/cpb-primer-inventory.json','utf8'));assert.equal(cpb.entries.length,cpb.reportedTotal);assert.equal(cpb.pageCount,1);assert.equal(p.filter(x=>x.brand==='Clé de Peau Beauté'&&x.subtype==='妝前乳').length,6);for(const e of cpb.entries){const x=p.find(q=>q.id===e.id);assert.ok(x&&x.url===e.url&&x.brand===cpb.brand);assert.equal(x.jan,e.jan);assert.equal(x.janSource,e.janSource);assert.equal(x.images[0],e.officialPhoto);assert.equal(x.subtype,'妝前乳');assert.match(x.url,/^https:\/\/www\.cledepeau-beaute\.com\/jp\/products\/makeup\/face\/primers\//);assert.ok(x.aliases.includes('隔離'));}assert.ok(!p.some(x=>x.id.startsWith('fancl-men-')));
 
-const cf=JSON.parse(fs.readFileSync('docs/cpb-foundation-inventory.json','utf8'));assert.equal(cf.reportedTotal,9);assert.equal(cf.visibleFirstBatch,8);const complete=cf.entries.filter(e=>e.status==='cataloged');assert.equal(complete.length,6);for(const e of complete){const x=p.find(q=>q.id===e.id);assert.ok(x&&x.url===e.url&&x.brand===cf.brand);assert.equal(x.shades.length,e.shadeCount);assert.equal(x.shades.length,e.shadeCount);assert.equal(x.images.length,1);for(const v of e.shades){const y=x.shades.find(z=>z.code===v.code);assert.ok(y&&y.name===v.officialLabel&&y.image===v.image&&y.url===v.source&&!y.jan);assert.equal(y.imageType,v.imageType||'swatch');}assert.equal(new Set(x.shades.map(z=>z.image)).size,e.shadeCount);}
+const cf=JSON.parse(fs.readFileSync('docs/cpb-foundation-inventory.json','utf8'));assert.equal(cf.reportedTotal,9);assert.equal(cf.visibleFirstBatch,8);const complete=cf.entries.filter(e=>e.status==='cataloged');assert.equal(complete.length,9);for(const e of complete){const x=p.find(q=>q.id===e.id);assert.ok(x&&x.url===e.url&&x.brand===cf.brand);assert.equal(x.shades.length,e.shadeCount);assert.equal(x.images.length,1);for(const v of e.shades){const y=x.shades.find(z=>z.code===v.code);assert.ok(y&&y.name===v.officialLabel&&y.image===v.image&&y.url===v.source&&!y.jan);assert.equal(y.imageType,v.imageType||'swatch');}assert.equal(new Set(x.shades.map(z=>z.image)).size,e.shadeCount);}
 
 assert.equal(cf.accessories.length,8);for(const e of cf.accessories){const x=p.find(q=>q.id===e.id);assert.ok(x&&x.url===e.url&&x.price===e.price&&x.images[0]===e.image);assert.deepEqual(Array.from(x.compatibleWith),e.compatibleWith);}const dewy=p.find(x=>x.id==='cpb-radiant-cushion-dewy-refill'),natural=p.find(x=>x.id==='cpb-radiant-cushion-natural-refill');assert.equal(dewy.package,'refill');assert.equal(natural.package,'refill');assert.equal(dewy.price+p.find(x=>x.id==='cpb-radiant-cushion-dewy-case').price,11550);assert.equal(natural.price+p.find(x=>x.id==='cpb-radiant-cushion-natural-case').price,11550);assert.ok(!p.find(x=>x.id==='cpb-radiant-cushion-dewy-case').compatibleWith.includes(natural.id));assert.ok(!p.find(x=>x.id==='cpb-radiant-cushion-natural-case').compatibleWith.includes(dewy.id));
 
 const powderII=p.find(x=>x.id==='cpb-radiant-powder-foundation-ii-refill'),blanc=p.find(x=>x.id==='cpb-brightening-powder-foundation-refill');assert.equal(powderII.price+3300+550,14850);assert.equal(blanc.price+3300+550,14300);assert.equal(blanc.regulatoryClass,'JP-quasi-drug');assert.ok(blanc.shades.every(x=>x.imageType==='refill'));assert.deepEqual(Array.from(p.find(x=>x.id==='cpb-powder-foundation-brush').compatibleWith),[powderII.id,blanc.id]);
+
+// Reconcile every page of the official CPB directory, including its cross-listed concealer.
+assert.equal(cf.reconciliationStatus,'complete');
+assert.equal(cf.pageCount,2);
+assert.equal(cf.pagination.length,cf.pageCount);
+assert.equal(cf.hasMore,false);
+assert.equal(cf.pagination[0].count,cf.visibleFirstBatch);
+assert.equal(cf.pagination[0].nextUrl,cf.pagination[1].url);
+assert.equal(cf.pagination[1].start,8);
+assert.equal(cf.pagination[1].hasMore,false);
+assert.deepEqual(cf.pagination[1].sourceIds,['F04301']);
+const listedCpbIds=cf.pagination.flatMap(page=>{assert.equal(page.sourceIds.length,page.count);return page.sourceIds});
+assert.equal(listedCpbIds.length,cf.reportedTotal);
+assert.equal(new Set(listedCpbIds).size,cf.reportedTotal);
+assert.deepEqual([...listedCpbIds].sort(),cf.entries.map(e=>e.sourceId).sort());
+assert.equal(complete.filter(e=>p.find(x=>x.id===e.id).category==='底妝').length,8);
+assert.equal(complete.filter(e=>p.find(x=>x.id===e.id).category==='遮瑕').length,1);
+for(const e of complete)for(const shade of e.shades){
+ const u=new URL(shade.source);
+ assert.equal(u.origin,'https://www.cledepeau-beaute.com');
+ assert.equal(u.searchParams.get('pid'),e.sourceId);
+ assert.equal(u.searchParams.get(`dwvar_${e.sourceId}_color`),e.sourceId==='H70201'?shade.code:shade.officialLabel);
+}
+for(const sourceId of ['H07901','F04301','H70201']){
+ const e=complete.find(x=>x.sourceId===sourceId),x=p.find(x=>x.id===e.id);
+ assert.equal(new URL(e.taiwanNameSource).hostname,'www.cledepeau-beaute.com.tw');
+ assert.equal(x.price,e.price);
+ assert.equal(x.volume,e.volume);
+ assert.equal(x.name,e.name);
+ assert.equal(x.category,e.category);
+ assert.equal(x.subtype,e.subtype);
+ assert.equal(x.images[0],e.officialRepresentativePhoto);
+ assert.ok(!x.jan&&x.shades.every(shade=>!shade.jan));
+}
+assert.ok(!p.find(x=>x.id==='cpb-radiant-corrector-for-eyes').spf);
+console.log('CPB directory reconciled: 9 identities across 2 batches; 8 foundations and 1 eye concealer');

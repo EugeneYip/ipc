@@ -4,11 +4,19 @@ Interactive product catalog
 # IPC｜日本彩妝與保養
 Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese interface, Japanese product names and yen prices.
 
-**Website:** https://eugeneyip.github.io/ipc/
+**Website:** https://ipc.bellafoxy.com
+
+## v2.8.0 | 2026-12-07
+
+- Added The Foundation n, Radiant Fluid Foundation Matte, and Radiant Corrector for Eyes: **351 records, 230 series cards, 373 official shade labels, 632 selectable variants, 26 brands, and 107 corroborated JANs**.
+- CPB Japan foundation directory reconciled **9/9 across two batches**: eight foundation families and one cross-listed eye concealer. Followed the official load-more URL to confirm Matte as the ninth entry. This is category-level coverage, not full-brand coverage.
+- All 19 new shades have individually checked official swatch images and variant links. Taiwan official names verified separately; Japanese shade identities retained. No JAN inferred from URLs or image filenames. All previous 348 records preserved.
+- Selected-shade official links are now visible even when a JAN is unavailable, and update when the shade changes. The eye concealer remains in the concealer category.
+- Data and logic checks passed locally. Chromium and WebKit smoke tests are required on the development branch before advancing main. [Release checks](https://github.com/EugeneYip/ipc/actions/workflows/quality.yml). [Official-source inventory](docs/cpb-foundation-inventory.json).
 
 ## v2.7.9 — 2026-12-07
 
-- CPB powder refills and five accessories: 348 records, 227 cards, 354 shades, 613 variants. Correct refill-image labeling, compatibility, and synchronized deep-link browser checks. Branch CI pending.
+- CPB powder refills and five accessories: 348 records, 227 cards, 354 shades, 613 variants. Correct refill-image labeling, compatibility, and synchronized deep-link browser checks. Branch and main quality checks passed; Pages deployment succeeded.
 
 ## v2.7.8 — 2026-12-07
 
@@ -163,7 +171,7 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 - Source product images are external references, not copied into the repository. Names/translations are descriptive; trademarks and photos remain their owners' property. Not affiliated with brands; no stock or price guarantees. Confirm external display permissions before commercial use.
 
 ## Deploy
-In repository Settings → Pages, select **Deploy from a branch**, branch **main**, folder **/ (root)**, Save. The repository contains .nojekyll and index.html. No custom domain, secret, dependency, or build required. GitHub App connection does not expose a Pages settings write endpoint. Verify Pages deployment and visit the published URL after activation.
+In repository Settings → Pages, select **Deploy from a branch**, branch **main**, folder **/ (root)**, Save. The repository contains .nojekyll and index.html. The existing custom domain is `ipc.bellafoxy.com`; preserve `CNAME`. No secret, dependency, or build is required for the static site. GitHub App connection does not expose a Pages settings write endpoint. Verify Pages deployment and visit the published URL after activation.
 
 ## Develop
 Run `python3 -m http.server 8000` from repository root. Open http://localhost:8000. Run `node tests/validate.cjs` for schema validation, `node --check app.js` for syntax. Browser manual checks: 390px mobile and desktop; filters; product detail; shade, favorites; cart quantities; purchased status; budget; reload; TXT export; offline shell; remote image failure. Actual iOS/Safari and live external image delivery still require verification.

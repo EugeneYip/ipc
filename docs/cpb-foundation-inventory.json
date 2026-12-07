@@ -4,8 +4,8 @@
   "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/",
   "reportedTotal": 9,
   "visibleFirstBatch": 8,
-  "hasMore": true,
-  "scope": "Japanese foundation listing; cross-category concealer counts once. Full reconciliation pending.",
+  "hasMore": false,
+  "scope": "Japanese foundation directory reconciled across its initial 8 entries and the official load-more response containing F04301. All 9 identities are cataloged: 8 foundation families and 1 cross-listed eye concealer. Not full-brand coverage.",
   "entries": [
     {
       "sourceId": "F76001",
@@ -128,7 +128,7 @@
       "shadeCount": 7,
       "price": 35200,
       "volume": "30 g",
-      "status": "pending",
+      "status": "cataloged",
       "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/H07901.html",
       "spf": "SPF25 PA++",
       "officialShadeLabels": [
@@ -140,10 +140,67 @@
         "ピンクオークル10",
         "ベージュオークル20"
       ],
-      "officialRepresentativePhoto": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw6dfaadcd/products/images/product-detail-H07901-4514254169476_1.png?sh=640&sm=fit&sw=800",
+      "officialRepresentativePhoto": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw6dfaadcd/products/images/product-detail-H07901-4514254169476_1.png?sw=800&sh=640&sm=fit",
       "evidenceChecked": "2026-12-07",
-      "remaining": "Individual shade images and variant links; Taiwan official name confirmation; JAN cross-check",
-      "packagingNote": "From 2024-01-21 sustainable packaging includes spatula; older stock may include stand and spatula."
+      "packagingNote": "From 2024-01-21 sustainable packaging includes spatula; older stock may include stand and spatula.",
+      "id": "cpb-the-foundation-n",
+      "category": "底妝",
+      "subtype": "粉霜",
+      "taiwanNameSource": "https://www.cledepeau-beaute.com.tw/%E7%B2%BE%E8%B3%AA%E5%85%89%E9%87%87%E7%B2%89%E5%BA%95%E4%B9%B3%E9%9C%9C-A18701_tw.html",
+      "janStatus": "unverified; no JAN inferred from image filenames or product links",
+      "imageEvidence": "All individual official shade images were opened and inspected as product swatches, not on-skin application photos.",
+      "shades": [
+        {
+          "code": "O00",
+          "officialLabel": "オークル00",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?pid=H07901&dwvar_H07901_color=%e3%82%aa%e3%83%bc%e3%82%af%e3%83%ab00",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw4eebdaa5/products/images/product-detail-H07901-4514254169476_3.png?sw=800&sh=640&sm=fit",
+          "imageType": "swatch"
+        },
+        {
+          "code": "O10",
+          "officialLabel": "オークル10",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?pid=H07901&dwvar_H07901_color=%e3%82%aa%e3%83%bc%e3%82%af%e3%83%ab10",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwd80fe91f/products/images/product-detail-H07901-4514254169483_3.png?sw=800&sh=640&sm=fit",
+          "imageType": "swatch"
+        },
+        {
+          "code": "O20",
+          "officialLabel": "オークル20",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?pid=H07901&dwvar_H07901_color=%e3%82%aa%e3%83%bc%e3%82%af%e3%83%ab20",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw43bd95c8/products/images/product-detail-H07901-4514254169490_3.png?sw=800&sh=640&sm=fit",
+          "imageType": "swatch"
+        },
+        {
+          "code": "O30",
+          "officialLabel": "オークル30",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?pid=H07901&dwvar_H07901_color=%e3%82%aa%e3%83%bc%e3%82%af%e3%83%ab30",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwc2da0a11/products/images/product-detail-H07901-4514254170038_3.png?sw=800&sh=640&sm=fit",
+          "imageType": "swatch"
+        },
+        {
+          "code": "PO00",
+          "officialLabel": "ピンクオークル00",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?pid=H07901&dwvar_H07901_color=%e3%83%94%e3%83%b3%e3%82%af%e3%82%aa%e3%83%bc%e3%82%af%e3%83%ab00",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw19095b47/products/images/product-detail-H07901-4514254170045_3.png?sw=800&sh=640&sm=fit",
+          "imageType": "swatch"
+        },
+        {
+          "code": "PO10",
+          "officialLabel": "ピンクオークル10",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?pid=H07901&dwvar_H07901_color=%e3%83%94%e3%83%b3%e3%82%af%e3%82%aa%e3%83%bc%e3%82%af%e3%83%ab10",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw0d857c56/products/images/product-detail-H07901-4514254170069_3.png?sw=800&sh=640&sm=fit",
+          "imageType": "swatch"
+        },
+        {
+          "code": "BO20",
+          "officialLabel": "ベージュオークル20",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?pid=H07901&dwvar_H07901_color=%e3%83%99%e3%83%bc%e3%82%b8%e3%83%a5%e3%82%aa%e3%83%bc%e3%82%af%e3%83%ab20",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwa434f2d7/products/images/product-detail-H07901-4514254170052_3.png?sw=800&sh=640&sm=fit",
+          "imageType": "swatch"
+        }
+      ],
+      "listingBatch": 1
     },
     {
       "sourceId": "G61901",
@@ -197,13 +254,12 @@
     {
       "sourceId": "H70201",
       "jp": "コレクチュールエクラプールレジュー",
-      "name": "眼部液態遮瑕筆（暫譯）",
+      "name": "光采飾妍筆",
       "shadeCount": 4,
       "price": 6600,
       "volume": "2.5 g",
-      "status": "pending",
+      "status": "cataloged",
       "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/concealer/H70201.html",
-      "spf": null,
       "officialShadeLabels": [
         "LO - ライトオークル",
         "NO - ナチュラルオークル",
@@ -212,7 +268,43 @@
       ],
       "officialRepresentativePhoto": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwc8de7b3e/products/images/product-detail-H70201-4514254227473_1.png?sh=640&sm=fit&sw=800",
       "evidenceChecked": "2026-12-07",
-      "remaining": "Individual shade images and variant links; Taiwan official name confirmation; JAN cross-check"
+      "id": "cpb-radiant-corrector-for-eyes",
+      "category": "遮瑕",
+      "subtype": "遮瑕液",
+      "taiwanNameSource": "https://www.cledepeau-beaute.com.tw/光采飾妍筆-A22407_tw.html",
+      "janStatus": "unverified; no JAN inferred from image filenames or product links",
+      "imageEvidence": "All individual official shade images were opened and inspected as product swatches, not on-skin application photos.",
+      "shades": [
+        {
+          "code": "LO",
+          "officialLabel": "LO - ライトオークル",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_H70201_color=LO&pid=H70201",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw3ca779a0/products/images/product-detail-H70201-4514254227459_2.png?sh=640&sm=fit&sw=800",
+          "imageType": "swatch"
+        },
+        {
+          "code": "NO",
+          "officialLabel": "NO - ナチュラルオークル",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_H70201_color=NO&pid=H70201",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw4c9947d4/products/images/product-detail-H70201-4514254227473_2.png?sh=640&sm=fit&sw=800",
+          "imageType": "swatch"
+        },
+        {
+          "code": "PO",
+          "officialLabel": "PO - ピンクオークル",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_H70201_color=PO&pid=H70201",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw6d98f70a/products/images/product-detail-H70201-4514254227466_2.png?sh=640&sm=fit&sw=800",
+          "imageType": "swatch"
+        },
+        {
+          "code": "M",
+          "officialLabel": "M - モカ",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_H70201_color=M&pid=H70201",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwdca690f0/products/images/product-detail-H70201-4514254226728_2.png?sh=640&sm=fit&sw=800",
+          "imageType": "swatch"
+        }
+      ],
+      "listingBatch": 1
     },
     {
       "sourceId": "G12501",
@@ -378,7 +470,7 @@
       "jp": "タンフリュイドエクラ マット",
       "name": "恆霧光潤粉凝露",
       "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/F04301.html",
-      "status": "candidate-ninth-membership-unconfirmed",
+      "status": "cataloged",
       "price": 14850,
       "volume": "35 mL",
       "spf": "SPF20 PA+++",
@@ -395,7 +487,71 @@
       ],
       "officialRepresentativePhoto": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw998dfdf1/products/images/product-detail-A16203-16249_JJA_1.png?sh=640&sm=fit&sw=800",
       "evidenceChecked": "2026-12-07",
-      "remaining": "Individual shade images and variant links; Taiwan official name confirmation; JAN cross-check"
+      "id": "cpb-radiant-fluid-foundation-matte",
+      "category": "底妝",
+      "subtype": "粉底液",
+      "taiwanNameSource": "https://www.cledepeau-beaute.com.tw/%E6%81%86%E9%9C%A7%E5%85%89%E6%BD%A4%E7%B2%89%E5%87%9D%E9%9C%B2-A16203_JRA_tw.html",
+      "janStatus": "unverified; no JAN inferred from image filenames or product links",
+      "imageEvidence": "All individual official shade images were opened and inspected as product swatches, not on-skin application photos.",
+      "shades": [
+        {
+          "code": "O00",
+          "officialLabel": "オークル00",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_F04301_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB00&pid=F04301",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw94df2300/products/images/product-detail-A16203-16248_AFA_2.png?sh=640&sm=fit&sw=800",
+          "imageType": "swatch"
+        },
+        {
+          "code": "O10",
+          "officialLabel": "オークル10",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_F04301_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB10&pid=F04301",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw1f04e59a/products/images/product-detail-A16203-16249_AFA_2.png?sh=640&sm=fit&sw=800",
+          "imageType": "swatch"
+        },
+        {
+          "code": "O20",
+          "officialLabel": "オークル20",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_F04301_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB20&pid=F04301",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw7fe097f8/products/images/product-detail-A16203-16250_AFA_2.png?sh=640&sm=fit&sw=800",
+          "imageType": "swatch"
+        },
+        {
+          "code": "O30",
+          "officialLabel": "オークル30",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_F04301_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB30&pid=F04301",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw71cc2b53/products/images/product-detail-A16203-16251_AFA_2.png?sh=640&sm=fit&sw=800",
+          "imageType": "swatch"
+        },
+        {
+          "code": "O40",
+          "officialLabel": "オークル40",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_F04301_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB40&pid=F04301",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw2019fbbc/products/images/product-detail-A16203-16252_AFA_2.png?sh=640&sm=fit&sw=800",
+          "imageType": "swatch"
+        },
+        {
+          "code": "PO00",
+          "officialLabel": "ピンクオークル00",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_F04301_color=%E3%83%94%E3%83%B3%E3%82%AF%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB00&pid=F04301",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw5205a152/products/images/product-detail-A16203-16259_AFA_2.png?sh=640&sm=fit&sw=800",
+          "imageType": "swatch"
+        },
+        {
+          "code": "PO10",
+          "officialLabel": "ピンクオークル10",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_F04301_color=%E3%83%94%E3%83%B3%E3%82%AF%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB10&pid=F04301",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwb9df3bc8/products/images/product-detail-A16203-16260_AFA_2.png?sh=640&sm=fit&sw=800",
+          "imageType": "swatch"
+        },
+        {
+          "code": "BO20",
+          "officialLabel": "ベージュオークル20",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_F04301_color=%E3%83%99%E3%83%BC%E3%82%B8%E3%83%A5%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB20&pid=F04301",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwbb4fe4c9/products/images/product-detail-A16203-16266_AFA_2.png?sh=640&sm=fit&sw=800",
+          "imageType": "swatch"
+        }
+      ],
+      "listingBatch": 2
     }
   ],
   "accessories": [
@@ -483,5 +639,36 @@
     }
   ],
   "foundationMapSource": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/4514254169476.html",
-  "foundationMapNote": "Official foundation map explicitly lists eight foundation families including Matte; ninth category membership still not directly verified. Eye concealer is visible in category and should be classified as concealer in IPC."
+  "foundationMapNote": "The official map lists eight foundation families including Matte. Directory load-more independently confirms F04301 as the ninth entry. H70201 is cross-listed but classified as eye concealer in IPC.",
+  "pageCount": 2,
+  "reconciliationStatus": "complete",
+  "pagination": [
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/",
+      "start": 0,
+      "count": 8,
+      "sourceIds": [
+        "F76001",
+        "F55001",
+        "H07901",
+        "G61901",
+        "H70201",
+        "G12501",
+        "155301",
+        "H31801"
+      ],
+      "hasMore": true,
+      "nextUrl": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/?start=8&sz=8&format=page-element"
+    },
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/?start=8&sz=8&format=page-element",
+      "start": 8,
+      "count": 1,
+      "sourceIds": [
+        "F04301"
+      ],
+      "hasMore": false
+    }
+  ],
+  "paginationEvidence": "Read the initial page HTML and followed its actual data-grid-url from #view-more. The response contains one product name-link for F04301 with the foundation category query and no further data-grid-url. Confirmed on 2026-12-07."
 }
