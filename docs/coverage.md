@@ -156,3 +156,7 @@ Existing catalog unchanged; local scanner fallback. See [scanner](scanner-v2.4.m
 
 ## v2.7.5 — 2026-12-07
 328 records, 208 series cards, 314 shades, 559 selectable variants, 25 brands, 101 JANs. FANCL 135 options / 49 cards; FDR sensitive 10/10 and TOIRO 4/4 dedicated category identities; 26 official order images. Routine alternatives and scope corrected. CNAME unchanged.
+
+## v2.7.6 — 2026-12-07 — MEN
+
+340 records, 211 series cards, 314 shades, 571 selectable variants, 25 brands, 101 JANs. FANCL 147 options / 52 cards; MEN 4/4 identities and 12 official ordinary order rows, all exact row photos opened. Two gel textures share a family, with water and gel as alternatives at step 2. No inferred JAN. Special care remains pending. CNAME unchanged. Full CI/Pages not yet verified.

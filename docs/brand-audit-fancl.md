@@ -167,3 +167,9 @@ Official category pages https://www.fancl.co.jp/beauty/List/5000/ (10 items, one
 - 3720-11: トイロ バランシングドロップ＜医薬部外品＞（つめかえ用）; 120 mL; ¥3300; https://www.fancl.co.jp/beauty/item/3720a/; https://www.fancl.co.jp/ItemImages/middle/3720-11.jpg.
 - 3760-11: トイロ バランシングミルク＜医薬部外品＞（レフィル＋ケース）; 60 g; ¥3740; https://www.fancl.co.jp/beauty/item/3760a/; https://www.fancl.co.jp/ItemImages/middle/3760-11.jpg.
 - 3760-01: トイロ バランシングミルク＜医薬部外品＞（レフィル）; 60 g; ¥3520; https://www.fancl.co.jp/beauty/item/3760a/; https://www.fancl.co.jp/ItemImages/middle/3760-01.jpg.
+
+## v2.7.6 — 2026-12-07 — MEN
+
+340 records, 211 series cards, 314 shades, 571 selectable variants, 25 brands, 101 JANs. FANCL 147 options / 52 cards; MEN 4/4 identities and 12 official ordinary order rows, all exact row photos opened. Two gel textures share a family, with water and gel as alternatives at step 2. No inferred JAN. Special care remains pending. CNAME unchanged. Full CI/Pages not yet verified.
+
+Category: https://www.fancl.co.jp/beauty/List/5100 (one page). Details and exact order IDs: docs/fancl-men-inventory.json. Trial kit on separate MEN promotional page is outside the four-item category denominator and needs separate audit. Image usage permission is not established.

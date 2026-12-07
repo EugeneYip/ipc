@@ -673,6 +673,42 @@ const IPC_SERIES_GROUPS=[
     ],
     "basis": "official-product-page-refill-options",
     "review": "provisional"
+  },
+  {
+    "id": "fancl-men-face-wash-family",
+    "displayName": "MEN 男性洗顏慕斯",
+    "productIds": [
+      "fancl-men-face-wash-single",
+      "fancl-men-face-wash-double",
+      "fancl-men-face-wash-triple"
+    ],
+    "basis": "official-product-page-order-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-men-all-in-one-water-family",
+    "displayName": "MEN 男性多效保濕水",
+    "productIds": [
+      "fancl-men-all-in-one-water-single",
+      "fancl-men-all-in-one-water-double",
+      "fancl-men-all-in-one-water-triple"
+    ],
+    "basis": "official-product-page-order-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-men-conditioner-family",
+    "displayName": "MEN 男性多效保濕凝膠",
+    "productIds": [
+      "fancl-men-conditioner-i-single",
+      "fancl-men-conditioner-i-double",
+      "fancl-men-conditioner-i-triple",
+      "fancl-men-conditioner-ii-single",
+      "fancl-men-conditioner-ii-double",
+      "fancl-men-conditioner-ii-triple"
+    ],
+    "basis": "official-product-line-texture-and-order-options",
+    "review": "provisional"
   }
 ];
 function createCatalogMetadata(products,groups=IPC_SERIES_GROUPS){
