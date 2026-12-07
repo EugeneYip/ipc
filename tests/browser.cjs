@@ -68,9 +68,10 @@ await page.locator('#productDialog').waitFor({state:'visible'});
 assert.ok((await page.locator('#productTitle').innerText()).includes('奢潤光采無瑕膏'));
 assert.ok((await page.locator('.selected').innerText()).includes('[LP]'));
 await page.locator('[data-action="close"]').click();
-await page.waitForFunction(()=>current===null&&location.hash==='#catalog');
+// Barcode lookup opens a modal from the store route; closing it returns to that route.
+await page.waitForFunction(()=>current===null&&location.hash==='#store');
 await page.reload();
-await page.locator('#grid .tile').first().waitFor();
+await page.locator('#page-store').waitFor({state:'visible'});
 const cartAfterConcealer=await page.evaluate(()=>JSON.parse(localStorage.getItem('jpbeauty-cart-v1')));
 for(const [key,qty] of Object.entries(cartAfterCPB))assert.equal(cartAfterConcealer[key],qty);
 for(const key of ['cpb-concealer-n::LO','cpb-concealer-n::LP','cpb-concealer-brush-n::'])assert.equal(cartAfterConcealer[key],1);
