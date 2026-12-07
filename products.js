@@ -12534,5 +12534,124 @@ const products=[
       "M"
     ],
     "note": "眼周用遮瑕液；中文名稱依臺灣官網。保留日本官網四個正式色號 LO／NO／PO／M，兩地販售色號未必相同。代表商品照為 NO，各色預覽為官方遮瑕液色票。JAN 尚未核對。"
+  },
+  {
+    "id": "cpb-concealer-n",
+    "brand": "Clé de Peau Beauté",
+    "name": "奢潤光采無瑕膏",
+    "jp": "コレクチュールヴィサージュ ｎ",
+    "category": "遮瑕",
+    "subtype": "遮瑕棒",
+    "price": 6600,
+    "volume": "5 g",
+    "package": "standard",
+    "priceType": "brand",
+    "priceSource": "https://www.cledepeau-beaute.com/jp/products/makeup/face/concealer/G12301.html",
+    "priceVerified": "2026-12-07",
+    "priceEvidence": "日本品牌官網含稅參考零售價；實體門市售價及庫存未確認。",
+    "sourceId": "G12301",
+    "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/concealer/G12301.html",
+    "images": [
+      "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwdb5ed541/products/images/product-detail-G12301-4514254105894_1.png?sh=640&sm=fit&sw=800"
+    ],
+    "shades": [
+      {
+        "code": "LO",
+        "name": "LO - ライトオークル",
+        "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwc582aee7/products/images/product-detail-G12301-4514254105399_2.png?sh=640&sm=fit&sw=800",
+        "imageType": "swatch",
+        "url": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G12301_color=LO&pid=G12301",
+        "jan": "4514254105399",
+        "janSource": "https://www.cosme.com/products/detail.php?product_id=257502"
+      },
+      {
+        "code": "DO",
+        "name": "DO - ダークオークル",
+        "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw3f1b2afb/products/images/product-detail-G12301-4514254105832_2.png?sh=640&sm=fit&sw=800",
+        "imageType": "swatch",
+        "url": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G12301_color=DO&pid=G12301",
+        "jan": "4514254105832",
+        "janSource": "https://www.cosme.com/products/detail.php?product_id=257500"
+      },
+      {
+        "code": "PO",
+        "name": "PO - ピンクオークル",
+        "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw1ad2b399/products/images/product-detail-G12301-4514254105887_2.png?sh=640&sm=fit&sw=800",
+        "imageType": "swatch",
+        "url": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G12301_color=PO&pid=G12301",
+        "jan": "4514254105887",
+        "janSource": "https://www.cosme.com/products/detail.php?product_id=257498"
+      },
+      {
+        "code": "NO",
+        "name": "NO - ナチュラルオークル",
+        "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw0dabbd06/products/images/product-detail-G12301-4514254105894_2.png?sh=640&sm=fit&sw=800",
+        "imageType": "swatch",
+        "url": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G12301_color=NO&pid=G12301",
+        "jan": "4514254105894",
+        "janSource": "https://www.cosme.com/products/detail.php?product_id=257496"
+      },
+      {
+        "code": "LP",
+        "name": "LP - ライトピンク",
+        "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwc23d3cad/products/images/product-detail-G12301-4514254105917_2.png?sh=640&sm=fit&sw=800",
+        "imageType": "swatch",
+        "url": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G12301_color=LP&pid=G12301",
+        "jan": "4514254105917",
+        "janSource": "https://www.cosme.com/products/detail.php?product_id=257494"
+      }
+    ],
+    "verified": "2026-12-07",
+    "imageVerified": "2026-12-07",
+    "aliases": [
+      "CPB",
+      "肌膚之鑰",
+      "クレ・ド・ポー ボーテ",
+      "Concealer n",
+      "CORRECTEUR VISAGE N",
+      "遮瑕膏",
+      "遮瑕棒",
+      "LO",
+      "DO",
+      "PO",
+      "NO",
+      "LP"
+    ],
+    "note": "棒狀遮瑕膏；中文名稱依臺灣官網。保留日本官網五個正式色號 LO／DO／PO／NO／LP。代表商品照為 NO，各色預覽為官方膏體色票；兩地販售色號未必相同。與光采飾妍筆分屬不同產品，同代碼不代表同色。各色 JAN 已依 @cosme SHOPPING 的色號、5 g 規格及條碼欄位核對。",
+    "spf": "SPF25 PA+++"
+  },
+  {
+    "id": "cpb-concealer-brush-n",
+    "brand": "Clé de Peau Beauté",
+    "name": "訂製遮瑕刷",
+    "jp": "パンソー（コレクチュール）ｎ",
+    "category": "彩妝工具",
+    "subtype": "刷具",
+    "price": 3850,
+    "package": "standard",
+    "priceType": "brand",
+    "priceSource": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254971932.html",
+    "priceVerified": "2026-12-07",
+    "priceEvidence": "日本品牌官網含稅參考零售價；實體門市售價及庫存未確認。",
+    "sourceId": "4514254971932",
+    "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254971932.html",
+    "images": [
+      "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwc0b81959/products/images/product-detail-A16109-16187_1.png?sh=640&sm=fit&sw=800"
+    ],
+    "shades": [],
+    "verified": "2026-12-07",
+    "imageVerified": "2026-12-07",
+    "aliases": [
+      "CPB",
+      "肌膚之鑰",
+      "クレ・ド・ポー ボーテ",
+      "Concealer Brush",
+      "BEAUTÉ PINCEAU CORRECTEUR",
+      "遮瑕刷"
+    ],
+    "compatibleWith": [
+      "cpb-concealer-n"
+    ],
+    "note": "附柔軟收納套。日本官網於奢潤光采無瑕膏頁列為推薦配件，可自行選購；遮瑕膏也可依官方說明以指尖暈開。刷具 JAN 尚未核對。"
   }
 ];

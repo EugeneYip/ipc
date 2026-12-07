@@ -43,3 +43,25 @@ Total catalog: **351 product records, 230 cards, 373 shade labels, 632 selectabl
 The product detail now displays a selected-shade official link independently of JAN availability. Switching shades updates this link without duplicating it in the JAN section. Regression checks cover all three new deep links, shade selection, correct classification, separate cart identities, persisted old custom prices, and source-link updates. Data, catalog, metadata, functional, awards, retail planning, and EAN logic checks passed locally. The local runtime lacks browser binaries, so browser execution is delegated to the existing GitHub Actions Chromium/WebKit release gate. These smoke tests intentionally block external images; official image-source verification is recorded separately above.
 
 v2.7.9 [main quality checks](https://github.com/EugeneYip/ipc/actions/runs/47863143457) and [Pages deployment](https://github.com/EugeneYip/ipc/actions/runs/47863140663) succeeded. v2.8.0 follows the same gate: successful development-branch quality checks before a non-forced main update, then verification of main checks and Pages deployment. Current run status: [quality workflow](https://github.com/EugeneYip/ipc/actions/workflows/quality.yml).
+
+## v2.8.1 | 2026-12-07 | CPB 日本遮瑕目錄完成核對
+
+[日本官方遮瑕目錄](https://www.cledepeau-beaute.com/jp/products/makeup/face/concealer/)已完成 **2/2 商品、單頁**核對。實際 HTML 的 `window.searchResultCount = 2` 與兩個商品名稱連結相符，沒有 `data-grid-url` 或 `#view-more` 商品分頁；頁尾「もっと見る」只用於展開導覽。來源、HTML 雜湊、色號及條碼證據保存在 [cpb-concealer-inventory.json](cpb-concealer-inventory.json)。本輪完成的是日本遮瑕分類，未宣稱 CPB 全品牌涵蓋或實體門市庫存。
+
+[光采飾妍筆 H70201](https://www.cledepeau-beaute.com/jp/products/makeup/face/concealer/H70201.html)沿用 v2.8.0 的 `cpb-radiant-corrector-for-eyes`，保留 LO／NO／PO／M 四色及遮瑕液分類；粉底與遮瑕目錄的交叉刊載不另建商品。[奢潤光采無瑕膏 G12301](https://www.cledepeau-beaute.com/jp/products/makeup/face/concealer/G12301.html)新增為獨立遮瑕棒，5 g、日本含稅參考價 ¥6,600、SPF25 PA+++。中文名稱依[臺灣官方遮瑕目錄](https://www.cledepeau-beaute.com.tw/products-makeup-face-concealer)核對；日本色號獨立保留，同代碼不代表兩款商品或兩地販售色號相同。
+
+五個日本正式色號、各色官方頁面與色票已逐一核對，代表商品照確認為 NO。以下五筆 JAN 均由 @cosme SHOPPING 同一商品頁明列的「カラー」「サイズ 5g」「JANコード」交叉核對，查核日期為 2026-12-07；未由圖片檔名、網址或來源識別碼推算。
+
+| 日本正式色號 | JAN | 明列色號、規格與 JAN 的來源 |
+| --- | --- | --- |
+| LO - ライトオークル | 4514254105399 | [@cosme SHOPPING 257502](https://www.cosme.com/products/detail.php?product_id=257502) |
+| DO - ダークオークル | 4514254105832 | [@cosme SHOPPING 257500](https://www.cosme.com/products/detail.php?product_id=257500) |
+| PO - ピンクオークル | 4514254105887 | [@cosme SHOPPING 257498](https://www.cosme.com/products/detail.php?product_id=257498) |
+| NO - ナチュラルオークル | 4514254105894 | [@cosme SHOPPING 257496](https://www.cosme.com/products/detail.php?product_id=257496) |
+| LP - ライトピンク | 4514254105917 | [@cosme SHOPPING 257494](https://www.cosme.com/products/detail.php?product_id=257494) |
+
+另新增 G12301 官方頁面推薦的[訂製遮瑕刷／パンソー（コレクチュール）ｎ](https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254971932.html)，日本含稅參考價 ¥3,850，附柔軟收納套。這是可自行選購的推薦配件，並非必購組件；所記錄的推薦關係不代表只能搭配 G12301。刷具 JAN 尚未核對，網址中的數字未作為條碼證據。
+
+目前共 **353 筆商品、232 張商品卡、378 個色號、638 個可選規格、26 個品牌、112 筆有來源佐證的 JAN**；CPB 共 **25 筆商品、24 張商品卡、64 個色號、9 件彩妝工具**，其中遮瑕商品為兩筆。原有 351 筆商品經 JSON 比對完全一致，`CNAME` 未變更。
+
+Node 資料與邏輯測試已通過。發布流程要求開發分支先通過 Chromium／WebKit 瀏覽器 CI，再以非強制更新方式併入 main，最後確認 main 檢查、Pages 部署與公開網站檔案。實際執行結果見 [quality workflow](https://github.com/EugeneYip/ipc/actions/workflows/quality.yml) 與 Pages 部署紀錄。瀏覽器測試阻擋外部圖片請求，圖片來源另行核對；測試未涵蓋實體手機相機。

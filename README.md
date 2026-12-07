@@ -6,6 +6,15 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 
 **Website:** https://ipc.bellafoxy.com
 
+## v2.8.1 | 2026-12-07
+
+- Added Concealer n and its optional Concealer Brush n: **353 records, 232 series cards, 378 official shade labels, 638 selectable variants, 26 brands, and 112 corroborated JANs**.
+- CPB Japan concealer directory reconciled **2/2 on one page**: the existing Radiant Corrector for Eyes and the new Concealer n. Checked the reported total, product links, and absence of a product load-more control. This completes the concealer category only.
+- All five new shades (LO, DO, PO, NO, LP) have individually checked official swatches and variation links. Five explicit retailer JAN fields match the current product name, shade, and 5 g size; no codes were inferred from image filenames or product URLs. Taiwan official names were verified separately.
+- The brush is a separate, optional purchase recommended on the official concealer page. It includes a carrying case; its JAN remains unverified. The two concealers retain separate shopping identities even when they share a shade code.
+- Data and shopping-list checks passed locally, including exact shade JAN lookup, source links, custom prices, and reload persistence. Chromium and WebKit checks are required before advancing main. All previous 351 records and the custom-domain CNAME are preserved.
+- [Release checks](https://github.com/EugeneYip/ipc/actions/workflows/quality.yml) · [Official-source inventory](docs/cpb-concealer-inventory.json) · [CPB audit](docs/brand-audit-cpb.md).
+
 ## v2.8.0 | 2026-12-07
 
 - Added The Foundation n, Radiant Fluid Foundation Matte, and Radiant Corrector for Eyes: **351 records, 230 series cards, 373 official shade labels, 632 selectable variants, 26 brands, and 107 corroborated JANs**.

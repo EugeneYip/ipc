@@ -178,3 +178,13 @@ Existing catalog unchanged; local scanner fallback. See [scanner](scanner-v2.4.m
 351 records, 230 cards, 373 official shade labels, 632 selectable variants, 26 brands, 107 corroborated JANs. Added The Foundation n (7 shades), Radiant Fluid Foundation Matte (8), and Radiant Corrector for Eyes (4), using Taiwan official names and all 19 individually checked Japanese official swatch images. The actual category load-more response confirms F04301 as the ninth listing identity: 9/9 across two batches, comprising eight foundations and one cross-listed concealer. This is not full-brand or full concealer-category coverage. CPB totals: 23 records, 22 cards, 59 shades, 8 accessories. No inferred JAN, packaging SKU, or concealer SPF. Existing 348 records and custom-domain CNAME unchanged.
 
 Selected-shade official links now work without a JAN. Data and logic checks passed locally; Chromium/WebKit and release checks run through GitHub Actions before main publication. All official links and pagination identities are recorded in [cpb-foundation-inventory.json](cpb-foundation-inventory.json); methodology and validation limits are in [brand-audit-cpb.md](brand-audit-cpb.md). v2.7.9 main quality checks and Pages deployment were confirmed successful.
+
+## v2.8.1 | 2026-12-07 | CPB 日本遮瑕目錄完成核對
+
+目前共 **353 筆商品、232 張商品卡、378 個色號、638 個可選規格、26 個品牌、112 筆有來源佐證的 JAN**。CPB 共 **25 筆商品、24 張商品卡、64 個色號、9 件彩妝工具**。
+
+[日本官方遮瑕目錄](https://www.cledepeau-beaute.com/jp/products/makeup/face/concealer/) **2/2 商品、單頁、無後續商品分頁**已核對完成。沿用既有[光采飾妍筆 H70201](https://www.cledepeau-beaute.com/jp/products/makeup/face/concealer/H70201.html)，不因與粉底目錄交叉刊載而重複新增；另新增[奢潤光采無瑕膏 G12301](https://www.cledepeau-beaute.com/jp/products/makeup/face/concealer/G12301.html)及日本正式五色 LO／DO／PO／NO／LP，各色官方頁面、色票與 @cosme SHOPPING 明列的色號、5 g 規格、JAN 欄位均有對應證據。新增五筆 JAN，未由圖片檔名或網址推算。
+
+另新增官方推薦的選購配件[訂製遮瑕刷](https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254971932.html)。推薦關係不代表限定搭配，刷具 JAN 仍未核對。目錄兩款遮瑕與九件彩妝工具分別計數；本輪未宣稱 CPB 全品牌涵蓋或實體門市庫存。完整來源與逐色 JAN 證據見 [cpb-concealer-inventory.json](cpb-concealer-inventory.json)，查核細節見 [brand-audit-cpb.md](brand-audit-cpb.md)。
+
+原有 351 筆商品經 JSON 比對完全一致，`CNAME` 未變更。Node 資料與邏輯測試已通過。發布流程要求開發分支先通過 Chromium／WebKit 檢查，再併入 main，並確認主分支檢查、Pages 部署及公開網站內容；實際結果見 [quality workflow](https://github.com/EugeneYip/ipc/actions/workflows/quality.yml) 與 Pages 部署紀錄。

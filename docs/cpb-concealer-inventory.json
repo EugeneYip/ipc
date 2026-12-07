@@ -1,0 +1,238 @@
+{
+  "brand": "Clé de Peau Beauté",
+  "verified": "2026-12-07",
+  "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/concealer/",
+  "reportedTotal": 2,
+  "visibleFirstBatch": 2,
+  "pageCount": 1,
+  "hasMore": false,
+  "reconciliationStatus": "complete",
+  "scope": "Complete Japan official concealer directory: two distinct products, one existing eye-corrector record reused and one new stick concealer. Not full-brand coverage.",
+  "pagination": [
+    {
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/concealer/",
+      "start": 0,
+      "count": 2,
+      "sourceIds": [
+        "H70201",
+        "G12301"
+      ],
+      "hasMore": false
+    }
+  ],
+  "paginationEvidence": {
+    "reportedCountField": "window.searchResultCount = 2",
+    "productNameLinkCount": 2,
+    "sourceIds": [
+      "H70201",
+      "G12301"
+    ],
+    "dataGridUrls": [],
+    "viewMoreButtonCount": 0,
+    "htmlSha256": "b2d35dfa5f94207611dd4a47aa5a58820e1e7f85c40804c32548ab787dd560e9",
+    "method": "Downloaded official category HTML; parsed name-link anchors and checked all data-grid-url attributes and #view-more. Footer more-text expands navigation only, not product pagination."
+  },
+  "entries": [
+    {
+      "id": "cpb-radiant-corrector-for-eyes",
+      "sourceId": "H70201",
+      "name": "光采飾妍筆",
+      "jp": "コレクチュールエクラプールレジュー",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/concealer/H70201.html",
+      "category": "遮瑕",
+      "subtype": "遮瑕液",
+      "price": 6600,
+      "volume": "2.5 g",
+      "status": "cataloged",
+      "catalogedSince": "v2.8.0",
+      "shadeCount": 4,
+      "officialRepresentativePhoto": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwc8de7b3e/products/images/product-detail-H70201-4514254227473_1.png?sh=640&sm=fit&sw=800",
+      "taiwanNameSource": "https://www.cledepeau-beaute.com.tw/%E5%85%89%E9%87%87%E9%A3%BE%E5%A6%8D%E7%AD%86-A22407_tw.html",
+      "shades": [
+        {
+          "code": "LO",
+          "officialLabel": "LO - ライトオークル",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_H70201_color=LO&pid=H70201",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw3ca779a0/products/images/product-detail-H70201-4514254227459_2.png?sh=640&sm=fit&sw=800",
+          "imageType": "swatch"
+        },
+        {
+          "code": "NO",
+          "officialLabel": "NO - ナチュラルオークル",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_H70201_color=NO&pid=H70201",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw4c9947d4/products/images/product-detail-H70201-4514254227473_2.png?sh=640&sm=fit&sw=800",
+          "imageType": "swatch"
+        },
+        {
+          "code": "PO",
+          "officialLabel": "PO - ピンクオークル",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_H70201_color=PO&pid=H70201",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw6d98f70a/products/images/product-detail-H70201-4514254227466_2.png?sh=640&sm=fit&sw=800",
+          "imageType": "swatch"
+        },
+        {
+          "code": "M",
+          "officialLabel": "M - モカ",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_H70201_color=M&pid=H70201",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwdca690f0/products/images/product-detail-H70201-4514254226728_2.png?sh=640&sm=fit&sw=800",
+          "imageType": "swatch"
+        }
+      ],
+      "crossListedIn": "docs/cpb-foundation-inventory.json"
+    },
+    {
+      "id": "cpb-concealer-n",
+      "sourceId": "G12301",
+      "name": "奢潤光采無瑕膏",
+      "jp": "コレクチュールヴィサージュ ｎ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/concealer/G12301.html",
+      "category": "遮瑕",
+      "subtype": "遮瑕棒",
+      "price": 6600,
+      "volume": "5 g",
+      "status": "cataloged",
+      "catalogedSince": "v2.8.1",
+      "shadeCount": 5,
+      "officialRepresentativePhoto": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwdb5ed541/products/images/product-detail-G12301-4514254105894_1.png?sh=640&sm=fit&sw=800",
+      "taiwanNameSource": "https://www.cledepeau-beaute.com.tw/%E5%A5%A2%E6%BD%A4%E5%85%89%E9%87%87%E7%84%A1%E7%91%95%E8%86%8F-A18102_tw.html",
+      "shades": [
+        {
+          "code": "LO",
+          "officialLabel": "LO - ライトオークル",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G12301_color=LO&pid=G12301",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwc582aee7/products/images/product-detail-G12301-4514254105399_2.png?sh=640&sm=fit&sw=800",
+          "imageType": "swatch",
+          "jan": "4514254105399",
+          "janSource": "https://www.cosme.com/products/detail.php?product_id=257502"
+        },
+        {
+          "code": "DO",
+          "officialLabel": "DO - ダークオークル",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G12301_color=DO&pid=G12301",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw3f1b2afb/products/images/product-detail-G12301-4514254105832_2.png?sh=640&sm=fit&sw=800",
+          "imageType": "swatch",
+          "jan": "4514254105832",
+          "janSource": "https://www.cosme.com/products/detail.php?product_id=257500"
+        },
+        {
+          "code": "PO",
+          "officialLabel": "PO - ピンクオークル",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G12301_color=PO&pid=G12301",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw1ad2b399/products/images/product-detail-G12301-4514254105887_2.png?sh=640&sm=fit&sw=800",
+          "imageType": "swatch",
+          "jan": "4514254105887",
+          "janSource": "https://www.cosme.com/products/detail.php?product_id=257498"
+        },
+        {
+          "code": "NO",
+          "officialLabel": "NO - ナチュラルオークル",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G12301_color=NO&pid=G12301",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw0dabbd06/products/images/product-detail-G12301-4514254105894_2.png?sh=640&sm=fit&sw=800",
+          "imageType": "swatch",
+          "jan": "4514254105894",
+          "janSource": "https://www.cosme.com/products/detail.php?product_id=257496"
+        },
+        {
+          "code": "LP",
+          "officialLabel": "LP - ライトピンク",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G12301_color=LP&pid=G12301",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwc23d3cad/products/images/product-detail-G12301-4514254105917_2.png?sh=640&sm=fit&sw=800",
+          "imageType": "swatch",
+          "jan": "4514254105917",
+          "janSource": "https://www.cosme.com/products/detail.php?product_id=257494"
+        }
+      ],
+      "spf": "SPF25 PA+++",
+      "representativeShadeCode": "NO",
+      "representativeImageSource": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G12301_color=NO&pid=G12301",
+      "imageEvidence": "Five individually followed official shade pages and their swatch images plus the NO representative photo were opened, downloaded as HTTP 200 PNGs, and visually inspected.",
+      "janEvidence": [
+        {
+          "code": "LO",
+          "jan": "4514254105399",
+          "volume": "5g",
+          "janSource": "https://www.cosme.com/products/detail.php?product_id=257502",
+          "extractedLabel": "カラー\nLO\nサイズ\n5g",
+          "extractedJanLabel": "JANコード\n4514254105399",
+          "checked": "2026-12-07",
+          "sourceType": "Retailer product page, @cosme SHOPPING",
+          "productName": "コレクチュールヴィサージュ n",
+          "httpStatus": 200,
+          "checksumValid": true
+        },
+        {
+          "code": "DO",
+          "jan": "4514254105832",
+          "volume": "5g",
+          "janSource": "https://www.cosme.com/products/detail.php?product_id=257500",
+          "extractedLabel": "カラー\nDO\nサイズ\n5g",
+          "extractedJanLabel": "JANコード\n4514254105832",
+          "checked": "2026-12-07",
+          "sourceType": "Retailer product page, @cosme SHOPPING",
+          "productName": "コレクチュールヴィサージュ n",
+          "httpStatus": 200,
+          "checksumValid": true
+        },
+        {
+          "code": "PO",
+          "jan": "4514254105887",
+          "volume": "5g",
+          "janSource": "https://www.cosme.com/products/detail.php?product_id=257498",
+          "extractedLabel": "カラー\nPO\nサイズ\n5g",
+          "extractedJanLabel": "JANコード\n4514254105887",
+          "checked": "2026-12-07",
+          "sourceType": "Retailer product page, @cosme SHOPPING",
+          "productName": "コレクチュールヴィサージュ n",
+          "httpStatus": 200,
+          "checksumValid": true
+        },
+        {
+          "code": "NO",
+          "jan": "4514254105894",
+          "volume": "5g",
+          "janSource": "https://www.cosme.com/products/detail.php?product_id=257496",
+          "extractedLabel": "カラー\nNO\nサイズ\n5g",
+          "extractedJanLabel": "JANコード\n4514254105894",
+          "checked": "2026-12-07",
+          "sourceType": "Retailer product page, @cosme SHOPPING",
+          "productName": "コレクチュールヴィサージュ n",
+          "httpStatus": 200,
+          "checksumValid": true
+        },
+        {
+          "code": "LP",
+          "jan": "4514254105917",
+          "volume": "5g",
+          "janSource": "https://www.cosme.com/products/detail.php?product_id=257494",
+          "extractedLabel": "カラー\nLP\nサイズ\n5g",
+          "extractedJanLabel": "JANコード\n4514254105917",
+          "checked": "2026-12-07",
+          "sourceType": "Retailer product page, @cosme SHOPPING",
+          "productName": "コレクチュールヴィサージュ n",
+          "httpStatus": 200,
+          "checksumValid": true
+        }
+      ]
+    }
+  ],
+  "accessories": [
+    {
+      "id": "cpb-concealer-brush-n",
+      "sourceId": "4514254971932",
+      "name": "訂製遮瑕刷",
+      "jp": "パンソー（コレクチュール）ｎ",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254971932.html",
+      "price": 3850,
+      "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwc0b81959/products/images/product-detail-A16109-16187_1.png?sh=640&sm=fit&sw=800",
+      "taiwanNameSource": "https://www.cledepeau-beaute.com.tw/%E8%A8%82%E8%A3%BD%E9%81%AE%E7%91%95%E5%88%B7-16187_tw.html",
+      "compatibleWith": [
+        "cpb-concealer-n"
+      ],
+      "recommendationSource": "https://www.cledepeau-beaute.com/jp/products/makeup/face/concealer/G12301.html",
+      "relationship": "Optional brush recommended in the official product page; not a required bundled component.",
+      "packagingEvidence": "The brush product page explicitly includes a soft carrying case.",
+      "janStatus": "unverified; the numeric official source ID is not treated as JAN evidence"
+    }
+  ],
+  "janEvidencePolicy": "Only explicit retailer JAN fields tied to the exact current n product, shade and 5 g size are accepted; no barcode inferred from image filenames, URLs, or source IDs."
+}

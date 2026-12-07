@@ -1,4 +1,4 @@
-const fs=require('node:fs'),assert=require('node:assert/strict');const source=['products.js','discovery.js','catalog.js'].map(p=>fs.readFileSync(p,'utf8')).join('\n');const c=new Function(source+'\nreturn IPC_CATALOG')();assert.equal(c.stats.products,351);assert.equal(c.stats.shades,373);assert.equal(c.stats.jan,107);assert.equal(c.stats.brands,26);assert.equal(c.stats.discovery,10);assert.equal(c.select({brand:'CANMAKE'}).length,39);assert.equal(c.select({query:'Ｓｕｐｅｒ Ｓｌｉｍ'}).length,1);assert.equal(c.select({brand:'unknown'}).length,0);assert.equal(c.select({favorites:new Set(['cream-cheek'])})[0].id,'cream-cheek');assert.equal(c.findJan('４９７３１６７８２０１９３').p.id,'kate-lip-monster');assert.equal(c.resolve('creamy-touch-liner','02').index,1);assert.equal(c.resolve('creamy-touch-liner','unknown'),null);assert.ok(!c.keyValid('cream-cheek::unknown'));assert.ok(c.keyValid('cream-cheek::16'));assert.equal(c.select({sort:'asc'})[0].price,110);assert.equal(c.select({listed:new Set(['cream-cheek'])}).length,1);assert.equal(c.findJan('4987241199921').p.id,'obagi-c5');assert.equal(c.findJan('4987241190867').p.id,'skin-aqua-gel-140');assert.equal(c.select({brand:'Obagi'}).length,8);assert.equal(c.findJan('4987107626875').p.id,'minon-acne-lotion-refill');assert.equal(c.findJan('4987241192687').p.id,'carecera-body-milk-400');assert.equal(c.select({brand:'MINON'}).length,3);assert.equal(c.select({brand:'CareCera'}).length,5);assert.equal(c.findJan('4901872976928').p.id,'elixir-advanced-lotion-ii-refill');assert.equal(c.findJan('4901872976997').p.id,'elixir-advanced-emulsion-iii-refill');assert.equal(c.select({brand:'ELIXIR'}).length,16);assert.equal(c.select({brand:'ELIXIR',package:'refill'}).length,7);assert.equal(c.findJan('4909978237837').p.id,'maquillage-essence-rouge');assert.equal(c.findJan('4909978237837').index,2);assert.equal(c.findJan('4909978201227').index,2);assert.equal(c.findJan('4909978146207').p.id,'integrate-suppin-tone-up-uv');assert.equal(c.select({category:'底妝'}).length,30);assert.equal(c.findJan('4971710621914').p.id,'visee-nenmaku-fake-rouge-ii');assert.equal(c.findJan('4971710621914').index,1);assert.equal(c.findJan('4971710624328').index,1);assert.equal(c.findJan('4971710642612').p.id,'fasio-mascara-base-clear');assert.equal(c.select({brand:'FASIO'}).length,3);console.log('37 catalog-domain assertions passed');
+const fs=require('node:fs'),assert=require('node:assert/strict');const source=['products.js','discovery.js','catalog.js'].map(p=>fs.readFileSync(p,'utf8')).join('\n');const c=new Function(source+'\nreturn IPC_CATALOG')();assert.equal(c.stats.products,353);assert.equal(c.stats.shades,378);assert.equal(c.stats.jan,112);assert.equal(c.stats.brands,26);assert.equal(c.stats.discovery,10);assert.equal(c.select({brand:'CANMAKE'}).length,39);assert.equal(c.select({query:'Ｓｕｐｅｒ Ｓｌｉｍ'}).length,1);assert.equal(c.select({brand:'unknown'}).length,0);assert.equal(c.select({favorites:new Set(['cream-cheek'])})[0].id,'cream-cheek');assert.equal(c.findJan('４９７３１６７８２０１９３').p.id,'kate-lip-monster');assert.equal(c.resolve('creamy-touch-liner','02').index,1);assert.equal(c.resolve('creamy-touch-liner','unknown'),null);assert.ok(!c.keyValid('cream-cheek::unknown'));assert.ok(c.keyValid('cream-cheek::16'));assert.equal(c.select({sort:'asc'})[0].price,110);assert.equal(c.select({listed:new Set(['cream-cheek'])}).length,1);assert.equal(c.findJan('4987241199921').p.id,'obagi-c5');assert.equal(c.findJan('4987241190867').p.id,'skin-aqua-gel-140');assert.equal(c.select({brand:'Obagi'}).length,8);assert.equal(c.findJan('4987107626875').p.id,'minon-acne-lotion-refill');assert.equal(c.findJan('4987241192687').p.id,'carecera-body-milk-400');assert.equal(c.select({brand:'MINON'}).length,3);assert.equal(c.select({brand:'CareCera'}).length,5);assert.equal(c.findJan('4901872976928').p.id,'elixir-advanced-lotion-ii-refill');assert.equal(c.findJan('4901872976997').p.id,'elixir-advanced-emulsion-iii-refill');assert.equal(c.select({brand:'ELIXIR'}).length,16);assert.equal(c.select({brand:'ELIXIR',package:'refill'}).length,7);assert.equal(c.findJan('4909978237837').p.id,'maquillage-essence-rouge');assert.equal(c.findJan('4909978237837').index,2);assert.equal(c.findJan('4909978201227').index,2);assert.equal(c.findJan('4909978146207').p.id,'integrate-suppin-tone-up-uv');assert.equal(c.select({category:'底妝'}).length,30);assert.equal(c.findJan('4971710621914').p.id,'visee-nenmaku-fake-rouge-ii');assert.equal(c.findJan('4971710621914').index,1);assert.equal(c.findJan('4971710624328').index,1);assert.equal(c.findJan('4971710642612').p.id,'fasio-mascara-base-clear');assert.equal(c.select({brand:'FASIO'}).length,3);console.log('37 catalog-domain assertions passed');
 assert.equal(c.select({brand:'FANCL'}).length,135);assert.equal(c.findJan('4908049688837').p.id,'fancl-mild-cleansing-oil-refill');assert.equal(c.findJan('4908049688943').p.id,'fancl-black-smooth-cleansing-oil-120');
 
 assert.equal(c.select({category:'粉底'}).length,15);assert.equal(c.select({category:'面膜'}).length,4);assert.equal(c.select({category:'口紅'}).length,7);assert.ok(!c.select({category:'口紅'}).some(p=>p.id==='cezanne-watery-tint-lip'));assert.equal(c.resolve('esprique-lasting-serum-liquid','OC-415').index,6);
@@ -31,12 +31,12 @@ assert.equal(c.select({brand:'Clé de Peau Beauté',query:'隔離'}).length,6);a
 
 assert.equal(c.select({brand:'Clé de Peau Beauté',category:'粉底'}).length,8);assert.equal(c.resolve('cpb-radiant-cream-foundation-n','O40').p.shades.length,8);assert.equal(c.resolve('cpb-radiant-fluid-foundation-natural','BO20').index,7);assert.equal(c.resolve('cpb-radiant-fluid-foundation-natural','O50'),null);
 
-assert.equal(c.select({brand:'Clé de Peau Beauté',category:'彩妝工具'}).length,8);assert.equal(c.select({brand:'Clé de Peau Beauté',package:'refill'}).length,4);assert.equal(c.resolve('cpb-radiant-cushion-dewy-refill','PO10').index,5);
+assert.equal(c.select({brand:'Clé de Peau Beauté',category:'彩妝工具'}).length,9);assert.equal(c.select({brand:'Clé de Peau Beauté',package:'refill'}).length,4);assert.equal(c.resolve('cpb-radiant-cushion-dewy-refill','PO10').index,5);
 
 assert.equal(c.resolve('cpb-brightening-powder-foundation-refill','BO20').index,5);assert.equal(c.resolve('cpb-radiant-powder-foundation-ii-refill','PO00'),null);
 
 // The eye corrector is cross-listed by the brand, but is not a full-face foundation.
-assert.equal(c.select({brand:'Clé de Peau Beauté'}).length,23);
+assert.equal(c.select({brand:'Clé de Peau Beauté'}).length,25);
 assert.deepEqual(c.get('cpb-the-foundation-n').shades.map(s=>s.code),['O00','O10','O20','O30','PO00','PO10','BO20']);
 assert.equal(c.resolve('cpb-the-foundation-n','O40'),null);
 assert.equal(c.resolve('cpb-radiant-fluid-foundation-matte','O40').index,4);
@@ -48,3 +48,29 @@ assert.ok(c.select({category:'遮瑕'}).some(p=>p.id==='cpb-radiant-corrector-fo
 assert.ok(!c.select({category:'粉底'}).some(p=>p.id==='cpb-radiant-corrector-for-eyes'));
 assert.equal(c.get('cpb-radiant-corrector-for-eyes').name,'光采飾妍筆');
 console.log('CPB foundation and eye-concealer classification passed');
+
+// Concealer codes overlap between formulas; they must resolve within their own product.
+assert.equal(c.select({brand:'Clé de Peau Beauté',category:'遮瑕'}).length,2);
+const stick=c.get('cpb-concealer-n'),concealerBrush=c.get('cpb-concealer-brush-n');
+assert.equal(stick.name,'奢潤光采無瑕膏');
+assert.equal(stick.category,'遮瑕');
+assert.equal(stick.subtype,'遮瑕棒');
+assert.deepEqual(stick.shades.map(s=>s.code),['LO','DO','PO','NO','LP']);
+assert.equal(c.resolve(stick.id,'LP').index,4);
+assert.equal(c.resolve(stick.id,'M'),null);
+assert.equal(c.resolve('cpb-radiant-corrector-for-eyes','LP'),null);
+assert.ok(c.keyValid(stick.id+'::LO'));
+assert.ok(c.keyValid('cpb-radiant-corrector-for-eyes::LO'));
+assert.ok(!c.select({category:'粉底'}).some(p=>p.id===stick.id));
+assert.equal(concealerBrush.category,'彩妝工具');
+assert.equal(concealerBrush.shades.length,0);
+assert.deepEqual(concealerBrush.compatibleWith,[stick.id]);
+console.log('CPB stick/liquid concealer identities and optional brush classification passed');
+
+const stickJans={LO:'4514254105399',DO:'4514254105832',PO:'4514254105887',NO:'4514254105894',LP:'4514254105917'};
+for(const [code,jan] of Object.entries(stickJans)){
+ const match=c.findJan(jan);
+ assert.equal(match.p.id,'cpb-concealer-n');
+ assert.equal(match.p.shades[match.index].code,code);
+}
+console.log('Five independently sourced concealer JANs resolve to exact shades');
