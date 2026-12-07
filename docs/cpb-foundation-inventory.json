@@ -246,8 +246,53 @@
       "shadeCount": 6,
       "price": 10450,
       "volume": "11 g",
-      "status": "pending",
-      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/155301.html"
+      "status": "cataloged",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/155301.html",
+      "id": "cpb-brightening-powder-foundation-refill",
+      "shades": [
+        {
+          "code": "O00",
+          "officialLabel": "オークル00",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_155301_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB00&pid=155301",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwe5d159b2/products/images/product-detail-bmk-pic-1b-i10-0001.png?sh=640&sm=fit&sw=800",
+          "imageType": "refill"
+        },
+        {
+          "code": "O10",
+          "officialLabel": "オークル10",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_155301_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB10&pid=155301",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwd33205ca/products/images/product-detail-bmk-pic-1b-o10-0002.png?sh=640&sm=fit&sw=800",
+          "imageType": "refill"
+        },
+        {
+          "code": "O20",
+          "officialLabel": "オークル20",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_155301_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB20&pid=155301",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwd5f7a2b2/products/images/product-detail-bmk-pic-1b-o20-0003.png?sh=640&sm=fit&sw=800",
+          "imageType": "refill"
+        },
+        {
+          "code": "O30",
+          "officialLabel": "オークル30",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_155301_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB30&pid=155301",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwd0d5646c/products/images/product-detail-bmk-pic-1b-o30-0004.png?sh=640&sm=fit&sw=800",
+          "imageType": "refill"
+        },
+        {
+          "code": "PO10",
+          "officialLabel": "ピンクオークル10",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_155301_color=%E3%83%94%E3%83%B3%E3%82%AF%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB10&pid=155301",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw50dd3e4e/products/images/product-detail-bmk-pic-1b-b10-0005.png?sh=640&sm=fit&sw=800",
+          "imageType": "refill"
+        },
+        {
+          "code": "BO20",
+          "officialLabel": "ベージュオークル20",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_155301_color=%E3%83%99%E3%83%BC%E3%82%B8%E3%83%A5%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB20&pid=155301",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw5e1f9240/products/images/product-detail-bmk-pic-1b-bf20-0006.png?sh=640&sm=fit&sw=800",
+          "imageType": "refill"
+        }
+      ]
     },
     {
       "sourceId": "H31801",
@@ -256,8 +301,53 @@
       "shadeCount": 6,
       "price": 11000,
       "volume": "8 g",
-      "status": "pending",
-      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/H31801.html"
+      "status": "cataloged",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/H31801.html",
+      "id": "cpb-radiant-powder-foundation-ii-refill",
+      "shades": [
+        {
+          "code": "O00",
+          "officialLabel": "オークル00",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_H31801_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB00&pid=H31801",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw81e7655d/products/images/product-detail-H31801-4514254199077_3.png?sh=640&sm=fit&sw=800",
+          "imageType": "swatch"
+        },
+        {
+          "code": "O10",
+          "officialLabel": "オークル10",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_H31801_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB10&pid=H31801",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw5bbf0b9f/products/images/product-detail-H31801-4514254199893_3.png?sh=640&sm=fit&sw=800",
+          "imageType": "swatch"
+        },
+        {
+          "code": "O20",
+          "officialLabel": "オークル20",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_H31801_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB20&pid=H31801",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw482b37cd/products/images/product-detail-H31801-4514254200087_3.png?sh=640&sm=fit&sw=800",
+          "imageType": "swatch"
+        },
+        {
+          "code": "O30",
+          "officialLabel": "オークル30",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_H31801_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB30&pid=H31801",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwfc7b0969/products/images/product-detail-H31801-4514254200094_3.png?sh=640&sm=fit&sw=800",
+          "imageType": "swatch"
+        },
+        {
+          "code": "PO10",
+          "officialLabel": "ピンクオークル10",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_H31801_color=%E3%83%94%E3%83%B3%E3%82%AF%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB10&pid=H31801",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw8c53667f/products/images/product-detail-H31801-4514254198698_3.png?sh=640&sm=fit&sw=800",
+          "imageType": "swatch"
+        },
+        {
+          "code": "BO20",
+          "officialLabel": "ベージュオークル20",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_H31801_color=%E3%83%99%E3%83%BC%E3%82%B8%E3%83%A5%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB20&pid=H31801",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwe8b16343/products/images/product-detail-H31801-4514254200117_3.png?sh=640&sm=fit&sw=800",
+          "imageType": "swatch"
+        }
+      ]
     },
     {
       "sourceId": "F04301",
@@ -297,6 +387,57 @@
       "compatibleWith": [
         "cpb-radiant-cushion-dewy-refill",
         "cpb-radiant-cushion-natural-refill"
+      ]
+    },
+    {
+      "id": "cpb-radiant-powder-ii-case",
+      "sourceId": "4514254200131",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254200131.html",
+      "price": 3300,
+      "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw58215dd8/products/images/product-detail-4514254200131_1.png?sh=640&sm=fit&sw=800",
+      "compatibleWith": [
+        "cpb-radiant-powder-foundation-ii-refill"
+      ]
+    },
+    {
+      "id": "cpb-brightening-powder-case",
+      "sourceId": "4514254181966",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254181966.html",
+      "price": 3300,
+      "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw68e5c148/products/images/product-detail--4514254181966_1.png?sh=640&sm=fit&sw=800",
+      "compatibleWith": [
+        "cpb-brightening-powder-foundation-refill"
+      ]
+    },
+    {
+      "id": "cpb-radiant-powder-ii-sponge",
+      "sourceId": "4514254200148",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254200148.html",
+      "price": 550,
+      "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw37645ba7/products/images/product-detail-4514254200148_1.png?sh=640&sm=fit&sw=800",
+      "compatibleWith": [
+        "cpb-radiant-powder-foundation-ii-refill"
+      ]
+    },
+    {
+      "id": "cpb-brightening-powder-sponge",
+      "sourceId": "4514254181973",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254181973.html",
+      "price": 550,
+      "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw6ccd51ab/products/images/product-detail-4514254181973_1.png?sh=640&sm=fit&sw=800",
+      "compatibleWith": [
+        "cpb-brightening-powder-foundation-refill"
+      ]
+    },
+    {
+      "id": "cpb-powder-foundation-brush",
+      "sourceId": "4514254200155",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254200155.html",
+      "price": 2750,
+      "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwd640f137/products/images/product-detail-4514254200155_1.png?sh=640&sm=fit&sw=800",
+      "compatibleWith": [
+        "cpb-radiant-powder-foundation-ii-refill",
+        "cpb-brightening-powder-foundation-refill"
       ]
     }
   ]

@@ -168,3 +168,7 @@ Existing catalog unchanged; local scanner fallback. See [scanner](scanner-v2.4.m
 ## v2.7.8 — 2026-12-07 — CPB cushion pairings
 
 341 records, 220 cards, 342 official shade labels, 596 selectable variants, 26 brands, 107 corroborated JANs. Two cushion refills, six shades each, two distinct cases and one replacement puff. 12 individual official swatches and 5 official item photos opened. Refill with puff ¥8,030, dedicated case ¥3,520, first purchase reference ¥11,550; optional replacement puff ¥880. Separate cases with explicit reverse links; not interchangeable. CPB Japan foundation listing 4/9 cataloged, ninth membership still unresolved. No inferred JAN. Previous 336 records preserved. MEN excluded. CI pending; no deployment before passing branch validation.
+
+## v2.7.9 — 2026-12-07 — CPB powder foundations
+
+348 records, 227 cards, 354 shade labels, 613 selectable variants, 26 brands, 107 corroborated JANs. Two powder refills (6 shades each), two dedicated cases, two sponges and one shared brush. First-purchase cost with case/sponge ¥14,850 or ¥14,300. Brush usable on both; confirmed storage only in II case. 12 shade images opened; older Blanc images show actual refill pans, labeled as such. Main photo II is refill only, not assembled compact. 6/9 foundation listing entries cataloged. Japanese official sources and accessory links in docs/cpb-foundation-inventory.json. Prior 341 unchanged. WebKit test synchronization added after previous run timeout; revalidation pending. No inferred JAN or image permission claim.

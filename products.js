@@ -11975,5 +11975,314 @@ const products=[
       "cpb-radiant-cushion-natural-refill"
     ],
     "note": "獨立販售的替換粉撲；兩款氣墊粉霜補充蕊已附粉撲，首次購買不必重複購買。"
+  },
+  {
+    "id": "cpb-radiant-powder-foundation-ii-refill",
+    "brand": "Clé de Peau Beauté",
+    "name": "恆潤光采粉餅蕊 II",
+    "jp": "タンプードルエクラⅡ（レフィル）",
+    "price": 11000,
+    "priceType": "brand",
+    "priceSource": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/H31801.html",
+    "priceVerified": "2026-12-07",
+    "priceEvidence": "日本品牌官網含稅參考零售價；實體門市售價及庫存未確認。",
+    "sourceId": "H31801",
+    "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/H31801.html",
+    "images": [
+      "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw7ebf9282/products/images/product-detail-H31801-4514254199893_2.png?sh=640&sm=fit&sw=800"
+    ],
+    "shades": [
+      {
+        "code": "O00",
+        "name": "オークル00",
+        "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw81e7655d/products/images/product-detail-H31801-4514254199077_3.png?sh=640&sm=fit&sw=800",
+        "imageType": "swatch",
+        "url": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_H31801_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB00&pid=H31801"
+      },
+      {
+        "code": "O10",
+        "name": "オークル10",
+        "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw5bbf0b9f/products/images/product-detail-H31801-4514254199893_3.png?sh=640&sm=fit&sw=800",
+        "imageType": "swatch",
+        "url": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_H31801_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB10&pid=H31801"
+      },
+      {
+        "code": "O20",
+        "name": "オークル20",
+        "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw482b37cd/products/images/product-detail-H31801-4514254200087_3.png?sh=640&sm=fit&sw=800",
+        "imageType": "swatch",
+        "url": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_H31801_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB20&pid=H31801"
+      },
+      {
+        "code": "O30",
+        "name": "オークル30",
+        "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwfc7b0969/products/images/product-detail-H31801-4514254200094_3.png?sh=640&sm=fit&sw=800",
+        "imageType": "swatch",
+        "url": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_H31801_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB30&pid=H31801"
+      },
+      {
+        "code": "PO10",
+        "name": "ピンクオークル10",
+        "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw8c53667f/products/images/product-detail-H31801-4514254198698_3.png?sh=640&sm=fit&sw=800",
+        "imageType": "swatch",
+        "url": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_H31801_color=%E3%83%94%E3%83%B3%E3%82%AF%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB10&pid=H31801"
+      },
+      {
+        "code": "BO20",
+        "name": "ベージュオークル20",
+        "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwe8b16343/products/images/product-detail-H31801-4514254200117_3.png?sh=640&sm=fit&sw=800",
+        "imageType": "swatch",
+        "url": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_H31801_color=%E3%83%99%E3%83%BC%E3%82%B8%E3%83%A5%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB20&pid=H31801"
+      }
+    ],
+    "verified": "2026-12-07",
+    "imageVerified": "2026-12-07",
+    "aliases": [
+      "CPB",
+      "肌膚之鑰",
+      "クレ・ド・ポー ボーテ",
+      "Radiant Powder Foundation II",
+      "粉餅蕊",
+      "粉底"
+    ],
+    "category": "底妝",
+    "subtype": "粉餅",
+    "volume": "8 g",
+    "package": "refill",
+    "spf": "SPF25 PA++",
+    "note": "補充蕊不含粉盒或海綿。專用粉盒 ¥3,300；海綿 ¥550，或選購粉底刷 ¥2,750。首次購買含粉盒與海綿參考總價 ¥14,850。代表照為 O10 補充蕊。 色號縮寫供型錄辨識；JAN 尚未交叉查核。"
+  },
+  {
+    "id": "cpb-brightening-powder-foundation-refill",
+    "brand": "Clé de Peau Beauté",
+    "name": "柔光嫩白粉餅（補充蕊）",
+    "jp": "タンナチュレールプードルブラン（レフィル）",
+    "price": 10450,
+    "priceType": "brand",
+    "priceSource": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/155301.html",
+    "priceVerified": "2026-12-07",
+    "priceEvidence": "日本品牌官網含稅參考零售價；實體門市售價及庫存未確認。",
+    "sourceId": "155301",
+    "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/155301.html",
+    "images": [
+      "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwd33205ca/products/images/product-detail-bmk-pic-1b-o10-0002.png?sh=640&sm=fit&sw=800"
+    ],
+    "shades": [
+      {
+        "code": "O00",
+        "name": "オークル00",
+        "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwe5d159b2/products/images/product-detail-bmk-pic-1b-i10-0001.png?sh=640&sm=fit&sw=800",
+        "imageType": "refill",
+        "url": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_155301_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB00&pid=155301"
+      },
+      {
+        "code": "O10",
+        "name": "オークル10",
+        "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwd33205ca/products/images/product-detail-bmk-pic-1b-o10-0002.png?sh=640&sm=fit&sw=800",
+        "imageType": "refill",
+        "url": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_155301_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB10&pid=155301"
+      },
+      {
+        "code": "O20",
+        "name": "オークル20",
+        "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwd5f7a2b2/products/images/product-detail-bmk-pic-1b-o20-0003.png?sh=640&sm=fit&sw=800",
+        "imageType": "refill",
+        "url": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_155301_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB20&pid=155301"
+      },
+      {
+        "code": "O30",
+        "name": "オークル30",
+        "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwd0d5646c/products/images/product-detail-bmk-pic-1b-o30-0004.png?sh=640&sm=fit&sw=800",
+        "imageType": "refill",
+        "url": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_155301_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB30&pid=155301"
+      },
+      {
+        "code": "PO10",
+        "name": "ピンクオークル10",
+        "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw50dd3e4e/products/images/product-detail-bmk-pic-1b-b10-0005.png?sh=640&sm=fit&sw=800",
+        "imageType": "refill",
+        "url": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_155301_color=%E3%83%94%E3%83%B3%E3%82%AF%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB10&pid=155301"
+      },
+      {
+        "code": "BO20",
+        "name": "ベージュオークル20",
+        "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw5e1f9240/products/images/product-detail-bmk-pic-1b-bf20-0006.png?sh=640&sm=fit&sw=800",
+        "imageType": "refill",
+        "url": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_155301_color=%E3%83%99%E3%83%BC%E3%82%B8%E3%83%A5%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB20&pid=155301"
+      }
+    ],
+    "verified": "2026-12-07",
+    "imageVerified": "2026-12-07",
+    "aliases": [
+      "CPB",
+      "肌膚之鑰",
+      "クレ・ド・ポー ボーテ",
+      "Brightening Powder Foundation",
+      "粉餅蕊",
+      "粉底"
+    ],
+    "category": "底妝",
+    "subtype": "粉餅",
+    "volume": "11 g",
+    "package": "refill",
+    "spf": "SPF25 PA++",
+    "note": "補充蕊不含粉盒或海綿。專用粉盒 ¥3,300、乾用海綿 ¥550；首次購買參考總價 ¥14,300。各色圖為官方粉餅蕊實物照片，非肌膚試色。 色號縮寫供型錄辨識；JAN 尚未交叉查核。",
+    "regulatoryClass": "JP-quasi-drug"
+  },
+  {
+    "id": "cpb-radiant-powder-ii-case",
+    "brand": "Clé de Peau Beauté",
+    "name": "恆潤光采粉餅盒 II",
+    "jp": "ケース（タンプードルエクラⅡ）",
+    "price": 3300,
+    "priceType": "brand",
+    "priceSource": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254200131.html",
+    "priceVerified": "2026-12-07",
+    "priceEvidence": "日本品牌官網含稅參考零售價；實體門市售價及庫存未確認。",
+    "sourceId": "4514254200131",
+    "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254200131.html",
+    "images": [
+      "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw58215dd8/products/images/product-detail-4514254200131_1.png?sh=640&sm=fit&sw=800"
+    ],
+    "shades": [],
+    "verified": "2026-12-07",
+    "imageVerified": "2026-12-07",
+    "aliases": [
+      "CPB",
+      "肌膚之鑰",
+      "クレ・ド・ポー ボーテ"
+    ],
+    "category": "彩妝工具",
+    "subtype": "粉盒",
+    "package": "standard",
+    "compatibleWith": [
+      "cpb-radiant-powder-foundation-ii-refill"
+    ],
+    "note": "專用粉盒，不含粉餅蕊或海綿；可收納指定粉底刷。"
+  },
+  {
+    "id": "cpb-brightening-powder-case",
+    "brand": "Clé de Peau Beauté",
+    "name": "柔光嫩白粉餅（盒）",
+    "jp": "ケース（タンナチュレールプードルブラン）",
+    "price": 3300,
+    "priceType": "brand",
+    "priceSource": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254181966.html",
+    "priceVerified": "2026-12-07",
+    "priceEvidence": "日本品牌官網含稅參考零售價；實體門市售價及庫存未確認。",
+    "sourceId": "4514254181966",
+    "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254181966.html",
+    "images": [
+      "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw68e5c148/products/images/product-detail--4514254181966_1.png?sh=640&sm=fit&sw=800"
+    ],
+    "shades": [],
+    "verified": "2026-12-07",
+    "imageVerified": "2026-12-07",
+    "aliases": [
+      "CPB",
+      "肌膚之鑰",
+      "クレ・ド・ポー ボーテ"
+    ],
+    "category": "彩妝工具",
+    "subtype": "粉盒",
+    "package": "standard",
+    "compatibleWith": [
+      "cpb-brightening-powder-foundation-refill"
+    ],
+    "note": "專用粉盒，不含粉餅蕊或海綿。"
+  },
+  {
+    "id": "cpb-radiant-powder-ii-sponge",
+    "brand": "Clé de Peau Beauté",
+    "name": "恆潤光采粉餅海綿 II",
+    "jp": "スポンジ（タンプードルエクラⅡ）",
+    "price": 550,
+    "priceType": "brand",
+    "priceSource": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254200148.html",
+    "priceVerified": "2026-12-07",
+    "priceEvidence": "日本品牌官網含稅參考零售價；實體門市售價及庫存未確認。",
+    "sourceId": "4514254200148",
+    "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254200148.html",
+    "images": [
+      "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw37645ba7/products/images/product-detail-4514254200148_1.png?sh=640&sm=fit&sw=800"
+    ],
+    "shades": [],
+    "verified": "2026-12-07",
+    "imageVerified": "2026-12-07",
+    "aliases": [
+      "CPB",
+      "肌膚之鑰",
+      "クレ・ド・ポー ボーテ"
+    ],
+    "category": "彩妝工具",
+    "subtype": "海綿",
+    "package": "standard",
+    "compatibleWith": [
+      "cpb-radiant-powder-foundation-ii-refill"
+    ],
+    "note": "乾濕兩用，僅對應恆潤光采粉餅 II。"
+  },
+  {
+    "id": "cpb-brightening-powder-sponge",
+    "brand": "Clé de Peau Beauté",
+    "name": "柔光嫩白粉餅綿",
+    "jp": "スポンジ（タンナチュレールプードルブラン）",
+    "price": 550,
+    "priceType": "brand",
+    "priceSource": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254181973.html",
+    "priceVerified": "2026-12-07",
+    "priceEvidence": "日本品牌官網含稅參考零售價；實體門市售價及庫存未確認。",
+    "sourceId": "4514254181973",
+    "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254181973.html",
+    "images": [
+      "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw6ccd51ab/products/images/product-detail-4514254181973_1.png?sh=640&sm=fit&sw=800"
+    ],
+    "shades": [],
+    "verified": "2026-12-07",
+    "imageVerified": "2026-12-07",
+    "aliases": [
+      "CPB",
+      "肌膚之鑰",
+      "クレ・ド・ポー ボーテ"
+    ],
+    "category": "彩妝工具",
+    "subtype": "海綿",
+    "package": "standard",
+    "compatibleWith": [
+      "cpb-brightening-powder-foundation-refill"
+    ],
+    "note": "乾用海綿，柔光嫩白粉餅專用。"
+  },
+  {
+    "id": "cpb-powder-foundation-brush",
+    "brand": "Clé de Peau Beauté",
+    "name": "粉餅專用粉底刷",
+    "jp": "パンソー（タンプードル）",
+    "price": 2750,
+    "priceType": "brand",
+    "priceSource": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254200155.html",
+    "priceVerified": "2026-12-07",
+    "priceEvidence": "日本品牌官網含稅參考零售價；實體門市售價及庫存未確認。",
+    "sourceId": "4514254200155",
+    "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254200155.html",
+    "images": [
+      "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwd640f137/products/images/product-detail-4514254200155_1.png?sh=640&sm=fit&sw=800"
+    ],
+    "shades": [],
+    "verified": "2026-12-07",
+    "imageVerified": "2026-12-07",
+    "aliases": [
+      "CPB",
+      "肌膚之鑰",
+      "クレ・ド・ポー ボーテ"
+    ],
+    "category": "彩妝工具",
+    "subtype": "刷具",
+    "package": "standard",
+    "compatibleWith": [
+      "cpb-radiant-powder-foundation-ii-refill",
+      "cpb-brightening-powder-foundation-refill"
+    ],
+    "note": "兩款粉餅皆可使用；僅確認可收納於恆潤光采粉餅 II 專用粉盒。附透明托盤。"
   }
 ];

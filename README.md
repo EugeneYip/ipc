@@ -6,6 +6,10 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 
 **Website:** https://eugeneyip.github.io/ipc/
 
+## v2.7.9 — 2026-12-07
+
+- CPB powder refills and five accessories: 348 records, 227 cards, 354 shades, 613 variants. Correct refill-image labeling, compatibility, and synchronized deep-link browser checks. Branch CI pending.
+
 ## v2.7.8 — 2026-12-07
 
 - CPB two cushion refills, twelve shade swatches, two dedicated cases, shared replacement puff. 341 records, 220 cards, 342 shades, 596 variants. Compatible accessories and first-purchase cost documented. Full foundation inventory pending; CI pending.
