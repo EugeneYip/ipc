@@ -156,3 +156,7 @@ Existing catalog unchanged; local scanner fallback. See [scanner](scanner-v2.4.m
 
 ## v2.7.5 — 2026-12-07
 328 records, 208 series cards, 314 shades, 559 selectable variants, 25 brands, 101 JANs. FANCL 135 options / 49 cards; FDR sensitive 10/10 and TOIRO 4/4 dedicated category identities; 26 official order images. Routine alternatives and scope corrected. CNAME unchanged.
+
+## v2.7.6 — 2026-12-07 — CPB primers
+
+334 records, 213 cards, 314 shades, 565 selectable variants, 26 brands, 107 JANs. Clé de Peau Beauté Japan primers 6/6 identities, including 2026 limited packaging grouped with regular Correcting Cream Veil n, all six official product photos opened, all six JANs corroborated by @cosme SHOPPING or AEON. Taiwan official names and CPB/肌膚之鑰/隔離 search aliases. MEN branch retained as history only; dedicated men's products excluded per owner. No full CPB coverage claim or store inventory claim. CNAME unchanged. CI/Pages pending.

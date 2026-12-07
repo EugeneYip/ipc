@@ -673,6 +673,16 @@ const IPC_SERIES_GROUPS=[
     ],
     "basis": "official-product-page-refill-options",
     "review": "provisional"
+  },
+  {
+    "id": "cpb-correcting-cream-veil-n-family",
+    "displayName": "光采無瑕妝前凝霜",
+    "productIds": [
+      "cpb-correcting-cream-veil-n",
+      "cpb-correcting-cream-veil-n-holiday-2026"
+    ],
+    "basis": "official-product-page-limited-packaging-options",
+    "review": "provisional"
   }
 ];
 function createCatalogMetadata(products,groups=IPC_SERIES_GROUPS){

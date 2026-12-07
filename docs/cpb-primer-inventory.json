@@ -1,0 +1,53 @@
+{
+  "brand": "Clé de Peau Beauté",
+  "verified": "2026-12-07",
+  "scope": "Japan official primer category, not all brand or retailer-exclusive sets",
+  "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/primers/",
+  "taiwanNamesSource": "https://www.cledepeau-beaute.com.tw/products-makeup-face-primers",
+  "reportedTotal": 6,
+  "pageCount": 1,
+  "entries": [
+    {
+      "id": "cpb-correcting-cream-veil-n",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/primers/4514254212066.html",
+      "jan": "4514254212066",
+      "janSource": "https://www.cosme.com/products/detail.php?product_id=215978",
+      "officialPhoto": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw852406aa/products/images/product-detail-A16105-16182_1_aw.png?sh=640&sm=fit&sw=800"
+    },
+    {
+      "id": "cpb-correcting-cream-veil-n-holiday-2026",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/primers/4514254253946.html",
+      "jan": "4514254253946",
+      "janSource": "https://aeonretail.com/product/0/P-4514254253946/?cat=300020010020",
+      "officialPhoto": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw1a461210/products/images/product-detail-4514254253946_1.png?sh=640&sm=fit&sw=800"
+    },
+    {
+      "id": "cpb-skin-beauty-enhancer",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/primers/4514254210802.html",
+      "jan": "4514254210802",
+      "janSource": "https://www.cosme.com/products/detail.php?product_id=418261",
+      "officialPhoto": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwac0c0a1f/products/images/product-detail-4514254210802_1.png?sh=640&sm=fit&sw=800"
+    },
+    {
+      "id": "cpb-brightening-enhancer-veil",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/primers/4514254106112.html",
+      "jan": "4514254106112",
+      "janSource": "https://www.cosme.com/products/detail.php?product_id=257492",
+      "officialPhoto": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw079b41f3/products/images/product-detail-G12401-4514254106112_1.png?sh=640&sm=fit&sw=800"
+    },
+    {
+      "id": "cpb-pore-refining-mattifying-veil",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/primers/4514254971901.html",
+      "jan": "4514254971901",
+      "janSource": "https://www.cosme.com/products/detail.php?product_id=222193",
+      "officialPhoto": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwe1e77700/products/images/product-detail-A16112-16184_1.png?sh=640&sm=fit&sw=800"
+    },
+    {
+      "id": "cpb-long-lasting-hydrating-veil",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/primers/4514254971895.html",
+      "jan": "4514254971895",
+      "janSource": "https://www.cosme.com/products/detail.php?product_id=215976",
+      "officialPhoto": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw233cc853/products/images/product-detail-A16106-16183_1.png?sh=640&sm=fit&sw=800"
+    }
+  ]
+}
