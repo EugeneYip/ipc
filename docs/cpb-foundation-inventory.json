@@ -129,7 +129,21 @@
       "price": 35200,
       "volume": "30 g",
       "status": "pending",
-      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/H07901.html"
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/H07901.html",
+      "spf": "SPF25 PA++",
+      "officialShadeLabels": [
+        "オークル00",
+        "オークル10",
+        "オークル20",
+        "オークル30",
+        "ピンクオークル00",
+        "ピンクオークル10",
+        "ベージュオークル20"
+      ],
+      "officialRepresentativePhoto": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw6dfaadcd/products/images/product-detail-H07901-4514254169476_1.png?sh=640&sm=fit&sw=800",
+      "evidenceChecked": "2026-12-07",
+      "remaining": "Individual shade images and variant links; Taiwan official name confirmation; JAN cross-check",
+      "packagingNote": "From 2024-01-21 sustainable packaging includes spatula; older stock may include stand and spatula."
     },
     {
       "sourceId": "G61901",
@@ -183,12 +197,22 @@
     {
       "sourceId": "H70201",
       "jp": "コレクチュールエクラプールレジュー",
-      "name": null,
-      "shadeCount": null,
+      "name": "眼部液態遮瑕筆（暫譯）",
+      "shadeCount": 4,
       "price": 6600,
-      "volume": null,
+      "volume": "2.5 g",
       "status": "pending",
-      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/concealer/H70201.html"
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/concealer/H70201.html",
+      "spf": null,
+      "officialShadeLabels": [
+        "LO - ライトオークル",
+        "NO - ナチュラルオークル",
+        "PO - ピンクオークル",
+        "M - モカ"
+      ],
+      "officialRepresentativePhoto": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwc8de7b3e/products/images/product-detail-H70201-4514254227473_1.png?sh=640&sm=fit&sw=800",
+      "evidenceChecked": "2026-12-07",
+      "remaining": "Individual shade images and variant links; Taiwan official name confirmation; JAN cross-check"
     },
     {
       "sourceId": "G12501",
@@ -354,7 +378,24 @@
       "jp": "タンフリュイドエクラ マット",
       "name": "恆霧光潤粉凝露",
       "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/F04301.html",
-      "status": "candidate-ninth-membership-unconfirmed"
+      "status": "candidate-ninth-membership-unconfirmed",
+      "price": 14850,
+      "volume": "35 mL",
+      "spf": "SPF20 PA+++",
+      "shadeCount": 8,
+      "officialShadeLabels": [
+        "オークル00",
+        "オークル10",
+        "オークル20",
+        "オークル30",
+        "オークル40",
+        "ピンクオークル00",
+        "ピンクオークル10",
+        "ベージュオークル20"
+      ],
+      "officialRepresentativePhoto": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw998dfdf1/products/images/product-detail-A16203-16249_JJA_1.png?sh=640&sm=fit&sw=800",
+      "evidenceChecked": "2026-12-07",
+      "remaining": "Individual shade images and variant links; Taiwan official name confirmation; JAN cross-check"
     }
   ],
   "accessories": [
@@ -440,5 +481,7 @@
         "cpb-brightening-powder-foundation-refill"
       ]
     }
-  ]
+  ],
+  "foundationMapSource": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/4514254169476.html",
+  "foundationMapNote": "Official foundation map explicitly lists eight foundation families including Matte; ninth category membership still not directly verified. Eye concealer is visible in category and should be classified as concealer in IPC."
 }

@@ -17,3 +17,7 @@ Sources: [Japan category](https://www.cledepeau-beaute.com/jp/products/makeup/fa
 ## v2.7.9 — 2026-12-07 — CPB powder foundations
 
 348 records, 227 cards, 354 shade labels, 613 selectable variants, 26 brands, 107 corroborated JANs. Two powder refills (6 shades each), two dedicated cases, two sponges and one shared brush. First-purchase cost with case/sponge ¥14,850 or ¥14,300. Brush usable on both; confirmed storage only in II case. 12 shade images opened; older Blanc images show actual refill pans, labeled as such. Main photo II is refill only, not assembled compact. 6/9 foundation listing entries cataloged. Japanese official sources and accessory links in docs/cpb-foundation-inventory.json. Prior 341 unchanged. WebKit test synchronization added after previous run timeout; revalidation pending. No inferred JAN or image permission claim.
+
+## 2026-12-07 — remaining foundation evidence checkpoint
+
+Verified three official detail pages, 19 shade labels, three representative images, prices and volumes. Individual shade images remain pending; no new catalog records. Official foundation map confirms Matte as a foundation family but not direct ninth listing membership. Eye concealer is cross-listed. v2.7.9 branch CI passed and main advanced.
