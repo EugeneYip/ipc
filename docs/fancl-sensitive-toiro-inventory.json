@@ -1,0 +1,119 @@
+{
+  "brand": "FANCL",
+  "verified": "2026-12-07",
+  "scope": "Official category listing identities and ordinary one-time purchase options; not physical store inventory",
+  "categories": [
+    {
+      "name": "FDR sensitive skin",
+      "url": "https://www.fancl.co.jp/beauty/List/5000/",
+      "reportedTotal": 10,
+      "pageCount": 1,
+      "entries": [
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3010c/",
+          "orderIds": [
+            "fancl-fdr-sensitive-washing-liquid-60",
+            "fancl-fdr-sensitive-washing-liquid-double"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3011a/",
+          "orderIds": [
+            "fancl-fdr-sensitive-lotion-3pack",
+            "fancl-fdr-sensitive-lotion-6pack"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3012b/",
+          "orderIds": [
+            "fancl-fdr-sensitive-emulsion-3pack",
+            "fancl-fdr-sensitive-emulsion-6pack"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3014b/",
+          "orderIds": [
+            "fancl-fdr-sensitive-cream-18",
+            "fancl-fdr-sensitive-cream-double"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3015b/",
+          "orderIds": [
+            "fancl-fdr-sensitive-barrier-gel-oil-10",
+            "fancl-fdr-sensitive-barrier-gel-oil-double"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3024a/",
+          "orderIds": [
+            "fancl-fdr-sensitive-body-milk-60",
+            "fancl-fdr-sensitive-body-milk-double"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3023a/",
+          "orderIds": [
+            "fancl-fdr-sensitive-body-lotion-60",
+            "fancl-fdr-sensitive-body-lotion-double"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3021c/",
+          "orderIds": [
+            "fancl-fdr-sensitive-body-shampoo-150",
+            "fancl-fdr-sensitive-body-shampoo-double"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3025-11/",
+          "orderIds": [
+            "fancl-fdr-sensitive-sunguard-25"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3029-30/",
+          "orderIds": [
+            "fancl-fdr-sensitive-trial-kit"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "TOIRO",
+      "url": "https://www.fancl.co.jp/beauty/List/6000/?scid=oid-cli-adseo-sk-2412-09k",
+      "reportedTotal": 4,
+      "pageCount": 1,
+      "entries": [
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3770a/",
+          "orderIds": [
+            "fancl-toiro-vitalizing-drop-standard",
+            "fancl-toiro-vitalizing-drop-refill"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3777a/",
+          "orderIds": [
+            "fancl-toiro-vitalizing-milk-standard",
+            "fancl-toiro-vitalizing-milk-refill"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3720a/",
+          "orderIds": [
+            "fancl-toiro-balancing-drop-standard",
+            "fancl-toiro-balancing-drop-refill"
+          ]
+        },
+        {
+          "url": "https://www.fancl.co.jp/beauty/item/3760a/",
+          "orderIds": [
+            "fancl-toiro-balancing-milk-standard",
+            "fancl-toiro-balancing-milk-refill"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -137,3 +137,33 @@ Current all-cosmetics directory and dedicated categories each identify five Acne
 - 3792-11: BC 化粧液; 30 mL; ¥3142; https://www.fancl.co.jp/beauty/item/3792-11/; https://www.fancl.co.jp/ItemImages/middle/3792-11.jpg.
 - 3793-11: BC 乳液; 30 mL; ¥3142; https://www.fancl.co.jp/beauty/item/3793-11/; https://www.fancl.co.jp/ItemImages/middle/3793-11.jpg.
 - 3794-11: BC ナイトインテンシヴ クリーム; 20 g; ¥9428; https://www.fancl.co.jp/beauty/item/3794-11/; https://www.fancl.co.jp/ItemImages/middle/3794-11.jpg.
+
+## v2.7.5 — 2026-12-07 — FDR sensitive skin and TOIRO
+Official category pages https://www.fancl.co.jp/beauty/List/5000/ (10 items, one page) and https://www.fancl.co.jp/beauty/List/6000/?scid=oid-cli-adseo-sk-2412-09k (4 items, one page) reconciled against 14 detail pages, 26 order options. All 26 exact order-row image links opened. FDR lotion/emulsion 10 mL × 3/6, not a large bottle; trial kit online only once per person. FDR face routine cream or emulsion are alternatives; body routine also links barrier gel oil. TOIRO four quasi-drug formulations, eight order options; milk 60g per order rows, despite some promotional graphic text 60mL; order-row specification governs. Balancing milk 3760-11 set / 3760-01 refill is explicitly reversed compared with Vitalizing code suffix pattern. Official logo transition noted. No JAN inferred. Footer corrected to reflect actual partial brand coverage. See docs/fancl-sensitive-toiro-inventory.json.
+
+- 3010-51: 乾燥敏感肌ケア 洗顔リキッド 1本; 60 mL; ¥1100; https://www.fancl.co.jp/beauty/item/3010c/; https://www.fancl.co.jp/ItemImages/middle/3010-51.jpg.
+- 3010-52: 乾燥敏感肌ケア 洗顔リキッド 2本; 60 mL × 2; ¥2090; https://www.fancl.co.jp/beauty/item/3010c/; https://www.fancl.co.jp/ItemImages/middle/3010-52.jpg.
+- 3011-23: 乾燥敏感肌ケア 化粧液 3本; 10 mL × 3; ¥1870; https://www.fancl.co.jp/beauty/item/3011a/; https://www.fancl.co.jp/ItemImages/middle/3011-23.jpg.
+- 3011-26: 乾燥敏感肌ケア 化粧液 6本; 10 mL × 6; ¥3562; https://www.fancl.co.jp/beauty/item/3011a/; https://www.fancl.co.jp/ItemImages/middle/3011-26.jpg.
+- 3012-43: 乾燥敏感肌ケア 乳液 3本; 10 mL × 3; ¥1870; https://www.fancl.co.jp/beauty/item/3012b/; https://www.fancl.co.jp/ItemImages/middle/3012-43.jpg.
+- 3012-46: 乾燥敏感肌ケア 乳液 6本; 10 mL × 6; ¥3562; https://www.fancl.co.jp/beauty/item/3012b/; https://www.fancl.co.jp/ItemImages/middle/3012-46.jpg.
+- 3014-31: 乾燥敏感肌ケア クリーム 1本; 18 g; ¥2970; https://www.fancl.co.jp/beauty/item/3014b/; https://www.fancl.co.jp/ItemImages/middle/3014-31.jpg.
+- 3014-32: 乾燥敏感肌ケア クリーム 2本; 18 g × 2; ¥5643; https://www.fancl.co.jp/beauty/item/3014b/; https://www.fancl.co.jp/ItemImages/middle/3014-32.jpg.
+- 3015-31: 乾燥敏感肌ケア バリアジェルオイル 1本; 10 g; ¥1980; https://www.fancl.co.jp/beauty/item/3015b/; https://www.fancl.co.jp/ItemImages/middle/3015-31.jpg.
+- 3015-32: 乾燥敏感肌ケア バリアジェルオイル 2本; 10 g × 2; ¥3740; https://www.fancl.co.jp/beauty/item/3015b/; https://www.fancl.co.jp/ItemImages/middle/3015-32.jpg.
+- 3024-21: 乾燥敏感肌ケア ボディミルク 1本; 60 mL; ¥1650; https://www.fancl.co.jp/beauty/item/3024a/; https://www.fancl.co.jp/ItemImages/middle/3024-21.jpg.
+- 3024-22: 乾燥敏感肌ケア ボディミルク 2本; 60 mL × 2; ¥2970; https://www.fancl.co.jp/beauty/item/3024a/; https://www.fancl.co.jp/ItemImages/middle/3024-22.jpg.
+- 3023-11: 乾燥敏感肌ケア ボディローション 1本; 60 mL; ¥1650; https://www.fancl.co.jp/beauty/item/3023a/; https://www.fancl.co.jp/ItemImages/middle/3023-11.jpg.
+- 3023-12: 乾燥敏感肌ケア ボディローション 2本; 60 mL × 2; ¥2970; https://www.fancl.co.jp/beauty/item/3023a/; https://www.fancl.co.jp/ItemImages/middle/3023-12.jpg.
+- 3021-41: 乾燥敏感肌ケア ボディシャンプー 1本; 150 mL; ¥1048; https://www.fancl.co.jp/beauty/item/3021c/; https://www.fancl.co.jp/ItemImages/middle/3021-41.jpg.
+- 3021-42: 乾燥敏感肌ケア ボディシャンプー 2本; 150 mL × 2; ¥1991; https://www.fancl.co.jp/beauty/item/3021c/; https://www.fancl.co.jp/ItemImages/middle/3021-42.jpg.
+- 3025-11: 乾燥敏感肌ケア サンガード25（SPF25・PA++）; 30 g; ¥1980; https://www.fancl.co.jp/beauty/item/3025-11/; https://www.fancl.co.jp/ItemImages/middle/3025-11.jpg.
+- 3029-30: 乾燥敏感肌ケア 10日間キット; 潔顏液 20 mL＋化妝水 10 mL＋乳霜 6 g＋乳液 2 包＋屏障凝膠油 2 包; ¥1836; https://www.fancl.co.jp/beauty/item/3029-30/; https://www.fancl.co.jp/ItemImages/middle/3029-30.jpg.
+- 3770-01: トイロ バイタライジングドロップ＜医薬部外品＞（ボトル）; 120 mL; ¥3960; https://www.fancl.co.jp/beauty/item/3770a/; https://www.fancl.co.jp/ItemImages/middle/3770-01.jpg.
+- 3770-11: トイロ バイタライジングドロップ＜医薬部外品＞（つめかえ用）; 120 mL; ¥3740; https://www.fancl.co.jp/beauty/item/3770a/; https://www.fancl.co.jp/ItemImages/middle/3770-11.jpg.
+- 3777-01: トイロ バイタライジングミルク＜医薬部外品＞（レフィル＋ケース）; 60 g; ¥4180; https://www.fancl.co.jp/beauty/item/3777a/; https://www.fancl.co.jp/ItemImages/middle/3777-01.jpg.
+- 3777-11: トイロ バイタライジングミルク＜医薬部外品＞（レフィル）; 60 g; ¥3960; https://www.fancl.co.jp/beauty/item/3777a/; https://www.fancl.co.jp/ItemImages/middle/3777-11.jpg.
+- 3720-01: トイロ バランシングドロップ＜医薬部外品＞（ボトル）; 120 mL; ¥3520; https://www.fancl.co.jp/beauty/item/3720a/; https://www.fancl.co.jp/ItemImages/middle/3720-01.jpg.
+- 3720-11: トイロ バランシングドロップ＜医薬部外品＞（つめかえ用）; 120 mL; ¥3300; https://www.fancl.co.jp/beauty/item/3720a/; https://www.fancl.co.jp/ItemImages/middle/3720-11.jpg.
+- 3760-11: トイロ バランシングミルク＜医薬部外品＞（レフィル＋ケース）; 60 g; ¥3740; https://www.fancl.co.jp/beauty/item/3760a/; https://www.fancl.co.jp/ItemImages/middle/3760-11.jpg.
+- 3760-01: トイロ バランシングミルク＜医薬部外品＞（レフィル）; 60 g; ¥3520; https://www.fancl.co.jp/beauty/item/3760a/; https://www.fancl.co.jp/ItemImages/middle/3760-01.jpg.

@@ -153,3 +153,6 @@ Existing catalog unchanged; local scanner fallback. See [scanner](scanner-v2.4.m
 
 ## v2.7.4 — 2026-12-06
 302 records, 194 series cards, 314 shades, 533 selectable variants, 25 brands, 101 JANs. FANCL 109 options / 35 cards; Acne Care 5/5, BC 5/5, 17 new options. Official routine links and online-only set labeling. CNAME unchanged.
+
+## v2.7.5 — 2026-12-07
+328 records, 208 series cards, 314 shades, 559 selectable variants, 25 brands, 101 JANs. FANCL 135 options / 49 cards; FDR sensitive 10/10 and TOIRO 4/4 dedicated category identities; 26 official order images. Routine alternatives and scope corrected. CNAME unchanged.

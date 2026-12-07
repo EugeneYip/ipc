@@ -553,6 +553,126 @@ const IPC_SERIES_GROUPS=[
     ],
     "basis": "official-product-page-order-options",
     "review": "provisional"
+  },
+  {
+    "id": "fancl-fdr-sensitive-washing-liquid-family",
+    "displayName": "FDR 乾燥敏感肌 潔顏液",
+    "productIds": [
+      "fancl-fdr-sensitive-washing-liquid-60",
+      "fancl-fdr-sensitive-washing-liquid-double"
+    ],
+    "basis": "official-product-page-order-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-fdr-sensitive-lotion-family",
+    "displayName": "FDR 乾燥敏感肌 化妝水",
+    "productIds": [
+      "fancl-fdr-sensitive-lotion-3pack",
+      "fancl-fdr-sensitive-lotion-6pack"
+    ],
+    "basis": "official-product-page-order-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-fdr-sensitive-emulsion-family",
+    "displayName": "FDR 乾燥敏感肌 乳液",
+    "productIds": [
+      "fancl-fdr-sensitive-emulsion-3pack",
+      "fancl-fdr-sensitive-emulsion-6pack"
+    ],
+    "basis": "official-product-page-order-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-fdr-sensitive-cream-family",
+    "displayName": "FDR 乾燥敏感肌 乳霜",
+    "productIds": [
+      "fancl-fdr-sensitive-cream-18",
+      "fancl-fdr-sensitive-cream-double"
+    ],
+    "basis": "official-product-page-order-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-fdr-sensitive-barrier-gel-oil-family",
+    "displayName": "FDR 乾燥敏感肌 屏障凝膠油",
+    "productIds": [
+      "fancl-fdr-sensitive-barrier-gel-oil-10",
+      "fancl-fdr-sensitive-barrier-gel-oil-double"
+    ],
+    "basis": "official-product-page-order-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-fdr-sensitive-body-milk-family",
+    "displayName": "FDR 乾燥敏感肌 身體乳液",
+    "productIds": [
+      "fancl-fdr-sensitive-body-milk-60",
+      "fancl-fdr-sensitive-body-milk-double"
+    ],
+    "basis": "official-product-page-order-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-fdr-sensitive-body-lotion-family",
+    "displayName": "FDR 乾燥敏感肌 身體保濕水",
+    "productIds": [
+      "fancl-fdr-sensitive-body-lotion-60",
+      "fancl-fdr-sensitive-body-lotion-double"
+    ],
+    "basis": "official-product-page-order-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-fdr-sensitive-body-shampoo-family",
+    "displayName": "FDR 乾燥敏感肌 沐浴乳",
+    "productIds": [
+      "fancl-fdr-sensitive-body-shampoo-150",
+      "fancl-fdr-sensitive-body-shampoo-double"
+    ],
+    "basis": "official-product-page-order-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-toiro-vitalizing-drop-family",
+    "displayName": "TOIRO Vitalizing 緊緻化妝水",
+    "productIds": [
+      "fancl-toiro-vitalizing-drop-standard",
+      "fancl-toiro-vitalizing-drop-refill"
+    ],
+    "basis": "official-product-page-refill-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-toiro-vitalizing-milk-family",
+    "displayName": "TOIRO Vitalizing 緊緻乳液",
+    "productIds": [
+      "fancl-toiro-vitalizing-milk-standard",
+      "fancl-toiro-vitalizing-milk-refill"
+    ],
+    "basis": "official-product-page-refill-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-toiro-balancing-drop-family",
+    "displayName": "TOIRO Balancing 水油平衡化妝水",
+    "productIds": [
+      "fancl-toiro-balancing-drop-standard",
+      "fancl-toiro-balancing-drop-refill"
+    ],
+    "basis": "official-product-page-refill-options",
+    "review": "provisional"
+  },
+  {
+    "id": "fancl-toiro-balancing-milk-family",
+    "displayName": "TOIRO Balancing 水油平衡乳液",
+    "productIds": [
+      "fancl-toiro-balancing-milk-standard",
+      "fancl-toiro-balancing-milk-refill"
+    ],
+    "basis": "official-product-page-refill-options",
+    "review": "provisional"
   }
 ];
 function createCatalogMetadata(products,groups=IPC_SERIES_GROUPS){

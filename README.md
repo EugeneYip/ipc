@@ -6,6 +6,9 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 
 **Website:** https://eugeneyip.github.io/ipc/
 
+## v2.7.5 — 2026-12-07
+- FANCL FDR sensitive 10/10 and TOIRO 4/4 category identities, 26 order options across 14 cards. 328 records, 208 cards, 314 shades, 101 JANs. TOIRO 60g milk refill accuracy, FDR multi-bottle packaging and routine alternatives, footer coverage corrected. v2.7.4 CI/Pages passed; new CI/deployment pending. See docs/fancl-sensitive-toiro-inventory.json.
+
 ## v2.7.4 — 2026-12-06
 - FANCL Acne Care 5/5 and BC 5/5 official listing identities, 17 new order options across ten cards. 302 records, 194 cards, 314 shades, 101 JANs. Official routine navigation and online-only kit labeling. v2.7.3 CI/Pages passed; new CI/deployment pending. See docs/fancl-acne-bc-inventory.json.
 
