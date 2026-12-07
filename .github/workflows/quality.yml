@@ -1,7 +1,7 @@
 name: IPC quality checks
 on:
   push:
-    branches: [main, 'development/v2.7.6-cpb']
+    branches: [main, 'development/v2.7.7-cpb-foundations']
   workflow_dispatch:
 permissions:
   contents: read

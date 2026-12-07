@@ -160,3 +160,7 @@ Existing catalog unchanged; local scanner fallback. See [scanner](scanner-v2.4.m
 ## v2.7.6 — 2026-12-07 — CPB primers
 
 334 records, 213 cards, 314 shades, 565 selectable variants, 26 brands, 107 JANs. Clé de Peau Beauté Japan primers 6/6 identities, including 2026 limited packaging grouped with regular Correcting Cream Veil n, all six official product photos opened, all six JANs corroborated by @cosme SHOPPING or AEON. Taiwan official names and CPB/肌膚之鑰/隔離 search aliases. MEN branch retained as history only; dedicated men's products excluded per owner. No full CPB coverage claim or store inventory claim. CNAME unchanged. CI/Pages pending.
+
+## v2.7.7 — 2026-12-07 — CPB foundation batch A
+
+336 records, 215 cards, 330 official shades, 581 selectable variants, 26 brands, 107 JANs. Two foundation families with all 16 Japanese official shade labels and individually opened swatch photos, plus two official packaging photos. Short codes are catalog abbreviations; Japanese names retained. No inferred JAN. Japan foundation category reports 9, first batch shows 8 including an eye concealer; ninth candidate requires confirmation of category membership. Remaining entries tracked in docs/cpb-foundation-inventory.json. No full category claim. MEN excluded. CNAME unchanged. CI pending.

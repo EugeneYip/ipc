@@ -6,9 +6,13 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 
 **Website:** https://eugeneyip.github.io/ipc/
 
+## v2.7.7 — 2026-12-07
+
+- CPB foundation batch A: two families, 16 Japan official shades, two pack photos and 16 swatch photos. 336 records, 215 cards, 330 shades, 107 JANs. Full category pending; see docs/cpb-foundation-inventory.json. v2.7.6 branch CI and main Pages passed; this build pending verification.
+
 ## v2.7.6 — 2026-12-07
 
-- CPB Japan primer directory 6/6, five cards, six corroborated JANs. 334 records, 213 cards, 26 brands. Dedicated men's products excluded; prior MEN branch not merged. See docs/cpb-primer-inventory.json. v2.7.5 CI/Pages passed; this build pending verification.
+- CPB Japan primer directory 6/6, five cards, six corroborated JANs. 334 records, 213 cards, 26 brands. Dedicated men's products excluded; prior MEN branch not merged. See docs/cpb-primer-inventory.json. v2.7.5 CI/Pages and v2.7.6 branch CI/main Pages passed.
 
 ## v2.7.5 — 2026-12-07
 - FANCL FDR sensitive 10/10 and TOIRO 4/4 category identities, 26 order options across 14 cards. 328 records, 208 cards, 314 shades, 101 JANs. TOIRO 60g milk refill accuracy, FDR multi-bottle packaging and routine alternatives, footer coverage corrected. v2.7.4 and v2.7.5 CI/Pages passed. See docs/fancl-sensitive-toiro-inventory.json.
