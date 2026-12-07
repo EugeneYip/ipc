@@ -11729,5 +11729,251 @@ const products=[
     ],
     "note": "水潤光澤妝感；主商品照片為官網 O10 代表色，個別色樣請參閱色號圖。 色號縮寫僅供型錄辨識；日文原名及色樣依日本官網。JAN 尚未核對。",
     "spf": "SPF25 PA++"
+  },
+  {
+    "id": "cpb-radiant-cushion-dewy-refill",
+    "brand": "Clé de Peau Beauté",
+    "name": "水潤光采氣墊粉霜（補充蕊）",
+    "jp": "タンクッションエクラ ルミヌ（レフィル）",
+    "price": 8030,
+    "priceType": "brand",
+    "priceSource": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/G61901.html",
+    "priceVerified": "2026-12-07",
+    "priceEvidence": "日本品牌官網含稅參考零售價；實體門市售價及庫存未確認。",
+    "sourceId": "G61901",
+    "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/G61901.html",
+    "images": [
+      "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw85a64a3f/products/images/product-detail-G61901-4514254131343_1.png?sh=640&sm=fit&sw=800"
+    ],
+    "shades": [
+      {
+        "code": "O00",
+        "name": "オークル00",
+        "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwa0674cb1/products/images/product-detail-G61901-4514254131312_2.png?sh=640&sm=fit&sw=800",
+        "imageType": "swatch",
+        "url": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G61901_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB00&pid=G61901"
+      },
+      {
+        "code": "O10",
+        "name": "オークル10",
+        "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwa867d8dc/products/images/product-detail-G61901-4514254131343_2.png?sh=640&sm=fit&sw=800",
+        "imageType": "swatch",
+        "url": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G61901_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB10&pid=G61901"
+      },
+      {
+        "code": "O20",
+        "name": "オークル20",
+        "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwcc454089/products/images/product-detail-G61901-4514254131374_2.png?sh=640&sm=fit&sw=800",
+        "imageType": "swatch",
+        "url": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G61901_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB20&pid=G61901"
+      },
+      {
+        "code": "O30",
+        "name": "オークル30",
+        "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw00bcbca3/products/images/product-detail-G61901-4514254131381_2.png?sh=640&sm=fit&sw=800",
+        "imageType": "swatch",
+        "url": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G61901_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB30&pid=G61901"
+      },
+      {
+        "code": "PO00",
+        "name": "ピンクオークル00",
+        "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw35c69d23/products/images/product-detail-G61901-4514254131398_2.png?sh=640&sm=fit&sw=800",
+        "imageType": "swatch",
+        "url": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G61901_color=%E3%83%94%E3%83%B3%E3%82%AF%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB00&pid=G61901"
+      },
+      {
+        "code": "PO10",
+        "name": "ピンクオークル10",
+        "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw0d45c09a/products/images/product-detail-G61901-4514254131336_2.png?sh=640&sm=fit&sw=800",
+        "imageType": "swatch",
+        "url": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G61901_color=%E3%83%94%E3%83%B3%E3%82%AF%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB10&pid=G61901"
+      }
+    ],
+    "verified": "2026-12-07",
+    "imageVerified": "2026-12-07",
+    "aliases": [
+      "CPB",
+      "肌膚之鑰",
+      "クレ・ド・ポー ボーテ",
+      "Radiant Cushion Foundation Dewy",
+      "氣墊粉底",
+      "氣墊粉霜"
+    ],
+    "category": "底妝",
+    "subtype": "氣墊粉餅",
+    "volume": "15 g",
+    "package": "refill",
+    "spf": "SPF25 PA+++",
+    "note": "補充蕊附粉撲，專用外盒另售；首次購買含外盒參考總價 ¥11,550。商品照片為補充蕊與粉撲，非完整外盒套組。色號縮寫僅供型錄辨識；各色 JAN 尚未獨立交叉查核。"
+  },
+  {
+    "id": "cpb-radiant-cushion-natural-refill",
+    "brand": "Clé de Peau Beauté",
+    "name": "恆潤光采氣墊粉霜（補充蕊）",
+    "jp": "タンクッションエクラ ナチュレル（レフィル）",
+    "price": 8030,
+    "priceType": "brand",
+    "priceSource": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/G12501.html",
+    "priceVerified": "2026-12-07",
+    "priceEvidence": "日本品牌官網含稅參考零售價；實體門市售價及庫存未確認。",
+    "sourceId": "G12501",
+    "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/G12501.html",
+    "images": [
+      "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw78ccafc0/products/images/product-detail-G12501-4514254109427_1.png?sh=640&sm=fit&sw=800"
+    ],
+    "shades": [
+      {
+        "code": "O00",
+        "name": "オークル00",
+        "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw0baa5372/products/images/product-detail-G12501-4514254109120_2.png?sh=640&sm=fit&sw=800",
+        "imageType": "swatch",
+        "url": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G12501_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB00&pid=G12501"
+      },
+      {
+        "code": "O10",
+        "name": "オークル10",
+        "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwc6592763/products/images/product-detail-G12501-4514254109427_2.png?sh=640&sm=fit&sw=800",
+        "imageType": "swatch",
+        "url": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G12501_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB10&pid=G12501"
+      },
+      {
+        "code": "O20",
+        "name": "オークル20",
+        "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw41e21b03/products/images/product-detail-G12501-4514254109434_2.png?sh=640&sm=fit&sw=800",
+        "imageType": "swatch",
+        "url": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G12501_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB20&pid=G12501"
+      },
+      {
+        "code": "O30",
+        "name": "オークル30",
+        "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw717d90f2/products/images/product-detail-G12501-4514254109441_2.png?sh=640&sm=fit&sw=800",
+        "imageType": "swatch",
+        "url": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G12501_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB30&pid=G12501"
+      },
+      {
+        "code": "PO00",
+        "name": "ピンクオークル00",
+        "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwa8fd1ac5/products/images/product-detail-G12501-4514254109465_2.png?sh=640&sm=fit&sw=800",
+        "imageType": "swatch",
+        "url": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G12501_color=%E3%83%94%E3%83%B3%E3%82%AF%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB00&pid=G12501"
+      },
+      {
+        "code": "PO10",
+        "name": "ピンクオークル10",
+        "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw36480870/products/images/product-detail-G12501-4514254109472_2.png?sh=640&sm=fit&sw=800",
+        "imageType": "swatch",
+        "url": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G12501_color=%E3%83%94%E3%83%B3%E3%82%AF%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB10&pid=G12501"
+      }
+    ],
+    "verified": "2026-12-07",
+    "imageVerified": "2026-12-07",
+    "aliases": [
+      "CPB",
+      "肌膚之鑰",
+      "クレ・ド・ポー ボーテ",
+      "Radiant Cushion Foundation Natural",
+      "氣墊粉底",
+      "氣墊粉霜"
+    ],
+    "category": "底妝",
+    "subtype": "氣墊粉餅",
+    "volume": "14 g",
+    "package": "refill",
+    "spf": "SPF25 PA+++",
+    "note": "補充蕊附粉撲，專用外盒另售；首次購買含外盒參考總價 ¥11,550。商品照片為補充蕊與粉撲，非完整外盒套組。色號縮寫僅供型錄辨識；各色 JAN 尚未獨立交叉查核。"
+  },
+  {
+    "id": "cpb-radiant-cushion-dewy-case",
+    "brand": "Clé de Peau Beauté",
+    "name": "水潤光采氣墊粉霜盒",
+    "jp": "ケース（タンクッションエクラ ルミヌ）",
+    "price": 3520,
+    "priceType": "brand",
+    "priceSource": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254131350.html",
+    "priceVerified": "2026-12-07",
+    "priceEvidence": "日本品牌官網含稅參考零售價；實體門市售價及庫存未確認。",
+    "sourceId": "4514254131350",
+    "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254131350.html",
+    "images": [
+      "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw56e029c9/products/images/product-detail-4514254131350_1.png?sh=640&sm=fit&sw=800"
+    ],
+    "shades": [],
+    "verified": "2026-12-07",
+    "imageVerified": "2026-12-07",
+    "aliases": [
+      "CPB",
+      "肌膚之鑰",
+      "クレ・ド・ポー ボーテ"
+    ],
+    "category": "彩妝工具",
+    "subtype": "粉盒",
+    "package": "standard",
+    "compatibleWith": [
+      "cpb-radiant-cushion-dewy-refill"
+    ],
+    "note": "方形內槽；水潤光采氣墊粉霜專用外盒。不含補充蕊及粉撲。"
+  },
+  {
+    "id": "cpb-radiant-cushion-natural-case",
+    "brand": "Clé de Peau Beauté",
+    "name": "恆潤光采氣墊粉霜盒",
+    "jp": "ケース （タンクッションエクラ ナチュレル）",
+    "price": 3520,
+    "priceType": "brand",
+    "priceSource": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254110034.html",
+    "priceVerified": "2026-12-07",
+    "priceEvidence": "日本品牌官網含稅參考零售價；實體門市售價及庫存未確認。",
+    "sourceId": "4514254110034",
+    "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254110034.html",
+    "images": [
+      "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwa43f39a3/products/images/product-detail-G12701-4514254110034_1.png?sh=640&sm=fit&sw=800"
+    ],
+    "shades": [],
+    "verified": "2026-12-07",
+    "imageVerified": "2026-12-07",
+    "aliases": [
+      "CPB",
+      "肌膚之鑰",
+      "クレ・ド・ポー ボーテ"
+    ],
+    "category": "彩妝工具",
+    "subtype": "粉盒",
+    "package": "standard",
+    "compatibleWith": [
+      "cpb-radiant-cushion-natural-refill"
+    ],
+    "note": "圓形內槽；恆潤光采氣墊粉霜專用外盒。不含補充蕊及粉撲。"
+  },
+  {
+    "id": "cpb-radiant-cushion-puff-n",
+    "brand": "Clé de Peau Beauté",
+    "name": "氣墊粉霜專用粉撲 n",
+    "jp": "パフ （タンクッションエクラ）ｎ",
+    "price": 880,
+    "priceType": "brand",
+    "priceSource": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254110027.html",
+    "priceVerified": "2026-12-07",
+    "priceEvidence": "日本品牌官網含稅參考零售價；實體門市售價及庫存未確認。",
+    "sourceId": "4514254110027",
+    "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254110027.html",
+    "images": [
+      "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwc05992ed/products/images/product-detail-G12601-4514254110027_1.png?sh=640&sm=fit&sw=800"
+    ],
+    "shades": [],
+    "verified": "2026-12-07",
+    "imageVerified": "2026-12-07",
+    "aliases": [
+      "CPB",
+      "肌膚之鑰",
+      "クレ・ド・ポー ボーテ"
+    ],
+    "category": "彩妝工具",
+    "subtype": "粉撲",
+    "package": "standard",
+    "compatibleWith": [
+      "cpb-radiant-cushion-dewy-refill",
+      "cpb-radiant-cushion-natural-refill"
+    ],
+    "note": "獨立販售的替換粉撲；兩款氣墊粉霜補充蕊已附粉撲，首次購買不必重複購買。"
   }
 ];

@@ -6,6 +6,10 @@ Independent, mobile-first Japanese beauty shopping catalog. Traditional Chinese 
 
 **Website:** https://eugeneyip.github.io/ipc/
 
+## v2.7.8 — 2026-12-07
+
+- CPB two cushion refills, twelve shade swatches, two dedicated cases, shared replacement puff. 341 records, 220 cards, 342 shades, 596 variants. Compatible accessories and first-purchase cost documented. Full foundation inventory pending; CI pending.
+
 ## v2.7.7 — 2026-12-07
 
 - CPB foundation batch A: two families, 16 Japan official shades, two pack photos and 16 swatch photos. 336 records, 215 cards, 330 shades, 107 JANs. Full category pending; see docs/cpb-foundation-inventory.json. v2.7.6 branch CI and main Pages passed; this build pending verification.

@@ -164,3 +164,7 @@ Existing catalog unchanged; local scanner fallback. See [scanner](scanner-v2.4.m
 ## v2.7.7 — 2026-12-07 — CPB foundation batch A
 
 336 records, 215 cards, 330 official shades, 581 selectable variants, 26 brands, 107 JANs. Two foundation families with all 16 Japanese official shade labels and individually opened swatch photos, plus two official packaging photos. Short codes are catalog abbreviations; Japanese names retained. No inferred JAN. Japan foundation category reports 9, first batch shows 8 including an eye concealer; ninth candidate requires confirmation of category membership. Remaining entries tracked in docs/cpb-foundation-inventory.json. No full category claim. MEN excluded. CNAME unchanged. CI pending.
+
+## v2.7.8 — 2026-12-07 — CPB cushion pairings
+
+341 records, 220 cards, 342 official shade labels, 596 selectable variants, 26 brands, 107 corroborated JANs. Two cushion refills, six shades each, two distinct cases and one replacement puff. 12 individual official swatches and 5 official item photos opened. Refill with puff ¥8,030, dedicated case ¥3,520, first purchase reference ¥11,550; optional replacement puff ¥880. Separate cases with explicit reverse links; not interchangeable. CPB Japan foundation listing 4/9 cataloged, ninth membership still unresolved. No inferred JAN. Previous 336 records preserved. MEN excluded. CI pending; no deployment before passing branch validation.

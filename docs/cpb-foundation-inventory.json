@@ -138,8 +138,47 @@
       "shadeCount": 6,
       "price": 8030,
       "volume": "15 g",
-      "status": "pending",
-      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/G61901.html"
+      "status": "cataloged",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/G61901.html",
+      "id": "cpb-radiant-cushion-dewy-refill",
+      "shades": [
+        {
+          "code": "O00",
+          "officialLabel": "オークル00",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G61901_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB00&pid=G61901",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwa0674cb1/products/images/product-detail-G61901-4514254131312_2.png?sh=640&sm=fit&sw=800"
+        },
+        {
+          "code": "O10",
+          "officialLabel": "オークル10",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G61901_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB10&pid=G61901",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwa867d8dc/products/images/product-detail-G61901-4514254131343_2.png?sh=640&sm=fit&sw=800"
+        },
+        {
+          "code": "O20",
+          "officialLabel": "オークル20",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G61901_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB20&pid=G61901",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwcc454089/products/images/product-detail-G61901-4514254131374_2.png?sh=640&sm=fit&sw=800"
+        },
+        {
+          "code": "O30",
+          "officialLabel": "オークル30",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G61901_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB30&pid=G61901",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw00bcbca3/products/images/product-detail-G61901-4514254131381_2.png?sh=640&sm=fit&sw=800"
+        },
+        {
+          "code": "PO00",
+          "officialLabel": "ピンクオークル00",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G61901_color=%E3%83%94%E3%83%B3%E3%82%AF%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB00&pid=G61901",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw35c69d23/products/images/product-detail-G61901-4514254131398_2.png?sh=640&sm=fit&sw=800"
+        },
+        {
+          "code": "PO10",
+          "officialLabel": "ピンクオークル10",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G61901_color=%E3%83%94%E3%83%B3%E3%82%AF%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB10&pid=G61901",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw0d45c09a/products/images/product-detail-G61901-4514254131336_2.png?sh=640&sm=fit&sw=800"
+        }
+      ]
     },
     {
       "sourceId": "H70201",
@@ -158,8 +197,47 @@
       "shadeCount": 6,
       "price": 8030,
       "volume": "14 g",
-      "status": "pending",
-      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/G12501.html"
+      "status": "cataloged",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/G12501.html",
+      "id": "cpb-radiant-cushion-natural-refill",
+      "shades": [
+        {
+          "code": "O00",
+          "officialLabel": "オークル00",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G12501_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB00&pid=G12501",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw0baa5372/products/images/product-detail-G12501-4514254109120_2.png?sh=640&sm=fit&sw=800"
+        },
+        {
+          "code": "O10",
+          "officialLabel": "オークル10",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G12501_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB10&pid=G12501",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwc6592763/products/images/product-detail-G12501-4514254109427_2.png?sh=640&sm=fit&sw=800"
+        },
+        {
+          "code": "O20",
+          "officialLabel": "オークル20",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G12501_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB20&pid=G12501",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw41e21b03/products/images/product-detail-G12501-4514254109434_2.png?sh=640&sm=fit&sw=800"
+        },
+        {
+          "code": "O30",
+          "officialLabel": "オークル30",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G12501_color=%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB30&pid=G12501",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw717d90f2/products/images/product-detail-G12501-4514254109441_2.png?sh=640&sm=fit&sw=800"
+        },
+        {
+          "code": "PO00",
+          "officialLabel": "ピンクオークル00",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G12501_color=%E3%83%94%E3%83%B3%E3%82%AF%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB00&pid=G12501",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwa8fd1ac5/products/images/product-detail-G12501-4514254109465_2.png?sh=640&sm=fit&sw=800"
+        },
+        {
+          "code": "PO10",
+          "officialLabel": "ピンクオークル10",
+          "source": "https://www.cledepeau-beaute.com/on/demandware.store/Sites-cpb_jp-Site/ja_JP/Product-Variation?dwvar_G12501_color=%E3%83%94%E3%83%B3%E3%82%AF%E3%82%AA%E3%83%BC%E3%82%AF%E3%83%AB10&pid=G12501",
+          "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw36480870/products/images/product-detail-G12501-4514254109472_2.png?sh=640&sm=fit&sw=800"
+        }
+      ]
     },
     {
       "sourceId": "155301",
@@ -187,6 +265,39 @@
       "name": "恆霧光潤粉凝露",
       "url": "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/F04301.html",
       "status": "candidate-ninth-membership-unconfirmed"
+    }
+  ],
+  "accessories": [
+    {
+      "id": "cpb-radiant-cushion-dewy-case",
+      "sourceId": "4514254131350",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254131350.html",
+      "price": 3520,
+      "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dw56e029c9/products/images/product-detail-4514254131350_1.png?sh=640&sm=fit&sw=800",
+      "compatibleWith": [
+        "cpb-radiant-cushion-dewy-refill"
+      ]
+    },
+    {
+      "id": "cpb-radiant-cushion-natural-case",
+      "sourceId": "4514254110034",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254110034.html",
+      "price": 3520,
+      "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwa43f39a3/products/images/product-detail-G12701-4514254110034_1.png?sh=640&sm=fit&sw=800",
+      "compatibleWith": [
+        "cpb-radiant-cushion-natural-refill"
+      ]
+    },
+    {
+      "id": "cpb-radiant-cushion-puff-n",
+      "sourceId": "4514254110027",
+      "url": "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254110027.html",
+      "price": 880,
+      "image": "https://www.cledepeau-beaute.com/dw/image/v2/BBSC_PRD/on/demandware.static/-/Sites-master-catalog-cpb_jp_ec/default/dwc05992ed/products/images/product-detail-G12601-4514254110027_1.png?sh=640&sm=fit&sw=800",
+      "compatibleWith": [
+        "cpb-radiant-cushion-dewy-refill",
+        "cpb-radiant-cushion-natural-refill"
+      ]
     }
   ]
 }
