@@ -2,7 +2,7 @@
 
 文件日期：2026-12-08。基準版本：v2.9.0。
 
-**文件建立時，本輪完整 CI、Chromium／WebKit 驗收與正式部署尚待確認。** 下列內容記錄已實作的改動、來源核對範圍與必要發布流程，不把尚未執行的 CI 寫成通過。實際發布時應再附上這個提交的工作流程結果及公開檔案核對結果。
+**實作提交 `be53c9f177d74cf05dd71db9429de791af5fc552` 已通過完整品質檢查。** [CI 執行紀錄](https://github.com/EugeneYip/ipc/actions/runs/48110070090)包含資料與邏輯檢查、Chromium／WebKit 行動版介面回歸，以及真實 Chromium Service Worker 的安裝、斷線、失敗更新、版本切換與資料保留。一般瀏覽器測試封鎖外部請求，圖片來源查核另有紀錄；本輪未宣稱已驗收實體手機相機。正式分支與部署結果由[品質工作流程](https://github.com/EugeneYip/ipc/actions/workflows/quality.yml)及[Pages 工作流程](https://github.com/EugeneYip/ipc/actions/workflows/pages/pages-build-deployment)分別記錄。
 
 ## 最終資料規模
 
@@ -86,7 +86,7 @@ Service Worker 現在以整個版本為快取單位。產生器從頁面引用�
 
 ## 必要驗證及發布順序
 
-目前狀態：**資料與功能整合已完成，完整 CI、瀏覽器驗收與正式部署結果待本次提交確認。** 個別開發測試的結果不可替代以下全部發布條件。
+驗證結果：本機 26 項檢查通過；實作提交的完整 CI 亦已通過。後續文件更新保留相同 runtime 內容，正式發布仍以該提交的完整工作流程結果為準。以下列出本版保留的回歸範圍。
 
 | 檢查 | 主要範圍 |
 | --- | --- |
@@ -120,4 +120,4 @@ node scripts/audit-links.cjs source-audit-canmake.json --brand CANMAKE --limit 3
 node scripts/audit-links.cjs source-audit-canmake.json --brand CANMAKE --resume --limit 30
 ```
 
-只有本輪確切提交的完整 CI 與部署結果，才能把發布狀態從待確認改為通過。資料來源快照、完整性範圍與仍未核實的欄位應隨版本保留。
+發布驗證須對照實際提交與部署內容；來源快照、完整性範圍及仍未核實的欄位隨版本保留。

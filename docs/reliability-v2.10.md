@@ -19,7 +19,7 @@ A `MessageChannel` request `{type: 'IPC_CACHE_STATUS'}` returns `{version, cache
 - Existing `tests/browser.cjs` retains Chromium and WebKit interaction checks independently of the Service Worker test. The new Service Worker acceptance is a Chromium test, not a claim of physical iPhone or Android camera testing.
 - CI retains catalog reports and offline test results; a failed offline run adds a screenshot, trace, and error text under `test-results/offline/`.
 
-The deterministic tests passed locally. Local Playwright browser executables were absent, including the binary behind the system Chromium wrapper, so actual browser execution is a required CI release gate. Record its observed result in the release notes; do not describe the test as passed until that run completes.
+The deterministic tests passed locally. [CI run 48110070090](https://github.com/EugeneYip/ipc/actions/runs/48110070090) for implementation commit `be53c9f177d74cf05dd71db9429de791af5fc552` completed successfully on 2026-12-08. It ran both Chromium and WebKit mobile interaction suites and the real Chromium Service Worker suite. Local browser executables were absent, so these actual-browser results come from the pinned official Playwright container in CI. External requests are blocked in the general browser suite; image availability has separate source checks.
 
 ## Image source coverage
 
