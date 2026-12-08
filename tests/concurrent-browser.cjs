@@ -1,0 +1,85 @@
+'use strict';
+const fs = require('node:fs');
+const assert = require('node:assert/strict');
+const { chromium, webkit } = require('playwright');
+const base = process.env.IPC_TEST_URL || 'http://127.0.0.1:8000/';
+fs.mkdirSync('test-results', { recursive: true });
+(async () => {
+  for (const [name, engine] of [['chromium', chromium], ['webkit', webkit]]) {
+    const browser = await engine.launch({ headless: true });
+    const context = await browser.newContext({ serviceWorkers: 'block', locale: 'zh-TW' });
+    await context.route('**/*', route => route.request().url().startsWith(base) ? route.continue() : route.abort());
+    await context.tracing.start({ screenshots: true, snapshots: true });
+    const a = await context.newPage(), b = await context.newPage(), errors = [];
+    for (const page of [a, b]) page.on('pageerror', error => errors.push(error.message));
+    // Reproduce a suspended tab whose storage notification has not yet been delivered.
+    await b.addInitScript(() => window.addEventListener('storage', event => event.stopImmediatePropagation(), true));
+    let failed = true;
+    try {
+      await Promise.all([a.goto(base), b.goto(base)]);
+      for (const page of [a, b]) await page.locator('#grid .tile').first().waitFor();
+      assert.ok(await a.evaluate(() => !!navigator.locks?.request), 'This browser must exercise the actual cross-tab write lock');
+      await a.evaluate(async () => { showProduct('cream-cheek', '16'); add(); await flushState(); });
+      assert.deepEqual(await b.evaluate(() => ({ ...cart })), {});
+      await b.evaluate(async () => { toggleFav('cream-cheek'); await flushState(); });
+      assert.equal(await b.evaluate(() => cart['cream-cheek::16']), 1);
+      await a.waitForFunction(() => favorites.has('cream-cheek'));
+
+      async function holdWrites() {
+        await a.evaluate(() => {
+          window.testLockAcquired = false;
+          window.testHeldLock = navigator.locks.request(IPC_STATE.STORAGE_KEY, () => new Promise(resolve => {
+            window.releaseTestLock = resolve; window.testLockAcquired = true;
+          }));
+        });
+        await a.waitForFunction(() => window.testLockAcquired);
+      }
+      async function releaseWrites() {
+        await a.evaluate(() => window.releaseTestLock());
+        await Promise.all([a.evaluate(() => flushState()), b.evaluate(() => flushState())]);
+      }
+      await holdWrites();
+      await a.evaluate(() => add());
+      await b.evaluate(() => { showProduct('cream-cheek', '16'); add(); });
+      await releaseWrites();
+      await a.waitForFunction(() => cart['cream-cheek::16'] === 3);
+      assert.equal(await b.evaluate(() => cart['cream-cheek::16']), 3);
+      assert.equal(await b.evaluate(() => JSON.parse(localStorage.getItem(IPC_STATE.STORAGE_KEY)).cart['cream-cheek::16']), 3);
+
+      await holdWrites();
+      await a.evaluate(() => { budget = 1000; save(); });
+      await b.evaluate(() => { budget = 2000; save(); });
+      await releaseWrites();
+      assert.equal(await b.evaluate(() => budget), 1000, 'A conflicting scalar edit must retain the value saved first');
+      assert.ok((await b.locator('#syncMessage').innerText()).includes('相同項目'));
+      assert.equal(await b.locator('#syncStatus').isVisible(), true);
+      await b.locator('#dismissSync').click();
+      assert.equal(await b.locator('#syncStatus').isVisible(), false);
+
+      // An authoritative import starts a new generation. A queued edit from the
+      // previous generation must not repopulate the newly imported backup.
+      await holdWrites();
+      a.once('dialog', dialog => dialog.accept());
+      await a.evaluate(() => {
+        const payload = { schema: 2, favorites: [], cart: {}, purchased: {}, budget: 5000 };
+        const text = JSON.stringify(payload);
+        window.testImport = importBackup({ size: text.length, text: async () => text });
+      });
+      await a.waitForFunction(async () => (await navigator.locks.query()).pending.length > 0);
+      await b.evaluate(() => { toggleFav('cezanne-cheek-blush'); });
+      await releaseWrites();
+      assert.equal(await a.evaluate(() => window.testImport), true);
+      assert.deepEqual(await b.evaluate(() => ({ ...cart })), {});
+      assert.deepEqual(await b.evaluate(() => [...favorites]), []);
+      assert.equal(await b.evaluate(() => budget), 5000);
+      assert.ok((await b.locator('#syncMessage').innerText()).includes('匯入備份'));
+      assert.deepEqual(errors, []);
+      failed = false;
+      console.log(name + ': stale-tab preservation, concurrent same-SKU additions, explicit conflict feedback, and import-generation protection passed.');
+    } finally {
+      if (failed) await b.screenshot({ path: 'test-results/concurrent-' + name + '-failure.png', fullPage: true }).catch(() => {});
+      await context.tracing.stop(failed ? { path: 'test-results/concurrent-' + name + '-trace.zip' } : {});
+      await browser.close();
+    }
+  }
+})().catch(error => { console.error(error); process.exitCode = 1; });

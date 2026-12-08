@@ -9,8 +9,8 @@
 <link rel="manifest" href="./manifest.webmanifest"><title>IPC｜日本彩妝與保養</title>
 <link rel="stylesheet" href="./styles.css">
 </head>
-<body><div id="storageStatus" class="storage-status" role="alert" hidden></div><a class="skip-link" href="#main">跳至主要內容</a>
-<header class="hero v2-header"><div class="wrap hero-row"><div class="identity"><span class="identity-mark">IPC</span><div><div class="eyebrow">INDEPENDENT PRODUCT CATALOG</div><h1>日本美妝購物指南</h1></div></div><span class="tag">v2.10.0 · 非官方</span></div>
+<body><div id="storageStatus" class="storage-status" role="alert" hidden></div><div id="syncStatus" class="storage-status" role="alert" hidden><span id="syncMessage"></span> <button type="button" id="dismissSync">已確認</button></div><a class="skip-link" href="#main">跳至主要內容</a>
+<header class="hero v2-header"><div class="wrap hero-row"><div class="identity"><span class="identity-mark">IPC</span><div><div class="eyebrow">INDEPENDENT PRODUCT CATALOG</div><h1>日本美妝購物指南</h1></div></div><span class="tag">v2.11.0 · 非官方</span></div>
 </header>
 <nav class="app-nav" aria-label="主要導覽"><div class="wrap app-nav-inner"><a href="#catalog" class="nav-link" data-route="catalog" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>探索</span></a><a href="#brands" class="nav-link" data-route="brands"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>品牌</span></a><a href="#store" class="nav-link" data-route="store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10h18l-2-6H5zM5 10v10h14V10M9 20v-7h6v7"/></svg><span>逛店</span></a><a href="#mine" class="nav-link" data-route="mine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21S3 15 3 8a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 7-9 13-9 13z"/></svg><span>我的</span></a><button id="cartBtn" class="nav-cart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l2 13H3zM9 9V6a3 3 0 0 1 6 0v3"/></svg><span><span id="items">購物清單・0 件</span><span id="total">¥0</span></span></button></div>
 </nav>
@@ -26,7 +26,7 @@
 </details><div class="category-chips" id="chips" aria-label="快速分類"></div><div class="nav" aria-label="商品檢視"><button class="pill" id="all" aria-pressed="true">全部商品</button><button class="pill" id="fav" aria-pressed="false">我的收藏</button><button class="pill" id="awardQuick" aria-pressed="false">只看獲獎商品</button><button class="pill" id="reset">清除篩選</button></div><div class="bar"><span id="count" aria-live="polite"></span><select id="sort" aria-label="排序"><option value="">型錄順序</option><option value="asc">價格低至高</option><option value="desc">價格高至低</option><option value="name">中文名稱</option><option value="brand">品牌名稱</option></select></div><noscript><p>此型錄需要啟用 JavaScript。也可直接瀏覽品牌官網。</p></noscript><div class="view-switch" aria-label="顯示方式"><button class="pill" id="gridView" aria-pressed="true">圖片型錄</button><button class="pill" id="listView" aria-pressed="false">精簡清單</button><span class="small" id="viewHint"></span></div>
 <section class="grid" id="grid" aria-label="商品列表">
 </section>
-<section class="discovery" aria-labelledby="discoveryTitle">
+<section id="discoverySection" class="discovery" aria-labelledby="discoveryTitle" hidden>
 <details id="discoveryPanel"><summary id="discoveryTitle">官方型錄探索 <span id="discoveryCount"></span></summary><p class="small">已核對官方分類與定價，但尚未完成詳細圖片及色號資料，故不計入正式商品數，也無法加入購物清單。請至品牌官網確認。</p><div id="discoveryGrid"></div>
 </details>
 </section>

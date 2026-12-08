@@ -1,8 +1,32 @@
-/* IPC v2.10: selected variants, navigation, and personal workspace. */
+/* IPC v2.11: selected variants, keyboard navigation, and stable workspaces. */
 (() => {
   'use strict';
   const routes = ['catalog', 'brands', 'store', 'mine'];
   let route = 'catalog', returnRoute = 'catalog', closingForRoute = false, deepLink = false;
+  const rendered = new Map();
+  let brandsRendered = false;
+  function updateHTML(id, markup) {
+    if (rendered.get(id) === markup) return false;
+    $(id).innerHTML = markup;
+    rendered.set(id, markup);
+    return true;
+  }
+  function comparisonFocus() {
+    const root = $('comparison'), active = document.activeElement;
+    if (!root.contains?.(active)) return null;
+    return {
+      control: typeof captureControl === 'function' ? captureControl(root) : null,
+      index: [...root.querySelectorAll('.compare-card')].indexOf(active.closest?.('.compare-card'))
+    };
+  }
+  function restoreComparisonFocus(state) {
+    if (!state) return;
+    const root = $('comparison');
+    if (typeof restoreControl === 'function' && restoreControl(root, state.control)) return;
+    const buttons = [...root.querySelectorAll('[data-remove-compare]')];
+    const target = buttons[Math.min(Math.max(0, state.index), buttons.length - 1)] || root.querySelector('[data-compare-empty]');
+    target?.focus({preventScroll: true});
+  }
 
   function selectionKey(id, code) {
     if (typeof id !== 'string') return null;
@@ -46,7 +70,6 @@
     if (!key || recent[0] === key) return;
     recent = [key, ...recent.filter(value => value !== key)].slice(0, 12);
     persist();
-    refresh();
   }
   function hasCompare(id, code) { return compare.includes(selectionKey(id, code)); }
   function toggleCompare(id, code) {
@@ -56,7 +79,6 @@
     else if (compare.length >= 3) { notify('最多比較三項，請先移除一項'); return; }
     else compare.push(key);
     persist();
-    refresh();
     notify(compare.includes(key) ? '已加入比較' : '已移除比較');
   }
   function boughtCount(key, quantity) {
@@ -68,26 +90,31 @@
     const quantity = items.reduce((sum, item) => sum + item.qty, 0);
     const total = items.reduce((sum, item) => sum + item.qty * effectivePrice(item), 0);
     const remaining = items.reduce((sum, item) => sum + (item.qty - boughtCount(item.key, item.qty)) * effectivePrice(item), 0);
-    $('mineSummary').innerHTML = [
+    updateHTML('mineSummary', [
       ['收藏系列', (typeof favoriteSeriesCount==='function'?favoriteSeriesCount():favorites.size) + ' 個'], ['清單件數', quantity + ' 件'],
       ['預估總額', yen(total)], ['尚未購買', yen(remaining)],
       ['預算餘額', budget ? yen(budget - total) : '未設定'],
       ['試用／價格紀錄', Object.values(observations).reduce((sum, rows) => sum + rows.length, 0) + ' 筆']
-    ].map(([label, value]) => `<div><span>${h(label)}</span><strong>${h(value)}</strong></div>`).join('');
-    $('recentProducts').innerHTML = recent.length ? recent.map(key => itemLink(resolveKey(key))).join('') : '<p class="small">尚未瀏覽商品。</p>';
+    ].map(([label, value]) => `<div><span>${h(label)}</span><strong>${h(value)}</strong></div>`).join(''));
+    updateHTML('recentProducts', recent.length ? recent.map(key => itemLink(resolveKey(key))).join('') : '<p class="small">尚未瀏覽商品。</p>');
     const comparisons = compare.map(resolveKey);
-    $('comparison').innerHTML = comparisons.length ? `<div class="comparison-grid">${comparisons.map(item => {
+    const focusedComparison = comparisonFocus();
+    const changedComparison = updateHTML('comparison', comparisons.length ? `<div class="comparison-grid">${comparisons.map(item => {
       const {p, s, key} = item;
       const shadeLabel = s ? '[' + s.code + ']' + (s.name !== s.code ? ' ' + s.name : '') : '無色號';
       return `<article class="compare-card"><button class="outline compare-remove" data-remove-compare="${h(key)}" aria-label="移除 ${h(selectionLabel(item))}">移除</button>${itemLink(item)}<dl><dt>分類</dt><dd>${h(p.subtype || p.category)}</dd><dt>容量／規格</dt><dd>${h([p.variantLabel, s?.volume || p.volume].filter(Boolean).join(' · ') || '未收錄')}</dd><dt>所選${h(p.optionLabel || '色號')}</dt><dd>${h(shadeLabel)}</dd><dt>${p.optionLabel === '香調' ? '香調選項' : '系列色數'}</dt><dd>${p.shades.length ? '共 ' + p.shades.length + (p.optionLabel === '香調' ? ' 種香調' : ' 色') : '無色號'}</dd><dt>單位參考價</dt><dd>${h(unitPrice(p, s) || '不適用／未收錄')}</dd></dl><a href="${h(s?.url || p.url)}" target="_blank" rel="noopener noreferrer">所選商品官網 ↗</a></article>`;
-    }).join('')}</div>${new Set(comparisons.map(({p}) => p.subtype || p.category)).size > 1 ? '<p class="small">比較項目屬不同分類，不應直接比較效用或單位價值。</p>' : ''}` : '<p class="small">尚未加入商品。於詳細頁選擇規格與色號後，點選「加入比較」。</p>';
-    const coverageMarkup = brand => {
+    }).join('')}</div>${new Set(comparisons.map(({p}) => p.subtype || p.category)).size > 1 ? '<p class="small">比較項目屬不同分類，不應直接比較效用或單位價值。</p>' : ''}` : '<p class="small" data-compare-empty tabindex="-1">尚未加入商品。於詳細頁選擇規格與色號後，點選「加入比較」。</p>');
+    if (changedComparison) restoreComparisonFocus(focusedComparison);
+    if (!brandsRendered) {
+      const coverageMarkup = brand => {
       const info = typeof IPC_COVERAGE !== 'undefined' ? IPC_COVERAGE[brand] : null;
       return `<div class="brand-coverage"><strong>${h(info?.label || '部分收錄')}</strong>${info?.date ? `<span> · ${h(info.date)} 查核</span>` : ''}<p class="small">${h(info?.note || '尚未完成全品牌官方目錄對照。')}</p>${info?.source ? `<a class="small" href="${h(info.source)}" target="_blank" rel="noopener noreferrer">涵蓋範圍與來源 ↗</a>` : ''}</div>`;
-    };
-    $('brandProfiles').innerHTML = IPC_CATALOG.brands.map(brand => `<article class="brand-profile"><div class="eyebrow">BRAND INDEX</div><h3>${h(brand.name)}</h3>${coverageMarkup(brand.name)}<p><strong>${brand.items}</strong> 項商品 · ${brand.shades} 個色號／香調選項</p><div class="small">${h(brand.categories.join(' · '))}</div><p>${yen(brand.min)}${brand.max !== brand.min ? '–' + yen(brand.max) : ''}</p><button class="outline" data-profile-brand="${h(brand.name)}">瀏覽商品 ›</button></article>`).join('');
+      };
+      updateHTML('brandProfiles', IPC_CATALOG.brands.map(brand => `<article class="brand-profile"><div class="eyebrow">BRAND INDEX</div><h3>${h(brand.name)}</h3>${coverageMarkup(brand.name)}<p><strong>${brand.items}</strong> 項商品 · ${brand.shades} 個色號／香調選項</p><div class="small">${h(brand.categories.join(' · '))}</div><p>${yen(brand.min)}${brand.max !== brand.min ? '–' + yen(brand.max) : ''}</p><button class="outline" data-profile-brand="${h(brand.name)}">瀏覽商品 ›</button></article>`).join(''));
+      brandsRendered = true;
+    }
   }
-  function showRoute(next) {
+  function showRoute(next, moveFocus = false) {
     route = routes.includes(next) ? next : 'catalog';
     if (route !== 'store') document.dispatchEvent(new Event('ipc:leave-store'));
     for (const id of routes) $('page-' + id).hidden = id !== route;
@@ -99,11 +126,12 @@
     refresh();
     globalThis.IPC_RETAIL_UI?.refresh();
     document.title = 'IPC｜' + ({catalog: '探索商品', brands: '品牌目錄', store: '實體店購物', mine: '我的美妝清單'}[route]);
+    if (moveFocus) $('page-' + route).querySelector?.('.page-heading h2')?.focus({preventScroll: true});
   }
   function closeForRoute() {
     if ($('productDialog').open) { closingForRoute = true; $('productDialog').close(); }
   }
-  function readRoute() {
+  function readRoute(event) {
     const raw = location.hash.slice(1);
     if (raw.startsWith('product/')) {
       let hit = null;
@@ -121,7 +149,7 @@
       return;
     }
     if (raw === 'main') return;
-    deepLink = false; closeForRoute(); showRoute(routes.includes(raw) ? raw : 'catalog');
+    deepLink = false; closeForRoute(); showRoute(routes.includes(raw) ? raw : 'catalog', event?.type === 'hashchange');
   }
   function syncProduct(detail) {
     const hit = IPC_CATALOG.resolve(detail?.id, detail?.code);
@@ -139,7 +167,7 @@
   function navigate(next) {
     if (!routes.includes(next)) return;
     const hash = '#' + next;
-    if (location.hash !== hash) location.hash = hash; else showRoute(next);
+    if (location.hash !== hash) location.hash = hash; else showRoute(next, true);
     window.scrollTo(0, 0);
   }
   function productClosed() {
@@ -158,15 +186,14 @@
     const state = sanitizeState(raw);
     recent = state.recent; compare = state.compare; activeShop = state.activeShop; displayMode = state.displayMode;
     $('shopSelect').value = activeShop;
-    if (options.persist !== false) persist();
-    refresh();
+    if (options.persist !== false) persist(); else refresh();
   }
   $('brandProfiles').addEventListener('click', event => { const button = event.target.closest('[data-profile-brand]'); if (button) chooseBrand(button.dataset.profileBrand); });
   $('mineCart').onclick = () => $('cartBtn').click();
   $('mineFavorites').onclick = () => { $('reset').click(); setFav(true); navigate('catalog'); };
   $('storeListMode').onclick = () => { setDisplayMode('list'); navigate('catalog'); };
-  $('clearRecent').onclick = () => { recent = []; persist(); refresh(); };
-  $('clearCompare').onclick = () => { compare = []; persist(); refresh(); };
+  $('clearRecent').onclick = () => { recent = []; persist(); };
+  $('clearCompare').onclick = () => { compare = []; persist(); };
   $('comparison').addEventListener('click', event => { const button = event.target.closest('[data-remove-compare]'); if (button) toggleCompare(button.dataset.removeCompare); });
   $('page-mine').addEventListener('click', event => {
     const button = event.target.closest('[data-work-product]');

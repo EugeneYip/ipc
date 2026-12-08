@@ -133,7 +133,7 @@ fs.mkdirSync(results, {recursive: true});
       for (const [store, quantity] of [['visit-1', '1'], ['visit-2', '2']]) {
         const editor = page.locator('[data-visit-group=""] form[data-plan-allocation="cpb-lip-glorifier-n::1"]').locator('..');
         assert.equal(await editor.count(), 1, 'Use the pending-allocation form, independently of the purchased-attribution form');
-        await editor.locator('summary').click();
+        if (!await editor.evaluate(element => element.open)) await editor.locator('summary').click();
         await editor.locator('[name="store"]').selectOption(store);
         await editor.locator('[name="quantity"]').fill(quantity);
         await editor.locator('button[type="submit"]').click();

@@ -1,21 +1,82 @@
-/* IPC v2.10: local store plans, split quantities, and price observations. */
+/* IPC v2.11: stable store plans, editable drafts, and price observations. */
 (() => {
   'use strict';
   const retailer = id => IPC_RETAILERS.find(row => row.id === id);
   const productLabel = (product, selectedShade) => product.brand + ' · ' + product.name + (selectedShade ? ' [' + selectedShade.code + '] ' + selectedShade.name : '');
   const groupRows = () => IPC_PLANNER.groups(visitPlan, entries(), purchased, effectivePrice);
   const localDate = row => typeof observationDate === 'function' ? observationDate(row) : new Intl.DateTimeFormat('sv-SE').format(new Date(row.date));
+  const rendered = new Map();
+  function updateHTML(id, markup) {
+    if (rendered.get(id) === markup) return false;
+    $(id).innerHTML = markup;
+    rendered.set(id, markup);
+    return true;
+  }
+  function formIdentity(form) {
+    const kind = form.dataset.planAllocation !== undefined ? 'allocation' : 'attribution';
+    return {kind, key: form.dataset.planAllocation ?? form.dataset.purchaseAttribution,
+      group: form.closest('[data-visit-group]').dataset.visitGroup};
+  }
+  const formKey = identity => JSON.stringify([identity.kind, identity.key, identity.group]);
+  function capturePlanningUi() {
+    const root = $('visitGroups'), active = document.activeElement;
+    const forms = [...root.querySelectorAll('form[data-plan-allocation], form[data-purchase-attribution]')].map(form => {
+      const defaults = [...form.elements.store.options].find(option => option.defaultSelected)?.value || form.elements.store.options[0]?.value;
+      const dirty = form.elements.store.value !== defaults || form.elements.quantity.value !== form.elements.quantity.defaultValue;
+      return {...formIdentity(form), open: form.closest('details').open,
+        draft: dirty ? {store: form.elements.store.value, quantity: form.elements.quantity.value} : null};
+    });
+    const focused = root.contains(active);
+    const form = focused && (active.closest('form') || active.closest('.visit-allocation')?.querySelector('form'));
+    return {forms, focused, control: focused && typeof captureControl === 'function' ? captureControl(root) : null,
+      formFocus: form ? {...formIdentity(form), store: form.elements.store.value,
+        field: active.tagName === 'SUMMARY' ? 'summary' : active.name || 'submit'} : null,
+      itemKey: focused ? active.closest('.visit-item')?.querySelector('[data-visit-product]')?.dataset.visitProduct : null};
+  }
+  function restorePlanningUi(state) {
+    const root = $('visitGroups');
+    const forms = [...root.querySelectorAll('form[data-plan-allocation], form[data-purchase-attribution]')];
+    const previous = new Map(state.forms.map(row => [formKey(row), row]));
+    for (const form of forms) {
+      const before = previous.get(formKey(formIdentity(form)));
+      if (!before) continue;
+      form.closest('details').open = before.open;
+      if (before.draft) {
+        if ([...form.elements.store.options].some(option => option.value === before.draft.store)) form.elements.store.value = before.draft.store;
+        form.elements.quantity.value = before.draft.quantity;
+      }
+    }
+    if (!state.focused) return;
+    const focused = state.formFocus;
+    if (focused) {
+      const exact = forms.find(form => formKey(formIdentity(form)) === formKey(focused));
+      const relocated = forms.find(form => { const next = formIdentity(form); return next.kind === focused.kind && next.key === focused.key && next.group === focused.store; });
+      const form = exact || relocated;
+      if (form) {
+        const details = form.closest('details');
+        if (focused.field !== 'summary') details.open = true;
+        const target = focused.field === 'summary' ? details.querySelector('summary') : focused.field === 'submit' ? form.querySelector('button[type="submit"]') : form.elements.namedItem(focused.field);
+        if (target) { target.focus({preventScroll: true}); return; }
+      }
+    }
+    if (typeof restoreControl === 'function' && restoreControl(root, state.control)) return;
+    const key = focused?.key || state.itemKey;
+    const candidates = [...root.querySelectorAll('[data-plan-purchased], [data-visit-product]')].filter(element => (element.dataset.planPurchased || element.dataset.visitProduct) === key);
+    const target = candidates.find(element => element.closest('[data-visit-group]').dataset.visitGroup === focused?.store) || candidates[0] || $('visitName');
+    target?.focus({preventScroll: true});
+  }
 
   function drawPrices(preferred) {
     const keys = Object.keys(observations).filter(key => IPC_PLANNER.latestPrices(observations[key]).length && keyValid(key));
     const old = typeof preferred === 'string' ? preferred : $('observedProduct').value;
-    $('observedProduct').innerHTML = keys.length ? keys.map(key => {
+    updateHTML('observedProduct', keys.length ? keys.map(key => {
       const [id, code] = key.split('::'), hit = IPC_CATALOG.resolve(id, code);
       return `<option value="${h(key)}">${h(productLabel(hit.p, hit.p.shades[hit.index]))}</option>`;
-    }).join('') : '<option value="">尚無價格紀錄</option>';
-    $('observedProduct').value = keys.includes(old) ? old : keys[0] || '';
+    }).join('') : '<option value="">尚無價格紀錄</option>');
+    const selection = keys.includes(old) ? old : keys[0] || '';
+    if ($('observedProduct').value !== selection) $('observedProduct').value = selection;
     const key = $('observedProduct').value, rows = IPC_PLANNER.latestPrices(observations[key]);
-    $('observedPrices').innerHTML = rows.length ? rows.map((row, index) => `<article class="observed-price"><div><strong>${h(row.store)}</strong><span class="small">${h(localDate(row))} · ${h(row.trial)}</span><p class="small">${h(row.note)}</p></div><div><b>${yen(row.price)}</b>${Object.prototype.hasOwnProperty.call(cart, key) ? `<button class="outline" data-apply-observed="${index}">套用至清單</button>` : ''}</div></article>`).join('') : '<p class="small">於商品詳細頁記錄現場價格後，即可比較同一規格。</p>';
+    updateHTML('observedPrices', rows.length ? rows.map((row, index) => `<article class="observed-price"><div><strong>${h(row.store)}</strong><span class="small">${h(localDate(row))} · ${h(row.trial)}</span><p class="small">${h(row.note)}</p></div><div><b>${yen(row.price)}</b>${Object.prototype.hasOwnProperty.call(cart, key) ? `<button class="outline" data-apply-observed="${index}">套用至清單</button>` : ''}</div></article>`).join('') : '<p class="small">於商品詳細頁記錄現場價格後，即可比較同一規格。</p>');
   }
 
   function allocationEditor(item, group) {
@@ -30,17 +91,16 @@
   }
 
   function refresh(preferred) {
-    const active = document.activeElement;
-    const focusedPurchase = active?.dataset?.planPurchased ? {key: active.dataset.planPurchased, store: active.dataset.planStore || ''} : null;
     const groups = groupRows();
-    $('visitGroups').innerHTML = groups.map(group => `<article class="visit-group" data-visit-group="${h(group.id)}"><div class="section-head"><div><strong>${h(group.name)}</strong><div class="small">${group.id ? h(retailer(group.retailer)?.name) : '待購安排與已購買門市尚待補充'} · ${group.quantity} 件</div></div>${group.id ? `<button class="outline" data-remove-visit="${h(group.id)}">移除</button>` : ''}</div><div class="visit-metrics"><span>預估合計 <b>${yen(group.total)}</b></span><span>尚未購買 <b>${yen(group.remaining)}</b></span></div>${group.items.length ? group.items.map(item => `<div class="visit-item"><button class="workspace-product" data-visit-product="${h(item.key)}"><span><strong>${h(productLabel(item.p, item.s))}</strong><small>已買 ${item.boughtQty} 件 · 待購 ${item.remainingQty} 件 · ${yen(effectivePrice(item))}／件</small></span><b>${yen(item.qty * effectivePrice(item))} ›</b></button><label class="small">${group.id ? '本店已買件數' : '未記錄門市的已買件數'}<input type="number" min="0" max="${cart[item.key]}" step="1" inputmode="numeric" value="${item.boughtQty}" data-plan-purchased="${h(item.key)}" data-plan-store="${h(group.id)}"></label>${cart[item.key] > purchasedQty(item.key) ? `<label class="small">全部待購件數安排至<select data-plan-assign="${h(item.key)}">${visitOptions(item.key)}</select></label>` : ''}${allocationEditor(item, group)}${attributionEditor(item, group)}</div>`).join('') : '<p class="small">尚無分配商品。可從其他門市或未分配商品的「分配待購數量」安排。</p>'}${retailer(group.retailer)?.url ? `<a class="small" href="${h(retailer(group.retailer).url)}" target="_blank" rel="noopener noreferrer">官方通路入口 ↗</a>` : ''}</article>`).join('');
-    $('mineVisitSummary').innerHTML = groups.map(group => `<div class="visit-summary-row"><span>${h(group.name)} · ${group.quantity} 件</span><b>${yen(group.remaining)} 尚未購買</b></div>`).join('');
+    const markup = groups.map(group => `<article class="visit-group" data-visit-group="${h(group.id)}"><div class="section-head"><div><strong>${h(group.name)}</strong><div class="small">${group.id ? h(retailer(group.retailer)?.name) : '待購安排與已購買門市尚待補充'} · ${group.quantity} 件</div></div>${group.id ? `<button class="outline" data-remove-visit="${h(group.id)}">移除</button>` : ''}</div><div class="visit-metrics"><span>預估合計 <b>${yen(group.total)}</b></span><span>尚未購買 <b>${yen(group.remaining)}</b></span></div>${group.items.length ? group.items.map(item => `<div class="visit-item"><button class="workspace-product" data-visit-product="${h(item.key)}"><span><strong>${h(productLabel(item.p, item.s))}</strong><small>已買 ${item.boughtQty} 件 · 待購 ${item.remainingQty} 件 · ${yen(effectivePrice(item))}／件</small></span><b>${yen(item.qty * effectivePrice(item))} ›</b></button><label class="small">${group.id ? '本店已買件數' : '未記錄門市的已買件數'}<input type="number" min="0" max="${cart[item.key]}" step="1" inputmode="numeric" value="${item.boughtQty}" data-plan-purchased="${h(item.key)}" data-plan-store="${h(group.id)}"></label>${cart[item.key] > purchasedQty(item.key) ? `<label class="small">全部待購件數安排至<select data-plan-assign="${h(item.key)}">${visitOptions(item.key)}</select></label>` : ''}${allocationEditor(item, group)}${attributionEditor(item, group)}</div>`).join('') : '<p class="small">尚無分配商品。可從其他門市或未分配商品的「分配待購數量」安排。</p>'}${retailer(group.retailer)?.url ? `<a class="small" href="${h(retailer(group.retailer).url)}" target="_blank" rel="noopener noreferrer">官方通路入口 ↗</a>` : ''}</article>`).join('');
+    if (rendered.get('visitGroups') !== markup) {
+      const ui = capturePlanningUi();
+      updateHTML('visitGroups', markup);
+      restorePlanningUi(ui);
+    }
+    updateHTML('mineVisitSummary', groups.map(group => `<div class="visit-summary-row"><span>${h(group.name)} · ${group.quantity} 件</span><b>${yen(group.remaining)} 尚未購買</b></div>`).join(''));
     $('visitExport').disabled = !entries().length && !visitPlan.stops.length;
     drawPrices(preferred);
-    if (focusedPurchase) {
-      const next = [...$('visitGroups').querySelectorAll('[data-plan-purchased]')].find(field => field.dataset.planPurchased === focusedPurchase.key && field.dataset.planStore === focusedPurchase.store);
-      next?.focus();
-    }
   }
 
   $('visitRetailer').innerHTML = IPC_RETAILERS.map(row => `<option value="${h(row.id)}">${h(row.name)}</option>`).join('');
@@ -50,7 +110,6 @@
     if (!next) { $('visitStatus').textContent = '請輸入不重複的有效分店名稱（最多 30 間）。'; return; }
     visitPlan = next; save(); $('visitName').value = '';
     $('visitStatus').textContent = '已新增門市。可依商品分配待購數量，並分別記錄已買件數。';
-    refresh();
   });
   $('visitCart').onclick = () => $('cartBtn').click();
   $('visitGroups').addEventListener('submit', event => {
@@ -64,7 +123,7 @@
       const existing = visitPlan.purchases[key]?.[id] || 0;
       const next = IPC_PLANNER.setStorePurchased(visitPlan, key, id, existing + quantity, cart, purchased);
       if (!next) { notify('無法補記購買門市，請重新確認數量'); return; }
-      visitPlan = next.plan; save(); updateTotals(); refresh(); notify('已補記購買門市，已買總數不變');
+      visitPlan = next.plan; save(); updateTotals(); notify('已補記購買門市，已買總數不變');
       return;
     }
     const form = event.target.closest('[data-plan-allocation]');
@@ -74,23 +133,26 @@
     const quantity = raw.trim() === '' ? NaN : Number(raw);
     const next = IPC_PLANNER.allocate(visitPlan, key, id, quantity, cart, purchased);
     if (!next) { notify('分配總數不能超過未購買件數，請先調整其他門市的安排'); return; }
-    visitPlan = next; save(); updateTotals(); refresh(); notify('已更新待購數量');
+    visitPlan = next; save(); updateTotals(); notify('已更新待購數量');
   });
   $('visitGroups').addEventListener('change', event => {
     const field = event.target;
     if (field.dataset.planAssign !== undefined) {
       const next = IPC_PLANNER.assign(visitPlan, field.dataset.planAssign, field.value, cart, purchased);
-      if (next) { visitPlan = next; save(); updateTotals(); refresh(); }
+      if (next) { visitPlan = next; save(); updateTotals(); }
       return;
     }
     if (field.dataset.planPurchased === undefined) return;
     const key = field.dataset.planPurchased, id = field.dataset.planStore || '';
     const quantity = field.value.trim() === '' ? NaN : Number(field.value);
     const next = IPC_PLANNER.setStorePurchased(visitPlan, key, id, quantity, cart, purchased);
-    if (!next) { notify('已買件數須為整數，且不能超過清單總件數'); refresh(); return; }
+    if (!next) {
+      field.value = groupRows().find(group => group.id === id)?.items.find(item => item.key === key)?.boughtQty || 0;
+      notify('已買件數須為整數，且不能超過清單總件數'); return;
+    }
     visitPlan = next.plan;
     if (next.purchasedQty) purchased[key] = next.purchasedQty; else delete purchased[key];
-    save(); updateTotals(); refresh();
+    save(); updateTotals();
     notify(id ? '已更新門市已買件數；未記門市的已買數量會優先歸入此店' : '已更新未記錄門市的已買件數');
   });
   $('visitGroups').addEventListener('click', event => {
@@ -99,7 +161,7 @@
     if (button.dataset.removeVisit) {
       const id = button.dataset.removeVisit;
       if (!window.confirm('移除此門市？待購商品將返回未分配，已買件數會保留並改為未記錄門市。')) return;
-      visitPlan = IPC_PLANNER.removeStop(visitPlan, id, cart, purchased); save(); refresh();
+      visitPlan = IPC_PLANNER.removeStop(visitPlan, id, cart, purchased); save();
     } else if (button.dataset.visitProduct) {
       const [id, code] = button.dataset.visitProduct.split('::'); showProduct(id, code);
     }

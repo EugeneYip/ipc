@@ -1,7 +1,7 @@
 /* Persistent shopping data. A single storage write keeps imports atomic. */
 (function (root) {
   'use strict';
-  const RELEASE = Object.freeze({ version: '2.10.0', date: '2026-12-08' });
+  const RELEASE = Object.freeze({ version: '2.11.0', date: '2026-12-08' });
   const STORAGE_KEY = 'ipc-state-v2';
   const LEGACY_KEYS = {
     'jpbeauty-favorites-v1': 'favorites',
@@ -146,8 +146,55 @@
     // The bound grows with the catalog instead of rejecting an app-generated valid backup.
     return Math.max(16 * 1024 * 1024, variantCount * 128 * 1024);
   }
+  function equal(left, right) {
+    if (left === right) return true;
+    if (Array.isArray(left) || Array.isArray(right)) return Array.isArray(left) && Array.isArray(right) &&
+      left.length === right.length && left.every((value, index) => equal(value, right[index]));
+    if (!object(left) || !object(right)) return false;
+    const keys = Object.keys(left);
+    return keys.length === Object.keys(right).length && keys.every(key => own(right, key) && equal(left[key], right[key]));
+  }
+  function clone(value) { return value === undefined ? undefined : JSON.parse(JSON.stringify(value)); }
+  function merge(base, local, remote) {
+    // Three-way merge: an untouched local field must never replace a newer tab's value.
+    // Conflicting edits keep the already saved value and are reported to the caller.
+    const conflicts = [];
+    function combine(before, draft, latest, path) {
+      if (equal(before, draft)) return clone(latest);
+      if (equal(before, latest)) return clone(draft);
+      // The shopping list exposes +/- actions, so concurrent quantity changes are additive.
+      // A removal versus a new addition is ambiguous and follows the conflict path below.
+      if (path.startsWith('cart.') && Number.isInteger(draft) && Number.isInteger(latest) &&
+          (before === undefined || Number.isInteger(before))) {
+        const quantity = Math.max(0, Math.min(999, latest + draft - (before || 0)));
+        return quantity || undefined;
+      }
+      if ((Array.isArray(before) || before === undefined) && Array.isArray(draft) && Array.isArray(latest) &&
+          (path === 'favorites' || path === 'workspace.compare' || path === 'workspace.recent' || path.startsWith('observations.'))) {
+        const removed = (before || []).filter(item => !draft.some(value => equal(item, value)));
+        const added = draft.filter(item => !(before || []).some(value => equal(item, value)));
+        const retained = latest.filter(item => !removed.some(value => equal(item, value)));
+        const candidates = path === 'workspace.recent' || path.startsWith('observations.') ? [...added, ...retained] : [...retained, ...added];
+        const values = candidates.filter((item, index) => candidates.findIndex(value => equal(item, value)) === index);
+        if (path === 'workspace.compare' && values.length > 3) conflicts.push(path);
+        return clone(values.slice(0, path === 'workspace.compare' ? 3 : path === 'workspace.recent' ? 12 : path.startsWith('observations.') ? 20 : Infinity));
+      }
+      if (object(draft) && object(latest) && (object(before) || before === undefined)) {
+        const out = {};
+        for (const key of new Set([...Object.keys(before || {}), ...Object.keys(draft), ...Object.keys(latest)])) {
+          const value = combine(before?.[key], draft[key], latest[key], path ? path + '.' + key : key);
+          if (value !== undefined) Object.defineProperty(out, key, { value, enumerable: true, writable: true, configurable: true });
+        }
+        return out;
+      }
+      if (equal(draft, latest)) return clone(draft);
+      conflicts.push(path);
+      return clone(latest);
+    }
+    return { state: combine(base, local, remote, ''), conflicts };
+  }
   const api = { RELEASE, STORAGE_KEY, LEGACY_KEYS, clean, cleanWorkspace, cleanPrices, cleanObservations,
-    boughtCount, localDate, observationDate, read, write, backupLimit, validDate };
+    boughtCount, localDate, observationDate, read, write, backupLimit, validDate, equal, clone, merge };
   root.IPC_STATE = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(globalThis);
