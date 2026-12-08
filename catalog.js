@@ -20,7 +20,7 @@ function createCatalog(products, discovery) {
   }
   const brands=[...brandIndex].map(([name,items])=>({name,items:items.length,shades:items.reduce((n,p)=>n+p.shades.length,0),categories:[...new Set(items.map(p=>p.category))],min:Math.min(...items.map(p=>p.price)),max:Math.max(...items.map(p=>p.price))}));
   const isLipstick=p=>p.category==='唇彩'&&(p.subtype==='唇膏'||p.id==='muchi-puru-tint');
-  const categoryMatches=(p,c)=>!c||p.category===c||(c==='粉底'&&['粉底液','粉餅','氣墊粉餅','粉霜'].includes(p.subtype))||(c==='面膜'&&p.subtype==='面膜')||(c==='口紅'&&isLipstick(p));
+  const categoryMatches=(p,c)=>!c||p.category===c||(c==='粉底'&&['粉底液','粉餅','氣墊粉餅','粉霜','粉底霜','乳霜粉餅','蜜粉底'].includes(p.subtype))||(c==='面膜'&&p.subtype==='面膜')||(c==='口紅'&&isLipstick(p));
   const categories=[...new Set([...products.map(p=>p.category),...['粉底','面膜','口紅'].filter(c=>products.some(p=>categoryMatches(p,c)))])];
   function select(f={}) {
     const words=normalize(f.query).trim().split(/\s+/).filter(Boolean);

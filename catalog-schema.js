@@ -1153,9 +1153,473 @@ const IPC_SERIES_GROUPS=[
         "evidence": "同一日本官網商品頁明列正裝及補充蕊價格。"
       }
     ]
+  },
+  {
+    "id": "fancl-3067a-family",
+    "productIds": [
+      "fancl-3067-01",
+      "fancl-3067-11"
+    ],
+    "displayName": "Clear Up 兒童潔顏慕斯",
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3067a/"
+    ]
+  },
+  {
+    "id": "fancl-3225a-family",
+    "productIds": [
+      "fancl-3225a-refill",
+      "fancl-3225a-holder-set"
+    ],
+    "displayName": "滑順眉筆",
+    "basis": "official-product-page-package-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3225a/"
+    ]
+  },
+  {
+    "id": "fancl-3227b-family",
+    "productIds": [
+      "fancl-3227b-refill",
+      "fancl-3227b-holder-set"
+    ],
+    "displayName": "持色極細眼線膠筆",
+    "basis": "official-product-page-package-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3227b/"
+    ]
+  },
+  {
+    "id": "fancl-3222b-family",
+    "productIds": [
+      "fancl-3222b-standard",
+      "fancl-3222b-case-brush-set"
+    ],
+    "displayName": "柔光立體腮紅",
+    "basis": "official-product-page-package-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3222b/"
+    ]
+  },
+  {
+    "id": "fancl-3325a-family",
+    "productIds": [
+      "fancl-3327-11",
+      "fancl-3325-11"
+    ],
+    "displayName": "眼影海綿棒替換頭",
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3325a/"
+    ]
+  },
+  {
+    "id": "fancl-3004g-family",
+    "productIds": [
+      "fancl-3004-52",
+      "fancl-3004-51"
+    ],
+    "displayName": "亮膚緊緻身體乳霜",
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3004g/"
+    ]
+  },
+  {
+    "id": "fancl-3000e-family",
+    "productIds": [
+      "fancl-3000-14",
+      "fancl-3000-13"
+    ],
+    "displayName": "保濕沐浴乳",
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3000e/"
+    ]
+  },
+  {
+    "id": "fancl-3003b-family",
+    "productIds": [
+      "fancl-3003-20",
+      "fancl-3003-19"
+    ],
+    "displayName": "亮膚緊緻身體乳液",
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3003b/"
+    ]
+  },
+  {
+    "id": "fancl-3094a-family",
+    "productIds": [
+      "fancl-3094-02",
+      "fancl-3094-01"
+    ],
+    "displayName": "植物純淨美容油",
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3094a/"
+    ]
+  },
+  {
+    "id": "fancl-3745b-family",
+    "productIds": [
+      "fancl-3745-22",
+      "fancl-3745-21"
+    ],
+    "displayName": "水潤保濕乳霜",
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3745b/"
+    ]
+  },
+  {
+    "id": "fancl-3749a-family",
+    "productIds": [
+      "fancl-3749-42",
+      "fancl-3749-41"
+    ],
+    "displayName": "舒緩修護面膜",
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3749a/"
+    ]
+  },
+  {
+    "id": "fancl-3765b-family",
+    "productIds": [
+      "fancl-3765-11",
+      "fancl-3765-12"
+    ],
+    "displayName": "屏障補水乳霜",
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3765b/"
+    ]
+  },
+  {
+    "id": "fancl-3766b-family",
+    "productIds": [
+      "fancl-3766-22",
+      "fancl-3766-21"
+    ],
+    "displayName": "保濕緊緻精華",
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3766b/"
+    ]
+  },
+  {
+    "id": "fancl-3768a-family",
+    "productIds": [
+      "fancl-3768-32",
+      "fancl-3768-31"
+    ],
+    "displayName": "細紋保養乳霜",
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3768a/"
+    ]
+  },
+  {
+    "id": "fancl-3781c-family",
+    "productIds": [
+      "fancl-3781-32",
+      "fancl-3781-31"
+    ],
+    "displayName": "清透雙效眼部精華",
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3781c/"
+    ]
+  },
+  {
+    "id": "fancl-3783a-family",
+    "productIds": [
+      "fancl-3783-02",
+      "fancl-3783-01"
+    ],
+    "displayName": "毛孔護理精華",
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3783a/"
+    ]
+  },
+  {
+    "id": "fancl-3784b-family",
+    "productIds": [
+      "fancl-3784-12",
+      "fancl-3784-11"
+    ],
+    "displayName": "角質更新敷膜",
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3784b/"
+    ]
+  },
+  {
+    "id": "fancl-3786c-family",
+    "productIds": [
+      "fancl-3399-16",
+      "fancl-3399-17",
+      "fancl-3786-31",
+      "fancl-3786-32"
+    ],
+    "displayName": "核心修護精華",
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3786c/"
+    ]
+  },
+  {
+    "id": "fancl-3795a-family",
+    "productIds": [
+      "fancl-3795-31",
+      "fancl-3795-32"
+    ],
+    "displayName": "進階美容修護精華",
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3795a/"
+    ]
+  },
+  {
+    "id": "fancl-3026a-family",
+    "productIds": [
+      "fancl-3026-02",
+      "fancl-3026-01"
+    ],
+    "displayName": "乾燥敏感肌洗髮精",
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3026a/"
+    ]
+  },
+  {
+    "id": "fancl-3027a-family",
+    "productIds": [
+      "fancl-3027-02",
+      "fancl-3027-01"
+    ],
+    "displayName": "乾燥敏感肌護髮乳",
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3027a/"
+    ]
+  },
+  {
+    "id": "fancl-3050d-family",
+    "productIds": [
+      "fancl-3050-12",
+      "fancl-3050-11"
+    ],
+    "displayName": "溫和淨潔洗髮精",
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3050d/"
+    ]
+  },
+  {
+    "id": "fancl-3050h-family",
+    "productIds": [
+      "fancl-3050-32",
+      "fancl-3050-31"
+    ],
+    "displayName": "Tsuyagoromo 礦物修護洗髮精",
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3050h/"
+    ]
+  },
+  {
+    "id": "fancl-3050i-family",
+    "productIds": [
+      "fancl-3050-42",
+      "fancl-3050-41"
+    ],
+    "displayName": "Tsuyagoromo 豐盈蓬鬆洗髮精",
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3050i/"
+    ]
+  },
+  {
+    "id": "fancl-3051d-family",
+    "productIds": [
+      "fancl-3051-12",
+      "fancl-3051-11"
+    ],
+    "displayName": "精華修護護髮乳",
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3051d/"
+    ]
+  },
+  {
+    "id": "fancl-3051h-family",
+    "productIds": [
+      "fancl-3051-32",
+      "fancl-3051-31"
+    ],
+    "displayName": "Tsuyagoromo 礦物修護護髮乳",
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3051h/"
+    ]
+  },
+  {
+    "id": "fancl-3051i-family",
+    "productIds": [
+      "fancl-3051-42",
+      "fancl-3051-41"
+    ],
+    "displayName": "Tsuyagoromo 豐盈蓬鬆護髮乳",
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3051i/"
+    ]
+  },
+  {
+    "id": "fancl-3055d-family",
+    "productIds": [
+      "fancl-3055-42",
+      "fancl-3055-41"
+    ],
+    "displayName": "Tsuyagoromo 頭皮精華",
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3055d/"
+    ]
+  },
+  {
+    "id": "fancl-3930-family",
+    "productIds": [
+      "fancl-3930-02",
+      "fancl-3930-01"
+    ],
+    "displayName": "竹製髮刷",
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3930/"
+    ]
+  },
+  {
+    "id": "fancl-8702b-family",
+    "productIds": [
+      "fancl-8702-28",
+      "fancl-8702-21",
+      "fancl-8702-25"
+    ],
+    "displayName": "Beauty Bouquet 保濕潔顏慕斯",
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/8702b/"
+    ]
+  },
+  {
+    "id": "fancl-8703c-family",
+    "productIds": [
+      "fancl-8703-35",
+      "fancl-8703-31"
+    ],
+    "displayName": "Beauty Bouquet 發酵潤膚化妝水（高保濕）",
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/8703c/"
+    ]
+  },
+  {
+    "id": "fancl-8703d-family",
+    "productIds": [
+      "fancl-8703-25",
+      "fancl-8703-21"
+    ],
+    "displayName": "Beauty Bouquet 發酵潤膚化妝水（保濕）",
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/8703d/"
+    ]
+  },
+  {
+    "id": "fancl-8715b-family",
+    "productIds": [
+      "fancl-8715-21",
+      "fancl-8715-23"
+    ],
+    "displayName": "Beauty Bouquet 發酵亮膚活力乳霜",
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/8715b/"
+    ]
   }
 ];
-/* Official packaging guidance. Required accessories and complete-product alternatives remain separate purchases. */
 const IPC_PURCHASE_GUIDES={
   "cpb-eye-color-solo-refill": {
     "requiredIds": [
@@ -1375,6 +1839,259 @@ const IPC_PURCHASE_GUIDES={
       "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254181973.html",
       "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254200155.html"
     ]
+  },
+  "fancl-3214a": {
+    "requiredIds": [
+      "fancl-3218-01"
+    ],
+    "note": "此為遮瑕棒補充蕊；首次購買且尚無專用外殼時，需另購遮瑕棒外殼。",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3214a/",
+      "https://www.fancl.co.jp/beauty/item/3218-01/"
+    ]
+  },
+  "fancl-3332b": {
+    "requiredIds": [
+      "fancl-3216-11"
+    ],
+    "note": "此為粉餅補充蕊，已附粉撲；首次購買且尚無適用粉盒時，需另購粉餅粉盒。",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3332b/",
+      "https://www.fancl.co.jp/beauty/item/3216-11/"
+    ]
+  },
+  "fancl-3700a": {
+    "requiredIds": [
+      "fancl-3216-02"
+    ],
+    "note": "此為11 g乳霜粉餅補充蕊，已附粉撲；首次購買需搭配乳霜粉餅專用粉盒。",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3700a/",
+      "https://www.fancl.co.jp/beauty/item/3216-02/"
+    ]
+  },
+  "fancl-3209a": {
+    "requiredIds": [
+      "fancl-3217-01"
+    ],
+    "note": "此為20 g補充裝，已附粉撲；首次購買且尚無適用容器時，需另購含中蓋的蜜粉盒。替換中蓋不是完整容器。",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3209a/",
+      "https://www.fancl.co.jp/beauty/item/3217-01/"
+    ]
+  },
+  "fancl-3210-01": {
+    "requiredIds": [
+      "fancl-3217-01"
+    ],
+    "note": "此為20 g補充裝，已附粉撲；首次購買且尚無適用容器時，需另購含中蓋的蜜粉盒。替換中蓋不是完整容器。",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3210-01/",
+      "https://www.fancl.co.jp/beauty/item/3217-01/"
+    ]
+  },
+  "fancl-3211-11": {
+    "requiredIds": [
+      "fancl-3217-01"
+    ],
+    "note": "此為20 g補充裝，已附粉撲；首次購買且尚無適用容器時，需另購含中蓋的蜜粉盒。替換中蓋不是完整容器。",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3211-11/",
+      "https://www.fancl.co.jp/beauty/item/3217-01/"
+    ]
+  },
+  "fancl-3212-11": {
+    "requiredIds": [
+      "fancl-3216-11"
+    ],
+    "note": "此為補妝蜜粉餅補充蕊，已附粉撲；首次購買且尚無適用粉盒時，需另購粉餅粉盒。",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3212-11/",
+      "https://www.fancl.co.jp/beauty/item/3216-11/"
+    ]
+  },
+  "fancl-3917b": {
+    "requiredIds": [
+      "fancl-3216-04"
+    ],
+    "note": "此為13 g新版BB氣墊補充蕊，已附粉撲；首次購買需新版專用粉盒。官方明示不相容舊款BB氣墊粉盒。",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3917b/",
+      "https://www.fancl.co.jp/beauty/item/3216-04/"
+    ]
+  },
+  "fancl-3220b": {
+    "requiredIds": [
+      "fancl-3236-11"
+    ],
+    "note": "此為四色眼影補充蕊；首次購買且尚無適用外盒時，需另購彩妝盤外盒。眼影棒與刷具另售，可依既有工具選購。",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3220b/",
+      "https://www.fancl.co.jp/beauty/item/3236-11/"
+    ]
+  },
+  "fancl-3225a-refill": {
+    "requiredIds": [
+      "fancl-3238-01"
+    ],
+    "note": "此為眉筆補充蕊。尚無專用筆管時需另購附眉刷筆管，或直接選含筆管組。",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3225a/",
+      "https://www.fancl.co.jp/beauty/item/3238-01/"
+    ]
+  },
+  "fancl-3227b-refill": {
+    "requiredIds": [
+      "fancl-3239-11"
+    ],
+    "note": "此為持色極細眼線膠筆補充蕊。尚無專用筆管時需另購，或選含筆管組；此筆管不相容舊款滑順眼線筆。",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3227b/",
+      "https://www.fancl.co.jp/beauty/item/3239-11/"
+    ]
+  },
+  "fancl-3231b": {
+    "requiredIds": [
+      "fancl-3237-01"
+    ],
+    "note": "此為持色唇膏補充蕊；首次購買且尚無同系列外殼時需另購。限定持色唇膏為另一個外殼一體規格。",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3231b/",
+      "https://www.fancl.co.jp/beauty/item/3237-01/"
+    ]
+  },
+  "fancl-3780-11": {
+    "requiredIds": [
+      "fancl-3780-21"
+    ],
+    "note": "此為6 g護膚蜜粉補充蕊，已附粉撲；首次購買需同款專用粉盒。此品為保養用品，化妝前使用。",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3780-11/",
+      "https://www.fancl.co.jp/beauty/item/3780-21/"
+    ]
+  },
+  "fancl-3225a-holder-set": {
+    "note": "此訂購組已含補充蕊與專用筆管，不需再加購同款空筆管。",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3225a/"
+    ]
+  },
+  "fancl-3227b-holder-set": {
+    "note": "此訂購組已含補充蕊與專用筆管，不需再加購同款空筆管。",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3227b/"
+    ]
+  },
+  "fancl-3221d": {
+    "note": "此單色規格已有個別容器。若另行組入彩妝盤，官方說明需要另索取免費黑色外框（訂購碼3220-98）；此免費配件不作為已收錄的付費商品。",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3221d/"
+    ]
+  },
+  "fancl-3221e": {
+    "note": "此單色規格已有個別容器。若另行組入彩妝盤，官方說明需要另索取免費黑色外框（訂購碼3220-98）；此免費配件不作為已收錄的付費商品。",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3221e/"
+    ]
+  },
+  "fancl-3222b-standard": {
+    "note": "此腮紅規格已含個別容器；另售彩妝盤外盒與刷具屬選購，另有含外盒及刷具的獨立訂購組。",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3222b/"
+    ]
+  },
+  "fancl-3223-01": {
+    "note": "此雙色打亮盤已含個別容器；可另購彩妝盤外盒換裝。官方已公告庫存售完後結束販售。",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3223a/"
+    ]
+  },
+  "fancl-3599-68": {
+    "note": "此限定唇膏為外殼一體規格，不能取下替換；首次購買不需另外加購持色唇膏外殼。",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3599-68/"
+    ]
+  },
+  "fancl-3765-12": {
+    "alternativeIds": [
+      "fancl-3765-11"
+    ],
+    "note": "此為30 g補充蕊，必須放入同款專用外殼。首次購買或尚無外殼時，選含專用外殼規格；請保留外殼供後續更換。",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3765b/"
+    ]
+  },
+  "fancl-3786-32": {
+    "alternativeIds": [
+      "fancl-3786-31"
+    ],
+    "note": "此為18 mL補充瓶，必須搭配現行Core Effector b外殼；官方明示不相容舊款a外殼。首次購買或原有舊外殼者，選含現行專用外殼規格。",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3786c/"
+    ]
+  },
+  "fancl-3399-17": {
+    "alternativeIds": [
+      "fancl-3399-16"
+    ],
+    "note": "此節慶組含18 mL補充瓶及9 mL小容量，18 mL補充瓶須配現行Core Effector b外殼；不相容舊款a。尚無現行外殼者可選同批含外殼節慶組。",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3786c/"
+    ]
+  },
+  "fancl-3795-32": {
+    "alternativeIds": [
+      "fancl-3795-31"
+    ],
+    "note": "此為18 mL補充瓶，必須放入同款專用外殼；首次購買或尚無外殼時，選含專用外殼規格。",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3795a/"
+    ]
+  },
+  "fancl-8715-21": {
+    "alternativeIds": [
+      "fancl-8715-23"
+    ],
+    "note": "此為36 g替換蕊並附挖棒，官方要求裝入同款專用容器使用。首次購買或尚無容器時，選含專用容器規格。",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/8715b/"
+    ]
+  },
+  "fancl-3067-11": {
+    "alternativeIds": [
+      "fancl-3067-01"
+    ],
+    "note": "此為170 mL補充包，須裝入同款Clear Up泡洗顏專用壓頭瓶；首次購買選200 mL瓶裝。",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/3067a/"
+    ]
+  },
+  "fancl-8702-25": {
+    "alternativeIds": [
+      "fancl-8702-21"
+    ],
+    "note": "此為180 mL補充包，請使用同款泡洗顏原瓶；首次購買選瓶裝。官方提醒勿清洗瓶內後再補充，補充一次後應更換新容器。",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/8702b/"
+    ]
+  },
+  "fancl-8703-35": {
+    "alternativeIds": [
+      "fancl-8703-31"
+    ],
+    "note": "此為同款補充包，請使用相同配方的原瓶；首次購買選瓶裝。官方提醒勿清洗瓶內後再補充，補充兩次後應更換新容器。",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/8703c/"
+    ]
+  },
+  "fancl-8703-25": {
+    "alternativeIds": [
+      "fancl-8703-21"
+    ],
+    "note": "此為同款補充包，請使用相同配方的原瓶；首次購買選瓶裝。官方提醒勿清洗瓶內後再補充，補充兩次後應更換新容器。",
+    "sources": [
+      "https://www.fancl.co.jp/beauty/item/8703d/"
+    ]
   }
 };
 function createCatalogMetadata(products,groups=IPC_SERIES_GROUPS){
@@ -1393,7 +2110,7 @@ function createCatalogMetadata(products,groups=IPC_SERIES_GROUPS){
    if(!dateOK(p.imageVerified))flags.push('image-date-unrecorded');
    if(!slots.every(s=>s?!!s.jan:!!p.jan))flags.push('jan-incomplete');
    const quantity=Number.isFinite(p.netQuantity)&&p.netQuantity>0&&['mL','g'].includes(p.netUnit)?{amount:p.netQuantity,unit:p.netUnit}:measure(p.volume);
-   if(!quantity&&p.category!=='彩妝工具')flags.push(p.volume?'compound-or-nonmass-quantity':'quantity-unavailable');
+   if(!quantity&&p.category!=='彩妝工具'&&p.volumeStatus!=='not-applicable')flags.push(p.volume?'compound-or-nonmass-quantity':'quantity-unavailable');
    if(!p.lifecycleVerified)flags.push('lifecycle-unverified');
    records.set(p.id,{id:p.id,seriesId:membership.get(p.id),quantity,quantityLabel:p.volume||null,package:p.package||null,price:{amount:p.price,currency:'JPY',tax:'inclusive-reference',type:p.priceType||'legacy-unspecified',source:p.priceSource||p.url,checkedAt:dateOK(p.priceVerified)?p.priceVerified:null},evidence:{productSource:p.url,legacyRecordDate:dateOK(p.verified)?p.verified:null,imageRecordDate:dateOK(p.imageVerified)?p.imageVerified:null,nameSource:p.nameSource||null,nameStatus:p.nameTranslationStatus||'unrecorded'},lifecycle:{state:p.officialShopStatus==='unavailable'?'official-shop-unavailable':p.lifecycleState||p.lifecycleStatus|| (p.limited===true?'limited-marked':'unknown'),checkedAt:dateOK(p.lifecycleVerified)?p.lifecycleVerified:null},flags})
  }

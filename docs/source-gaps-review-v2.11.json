@@ -1,0 +1,2327 @@
+{
+  "schema": 1,
+  "review": "source-gaps-review",
+  "version": "2.11.0",
+  "baseCommit": "086b813",
+  "date": "2026-12-08",
+  "checked": true,
+  "scope": {
+    "baselineProducts": 548,
+    "priorityUnknownCapacityProducts": [
+      "cream-cheek-clear-type",
+      "marshmallow-finish-powder-mini",
+      "muchi-puru-tint",
+      "cezanne-cheek-blush",
+      "cezanne-watery-tint-lip",
+      "cezanne-super-slim-eyebrow",
+      "cezanne-beige-tone-eye-shadow",
+      "cezanne-pearl-glow-highlight-n",
+      "excel-skinny-rich-shadow-n",
+      "opera-lip-tint-n",
+      "lasting-multi-brow-coat",
+      "quick-lash-curler-er",
+      "eyeshadow-base",
+      "plumpuku-shade-eyes",
+      "3in1-eyebrow",
+      "mellow-dew-lip-essence",
+      "gel-volume-top-coat"
+    ],
+    "jan": "既有非FANCL商品的明列JAN，實際新增限ROHTO原廠7筆。",
+    "name": "僅在找到新的官方臺灣對照時採納；本輪沒有新增可採納官方臺灣名稱。"
+  },
+  "methodology": [
+    "先讀v2.10既有核對報告；改以品牌直接連結商城的現行精確SKU頁及原廠JAN表進行實質增量核對。",
+    "MAKE UP SOLUTION部分HTML的th直接位於table下而非tr內；以th相鄰td讀取規格，人工核對品名、色號與原始容量文字，避免把可見容量漏讀。",
+    "每筆SKU先核對系列、包裝與色號名稱；只有全部現行選項明列相同容量才填共同淨含量。",
+    "JAN僅採明列JANコード的欄位；商品コード、URL、檔名與13位數檢查碼均不構成JAN證據。",
+    "HTTP成功只表示可讀；無容量欄位或身分不完全匹配者不列完成。部分503頁降低並行數後重讀一次，成功後才採納。"
+  ],
+  "summary": {
+    "changedProducts": 15,
+    "quantityProductsWithNewEvidence": 8,
+    "newShadeCapacities": 39,
+    "formerlyUnknownProductsAllOptionsResolved": 7,
+    "formerlyUnknownProductsPartiallyResolved": 1,
+    "formerlyUnknownProductsNowWithVolumeField": 8,
+    "remainingCompletelyUnknownCapacityProducts": 9,
+    "remainingCapacityCodesInNewPartialProduct": [
+      "06",
+      "07"
+    ],
+    "newExplicitJAN": 7,
+    "newOfficialTaiwanNames": 0,
+    "existingPartialSeriesChanged": 0
+  },
+  "applicationNotes": [
+    "以id定位產品、以code定位色號後淺合併patch，先刪removeFields。不得整份取代shades，亦不得重排或刪既有身分。",
+    "本檔只提出可稽核patch，未直接修改products.js或歷史v2.10報告。",
+    "水感染色唇釉只有7/9色可採容量，產品層使用依色號；06及07仍不能顯示4g單位價格。",
+    "Muchi Puru Tint 05為指定商城明列2.7g，其他5色2.5g；CEZANNE Cheek Blush 06為2.0g，01–05為2.2g。保留來源差異，不平均或擅自改成共同容量。"
+  ],
+  "products": [
+    {
+      "id": "marshmallow-finish-powder-mini",
+      "checked": true,
+      "date": "2026-12-08",
+      "status": "all-current-options-verified",
+      "patch": {
+        "volume": "5 g",
+        "netQuantity": 5,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317861",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      "removeFields": [],
+      "shadePatches": [
+        {
+          "code": "MO",
+          "patch": {
+            "volume": "5 g",
+            "netQuantity": 5,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317861",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "MB",
+          "patch": {
+            "volume": "5 g",
+            "netQuantity": 5,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318653",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "ML",
+          "patch": {
+            "volume": "5 g",
+            "netQuantity": 5,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317878",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "MI",
+          "patch": {
+            "volume": "5 g",
+            "netQuantity": 5,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318660",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        }
+      ],
+      "evidence": {
+        "brandLink": {
+          "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder-mini/",
+          "sourceType": "brand",
+          "checked": true,
+          "date": "2026-12-08",
+          "title": "マシュマロフィニッシュパウダー mini | CANMAKE（キャンメイク）",
+          "sha256": "6bde2aba0b21868fd58bed8b32416ed86ea206959f1ad148de9efcc18af56938",
+          "method": "實讀日本品牌商品頁及頁內商店連結",
+          "storeLinks": [
+            {
+              "url": "https://www.make-up-solution.com/ec/Facet?6_brand=58",
+              "text": "ONLINESTORE"
+            },
+            {
+              "url": "https://www.make-up-solution.com/ec/Facet?6_brand=58",
+              "text": ""
+            },
+            {
+              "url": "https://www.make-up-solution.com/ec/Facet?6_brand=58",
+              "text": ""
+            }
+          ]
+        },
+        "skuPages": [
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317861",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "◇【店舗限定】キャンメイク　マシュマロフィニッシュパウダー　mini　MO マットオークルの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "60749173fb608bcbd87ee620918e1b6b5161e6615d7cd76b94f897e64e42244a",
+            "code": "MO",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "MO マットオークル",
+              "サイズ/容量": "5g"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318653",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "◇【店舗限定】キャンメイク　マシュマロフィニッシュパウダー　mini　MB マットベージュオークルの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "9cbca5097b4bda9270a016fdf5eec5dd3cb8fc7f3689d08020b910eac638b6da",
+            "code": "MB",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "MB マットベージュオークル",
+              "サイズ/容量": "5g"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317878",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "◇【店舗限定】キャンメイク　マシュマロフィニッシュパウダー　mini　ML マットライトオークルの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "af2f5771f811b473fe50f2df85e8bb79aa6271244b1811c777488d5b61f5506f",
+            "code": "ML",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "ML マットライトオークル",
+              "サイズ/容量": "5g"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318660",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "◇【店舗限定】キャンメイク　マシュマロフィニッシュパウダー　mini　MI マットアイボリーオークルの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "d1445f51ccc73b7657b6af1ffab9ff91ba37e128caccbdb71bc9e12c030e7387",
+            "code": "MI",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "MI マットアイボリーオークル",
+              "サイズ/容量": "5g"
+            }
+          }
+        ]
+      },
+      "unresolvedCodes": [],
+      "limits": [
+        "容量來源為品牌官網直接連結之指定商城，不冒稱日本品牌本頁直接公布。",
+        "容量僅適用所核對的色號與包裝，未將一色容量複製給其他未核實色號。"
+      ]
+    },
+    {
+      "id": "muchi-puru-tint",
+      "checked": true,
+      "date": "2026-12-08",
+      "status": "all-current-options-verified",
+      "patch": {
+        "volume": "依色號",
+        "volumeStatus": "per-option"
+      },
+      "removeFields": [
+        "netQuantity",
+        "netUnit",
+        "volumeSource",
+        "volumeVerified"
+      ],
+      "shadePatches": [
+        {
+          "code": "02",
+          "patch": {
+            "volume": "2.5 g",
+            "netQuantity": 2.5,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316826",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "05",
+          "patch": {
+            "volume": "2.7 g",
+            "netQuantity": 2.7,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317977",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "06",
+          "patch": {
+            "volume": "2.5 g",
+            "netQuantity": 2.5,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317984",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "07",
+          "patch": {
+            "volume": "2.5 g",
+            "netQuantity": 2.5,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317991",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "40thx",
+          "patch": {
+            "volume": "2.5 g",
+            "netQuantity": 2.5,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318677",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "08",
+          "patch": {
+            "volume": "2.5 g",
+            "netQuantity": 2.5,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318769",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        }
+      ],
+      "evidence": {
+        "brandLink": {
+          "url": "https://www.canmake.com/item/detail/muchi-puru-tint/",
+          "sourceType": "brand",
+          "checked": true,
+          "date": "2026-12-08",
+          "title": "むちぷるティント | CANMAKE（キャンメイク）",
+          "sha256": "e00f4475ee5b66b430ca8326ee2077f0a6dc1531c630550dc0e7b71807bc6434",
+          "method": "實讀日本品牌商品頁及頁內商店連結",
+          "storeLinks": [
+            {
+              "url": "https://www.make-up-solution.com/ec/Facet?6_brand=58",
+              "text": "ONLINESTORE"
+            },
+            {
+              "url": "https://www.make-up-solution.com/ec/Facet?6_brand=58",
+              "text": ""
+            },
+            {
+              "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316819",
+              "text": ""
+            },
+            {
+              "url": "https://www.make-up-solution.com/ec/Facet?6_brand=58",
+              "text": ""
+            }
+          ]
+        },
+        "skuPages": [
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316826",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "キャンメイク　むちぷるティント　02 モモの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "685528c37a5aeaea66d04258d24d8aecac9797b742753ccad86d98c7e1f7db6b",
+            "code": "02",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "02 モモ",
+              "サイズ/容量": "2.5ｇ"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317977",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "キャンメイク　むちぷるティント　05 フィグピューレの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "a0b624df51e9c4b5a9505f162b48576aa03c4a66adf35b778dc5cd9e0cc17234",
+            "code": "05",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "05 フィグピューレ",
+              "サイズ/容量": "2.7g"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317984",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "キャンメイク　むちぷるティント　06 ラズベリーケーキの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "915848abde93ebdf967aa7e778c34bffbce6ee8a826391ba07af4bfa54af71b9",
+            "code": "06",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "06 ラズベリーケーキ",
+              "サイズ/容量": "2.5g"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317991",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "キャンメイク　むちぷるティント　07 フルーツオレの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "7d0977c2a04c36ace2a67c28c44356a64d593a635e30af27f9a125f340b56087",
+            "code": "07",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "07 フルーツオレ",
+              "サイズ/容量": "2.5g"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318677",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "◇キャンメイク　むちぷるティント　40thx ストロベリーボンボンの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "51b1ac7a2782cfa9bc9022db6436cc54d8446cb58683c3f4269341d9e599803e",
+            "code": "40thx",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "40thx ストロベリーボンボン",
+              "サイズ/容量": "2.5g"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318769",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "キャンメイク　むちぷるティント　08 サクラロールの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "4102ea420125015068e37c6118df059a5af685561589e07530f8bcd1640b46b5",
+            "code": "08",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "08 サクラロール",
+              "サイズ/容量": "2.5g"
+            }
+          }
+        ]
+      },
+      "unresolvedCodes": [],
+      "limits": [
+        "容量來源為品牌官網直接連結之指定商城，不冒稱日本品牌本頁直接公布。",
+        "容量僅適用所核對的色號與包裝，未將一色容量複製給其他未核實色號。"
+      ]
+    },
+    {
+      "id": "mellow-dew-lip-essence",
+      "checked": true,
+      "date": "2026-12-08",
+      "status": "all-current-options-verified",
+      "patch": {
+        "volume": "7 g",
+        "netQuantity": 7,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316642",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      "removeFields": [],
+      "shadePatches": [
+        {
+          "code": "01",
+          "patch": {
+            "volume": "7 g",
+            "netQuantity": 7,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316642",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "02",
+          "patch": {
+            "volume": "7 g",
+            "netQuantity": 7,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316680",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        }
+      ],
+      "evidence": {
+        "brandLink": {
+          "url": "https://www.canmake.com/item/detail/mellow-dew-lip-essence/",
+          "sourceType": "brand",
+          "checked": true,
+          "date": "2026-12-08",
+          "title": "メロウデューリップエッセンス | CANMAKE（キャンメイク）",
+          "sha256": "fe927a05a7b8c0a2ee0d5cfa9e406202a1ed350c043dcdcf48c5da9b2445925d",
+          "method": "實讀日本品牌商品頁及頁內商店連結",
+          "storeLinks": [
+            {
+              "url": "https://www.make-up-solution.com/ec/Facet?6_brand=58",
+              "text": "ONLINESTORE"
+            },
+            {
+              "url": "https://www.make-up-solution.com/ec/Facet?6_brand=58",
+              "text": ""
+            },
+            {
+              "url": "https://www.make-up-solution.com/ec/Facet?6_brand=58",
+              "text": ""
+            }
+          ]
+        },
+        "skuPages": [
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316642",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "キャンメイク　メロウデューリップエッセンス　01 クリアピンクの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "c884c9d4fe1d45506f8643578958a4ba1918eeecbd75a49aa78ca0af0ce77f93",
+            "code": "01",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "01 クリアピンク",
+              "サイズ/容量": "7.0g"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316680",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "◇キャンメイク　メロウデューリップエッセンス　02 ピュアレッド☆の通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "0746a8a29521487452b25675c83de00b2347b11c4d6be806231832fa9a7fbc9f",
+            "code": "02",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "02 ピュアレッド",
+              "サイズ/容量": "7.0g"
+            }
+          }
+        ]
+      },
+      "unresolvedCodes": [],
+      "limits": [
+        "容量來源為品牌官網直接連結之指定商城，不冒稱日本品牌本頁直接公布。",
+        "容量僅適用所核對的色號與包裝，未將一色容量複製給其他未核實色號。"
+      ]
+    },
+    {
+      "id": "cezanne-pearl-glow-highlight-n",
+      "checked": true,
+      "date": "2026-12-08",
+      "status": "all-current-options-verified",
+      "patch": {
+        "volume": "2.5 g",
+        "netQuantity": 2.5,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553530817",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      "removeFields": [],
+      "shadePatches": [
+        {
+          "code": "03",
+          "patch": {
+            "volume": "2.5 g",
+            "netQuantity": 2.5,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553530817",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "05",
+          "patch": {
+            "volume": "2.5 g",
+            "netQuantity": 2.5,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553530824",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        }
+      ],
+      "evidence": {
+        "brandLink": {
+          "url": "https://www.cezanne.co.jp/lineup/4939553530817/",
+          "sourceType": "brand",
+          "checked": true,
+          "date": "2026-12-08",
+          "title": "パールグロウハイライトN | CEZANNE/セザンヌ化粧品",
+          "sha256": "272e7c0d1d7475612e8dcb61312bb67404963a3e4666db52cf644c5798e7bd55",
+          "method": "實讀日本品牌商品頁及頁內商店連結",
+          "storeLinks": [
+            {
+              "url": "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+              "text": ""
+            },
+            {
+              "url": "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+              "text": "オンラインストアで購入する"
+            },
+            {
+              "url": "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+              "text": ""
+            },
+            {
+              "url": "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+              "text": "オンラインストア"
+            }
+          ]
+        },
+        "skuPages": [
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553530817",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "◇セザンヌ　パールグロウハイライトN　03 オーロラミントの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "3595b1a6e5be68e7d8f64b138bb5d26b65d4770467a19f99adab3450fb024922",
+            "code": "03",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "03 オーロラミント",
+              "サイズ/容量": "2.5g"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553530824",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "◇セザンヌ　パールグロウハイライトN　05 ムーンベージュの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "b281e025be371e1a28a6cf1964cda57e5fb03c60ce11db8f6827efb601e06288",
+            "code": "05",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "05 ムーンベージュ",
+              "サイズ/容量": "2.5g"
+            }
+          }
+        ]
+      },
+      "unresolvedCodes": [],
+      "limits": [
+        "容量來源為品牌官網直接連結之指定商城，不冒稱日本品牌本頁直接公布。",
+        "容量僅適用所核對的色號與包裝，未將一色容量複製給其他未核實色號。"
+      ]
+    },
+    {
+      "id": "cezanne-cheek-blush",
+      "checked": true,
+      "date": "2026-12-08",
+      "status": "all-current-options-verified",
+      "patch": {
+        "volume": "依色號",
+        "volumeStatus": "per-option"
+      },
+      "removeFields": [
+        "netQuantity",
+        "netUnit",
+        "volumeSource",
+        "volumeVerified"
+      ],
+      "shadePatches": [
+        {
+          "code": "01",
+          "patch": {
+            "volume": "2.2 g",
+            "netQuantity": 2.2,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042877",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "02",
+          "patch": {
+            "volume": "2.2 g",
+            "netQuantity": 2.2,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042884",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "03",
+          "patch": {
+            "volume": "2.2 g",
+            "netQuantity": 2.2,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553043058",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "04",
+          "patch": {
+            "volume": "2.2 g",
+            "netQuantity": 2.2,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553043065",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "05",
+          "patch": {
+            "volume": "2.2 g",
+            "netQuantity": 2.2,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553043072",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "06",
+          "patch": {
+            "volume": "2 g",
+            "netQuantity": 2,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553530794",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        }
+      ],
+      "evidence": {
+        "brandLink": {
+          "url": "https://www.cezanne.co.jp/lineup/4939553042877/",
+          "sourceType": "brand",
+          "checked": true,
+          "date": "2026-12-08",
+          "title": "チークブラッシュ | CEZANNE/セザンヌ化粧品",
+          "sha256": "68325eca9d72e703ce33d2cbbb79d847a62b14b80c9c660b2efb5f35e8a94399",
+          "method": "實讀日本品牌商品頁及頁內商店連結",
+          "storeLinks": [
+            {
+              "url": "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+              "text": ""
+            },
+            {
+              "url": "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+              "text": "オンラインストアで購入する"
+            },
+            {
+              "url": "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+              "text": ""
+            },
+            {
+              "url": "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+              "text": "オンラインストア"
+            }
+          ]
+        },
+        "skuPages": [
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042877",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "セザンヌ　チークブラッシュ　01 フォギーローズの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "486169cd834ff4076bf0901ca9b3c6cc530c6f86bba17278a8a699e0967e1968",
+            "code": "01",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "01 フォギーローズ",
+              "サイズ/容量": "2.2g"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042884",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "セザンヌ　チークブラッシュ　02 シナモンブラウンの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "daa6d57fcbe7b7a31bf4bd4259146c62b4b941393e4c990dbd2e9a42d098e2dd",
+            "code": "02",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "02 シナモンブラウン",
+              "サイズ/容量": "2.2g"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553043058",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "セザンヌ　チークブラッシュ　03 ミルクモーヴの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "920e8d13a38d7bc9d155731341903edc6dbae53f7098a9e8e14a9e61cb16447e",
+            "code": "03",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "03 ミルクモーヴ",
+              "サイズ/容量": "2.2g"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553043065",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "セザンヌ　チークブラッシュ　04 ピュアピンクの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "7af84a19e62d872b6a931eb397a0c93b184cb2e3cedf88a8ec52e02f876b6b06",
+            "code": "04",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "04 ピュアピンク",
+              "サイズ/容量": "2.2g"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553043072",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "セザンヌ　チークブラッシュ　05 メープルアプリコットの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "7fba6b0b1cfca07be5ecb5898a0ec9ac87f3eb2807bbbf4074c87f144408410a",
+            "code": "05",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "05 メープルアプリコット",
+              "サイズ/容量": "2.2g"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553530794",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "セザンヌ　チークブラッシュ　06 フラワーコーラルの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "9e842f7aaafe76cb1cd2a051e11634c5d0cce1a92e8948a514bb2d65f9616e2a",
+            "code": "06",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "06 フラワーコーラル",
+              "サイズ/容量": "2.0g"
+            }
+          }
+        ]
+      },
+      "unresolvedCodes": [],
+      "limits": [
+        "容量來源為品牌官網直接連結之指定商城，不冒稱日本品牌本頁直接公布。",
+        "容量僅適用所核對的色號與包裝，未將一色容量複製給其他未核實色號。"
+      ]
+    },
+    {
+      "id": "cezanne-watery-tint-lip",
+      "checked": true,
+      "date": "2026-12-08",
+      "status": "partial-options-verified",
+      "patch": {
+        "volume": "依色號",
+        "volumeStatus": "per-option"
+      },
+      "removeFields": [
+        "netQuantity",
+        "netUnit",
+        "volumeSource",
+        "volumeVerified"
+      ],
+      "shadePatches": [
+        {
+          "code": "01",
+          "patch": {
+            "volume": "4 g",
+            "netQuantity": 4,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042013",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "02",
+          "patch": {
+            "volume": "4 g",
+            "netQuantity": 4,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042020",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "05",
+          "patch": {
+            "volume": "4 g",
+            "netQuantity": 4,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042068",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "09",
+          "patch": {
+            "volume": "4 g",
+            "netQuantity": 4,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553530381",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "10",
+          "patch": {
+            "volume": "4 g",
+            "netQuantity": 4,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553530749",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "11",
+          "patch": {
+            "volume": "4 g",
+            "netQuantity": 4,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553530992",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "P1",
+          "patch": {
+            "volume": "4 g",
+            "netQuantity": 4,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042730",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        }
+      ],
+      "evidence": {
+        "brandLink": {
+          "url": "https://www.cezanne.co.jp/lineup/4939553042013/",
+          "sourceType": "brand",
+          "checked": true,
+          "date": "2026-12-08",
+          "title": "ウォータリーティントリップ：LIPS | CEZANNE/セザンヌ化粧品",
+          "sha256": "2a35b7b8a96003a121140ca70a061c7d47ac7a391c53287ddcebe79663609a05",
+          "method": "實讀日本品牌商品頁及頁內商店連結",
+          "storeLinks": [
+            {
+              "url": "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+              "text": ""
+            },
+            {
+              "url": "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+              "text": "オンラインストアで購入する"
+            },
+            {
+              "url": "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+              "text": ""
+            },
+            {
+              "url": "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+              "text": "オンラインストア"
+            }
+          ]
+        },
+        "skuPages": [
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042013",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "セザンヌ　ウォータリーティントリップ　01 ナチュラルピンクの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "b585d3c3224e3ba535efdbcd1500de166d98daba3f198771be9bd361453fc131",
+            "code": "01",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "01 ナチュラルピンク",
+              "サイズ/容量": "4.0g"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042020",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "セザンヌ　ウォータリーティントリップ　02 コーラルレッドの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "74428269aefc7f18de2605618ad99e4c354f75b236235c11217152b9a1497e32",
+            "code": "02",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "02 コーラルレッド",
+              "サイズ/容量": "4.0g"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042068",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "セザンヌ　ウォータリーティントリップ　05 プラムレッドの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "12758ca51b5ec2f69f66252af2c93f35c88a30b23bc81e0b28f9124e078d8736",
+            "code": "05",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "05 プラムレッド",
+              "サイズ/容量": "4.0g"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042235",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "セザンヌ　ウォータリーティントリップ　06 ピンクベージュの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "3879450ef1bd7dc735e27472b6fe4d598a030af9e0457a57531d518e54d2c3c9",
+            "code": "06",
+            "capacityLabelPresent": false,
+            "method": "已讀完整商品規格；カラー符合，但未列サイズ/容量。"
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042242",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "セザンヌ　ウォータリーティントリップ　07 ビターレッドの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "daa35e24544d25d23c30cd60e33f12b10270fdf3396450bfbff6fe1eda75a3a4",
+            "code": "07",
+            "capacityLabelPresent": false,
+            "method": "已讀完整商品規格；カラー符合，但未列サイズ/容量。"
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553530381",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "セザンヌ　ウォータリーティントリップ　09 ピオニーピンクの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "56f368403221ec0f84a9464844c8b5d83d0f541b1e077200699e324344ee951e",
+            "code": "09",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "09 ピオニーピンク",
+              "サイズ/容量": "4g"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553530749",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "◇セザンヌ　ウォータリーティントリップ　10 モモピューレの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "c93fb082ca133ba9ceb5b25355376fa92af77ab6ff14cde7139a19e103767579",
+            "code": "10",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "10 モモピューレ",
+              "サイズ/容量": "4g"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553530992",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "◇【先行発売】セザンヌ  ウォータリーティントリップ　11 サクララテの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "386a3fbd2c32005c6511a74f2f5a1afa6be67cd2dff3760a874b608bce541d52",
+            "code": "11",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "11 サクララテ",
+              "サイズ/容量": "4g"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042730",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "セザンヌ　ウォータリーティントリップ　P1 コーラルブーケ◆の通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "6661b0b4dd86d59d76aa4f9d7ce97531f6d52487b977ab1a65997033f2dfbeec",
+            "code": "P1",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "P1 コーラルブーケ",
+              "サイズ/容量": "4.0g"
+            }
+          }
+        ]
+      },
+      "unresolvedCodes": [
+        "06",
+        "07"
+      ],
+      "limits": [
+        "容量來源為品牌官網直接連結之指定商城，不冒稱日本品牌本頁直接公布。",
+        "容量僅適用所核對的色號與包裝，未將一色容量複製給其他未核實色號。"
+      ]
+    },
+    {
+      "id": "cezanne-super-slim-eyebrow",
+      "checked": true,
+      "date": "2026-12-08",
+      "status": "all-current-options-verified",
+      "patch": {
+        "volume": "0.02 g",
+        "netQuantity": 0.02,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042105",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      "removeFields": [],
+      "shadePatches": [
+        {
+          "code": "01",
+          "patch": {
+            "volume": "0.02 g",
+            "netQuantity": 0.02,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042105",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "02",
+          "patch": {
+            "volume": "0.02 g",
+            "netQuantity": 0.02,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553040903",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "03",
+          "patch": {
+            "volume": "0.02 g",
+            "netQuantity": 0.02,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553040910",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "04",
+          "patch": {
+            "volume": "0.02 g",
+            "netQuantity": 0.02,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553041221",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "05",
+          "patch": {
+            "volume": "0.02 g",
+            "netQuantity": 0.02,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042310",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "06",
+          "patch": {
+            "volume": "0.02 g",
+            "netQuantity": 0.02,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042556",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "07",
+          "patch": {
+            "volume": "0.02 g",
+            "netQuantity": 0.02,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042662",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "08",
+          "patch": {
+            "volume": "0.02 g",
+            "netQuantity": 0.02,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553043133",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        }
+      ],
+      "evidence": {
+        "brandLink": {
+          "url": "https://www.cezanne.co.jp/lineup/4939553040903/",
+          "sourceType": "brand",
+          "checked": true,
+          "date": "2026-12-08",
+          "title": "超細芯アイブロウ：EYES | CEZANNE/セザンヌ化粧品",
+          "sha256": "e8dcdbef55c1d2edffebfe684de4a49d95e94b6df909b2918a6b492db1838069",
+          "method": "實讀日本品牌商品頁及頁內商店連結",
+          "storeLinks": [
+            {
+              "url": "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+              "text": ""
+            },
+            {
+              "url": "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+              "text": "オンラインストアで購入する"
+            },
+            {
+              "url": "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+              "text": ""
+            },
+            {
+              "url": "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+              "text": "オンラインストア"
+            }
+          ]
+        },
+        "skuPages": [
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042105",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "セザンヌ　超細芯アイブロウ　01 ライトブラウンの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "a0ef455bb946e594e2a7ab69800eba4b0c481e6d383c8064bbab44dbd03a80f3",
+            "code": "01",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "01 ライトブラウン",
+              "サイズ/容量": "0.02ｇ"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553040903",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "セザンヌ　超細芯アイブロウ　02 オリーブブラウンの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "0fcd93afa200d19d0e6b6ad4816d90d4a3b6730e9de01a10e132a9b9d359a2d5",
+            "code": "02",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "02 オリーブブラウン",
+              "サイズ/容量": "0.02g"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553040910",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "セザンヌ　超細芯アイブロウ　03 ナチュラルブラウンの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "3d6d14e2aa855c034f869e16d747d0fe8fa7df63b11d343e10eacb18cf1a7d81",
+            "code": "03",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "03 ナチュラルブラウン",
+              "サイズ/容量": "0.02g"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553041221",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "セザンヌ　超細芯アイブロウ　04 ディープブラウンの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "aaf7f31e782b8d3cdf286b8d90670e5ff24557ec097f84bd7079aea4534834d8",
+            "code": "04",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "04 ディープブラウン",
+              "サイズ/容量": "0.02ｇ"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042310",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "セザンヌ　超細芯アイブロウ　05 ナチュラルグレーの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "4244203cbe6e9c7e07b38930c4d93f08c37a8c9e0642c1fa23b516068502d50c",
+            "code": "05",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "05 ナチュラルグレー",
+              "サイズ/容量": "0.02ｇ"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042556",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "セザンヌ　超細芯アイブロウ　06 ベリーブラウンの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "80f7968af74461e81a4688c00d3a8b23e8e8822a360672d6d3f82e917f87d4c5",
+            "code": "06",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "06 ベリーブラウン",
+              "サイズ/容量": "0.02ｇ"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042662",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "セザンヌ　超細芯アイブロウ　07 モーヴブラウンの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "038a5c769472e8737b1c7d8989532acf7350d4c832ff85140b22e00c3e23c6c2",
+            "code": "07",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "07 モーヴブラウン",
+              "サイズ/容量": "0.02ｇ"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553043133",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "セザンヌ　超細芯アイブロウ　08 ビターグレージュの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "6616cbad4c16375642cba211c07cdc8021dd8ad57578aea00b057cbb7b987cc8",
+            "code": "08",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "08 ビターグレージュ",
+              "サイズ/容量": "0.02ｇ"
+            }
+          }
+        ]
+      },
+      "unresolvedCodes": [],
+      "limits": [
+        "容量來源為品牌官網直接連結之指定商城，不冒稱日本品牌本頁直接公布。",
+        "容量僅適用所核對的色號與包裝，未將一色容量複製給其他未核實色號。"
+      ]
+    },
+    {
+      "id": "cezanne-beige-tone-eye-shadow",
+      "checked": true,
+      "date": "2026-12-08",
+      "status": "all-current-options-verified",
+      "patch": {
+        "volume": "4.3 g",
+        "netQuantity": 4.3,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042327",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      "removeFields": [],
+      "shadePatches": [
+        {
+          "code": "01",
+          "patch": {
+            "volume": "4.3 g",
+            "netQuantity": 4.3,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042327",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "02",
+          "patch": {
+            "volume": "4.3 g",
+            "netQuantity": 4.3,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042334",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "04",
+          "patch": {
+            "volume": "4.3 g",
+            "netQuantity": 4.3,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042617",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        },
+        {
+          "code": "06",
+          "patch": {
+            "volume": "4.3 g",
+            "netQuantity": 4.3,
+            "netUnit": "g",
+            "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553043140",
+            "volumeVerified": "2026-12-08",
+            "volumeStatus": "verified"
+          },
+          "removeFields": []
+        }
+      ],
+      "evidence": {
+        "brandLink": {
+          "url": "https://www.cezanne.co.jp/lineup/4939553042334/",
+          "sourceType": "brand",
+          "checked": true,
+          "date": "2026-12-08",
+          "title": "ベージュトーンアイシャドウ：EYES｜CEZANNE/セザンヌ化粧品",
+          "sha256": "23b83737f92a7621ecfe4e421025b2433a4e9ac2eb49603c4031e744eb282b38",
+          "method": "實讀日本品牌商品頁及頁內商店連結",
+          "storeLinks": [
+            {
+              "url": "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+              "text": ""
+            },
+            {
+              "url": "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+              "text": "オンラインストアで購入する"
+            },
+            {
+              "url": "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+              "text": ""
+            },
+            {
+              "url": "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+              "text": "オンラインストア"
+            }
+          ]
+        },
+        "skuPages": [
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042327",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "セザンヌ　ベージュトーンアイシャドウ　01 ナッツベージュの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "cf67ce89e908cec3b4d5b4fd75dc4ddfc32f93a66b03997b0edc15df27f24811",
+            "code": "01",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "01 ナッツベージュ",
+              "サイズ/容量": "4.3g"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042334",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "セザンヌ　ベージュトーンアイシャドウ　02 ロージーベージュの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "e47c584a42030d0fa9ba9d4d23a8ea8a4706b9a0042153f64344446b35ae42d4",
+            "code": "02",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "02 ロージーベージュ",
+              "サイズ/容量": "4.3g"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042617",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "セザンヌ　ベージュトーンアイシャドウ　04 ミモザベージュの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "91512ba0aaa798413d9de2f6c8984695f26f3939dc9929a2aeb747af82f6327a",
+            "code": "04",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "04 ミモザベージュ",
+              "サイズ/容量": "4.3g"
+            }
+          },
+          {
+            "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553043140",
+            "sourceType": "brand-linked-retailer",
+            "checked": true,
+            "date": "2026-12-08",
+            "title": "セザンヌ　ベージュトーンアイシャドウ　06 ピーチベージュの通販 - 【メイクアップソリューション オンライン】",
+            "sha256": "591086ab409eab38e3ed2972c934aaa24ba91848498e3cf7131a597b0e51331d",
+            "code": "06",
+            "method": "逐頁核對系列日文名稱、包裝名稱、カラー及サイズ/容量；不採商品コード作JAN。",
+            "fields": {
+              "カラー": "06 ピーチベージュ",
+              "サイズ/容量": "4.3g"
+            }
+          }
+        ]
+      },
+      "unresolvedCodes": [],
+      "limits": [
+        "容量來源為品牌官網直接連結之指定商城，不冒稱日本品牌本頁直接公布。",
+        "容量僅適用所核對的色號與包裝，未將一色容量複製給其他未核實色號。"
+      ]
+    },
+    {
+      "id": "hadalabo-173884",
+      "checked": true,
+      "date": "2026-12-08",
+      "status": "explicit-manufacturer-jan",
+      "patch": {
+        "jan": "4987241173884",
+        "janSource": "https://jp.rohto.com/hadalabo/gokujun-premium-eyecream/",
+        "janVerified": "2026-12-08"
+      },
+      "removeFields": [],
+      "shadePatches": [],
+      "evidence": {
+        "url": "https://jp.rohto.com/hadalabo/gokujun-premium-eyecream/",
+        "sourceType": "brand",
+        "checked": true,
+        "date": "2026-12-08",
+        "title": "肌ラボ 極潤プレミアム ヒアルロンアイクリーム | ロート製薬: 商品情報サイト",
+        "sha256": "a0d3dbb6f03cdfb78848354267edaaa96eee9333eccc364bc08942de105231f5",
+        "method": "原廠商品詳頁明列JANコード，逐列核對完整日文品名、容量與正裝／補充包。檢查碼只作附加檢查，非條碼身分推論。",
+        "fields": {
+          "heading": "JANコード",
+          "JAN": "4987241173884",
+          "package": "20g"
+        }
+      },
+      "limits": []
+    },
+    {
+      "id": "melanocc-173242",
+      "checked": true,
+      "date": "2026-12-08",
+      "status": "explicit-manufacturer-jan",
+      "patch": {
+        "jan": "4987241173242",
+        "janSource": "https://jp.rohto.com/melanocc/deep-clear/",
+        "janVerified": "2026-12-08"
+      },
+      "removeFields": [],
+      "shadePatches": [],
+      "evidence": {
+        "url": "https://jp.rohto.com/melanocc/deep-clear/",
+        "sourceType": "brand",
+        "checked": true,
+        "date": "2026-12-08",
+        "title": "メラノCC ディープクリア酵素洗顔 | ロート製薬: 商品情報サイト",
+        "sha256": "4e01a735df4182056a4dbdad10f44d37a503b789e13005ae4e37f1ba4707349d",
+        "method": "原廠商品詳頁明列JANコード，逐列核對完整日文品名、容量與正裝／補充包。檢查碼只作附加檢查，非條碼身分推論。",
+        "fields": {
+          "heading": "JANコード",
+          "JAN": "4987241173242",
+          "package": "130g"
+        }
+      },
+      "limits": []
+    },
+    {
+      "id": "melanocc-191048",
+      "checked": true,
+      "date": "2026-12-08",
+      "status": "explicit-manufacturer-jan",
+      "patch": {
+        "jan": "4987241191048",
+        "janSource": "https://jp.rohto.com/melanocc/deep-uv-milk/",
+        "janVerified": "2026-12-08"
+      },
+      "removeFields": [],
+      "shadePatches": [],
+      "evidence": {
+        "url": "https://jp.rohto.com/melanocc/deep-uv-milk/",
+        "sourceType": "brand",
+        "checked": true,
+        "date": "2026-12-08",
+        "title": "メラノCC ディープデイケアUV乳液 | ロート製薬: 商品情報サイト",
+        "sha256": "a215a346bb743294a14bd300614d7a5de12f1795f30b85c64af8d4b862c138bd",
+        "method": "原廠商品詳頁明列JANコード，逐列核對完整日文品名、容量與正裝／補充包。檢查碼只作附加檢查，非條碼身分推論。",
+        "fields": {
+          "heading": "JANコード",
+          "JAN": "4987241191048",
+          "package": "50g"
+        }
+      },
+      "limits": []
+    },
+    {
+      "id": "melanocc-168583",
+      "checked": true,
+      "date": "2026-12-08",
+      "status": "explicit-manufacturer-jan",
+      "patch": {
+        "jan": "4987241168583",
+        "janSource": "https://jp.rohto.com/melanocc/premium-essence/",
+        "janVerified": "2026-12-08"
+      },
+      "removeFields": [],
+      "shadePatches": [],
+      "evidence": {
+        "url": "https://jp.rohto.com/melanocc/premium-essence/",
+        "sourceType": "brand",
+        "checked": true,
+        "date": "2026-12-08",
+        "title": "メラノCC 薬用しみ 集中対策 プレミアム美容液 | ロート製薬: 商品情報サイト",
+        "sha256": "8ff13bd13d6ed47c8fc9eed89e27c3e4746285947404c0e005e0456fce2b397d",
+        "method": "原廠商品詳頁明列JANコード，逐列核對完整日文品名、容量與正裝／補充包。檢查碼只作附加檢查，非條碼身分推論。",
+        "fields": {
+          "heading": "JANコード",
+          "JAN": "4987241168583",
+          "package": "20mL"
+        }
+      },
+      "limits": []
+    },
+    {
+      "id": "melanocc-169658",
+      "checked": true,
+      "date": "2026-12-08",
+      "status": "explicit-manufacturer-jan",
+      "patch": {
+        "jan": "4987241169658",
+        "janSource": "https://jp.rohto.com/melanocc/essence/",
+        "janVerified": "2026-12-08"
+      },
+      "removeFields": [],
+      "shadePatches": [],
+      "evidence": {
+        "url": "https://jp.rohto.com/melanocc/essence/",
+        "sourceType": "brand",
+        "checked": true,
+        "date": "2026-12-08",
+        "title": "メラノCC 薬用 しみ 集中対策 美容液 | ロート製薬: 商品情報サイト",
+        "sha256": "ed2017eaee4058b57aac6cedd57a6ce75cd3f2a30986918c2fc3d95c4247116d",
+        "method": "原廠商品詳頁明列JANコード，逐列核對完整日文品名、容量與正裝／補充包。檢查碼只作附加檢查，非條碼身分推論。",
+        "fields": {
+          "heading": "JANコード",
+          "JAN": "4987241169658",
+          "package": "20mL"
+        }
+      },
+      "limits": []
+    },
+    {
+      "id": "melanocc-188833",
+      "checked": true,
+      "date": "2026-12-08",
+      "status": "explicit-manufacturer-jan",
+      "patch": {
+        "jan": "4987241188833",
+        "janSource": "https://jp.rohto.com/melanocc/milk/",
+        "janVerified": "2026-12-08"
+      },
+      "removeFields": [],
+      "shadePatches": [],
+      "evidence": {
+        "url": "https://jp.rohto.com/melanocc/milk/",
+        "sourceType": "brand",
+        "checked": true,
+        "date": "2026-12-08",
+        "title": "メラノCC 薬用しみ対策 美白乳液 | ロート製薬: 商品情報サイト",
+        "sha256": "d2af0582e4849c9bee4c404301012c1f3000b66b48e3ff2f952d903fca46554c",
+        "method": "原廠商品詳頁明列JANコード，逐列核對完整日文品名、容量與正裝／補充包。檢查碼只作附加檢查，非條碼身分推論。",
+        "fields": {
+          "heading": "JANコード",
+          "JAN": "4987241188833",
+          "package": "ボトル 120mL"
+        }
+      },
+      "limits": [
+        "乳液僅採120mL瓶裝4987241188833，不採同表補充包4987241188840。"
+      ]
+    },
+    {
+      "id": "melanocc-169702",
+      "checked": true,
+      "date": "2026-12-08",
+      "status": "explicit-manufacturer-jan",
+      "patch": {
+        "jan": "4987241169702",
+        "janSource": "https://jp.rohto.com/melanocc/gel/",
+        "janVerified": "2026-12-08"
+      },
+      "removeFields": [],
+      "shadePatches": [],
+      "evidence": {
+        "url": "https://jp.rohto.com/melanocc/gel/",
+        "sourceType": "brand",
+        "checked": true,
+        "date": "2026-12-08",
+        "title": "メラノCC 薬用しみ対策美白ジェル | ロート製薬: 商品情報サイト",
+        "sha256": "bd5f3311fa068801bfedf453fe172da8123c027b9678e95af1eca308e79564b4",
+        "method": "原廠商品詳頁明列JANコード，逐列核對完整日文品名、容量與正裝／補充包。檢查碼只作附加檢查，非條碼身分推論。",
+        "fields": {
+          "heading": "JANコード",
+          "JAN": "4987241169702",
+          "package": "100g"
+        }
+      },
+      "limits": []
+    }
+  ],
+  "unresolved": [
+    {
+      "id": "cream-cheek-clear-type",
+      "fields": [
+        "volume"
+      ],
+      "codes": [
+        "CL01"
+      ],
+      "checked": true,
+      "date": "2026-12-08",
+      "patch": {},
+      "evidence": [
+        {
+          "url": "https://www.canmake.com/item/detail/cream-cheek-clear-type/",
+          "sourceType": "brand",
+          "checked": true,
+          "date": "2026-12-08",
+          "title": "クリームチーク(クリアタイプ) | CANMAKE（キャンメイク）",
+          "sha256": "8083554216e8b48c7a6dea12a47997f1dc907664be6e8ba9366c939f67502b8e",
+          "result": "未取得可採納的精確容量",
+          "explicitCapacity": null
+        },
+        {
+          "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008305332",
+          "sourceType": "brand-linked-retailer",
+          "checked": true,
+          "date": "2026-12-08",
+          "title": "キャンメイク　クリームチーク　CL01 クリアレッドハートの通販 - 【メイクアップソリューション オンライン】",
+          "sha256": "ba6f3177f5c5f0f57645f5dfab77b66bfa2fb22fdf16010b7ebbe2d341a010d9",
+          "result": "未取得可採納的精確容量",
+          "explicitCapacity": null
+        }
+      ],
+      "reason": "品牌或品牌指定商城沒有可核對的精確容量；不採同系列其他色號、舊版商品或一般零售商估值。"
+    },
+    {
+      "id": "excel-skinny-rich-shadow-n",
+      "fields": [
+        "volume"
+      ],
+      "codes": [
+        "SK01",
+        "SK02",
+        "SK03",
+        "SK04",
+        "SK05",
+        "SK06",
+        "SK07",
+        "SK08",
+        "SK10",
+        "SK11"
+      ],
+      "checked": true,
+      "date": "2026-12-08",
+      "patch": {},
+      "evidence": [
+        {
+          "url": "https://noevirgroup.jp/excel/g/g78335/",
+          "sourceType": "brand",
+          "checked": true,
+          "date": "2026-12-08",
+          "title": "スキニーリッチシャドウ　Ｎ　ＳＫ１０（ラブオアライク）",
+          "sha256": "25b392938b65cb82b6055b87e520ed9c0040adf6d303f735a40a24e3ad0e4600",
+          "result": "未取得可採納的精確容量",
+          "explicitCapacity": null
+        }
+      ],
+      "reason": "品牌或品牌指定商城沒有可核對的精確容量；不採同系列其他色號、舊版商品或一般零售商估值。"
+    },
+    {
+      "id": "opera-lip-tint-n",
+      "fields": [
+        "volume"
+      ],
+      "codes": [
+        "05",
+        "06",
+        "09",
+        "10",
+        "11",
+        "15",
+        "16",
+        "20",
+        "21"
+      ],
+      "checked": true,
+      "date": "2026-12-08",
+      "patch": {},
+      "evidence": [
+        {
+          "url": "https://www.opera-net.jp/item/liptint/?guid=ON",
+          "sourceType": "brand",
+          "checked": true,
+          "date": "2026-12-08",
+          "title": "リップティント N | OPERA（オペラ） | コスメティック[公式] OPERA Find stores Shop online OPERA",
+          "sha256": "8083fc94d0b051a6a5d242822380f985f92ed82f06132f85dd9a8c93425864db",
+          "result": "未取得可採納的精確容量",
+          "explicitCapacity": null
+        }
+      ],
+      "reason": "品牌或品牌指定商城沒有可核對的精確容量；不採同系列其他色號、舊版商品或一般零售商估值。"
+    },
+    {
+      "id": "lasting-multi-brow-coat",
+      "fields": [
+        "volume"
+      ],
+      "codes": [
+        "01"
+      ],
+      "checked": true,
+      "date": "2026-12-08",
+      "patch": {},
+      "evidence": [
+        {
+          "url": "https://www.canmake.com/item/detail/lasting-multi-brow-coat/",
+          "sourceType": "brand",
+          "checked": true,
+          "date": "2026-12-08",
+          "title": "ラスティングマルチブロウコート | CANMAKE（キャンメイク）",
+          "sha256": "c6e9b97562bf0f4ca5c225f4c79591043ef8d60c5f79a03f6488d04a709e2bba",
+          "result": "未取得可採納的精確容量",
+          "explicitCapacity": null
+        },
+        {
+          "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008308746",
+          "checked": false,
+          "date": "2026-12-08",
+          "result": "HTTP Error 503: Service Unavailable"
+        }
+      ],
+      "reason": "品牌或品牌指定商城沒有可核對的精確容量；不採同系列其他色號、舊版商品或一般零售商估值。"
+    },
+    {
+      "id": "quick-lash-curler-er",
+      "fields": [
+        "volume"
+      ],
+      "codes": [
+        "01"
+      ],
+      "checked": true,
+      "date": "2026-12-08",
+      "patch": {},
+      "evidence": [
+        {
+          "url": "https://www.canmake.com/item/detail/quick-lash-curler-er/",
+          "sourceType": "brand",
+          "checked": true,
+          "date": "2026-12-08",
+          "title": "クイックラッシュカーラー ER | CANMAKE（キャンメイク）",
+          "sha256": "e381520390517911435480b90097a73c359b37a29a27c9988472be6e633dc399",
+          "result": "未取得可採納的精確容量",
+          "explicitCapacity": null
+        },
+        {
+          "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008308739",
+          "sourceType": "brand-linked-retailer",
+          "checked": true,
+          "date": "2026-12-08",
+          "title": "キャンメイク　クイックラッシュカーラー ER　01 クリアの通販 - 【メイクアップソリューション オンライン】",
+          "sha256": "bc6929cb36786bf2cf543cffc4f1cc82fe784b79bced5bd1be93a8cd5da1d12c",
+          "result": "未取得可採納的精確容量",
+          "explicitCapacity": null
+        }
+      ],
+      "reason": "品牌或品牌指定商城沒有可核對的精確容量；不採同系列其他色號、舊版商品或一般零售商估值。"
+    },
+    {
+      "id": "eyeshadow-base",
+      "fields": [
+        "volume"
+      ],
+      "codes": [
+        "PP"
+      ],
+      "checked": true,
+      "date": "2026-12-08",
+      "patch": {},
+      "evidence": [
+        {
+          "url": "https://www.canmake.com/item/detail/eyeshadow-base/",
+          "sourceType": "brand",
+          "checked": true,
+          "date": "2026-12-08",
+          "title": "アイシャドウベース | CANMAKE（キャンメイク）",
+          "sha256": "65d7e299199e82e8eab87494cee3d00159768aabb0b8b8a99f1b67a617d08067",
+          "result": "未取得可採納的精確容量",
+          "explicitCapacity": null
+        },
+        {
+          "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008308364",
+          "sourceType": "brand-linked-retailer",
+          "checked": true,
+          "date": "2026-12-08",
+          "title": "キャンメイク　アイシャドウベース PP ピンクパールの通販 - 【メイクアップソリューション オンライン】",
+          "sha256": "37030071a5e3a8dba8e63b089bc80ce2035a95acf4ecdbd55eb9ad556afdaa52",
+          "result": "未取得可採納的精確容量",
+          "explicitCapacity": null
+        }
+      ],
+      "reason": "品牌或品牌指定商城沒有可核對的精確容量；不採同系列其他色號、舊版商品或一般零售商估值。"
+    },
+    {
+      "id": "plumpuku-shade-eyes",
+      "fields": [
+        "volume"
+      ],
+      "codes": [
+        "K01",
+        "K02"
+      ],
+      "checked": true,
+      "date": "2026-12-08",
+      "patch": {},
+      "evidence": [
+        {
+          "url": "https://www.canmake.com/item/detail/plumpuku-shade-eyes/",
+          "sourceType": "brand",
+          "checked": true,
+          "date": "2026-12-08",
+          "title": "プランぷくシェードアイズ | CANMAKE（キャンメイク）",
+          "sha256": "15bfaac34df161f198abcd8a9977cbd1eaf4db7e31e5e07f74adab6a4a77e696",
+          "result": "未取得可採納的精確容量",
+          "explicitCapacity": null
+        }
+      ],
+      "reason": "品牌或品牌指定商城沒有可核對的精確容量；不採同系列其他色號、舊版商品或一般零售商估值。"
+    },
+    {
+      "id": "3in1-eyebrow",
+      "fields": [
+        "volume"
+      ],
+      "codes": [
+        "01",
+        "02"
+      ],
+      "checked": true,
+      "date": "2026-12-08",
+      "patch": {},
+      "evidence": [
+        {
+          "url": "https://www.canmake.com/item/detail/3in1-eyebrow/",
+          "sourceType": "brand",
+          "checked": true,
+          "date": "2026-12-08",
+          "title": "3in1アイブロウ | CANMAKE（キャンメイク）",
+          "sha256": "bea4bc904abad19664358d1d671b1668febafe9c4f6cf1e2f17c2b6196dddd66",
+          "result": "未取得可採納的精確容量",
+          "explicitCapacity": null
+        },
+        {
+          "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314525",
+          "checked": false,
+          "date": "2026-12-08",
+          "result": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314532",
+          "sourceType": "brand-linked-retailer",
+          "checked": true,
+          "date": "2026-12-08",
+          "title": "キャンメイク　３in１アイブロウ　02 アッシュブラウンの通販 - 【メイクアップソリューション オンライン】",
+          "sha256": "334ace51c09f9b5c165f9520bc18fdc63eb6d49405edd88ff41a82081ebe573c",
+          "result": "未取得可採納的精確容量",
+          "explicitCapacity": null
+        }
+      ],
+      "reason": "品牌或品牌指定商城沒有可核對的精確容量；不採同系列其他色號、舊版商品或一般零售商估值。"
+    },
+    {
+      "id": "gel-volume-top-coat",
+      "fields": [
+        "volume"
+      ],
+      "codes": [],
+      "checked": true,
+      "date": "2026-12-08",
+      "patch": {},
+      "evidence": [
+        {
+          "url": "https://www.canmake.com/item/detail/gel-volume-top-coat/",
+          "sourceType": "brand",
+          "checked": true,
+          "date": "2026-12-08",
+          "title": "ジェルボリュームトップコート | CANMAKE（キャンメイク）",
+          "sha256": "585eda29e3244a66687a3a6db6bfdba88b3ec5d4df9ac868888fac9bc6e9540a",
+          "result": "未取得可採納的精確容量",
+          "explicitCapacity": null
+        },
+        {
+          "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008304298",
+          "checked": false,
+          "date": "2026-12-08",
+          "result": "HTTP Error 503: Service Unavailable"
+        }
+      ],
+      "reason": "品牌或品牌指定商城沒有可核對的精確容量；不採同系列其他色號、舊版商品或一般零售商估值。"
+    },
+    {
+      "id": "cezanne-watery-tint-lip",
+      "fields": [
+        "shade.volume"
+      ],
+      "codes": [
+        "06",
+        "07"
+      ],
+      "checked": true,
+      "date": "2026-12-08",
+      "patch": {},
+      "reason": "已直接讀取06與07的品牌指定商城SKU頁，兩頁カラー吻合但未列サイズ/容量；其他7色明列4g不能自動延伸。",
+      "evidence": [
+        {
+          "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042235",
+          "sourceType": "brand-linked-retailer",
+          "checked": true,
+          "date": "2026-12-08",
+          "title": "セザンヌ　ウォータリーティントリップ　06 ピンクベージュの通販 - 【メイクアップソリューション オンライン】",
+          "sha256": "3879450ef1bd7dc735e27472b6fe4d598a030af9e0457a57531d518e54d2c3c9",
+          "code": "06",
+          "capacityLabelPresent": false,
+          "method": "已讀完整商品規格；カラー符合，但未列サイズ/容量。"
+        },
+        {
+          "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042242",
+          "sourceType": "brand-linked-retailer",
+          "checked": true,
+          "date": "2026-12-08",
+          "title": "セザンヌ　ウォータリーティントリップ　07 ビターレッドの通販 - 【メイクアップソリューション オンライン】",
+          "sha256": "daa35e24544d25d23c30cd60e33f12b10270fdf3396450bfbff6fe1eda75a3a4",
+          "code": "07",
+          "capacityLabelPresent": false,
+          "method": "已讀完整商品規格；カラー符合，但未列サイズ/容量。"
+        }
+      ]
+    }
+  ],
+  "unchangedExistingPartialCapacityGaps": [
+    {
+      "id": "cream-cheek",
+      "codes": [
+        "05"
+      ],
+      "patch": {},
+      "status": "unchanged-no-new-admissible-capacity",
+      "reason": "本輪未取得可採納的新精確容量；既有逐色號來源與缺值保持不變。"
+    },
+    {
+      "id": "gradation-cheeks",
+      "codes": [
+        "03"
+      ],
+      "patch": {},
+      "status": "unchanged-no-new-admissible-capacity",
+      "reason": "本輪未取得可採納的新精確容量；既有逐色號來源與缺值保持不變。"
+    },
+    {
+      "id": "glow-fleur-cheeks",
+      "codes": [
+        "01",
+        "02",
+        "17"
+      ],
+      "patch": {},
+      "status": "unchanged-no-new-admissible-capacity",
+      "reason": "本輪未取得可採納的新精確容量；既有逐色號來源與缺值保持不變。"
+    },
+    {
+      "id": "secret-beauty-powder",
+      "codes": [
+        "01"
+      ],
+      "patch": {},
+      "status": "unchanged-no-new-admissible-capacity",
+      "reason": "本輪未取得可採納的新精確容量；既有逐色號來源與缺值保持不變。"
+    },
+    {
+      "id": "color-mixing-concealer",
+      "codes": [
+        "01",
+        "02"
+      ],
+      "patch": {},
+      "status": "unchanged-no-new-admissible-capacity",
+      "reason": "本輪未取得可採納的新精確容量；既有逐色號來源與缺值保持不變。"
+    },
+    {
+      "id": "quick-lash-curler",
+      "codes": [
+        "CLEAR",
+        "BK"
+      ],
+      "patch": {},
+      "status": "unchanged-no-new-admissible-capacity",
+      "reason": "本輪未取得可採納的新精確容量；既有逐色號來源與缺值保持不變。"
+    },
+    {
+      "id": "creamy-touch-liner",
+      "codes": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "06"
+      ],
+      "patch": {},
+      "status": "unchanged-no-new-admissible-capacity",
+      "reason": "本輪未取得可採納的新精確容量；既有逐色號來源與缺值保持不變。"
+    },
+    {
+      "id": "lasting-liquid-liner",
+      "codes": [
+        "01",
+        "02"
+      ],
+      "patch": {},
+      "status": "unchanged-no-new-admissible-capacity",
+      "reason": "本輪未取得可採納的新精確容量；既有逐色號來源與缺值保持不變。"
+    },
+    {
+      "id": "shading-powder",
+      "codes": [
+        "01"
+      ],
+      "patch": {},
+      "status": "unchanged-no-new-admissible-capacity",
+      "reason": "本輪未取得可採納的新精確容量；既有逐色號來源與缺值保持不變。"
+    },
+    {
+      "id": "perfect-multi-eyes",
+      "codes": [
+        "03",
+        "05",
+        "08"
+      ],
+      "patch": {},
+      "status": "unchanged-no-new-admissible-capacity",
+      "reason": "本輪未取得可採納的新精確容量；既有逐色號來源與缺值保持不變。"
+    },
+    {
+      "id": "lasting-multi-eyebase-wp",
+      "codes": [
+        "01"
+      ],
+      "patch": {},
+      "status": "unchanged-no-new-admissible-capacity",
+      "reason": "本輪未取得可採納的新精確容量；既有逐色號來源與缺值保持不變。"
+    },
+    {
+      "id": "jewelry-shadow-veil",
+      "codes": [
+        "01"
+      ],
+      "patch": {},
+      "status": "unchanged-no-new-admissible-capacity",
+      "reason": "本輪未取得可採納的新精確容量；既有逐色號來源與缺值保持不變。"
+    },
+    {
+      "id": "metalook-mascara",
+      "codes": [
+        "04"
+      ],
+      "patch": {},
+      "status": "unchanged-no-new-admissible-capacity",
+      "reason": "本輪未取得可採納的新精確容量；既有逐色號來源與缺值保持不變。"
+    },
+    {
+      "id": "gokubuto-mascara",
+      "codes": [
+        "01"
+      ],
+      "patch": {},
+      "status": "unchanged-no-new-admissible-capacity",
+      "reason": "本輪未取得可採納的新精確容量；既有逐色號來源與缺值保持不變。"
+    },
+    {
+      "id": "creamy-touch-liner-sheer",
+      "codes": [
+        "40th"
+      ],
+      "patch": {},
+      "status": "unchanged-no-new-admissible-capacity",
+      "reason": "本輪未取得可採納的新精確容量；既有逐色號來源與缺值保持不變。"
+    },
+    {
+      "id": "foundation-colors",
+      "codes": [
+        "01"
+      ],
+      "patch": {},
+      "status": "unchanged-no-new-admissible-capacity",
+      "reason": "本輪未取得可採納的新精確容量；既有逐色號來源與缺值保持不變。"
+    },
+    {
+      "id": "dress-couture-perfume",
+      "codes": [
+        "WHITE SAVON",
+        "berry bloom"
+      ],
+      "patch": {},
+      "status": "unchanged-no-new-admissible-capacity",
+      "reason": "本輪未取得可採納的新精確容量；既有逐色號來源與缺值保持不變。"
+    }
+  ],
+  "secondaryEvidenceNotApplied": [
+    {
+      "id": "lasting-multi-brow-coat",
+      "url": "https://www.cosme.com/products/detail.php?product_id=85457",
+      "date": "2026-12-08",
+      "reportedVolume": "7 mL",
+      "sourceType": "retailer-not-brand-linked-in-this-review",
+      "status": "candidate-only",
+      "reason": "一般零售來源有精確色號01與7ml欄位，但本輪未核實品牌直接連結關係，未升格為採用patch。"
+    },
+    {
+      "id": "3in1-eyebrow",
+      "code": "01",
+      "url": "https://www.yodobashi.com/product/100000001007151677/",
+      "date": "2026-12-08",
+      "reportedVolume": "0.61 g",
+      "sourceType": "retailer-not-brand-linked-in-this-review",
+      "status": "candidate-only",
+      "reason": "一般零售頁明列0.61g，未核實品牌指定商城關係；也不能推及02。"
+    },
+    {
+      "id": "cezanne-watery-tint-lip",
+      "code": "06",
+      "url": "https://item.rakuten.co.jp/sundrug/4939553042235/",
+      "date": "2026-12-08",
+      "reportedVolume": "4.0 g",
+      "sourceType": "retailer-not-brand-linked-in-this-review",
+      "status": "candidate-only",
+      "reason": "一般零售搜尋可見06容量；未採為品牌指定來源。"
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "gel-volume-top-coat",
+      "field": "volume",
+      "status": "unresolved-no-patch",
+      "evidence": [
+        {
+          "url": "https://www.kenkoex.com/item/1240-4901008304298/",
+          "date": "2026-12-08",
+          "checked": true,
+          "field": "内容量",
+          "value": "8ml",
+          "sourceType": "retailer"
+        },
+        {
+          "url": "https://item.rakuten.co.jp/sundrug/4901008304298/",
+          "date": "2026-12-08",
+          "checked": true,
+          "field": "内容量",
+          "value": "10ml",
+          "sourceType": "retailer"
+        }
+      ],
+      "decision": "兩個公開零售頁明列不同容量，且未取得符合本輪採用門檻的品牌容量證據。保留未知，不以多數決或推測修正。"
+    }
+  ],
+  "imageReview": {
+    "date": "2026-12-08",
+    "checked": true,
+    "count": 6,
+    "result": "查看指定商城的Quick Lash Curler BK四張、Creamy Touch Liner01一張、Cream Cheek CL01一張商品／效果圖。均未見可辨識淨含量或JAN包裝標籤；沒有以圖片可達性冒稱容量或條碼核實。",
+    "images": [
+      {
+        "url": "https://www.make-up-solution.com/ec/img/images_ResizeImage/882/4901008305882_S_1m.jpg",
+        "productUrl": "https://www.make-up-solution.com/ec/pro/disp/1/4901008305882",
+        "label": "キャンメイク　クイックラッシュカーラー　BK ブラックサブ画像1"
+      },
+      {
+        "url": "https://www.make-up-solution.com/ec/img/images_ResizeImage/882/4901008305882_S_2m.jpg",
+        "productUrl": "https://www.make-up-solution.com/ec/pro/disp/1/4901008305882",
+        "label": "キャンメイク　クイックラッシュカーラー　BK ブラックサブ画像2"
+      },
+      {
+        "url": "https://www.make-up-solution.com/ec/img/images_ResizeImage/882/4901008305882_S_3m.jpg",
+        "productUrl": "https://www.make-up-solution.com/ec/pro/disp/1/4901008305882",
+        "label": "キャンメイク　クイックラッシュカーラー　BK ブラックサブ画像3"
+      },
+      {
+        "url": "https://www.make-up-solution.com/ec/img/images_ResizeImage/882/4901008305882_S_4m.jpg",
+        "productUrl": "https://www.make-up-solution.com/ec/pro/disp/1/4901008305882",
+        "label": "キャンメイク　クイックラッシュカーラー　BK ブラックサブ画像4"
+      },
+      {
+        "url": "https://www.make-up-solution.com/ec/img/images_ResizeImage/589/4901008310589_S_1m.jpg",
+        "productUrl": "https://www.make-up-solution.com/ec/pro/disp/1/4901008310589",
+        "label": "キャンメイク　クリーミータッチライナー　01 ディープブラックサブ画像1"
+      },
+      {
+        "url": "https://www.make-up-solution.com/ec/img/4901008305332_2.jpg",
+        "productUrl": "https://www.make-up-solution.com/ec/pro/disp/1/4901008305332",
+        "label": "キャンメイク　クリームチーク　CL01 クリアレッドハートサブ画像1"
+      }
+    ]
+  },
+  "limits": [
+    "此輪補的是既有商品來源缺口，不代表26品牌全目錄已盤點完成。",
+    "保留v2.10既有Mermaid Skin Gel UV品牌40g與指定商城41g衝突；本輪沒有新證據可消除。",
+    "沒有新證據的51筆CANMAKE識別譯名維持原標記，不冒稱取得臺灣官方名稱。",
+    "普通零售候選與互相矛盾資料只保留研究紀錄，不混入可直接套用的products patches。"
+  ]
+}

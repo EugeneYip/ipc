@@ -1,7 +1,7 @@
 /* Persistent shopping data. A single storage write keeps imports atomic. */
 (function (root) {
   'use strict';
-  const RELEASE = Object.freeze({ version: '2.10.0', date: '2026-12-08' });
+  const RELEASE = Object.freeze({ version: '2.11.0', date: '2026-12-08' });
   const STORAGE_KEY = 'ipc-state-v2';
   const LEGACY_KEYS = {
     'jpbeauty-favorites-v1': 'favorites',
@@ -146,8 +146,92 @@
     // The bound grows with the catalog instead of rejecting an app-generated valid backup.
     return Math.max(16 * 1024 * 1024, variantCount * 128 * 1024);
   }
+  function equal(left, right) {
+    if (left === right) return true;
+    if (Array.isArray(left) || Array.isArray(right)) return Array.isArray(left) && Array.isArray(right) &&
+      left.length === right.length && left.every((value, index) => equal(value, right[index]));
+    if (!object(left) || !object(right)) return false;
+    const keys = Object.keys(left);
+    return keys.length === Object.keys(right).length && keys.every(key => own(right, key) && equal(left[key], right[key]));
+  }
+  function clone(value) { return value === undefined ? undefined : JSON.parse(JSON.stringify(value)); }
+  function merge(base, local, remote) {
+    // Three-way merge: an untouched local field must never replace a newer tab's value.
+    // Conflicting edits keep the already saved value and are reported to the caller.
+    const conflicts = [];
+    function combine(before, draft, latest, path) {
+      if (equal(before, draft)) return clone(latest);
+      if (equal(before, latest)) return clone(draft);
+      // The shopping list exposes +/- actions, so concurrent quantity changes are additive.
+      // A removal versus a new addition is ambiguous and follows the conflict path below.
+      if (path.startsWith('cart.') && Number.isInteger(draft) && Number.isInteger(latest) &&
+          (before === undefined || Number.isInteger(before))) {
+        const quantity = latest + draft - (before || 0);
+        if (quantity > 999) { conflicts.push(path); return clone(latest); }
+        return Math.max(0, quantity) || undefined;
+      }
+      if ((Array.isArray(before) || before === undefined) && Array.isArray(draft) && Array.isArray(latest) &&
+          (path === 'favorites' || path === 'workspace.compare' || path === 'workspace.recent' || path.startsWith('observations.'))) {
+        const removed = (before || []).filter(item => !draft.some(value => equal(item, value)));
+        const added = draft.filter(item => !(before || []).some(value => equal(item, value)));
+        const retained = latest.filter(item => !removed.some(value => equal(item, value)));
+        const candidates = path === 'workspace.recent' || path.startsWith('observations.') ? [...added, ...retained] : [...retained, ...added];
+        const values = candidates.filter((item, index) => candidates.findIndex(value => equal(item, value)) === index);
+        if (path === 'workspace.compare' && values.length > 3) conflicts.push(path);
+        return clone(values.slice(0, path === 'workspace.compare' ? 3 : path === 'workspace.recent' ? 12 : path.startsWith('observations.') ? 20 : Infinity));
+      }
+      if (object(draft) && object(latest) && (object(before) || before === undefined)) {
+        const out = {};
+        for (const key of new Set([...Object.keys(before || {}), ...Object.keys(draft), ...Object.keys(latest)])) {
+          const value = combine(before?.[key], draft[key], latest[key], path ? path + '.' + key : key);
+          if (value !== undefined) Object.defineProperty(out, key, { value, enumerable: true, writable: true, configurable: true });
+        }
+        return out;
+      }
+      if (equal(draft, latest)) return clone(draft);
+      conflicts.push(path);
+      return clone(latest);
+    }
+    return { state: combine(base, local, remote, ''), conflicts };
+  }
+  function reconcile(base, local, remote, cleanFn) {
+    const merged = merge(base, local, remote);
+    const conflicts = [...merged.conflicts];
+    // A deleted store's numeric ID can be reused by a newly created stop. An
+    // allocation written against the old store must not silently move to the
+    // new one just because both have the same visit-N key.
+    const mergedStops = new Map((merged.state.visitPlan?.stops || []).map(stop => [stop.id, stop]));
+    for (const side of [local, remote]) {
+      const stops = new Map((side.visitPlan?.stops || []).map(stop => [stop.id, stop]));
+      for (const field of ['allocations', 'purchases']) for (const [key, row] of Object.entries(side.visitPlan?.[field] || {})) {
+        for (const [id, quantity] of Object.entries(row)) {
+          if (quantity > 0 && !equal(quantity, base.visitPlan?.[field]?.[key]?.[id]) &&
+              !equal(stops.get(id), mergedStops.get(id))) conflicts.push('visitPlan.' + field);
+        }
+      }
+    }
+    if (conflicts.length) return {state: cleanFn(clone(remote)), conflicts};
+    // Independently valid edits can violate a shared constraint after merging:
+    // a removed cart line/store, too many planned units, or too many attributed
+    // purchases. Normalization is useful for imports but must not silently
+    // discard a concurrent edit that the user just made.
+    const normalized = cleanFn(clone(merged.state));
+    const dependentFields = [
+      ['purchased', state => state.purchased],
+      ['customPrices', state => state.customPrices],
+      ['visitPlan.allocations', state => state.visitPlan?.allocations],
+      ['visitPlan.purchases', state => state.visitPlan?.purchases]
+    ];
+    for (const [path, field] of dependentFields) {
+      if (!equal(field(merged.state) ?? {}, field(normalized) ?? {})) conflicts.push(path);
+    }
+    // assignments is a derived shortcut for one store holding every remaining
+    // unit. Its removal after a concurrent quantity increase is not data loss;
+    // the allocations above remain the authoritative quantities.
+    return {state: conflicts.length ? cleanFn(clone(remote)) : normalized, conflicts};
+  }
   const api = { RELEASE, STORAGE_KEY, LEGACY_KEYS, clean, cleanWorkspace, cleanPrices, cleanObservations,
-    boughtCount, localDate, observationDate, read, write, backupLimit, validDate };
+    boughtCount, localDate, observationDate, read, write, backupLimit, validDate, equal, clone, merge, reconcile };
   root.IPC_STATE = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(globalThis);

@@ -76,10 +76,11 @@ async function updateUntil(state) {
   await assertBuild('A');
   await page.waitForFunction(async () => !!(await navigator.serviceWorker.getRegistration())?.active);
   await page.waitForFunction(() => !!navigator.serviceWorker.controller);
-  const savedCart = await page.evaluate(() => {
+  const savedCart = await page.evaluate(async () => {
     showProduct('cream-cheek');
     add();
     document.getElementById('productDialog').close();
+    await flushState();
     localStorage.setItem('ipc-offline-acceptance', 'keep through upgrade');
     const snapshot = JSON.parse(localStorage.getItem(IPC_STATE.STORAGE_KEY));
     if (!snapshot?.cart || !Object.keys(snapshot.cart).length) throw Error('Shopping data was not persisted');

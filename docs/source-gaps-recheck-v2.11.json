@@ -1,0 +1,880 @@
+{
+  "date": "2026-12-08",
+  "baseCommit": "086b8139b3036caceb17440dc408383b43fdd07b",
+  "scope": "Independent recheck of carried-over unpublished source-gap evidence before integration",
+  "counts": {
+    "total": 54,
+    "passed": 54,
+    "directHtmlVerified": 53,
+    "indexedTextVerified": 1
+  },
+  "entries": [
+    {
+      "id": "marshmallow-finish-powder-mini",
+      "code": "MO",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317861",
+      "kind": "exact-shade-quantity",
+      "expected": "5g",
+      "status": 200,
+      "checked": true,
+      "title": "◇【店舗限定】キャンメイク　マシュマロフィニッシュパウダー　mini　MO マットオークルの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "MO マットオークル",
+        "サイズ/容量": "5g"
+      },
+      "sha256": "9afd6e70e2effca6a911dfd27048167642c95de4a148d6d098c58aa6549d5d8f",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "marshmallow-finish-powder-mini",
+      "code": "MB",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318653",
+      "kind": "exact-shade-quantity",
+      "expected": "5g",
+      "status": 200,
+      "checked": true,
+      "title": "◇【店舗限定】キャンメイク　マシュマロフィニッシュパウダー　mini　MB マットベージュオークルの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "MB マットベージュオークル",
+        "サイズ/容量": "5g"
+      },
+      "sha256": "135145069c3807b77c8a6f185aee211def7dd2b4c4d406aed80ab85aa603c07f",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "marshmallow-finish-powder-mini",
+      "code": "ML",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317878",
+      "kind": "exact-shade-quantity",
+      "expected": "5g",
+      "status": 200,
+      "checked": true,
+      "title": "◇【店舗限定】キャンメイク　マシュマロフィニッシュパウダー　mini　ML マットライトオークルの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "ML マットライトオークル",
+        "サイズ/容量": "5g"
+      },
+      "sha256": "346ecdc3df47e9f9c89dfb40eee9b96fa042494449c4a64e584d77e598e8880d",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "marshmallow-finish-powder-mini",
+      "code": "MI",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318660",
+      "kind": "exact-shade-quantity",
+      "expected": "5g",
+      "status": 200,
+      "checked": true,
+      "title": "◇【店舗限定】キャンメイク　マシュマロフィニッシュパウダー　mini　MI マットアイボリーオークルの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "MI マットアイボリーオークル",
+        "サイズ/容量": "5g"
+      },
+      "sha256": "553ef815396c41491d07c7017f7f32d106bf2b907b31fdf69bae40660e8ec2cb",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "marshmallow-finish-powder-mini",
+      "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder-mini/",
+      "kind": "brand-store-link",
+      "expected": "www.make-up-solution.com",
+      "status": 200,
+      "checked": true,
+      "title": "マシュマロフィニッシュパウダー mini | CANMAKE（キャンメイク）",
+      "observed": [
+        "https://www.make-up-solution.com/ec/Facet?6_brand=58",
+        "https://www.make-up-solution.com/ec/Facet?6_brand=58",
+        "https://www.make-up-solution.com/ec/Facet?6_brand=58"
+      ],
+      "sha256": "1099ce99aea535bab9c1e2371fa17ca8e2fe7207c1bbfc2a74de23cc4836b088",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "muchi-puru-tint",
+      "code": "02",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316826",
+      "kind": "exact-shade-quantity",
+      "expected": "2.5ｇ",
+      "status": 200,
+      "checked": true,
+      "title": "キャンメイク　むちぷるティント　02 モモの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "02 モモ",
+        "サイズ/容量": "2.5ｇ"
+      },
+      "sha256": "50c549a93440c2d419a398d4c7b535b6e1d32335f6b298d05bc208f288867b37",
+      "priorError": "HTTP Error 503: Service Unavailable",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "muchi-puru-tint",
+      "code": "05",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317977",
+      "kind": "exact-shade-quantity",
+      "expected": "2.7g",
+      "status": 200,
+      "checked": true,
+      "title": "キャンメイク　むちぷるティント　05 フィグピューレの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "05 フィグピューレ",
+        "サイズ/容量": "2.7g"
+      },
+      "sha256": "4817afa946635bc26f9749fa4df5702fd3fd4f0805f8f90c82317eec2567220d",
+      "priorError": "HTTP Error 503: Service Unavailable",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "muchi-puru-tint",
+      "code": "06",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317984",
+      "kind": "exact-shade-quantity",
+      "expected": "2.5g",
+      "status": 200,
+      "checked": true,
+      "title": "キャンメイク　むちぷるティント　06 ラズベリーケーキの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "06 ラズベリーケーキ",
+        "サイズ/容量": "2.5g"
+      },
+      "sha256": "697e5bc522d109264abc2be676644f39481fabbf796f3a367fa17ad010e308dc",
+      "priorError": "HTTP Error 503: Service Unavailable",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "muchi-puru-tint",
+      "code": "07",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317991",
+      "kind": "exact-shade-quantity",
+      "expected": "2.5g",
+      "status": 200,
+      "checked": true,
+      "title": "キャンメイク　むちぷるティント　07 フルーツオレの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "07 フルーツオレ",
+        "サイズ/容量": "2.5g"
+      },
+      "sha256": "8dac3fc22342ab142afc5349a2033c0496f5e52aba940ed226f0d35dcdeedbf4",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "muchi-puru-tint",
+      "code": "40thx",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318677",
+      "kind": "exact-shade-quantity",
+      "expected": "2.5g",
+      "status": 200,
+      "checked": true,
+      "title": "◇キャンメイク　むちぷるティント　40thx ストロベリーボンボンの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "40thx ストロベリーボンボン",
+        "サイズ/容量": "2.5g"
+      },
+      "sha256": "abc780ca8792e3b8c775850d49d807c1b7eea6d251796a5c79b7ea69fbf27280",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "muchi-puru-tint",
+      "code": "08",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318769",
+      "kind": "exact-shade-quantity",
+      "expected": "2.5g",
+      "status": 200,
+      "checked": true,
+      "title": "キャンメイク　むちぷるティント　08 サクラロールの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "08 サクラロール",
+        "サイズ/容量": "2.5g"
+      },
+      "sha256": "ddb3be566d634e8a0a997ecd20001127b7b48786ffe4ce1cc888b955b9c06c6b",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "muchi-puru-tint",
+      "url": "https://www.canmake.com/item/detail/muchi-puru-tint/",
+      "kind": "brand-store-link",
+      "expected": "www.make-up-solution.com",
+      "status": 200,
+      "checked": true,
+      "title": "むちぷるティント | CANMAKE（キャンメイク）",
+      "observed": [
+        "https://www.make-up-solution.com/ec/Facet?6_brand=58",
+        "https://www.make-up-solution.com/ec/Facet?6_brand=58",
+        "https://www.make-up-solution.com/ec/pro/disp/1/4901008316819",
+        "https://www.make-up-solution.com/ec/Facet?6_brand=58"
+      ],
+      "sha256": "255d33a913ed32f385c1c19d12902936a93a808731278055b462df831d931a5f",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "mellow-dew-lip-essence",
+      "code": "01",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316642",
+      "kind": "exact-shade-quantity",
+      "expected": "7.0g",
+      "status": 200,
+      "checked": true,
+      "title": "キャンメイク　メロウデューリップエッセンス　01 クリアピンクの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "01 クリアピンク",
+        "サイズ/容量": "7.0g"
+      },
+      "sha256": "578b91c429403989596b2183a5ede0f0f24b46a845cb2e0c67ba4352b7e6e59e",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "mellow-dew-lip-essence",
+      "code": "02",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316680",
+      "kind": "exact-shade-quantity",
+      "expected": "7.0g",
+      "status": 200,
+      "checked": true,
+      "title": "◇キャンメイク　メロウデューリップエッセンス　02 ピュアレッド☆の通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "02 ピュアレッド",
+        "サイズ/容量": "7.0g"
+      },
+      "sha256": "c0a2715e6b50042cc084e40f7c856b037c6fe9be057a79ed8035dc9a8faeda1e",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "mellow-dew-lip-essence",
+      "url": "https://www.canmake.com/item/detail/mellow-dew-lip-essence/",
+      "kind": "brand-store-link",
+      "expected": "www.make-up-solution.com",
+      "status": 200,
+      "checked": true,
+      "title": "メロウデューリップエッセンス | CANMAKE（キャンメイク）",
+      "observed": [
+        "https://www.make-up-solution.com/ec/Facet?6_brand=58",
+        "https://www.make-up-solution.com/ec/Facet?6_brand=58",
+        "https://www.make-up-solution.com/ec/Facet?6_brand=58"
+      ],
+      "sha256": "891c4beb83e52057f97c18ca456aa67e8b9459c78ddedef7b2cee3f2a64ad806",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-pearl-glow-highlight-n",
+      "code": "03",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553530817",
+      "kind": "exact-shade-quantity",
+      "expected": "2.5g",
+      "status": 200,
+      "checked": true,
+      "title": "◇セザンヌ　パールグロウハイライトN　03 オーロラミントの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "03 オーロラミント",
+        "サイズ/容量": "2.5g"
+      },
+      "sha256": "6c00e108c33d48e3c064d74e1cc8936d5416f33739355fb997d443c9d796412e",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-pearl-glow-highlight-n",
+      "code": "05",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553530824",
+      "kind": "exact-shade-quantity",
+      "expected": "2.5g",
+      "status": 200,
+      "checked": true,
+      "title": "◇セザンヌ　パールグロウハイライトN　05 ムーンベージュの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "05 ムーンベージュ",
+        "サイズ/容量": "2.5g"
+      },
+      "sha256": "26a9784bb53e00bd04e65afa575cdda11ef59da6756c5e9454e01b9677103d45",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-pearl-glow-highlight-n",
+      "url": "https://www.cezanne.co.jp/lineup/4939553530817/",
+      "kind": "brand-store-link",
+      "expected": "www.make-up-solution.com",
+      "status": 200,
+      "checked": true,
+      "title": "パールグロウハイライトN | CEZANNE/セザンヌ化粧品",
+      "observed": [
+        "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+        "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+        "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+        "https://www.make-up-solution.com/ec/Facet?6_brand=414"
+      ],
+      "sha256": "272e7c0d1d7475612e8dcb61312bb67404963a3e4666db52cf644c5798e7bd55",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-cheek-blush",
+      "code": "01",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042877",
+      "kind": "exact-shade-quantity",
+      "expected": "2.2g",
+      "status": 200,
+      "checked": true,
+      "title": "セザンヌ　チークブラッシュ　01 フォギーローズの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "01 フォギーローズ",
+        "サイズ/容量": "2.2g"
+      },
+      "sha256": "a602597a83f3b0e58805e7fffd19868169aa68e5bbf81883759d399f1a3b92a9",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-cheek-blush",
+      "code": "02",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042884",
+      "kind": "exact-shade-quantity",
+      "expected": "2.2g",
+      "status": 200,
+      "checked": true,
+      "title": "セザンヌ　チークブラッシュ　02 シナモンブラウンの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "02 シナモンブラウン",
+        "サイズ/容量": "2.2g"
+      },
+      "sha256": "8c3a8fda54d393bef6d4cf1e222a05eb3ca830c66423601ec9ffea9d7644db35",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-cheek-blush",
+      "code": "03",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553043058",
+      "kind": "exact-shade-quantity",
+      "expected": "2.2g",
+      "status": 200,
+      "checked": true,
+      "title": "セザンヌ　チークブラッシュ　03 ミルクモーヴの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "03 ミルクモーヴ",
+        "サイズ/容量": "2.2g"
+      },
+      "sha256": "63f1ade6695073bb313d607eccb81d84fc9b00d631f9c4383fe6efb386d9d83c",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-cheek-blush",
+      "code": "04",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553043065",
+      "kind": "exact-shade-quantity",
+      "expected": "2.2g",
+      "status": 200,
+      "checked": true,
+      "title": "セザンヌ　チークブラッシュ　04 ピュアピンクの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "04 ピュアピンク",
+        "サイズ/容量": "2.2g"
+      },
+      "sha256": "fca0a42b6f1619d170006b41629b2b625483db76f148e84502bd93a89cc18845",
+      "priorError": "HTTP Error 503: Service Unavailable",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-cheek-blush",
+      "code": "05",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553043072",
+      "kind": "exact-shade-quantity",
+      "expected": "2.2g",
+      "status": 200,
+      "checked": true,
+      "title": "セザンヌ　チークブラッシュ　05 メープルアプリコットの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "05 メープルアプリコット",
+        "サイズ/容量": "2.2g"
+      },
+      "sha256": "cf5cddc0768ada2e83481297098a05ecc0952f6a9337cca8199270cdbc86ce19",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-cheek-blush",
+      "code": "06",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553530794",
+      "kind": "exact-shade-quantity",
+      "expected": "2.0g",
+      "status": 200,
+      "checked": true,
+      "title": "セザンヌ　チークブラッシュ　06 フラワーコーラルの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "06 フラワーコーラル",
+        "サイズ/容量": "2.0g"
+      },
+      "sha256": "77f51b87a8f8edd6554e34f8a70bd26237027dc2b500e0ddf76ee54b76a26c6d",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-cheek-blush",
+      "url": "https://www.cezanne.co.jp/lineup/4939553042877/",
+      "kind": "brand-store-link",
+      "expected": "www.make-up-solution.com",
+      "status": 200,
+      "checked": true,
+      "title": "チークブラッシュ | CEZANNE/セザンヌ化粧品",
+      "observed": [
+        "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+        "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+        "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+        "https://www.make-up-solution.com/ec/Facet?6_brand=414"
+      ],
+      "sha256": "68325eca9d72e703ce33d2cbbb79d847a62b14b80c9c660b2efb5f35e8a94399",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-watery-tint-lip",
+      "code": "01",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042013",
+      "kind": "exact-shade-quantity",
+      "expected": "4.0g",
+      "status": 200,
+      "checked": true,
+      "title": "セザンヌ　ウォータリーティントリップ　01 ナチュラルピンクの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "01 ナチュラルピンク",
+        "サイズ/容量": "4.0g"
+      },
+      "sha256": "5e87c5868d77725433a611233f82bbabed465529ae4e370d14756550cc2ff5a2",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-watery-tint-lip",
+      "code": "02",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042020",
+      "kind": "exact-shade-quantity",
+      "expected": "4.0g",
+      "status": 200,
+      "checked": true,
+      "title": "セザンヌ　ウォータリーティントリップ　02 コーラルレッドの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "02 コーラルレッド",
+        "サイズ/容量": "4.0g"
+      },
+      "sha256": "d099930a246bfcda6d4bd637b0c3048d1900edef4bd66938332f9dabea9ae03d",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-watery-tint-lip",
+      "code": "05",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042068",
+      "kind": "exact-shade-quantity",
+      "expected": "4.0g",
+      "status": 200,
+      "checked": true,
+      "title": "セザンヌ　ウォータリーティントリップ　05 プラムレッドの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "05 プラムレッド",
+        "サイズ/容量": "4.0g"
+      },
+      "sha256": "672b58b9c5c97cee87f8ed8d607d54ed4e87d70d4935ea5514380caed91b8727",
+      "priorError": "HTTP Error 503: Service Unavailable",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-watery-tint-lip",
+      "code": "09",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553530381",
+      "kind": "exact-shade-quantity",
+      "expected": "4g",
+      "status": 200,
+      "checked": true,
+      "title": "セザンヌ　ウォータリーティントリップ　09 ピオニーピンクの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "09 ピオニーピンク",
+        "サイズ/容量": "4g"
+      },
+      "sha256": "83c51dafc7e45470a1e734d9cffb7a3d15252162dcf735c74d92a4b28517af99",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-watery-tint-lip",
+      "code": "10",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553530749",
+      "kind": "exact-shade-quantity",
+      "expected": "4g",
+      "status": 200,
+      "checked": true,
+      "title": "◇セザンヌ　ウォータリーティントリップ　10 モモピューレの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "10 モモピューレ",
+        "サイズ/容量": "4g"
+      },
+      "sha256": "d1c80a894a1bad75a348d1a7bbb35eb4b44052b63c1260c3d81221d6f8eef9b3",
+      "priorError": "HTTP Error 503: Service Unavailable",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-watery-tint-lip",
+      "code": "11",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553530992",
+      "kind": "exact-shade-quantity",
+      "expected": "4g",
+      "status": 200,
+      "checked": true,
+      "title": "◇【先行発売】セザンヌ  ウォータリーティントリップ　11 サクララテの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "11 サクララテ",
+        "サイズ/容量": "4g"
+      },
+      "sha256": "347ca788310de405b61b8a8bbda8f0e7360f669e52bdaefaf17025da925362f1",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-watery-tint-lip",
+      "code": "P1",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042730",
+      "kind": "exact-shade-quantity",
+      "expected": "4.0g",
+      "status": 200,
+      "checked": true,
+      "title": "セザンヌ　ウォータリーティントリップ　P1 コーラルブーケ◆の通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "P1 コーラルブーケ",
+        "サイズ/容量": "4.0g"
+      },
+      "sha256": "ea117c2362a7a8d2724e7bdf2bcb7e70c047a2ff274b535efbc7ec91071ce3de",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-watery-tint-lip",
+      "url": "https://www.cezanne.co.jp/lineup/4939553042013/",
+      "kind": "brand-store-link",
+      "expected": "www.make-up-solution.com",
+      "status": 200,
+      "checked": true,
+      "title": "ウォータリーティントリップ：LIPS | CEZANNE/セザンヌ化粧品",
+      "observed": [
+        "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+        "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+        "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+        "https://www.make-up-solution.com/ec/Facet?6_brand=414"
+      ],
+      "sha256": "2a35b7b8a96003a121140ca70a061c7d47ac7a391c53287ddcebe79663609a05",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-super-slim-eyebrow",
+      "code": "01",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042105",
+      "kind": "exact-shade-quantity",
+      "expected": "0.02ｇ",
+      "status": 200,
+      "checked": true,
+      "title": "セザンヌ　超細芯アイブロウ　01 ライトブラウンの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "01 ライトブラウン",
+        "サイズ/容量": "0.02ｇ"
+      },
+      "sha256": "d197f961f8400072715b2773bf0b1e33a5af0b07b8a7938ba05c9bf7ed7d53df",
+      "priorError": "HTTP Error 503: Service Unavailable",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-super-slim-eyebrow",
+      "code": "02",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553040903",
+      "kind": "exact-shade-quantity",
+      "expected": "0.02g",
+      "status": 200,
+      "checked": true,
+      "title": "セザンヌ　超細芯アイブロウ　02 オリーブブラウンの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "02　オリーブブラウン",
+        "サイズ/容量": "0.02g"
+      },
+      "sha256": "1d6ba63e59d06cb04df35fd03e69d37b2824b3a664f229d0d7e3d63530a45ec1",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-super-slim-eyebrow",
+      "code": "03",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553040910",
+      "kind": "exact-shade-quantity",
+      "expected": "0.02g",
+      "status": 200,
+      "checked": true,
+      "title": "セザンヌ　超細芯アイブロウ　03 ナチュラルブラウンの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "03　ナチュラルブラウン",
+        "サイズ/容量": "0.02g"
+      },
+      "sha256": "3e4cba1c116d9451efd468091298c585d6579953dd668686b194be466ba1e5e9",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-super-slim-eyebrow",
+      "code": "04",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553041221",
+      "kind": "exact-shade-quantity",
+      "expected": "0.02ｇ",
+      "checked": true,
+      "priorError": "HTTP Error 503: Service Unavailable",
+      "directFetchError": "HTTP Error 503: Service Unavailable",
+      "method": "indexed-page-text-recheck-after-HTTP-503",
+      "observed": {
+        "カラー": "04 ディープブラウン",
+        "サイズ/容量": "0.02ｇ"
+      },
+      "evidenceNote": "網頁檢索已讀取相同指定商城頁的品名、色號及容量欄位；直接HTTP回應503，未聲稱本次重新取得原始HTML。"
+    },
+    {
+      "id": "cezanne-super-slim-eyebrow",
+      "code": "05",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042310",
+      "kind": "exact-shade-quantity",
+      "expected": "0.02ｇ",
+      "status": 200,
+      "checked": true,
+      "title": "セザンヌ　超細芯アイブロウ　05 ナチュラルグレーの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "05 ナチュラルグレー",
+        "サイズ/容量": "0.02ｇ"
+      },
+      "sha256": "5a29e9f2c67d616439ab51b6c050584726b3df7e7a47a622e2d9860916e92b22",
+      "priorError": "HTTP Error 503: Service Unavailable",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-super-slim-eyebrow",
+      "code": "06",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042556",
+      "kind": "exact-shade-quantity",
+      "expected": "0.02ｇ",
+      "status": 200,
+      "checked": true,
+      "title": "セザンヌ　超細芯アイブロウ　06 ベリーブラウンの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "06 ベリーブラウン",
+        "サイズ/容量": "0.02ｇ"
+      },
+      "sha256": "249a5bfb9165279e429054a1ec6eab1d8a09d9a1d98b15e6db280882213e7ef2",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-super-slim-eyebrow",
+      "code": "07",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042662",
+      "kind": "exact-shade-quantity",
+      "expected": "0.02ｇ",
+      "status": 200,
+      "checked": true,
+      "title": "セザンヌ　超細芯アイブロウ　07 モーヴブラウンの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "07 モーヴブラウン",
+        "サイズ/容量": "0.02ｇ"
+      },
+      "sha256": "7c2d5d765e7cf8503cc40ab1950330fc65335e98862bca02242922196b5b3939",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-super-slim-eyebrow",
+      "code": "08",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553043133",
+      "kind": "exact-shade-quantity",
+      "expected": "0.02ｇ",
+      "status": 200,
+      "checked": true,
+      "title": "セザンヌ　超細芯アイブロウ　08 ビターグレージュの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "08 ビターグレージュ",
+        "サイズ/容量": "0.02ｇ"
+      },
+      "sha256": "96fba37c9de2634264017793d473c85c343adc538b845acedf2b7a83c473a3db",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-super-slim-eyebrow",
+      "url": "https://www.cezanne.co.jp/lineup/4939553040903/",
+      "kind": "brand-store-link",
+      "expected": "www.make-up-solution.com",
+      "status": 200,
+      "checked": true,
+      "title": "超細芯アイブロウ：EYES | CEZANNE/セザンヌ化粧品",
+      "observed": [
+        "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+        "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+        "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+        "https://www.make-up-solution.com/ec/Facet?6_brand=414"
+      ],
+      "sha256": "e8dcdbef55c1d2edffebfe684de4a49d95e94b6df909b2918a6b492db1838069",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-beige-tone-eye-shadow",
+      "code": "01",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042327",
+      "kind": "exact-shade-quantity",
+      "expected": "4.3g",
+      "status": 200,
+      "checked": true,
+      "title": "セザンヌ　ベージュトーンアイシャドウ　01 ナッツベージュの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "01 ナッツベージュ",
+        "サイズ/容量": "4.3g"
+      },
+      "sha256": "5d6901547a4305c49f3fc0529f321f2d57b9a7d9f19e2deab94237c0811841d9",
+      "priorError": "HTTP Error 503: Service Unavailable",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-beige-tone-eye-shadow",
+      "code": "02",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042334",
+      "kind": "exact-shade-quantity",
+      "expected": "4.3g",
+      "status": 200,
+      "checked": true,
+      "title": "セザンヌ　ベージュトーンアイシャドウ　02 ロージーベージュの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "02 ロージーベージュ",
+        "サイズ/容量": "4.3g"
+      },
+      "sha256": "1633f8355b1f5353ae65212f943552f625625e7a8bfb7496c15b2141ae58dd7c",
+      "priorError": "HTTP Error 503: Service Unavailable",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-beige-tone-eye-shadow",
+      "code": "04",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042617",
+      "kind": "exact-shade-quantity",
+      "expected": "4.3g",
+      "status": 200,
+      "checked": true,
+      "title": "セザンヌ　ベージュトーンアイシャドウ　04 ミモザベージュの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "04 ミモザベージュ",
+        "サイズ/容量": "4.3g"
+      },
+      "sha256": "13fc0ec2d15ed0d9b6ed7047db30ca827c7986c2f44b2dc224860247d4aaefda",
+      "priorError": "HTTP Error 503: Service Unavailable",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-beige-tone-eye-shadow",
+      "code": "06",
+      "url": "https://www.make-up-solution.com/ec/pro/disp/1/4939553043140",
+      "kind": "exact-shade-quantity",
+      "expected": "4.3g",
+      "status": 200,
+      "checked": true,
+      "title": "セザンヌ　ベージュトーンアイシャドウ　06 ピーチベージュの通販 - 【メイクアップソリューション オンライン】",
+      "observed": {
+        "カラー": "06 ピーチベージュ",
+        "サイズ/容量": "4.3g"
+      },
+      "sha256": "45c9c7022fae712713cd475c05cde5f474ac2c956bc955bbdc75d629b02feade",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "cezanne-beige-tone-eye-shadow",
+      "url": "https://www.cezanne.co.jp/lineup/4939553042334/",
+      "kind": "brand-store-link",
+      "expected": "www.make-up-solution.com",
+      "status": 200,
+      "checked": true,
+      "title": "ベージュトーンアイシャドウ：EYES｜CEZANNE/セザンヌ化粧品",
+      "observed": [
+        "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+        "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+        "https://www.make-up-solution.com/ec/Facet?6_brand=414",
+        "https://www.make-up-solution.com/ec/Facet?6_brand=414"
+      ],
+      "sha256": "23b83737f92a7621ecfe4e421025b2433a4e9ac2eb49603c4031e744eb282b38",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "hadalabo-173884",
+      "url": "https://jp.rohto.com/hadalabo/gokujun-premium-eyecream/",
+      "kind": "explicit-manufacturer-jan",
+      "expected": "4987241173884",
+      "status": 200,
+      "checked": true,
+      "title": "肌ラボ 極潤プレミアム ヒアルロンアイクリーム | ロート製薬: 商品情報サイト",
+      "observed": [
+        "4987241173884 \r\n                                    \r\n                                     20g"
+      ],
+      "sha256": "4e2c53083033a451e2ccfc81ee91edd2bc79936c08e0ed0f8d5573e86d2f3255",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "melanocc-173242",
+      "url": "https://jp.rohto.com/melanocc/deep-clear/",
+      "kind": "explicit-manufacturer-jan",
+      "expected": "4987241173242",
+      "status": 200,
+      "checked": true,
+      "title": "メラノCC ディープクリア酵素洗顔 | ロート製薬: 商品情報サイト",
+      "observed": [
+        "4987241173242 \r\n                                    \r\n                                     130g"
+      ],
+      "sha256": "59374fe9699ddbfb6099706313baa849d5302dc709a0afdc386a4cee023f5654",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "melanocc-191048",
+      "url": "https://jp.rohto.com/melanocc/deep-uv-milk/",
+      "kind": "explicit-manufacturer-jan",
+      "expected": "4987241191048",
+      "status": 200,
+      "checked": true,
+      "title": "メラノCC ディープデイケアUV乳液 | ロート製薬: 商品情報サイト",
+      "observed": [
+        "4987241191048 \r\n                                    \r\n                                     50g"
+      ],
+      "sha256": "c7a8f3b7202a1497c6a171c54734b448e1ede4b94fe79d7652b64f95ae8e4d96",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "melanocc-168583",
+      "url": "https://jp.rohto.com/melanocc/premium-essence/",
+      "kind": "explicit-manufacturer-jan",
+      "expected": "4987241168583",
+      "status": 200,
+      "checked": true,
+      "title": "メラノCC 薬用しみ 集中対策 プレミアム美容液 | ロート製薬: 商品情報サイト",
+      "observed": [
+        "4987241168583 \r\n                                    \r\n                                     20mL"
+      ],
+      "sha256": "b67a7f5c4216cd145c3383714eda0a76ec7bb920d7859741df4ba58f8455c6cf",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "melanocc-169658",
+      "url": "https://jp.rohto.com/melanocc/essence/",
+      "kind": "explicit-manufacturer-jan",
+      "expected": "4987241169658",
+      "status": 200,
+      "checked": true,
+      "title": "メラノCC 薬用 しみ 集中対策 美容液 | ロート製薬: 商品情報サイト",
+      "observed": [
+        "4987241169658 \r\n                                    \r\n                                     20mL"
+      ],
+      "sha256": "ce637168620ee681260f799e5ff107bf8ef88ba691f9e4d4f9fa6eb2c5a3f697",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "melanocc-188833",
+      "url": "https://jp.rohto.com/melanocc/milk/",
+      "kind": "explicit-manufacturer-jan",
+      "expected": "4987241188833",
+      "status": 200,
+      "checked": true,
+      "title": "メラノCC 薬用しみ対策 美白乳液 | ロート製薬: 商品情報サイト",
+      "observed": [
+        "4987241188833 \r\n                                    \r\n                                     ボトル \r\n                                    \r\n                                     120mL"
+      ],
+      "sha256": "8934d8e639651403f424bfb0ab7da6dc3be39b59a53c3cd7be4a313ac6b6cda8",
+      "method": "direct-html-field-recheck"
+    },
+    {
+      "id": "melanocc-169702",
+      "url": "https://jp.rohto.com/melanocc/gel/",
+      "kind": "explicit-manufacturer-jan",
+      "expected": "4987241169702",
+      "status": 200,
+      "checked": true,
+      "title": "メラノCC 薬用しみ対策美白ジェル | ロート製薬: 商品情報サイト",
+      "observed": [
+        "4987241169702 \r\n                                    \r\n                                     100g"
+      ],
+      "sha256": "398094e07cce42c4090890c000d0295172c370ef4010755537913f2c95b5eb28",
+      "method": "direct-html-field-recheck"
+    }
+  ]
+}

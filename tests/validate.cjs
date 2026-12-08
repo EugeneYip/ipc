@@ -4,11 +4,23 @@ const discovery=vm.runInNewContext(fs.readFileSync('discovery.js','utf8')+'\nIPC
 for(const x of p)if(x.priceSource){assert.match(x.priceSource,/^https:\/\/[a-z0-9.-]+\//i);const sourceHost=new URL(x.priceSource).hostname,productHost=new URL(x.url).hostname;assert.ok(sourceHost===productHost||(productHost==='www.kao-kirei.com'&&sourceHost==='webmember.kao-kirei.com'),x.id+' price source host')}
 for(const x of p)if(x.janSource){assert.ok(x.jan);assert.match(x.janSource,/^https:\/\/(?:www\.daiichisankyo-hc\.co\.jp|jp\.rohto\.com|www\.shiseido\.co\.jp|ainz-tulpe\.jp|www\.askul\.co\.jp|www\.matsukiyococokara-online\.com|www\.cosme\.com|www\.cosme\.net|shop\.aeon\.com|aeonretail\.com)\//);assert.ok(x.priceVerified);}
 
-const fancl=p.filter(x=>x.brand==='FANCL');assert.equal(fancl.length,135);for(const x of fancl){if(x.jan)assert.match(x.janSource,/^https:\/\/(?:www\.cosme\.com\/products\/detail\.php\?product_id=\d+|www\.askul\.co\.jp\/p\/[A-Z0-9]+\/)$/);assert.match(x.url,/^https:\/\/www\.fancl\.co\.jp\/beauty\/item\//);assert.ok(x.images[0].endsWith('/'+(x.imageRole==='official-single-unit-reference'?x.imageReferenceSourceId:x.sourceId)+'.jpg'));}
+const fanclNewEvidence=new Map(JSON.parse(fs.readFileSync('docs/fancl-inventory-v2.11.json','utf8')).newRecords.map(entry=>[entry.productId,entry]));
+const fancl=p.filter(x=>x.brand==='FANCL');assert.equal(fancl.length,326);for(const x of fancl){if(x.jan)assert.match(x.janSource,/^https:\/\/(?:www\.cosme\.com\/products\/detail\.php\?product_id=\d+|www\.askul\.co\.jp\/p\/[A-Z0-9]+\/)$/);assert.match(x.url,/^https:\/\/www\.fancl\.co\.jp\/beauty\/item\//);if(!fanclNewEvidence.has(x.id))assert.ok(x.images[0].endsWith('/'+(x.imageRole==='official-single-unit-reference'?x.imageReferenceSourceId:x.sourceId)+'.jpg'));else assert.deepEqual(Array.from(x.images),fanclNewEvidence.get(x.id).imageUrls);}
 
 for(const x of p.filter(x=>x.shadeChart)){assert.match(x.shadeChart,/^https:\/\/maison\.kose\.co\.jp\/img\/(?:esprique\/|goods\/other\/Lip_01\.jpg$)/);assert.equal(x.shades.length,x.id==='esprique-vinyl-glow-rouge'?10:7)}
 
-for(const x of p)for(const s of x.shades)if(s.productPhoto){if(x.brand==='Clé de Peau Beauté')assert.match(s.productPhoto,/^https:\/\/www\.cledepeau-beaute\.com\/dw\/image\/v2\/BBSC_PRD\//);else if(x.brand==='CANMAKE'){assert.match(s.productPhoto,/^https:\/\/www\.(?:canmake\.com\/wp-content\/uploads\/|make-up-solution\.com\/ec\/img\/)/);if(s.productPhotoSourceType==='brand-linked-retailer')assert.match(s.productPhotoSource,/^https:\/\/www\.make-up-solution\.com\/ec\/pro\/disp\/1\/\d+$/)}else assert.match(s.productPhoto,/^https:\/\/maison\.kose\.co\.jp\/img\/goods\/(?:L|1)\/[A-Z0-9]+_main\.png$/);assert.equal(s.imageType,'swatch');}
+for(const x of p)for(const shade of x.shades)if(shade.productPhoto){
+ if(x.brand==='Clé de Peau Beauté')assert.match(shade.productPhoto,/^https:\/\/www\.cledepeau-beaute\.com\/dw\/image\/v2\/BBSC_PRD\//);
+ else if(x.brand==='CANMAKE'){
+  assert.match(shade.productPhoto,/^https:\/\/www\.(?:canmake\.com\/wp-content\/uploads\/|make-up-solution\.com\/ec\/img\/)/);
+  if(shade.productPhotoSourceType==='brand-linked-retailer')assert.match(shade.productPhotoSource,/^https:\/\/www\.make-up-solution\.com\/ec\/pro\/disp\/1\/\d+$/);
+ }else if(x.brand==='FANCL'){
+  assert.match(shade.productPhoto,/^https:\/\/www\.fancl\.co\.jp\/ItemImages\/(?:large|middle)\/[a-z0-9-]+\.jpg$/);
+  assert.match(shade.productPhotoSource,/^https:\/\/www\.fancl\.co\.jp\/beauty\/item\//);
+ }else assert.match(shade.productPhoto,/^https:\/\/maison\.kose\.co\.jp\/img\/goods\/(?:L|1)\/[A-Z0-9]+_main\.png$/);
+ if(x.brand==='FANCL')assert.ok(['swatch','refill','product'].includes(shade.imageType));
+ else assert.equal(shade.imageType,'swatch');
+}
 
 for(const x of p.filter(x=>x.compatibleWith)){assert.equal(x.category,'彩妝工具');for(const id of x.compatibleWith){assert.ok(p.some(q=>q.id===id&&q.brand===x.brand&&q.id!==x.id));}}
 
@@ -18,9 +30,9 @@ for(const x of p.filter(x=>x.representativeShade)){const s=x.shades.find(s=>s.co
 
 const inventory=JSON.parse(fs.readFileSync('docs/esprique-inventory.json','utf8'));const manifestIds=inventory.pages.flatMap(x=>x.productIds);assert.equal(manifestIds.length,45);assert.equal(new Set(manifestIds).size,45);assert.deepEqual([...manifestIds].sort(),Array.from(p.filter(x=>x.brand==='ESPRIQUE'),x=>x.id).sort());for(const page of inventory.pages){assert.equal(page.productIds.length,page.last-page.first+1);assert.equal(page.reportedTotal,45);}
 
-assert.equal(new Set(fancl.map(x=>x.sourceId)).size,135);for(const x of fancl.filter(x=>x.netQuantity)){assert.ok(Number.isFinite(x.netQuantity)&&x.netQuantity>0);assert.ok(['g','mL'].includes(x.netUnit));}for(const x of fancl.filter(x=>x.officialShopOffer)){assert.ok(!x.jan);}
+assert.equal(new Set(fancl.map(x=>x.sourceId)).size,326);for(const x of fancl.filter(x=>x.netQuantity)){assert.ok(Number.isFinite(x.netQuantity)&&x.netQuantity>0);assert.ok(['g','mL'].includes(x.netUnit));}for(const x of fancl.filter(x=>x.officialShopOffer)){assert.ok(!x.jan);}
 
-const wash=JSON.parse(fs.readFileSync('docs/fancl-face-wash-inventory.json','utf8'));assert.equal(wash.entries.length,wash.reportedTotal);const washIds=wash.entries.flatMap(x=>x.orderIds);assert.equal(washIds.length,27);assert.equal(new Set(washIds).size,27);for(const entry of [...wash.entries,...wash.supplementary])for(const id of entry.orderIds){assert.ok(p.some(x=>x.id===id&&x.brand==='FANCL'&&x.url===entry.url));}for(const x of p.filter(x=>x.salePrice)){assert.ok(Number.isInteger(x.salePrice)&&x.salePrice>0&&x.salePrice<x.price);assert.ok(x.saleVerified&&x.priceBasis==='historical-list-price');}
+const wash=JSON.parse(fs.readFileSync('docs/fancl-face-wash-inventory.json','utf8'));assert.equal(wash.entries.length,wash.reportedTotal);const washIds=wash.entries.flatMap(x=>x.orderIds);assert.equal(washIds.length,27);assert.equal(new Set(washIds).size,27);for(const entry of [...wash.entries,...wash.supplementary])for(const id of entry.orderIds){assert.ok(p.some(x=>x.id===id&&x.brand==='FANCL'&&x.url===entry.url));}for(const x of p.filter(x=>x.salePrice)){assert.ok(Number.isInteger(x.salePrice)&&x.salePrice>0&&x.salePrice<x.price);assert.ok(x.saleVerified);if(x.id==='fancl-3097-30'){assert.equal(x.priceBasis,'official-store-reference-price');assert.match(x.pricePeriodEvidence,/販売中$/);}else assert.equal(x.priceBasis,'historical-list-price');}
 
 const moistAudit=JSON.parse(fs.readFileSync('docs/fancl-moist-refine-inventory.json','utf8'));const moistIds=moistAudit.categories.flatMap(c=>c.entries.flatMap(e=>e.orderIds));assert.equal(moistIds.length,15);assert.equal(new Set(moistIds).size,15);for(const c of moistAudit.categories){assert.equal(c.entries.length,c.reportedTotal);for(const e of c.entries){for(const id of e.orderIds){assert.ok(p.some(x=>x.id===id&&x.url===e.url&&x.brand==='FANCL'));}assert.equal(e.orderIds.length,c.name==='Moist Refine'?3:1);}}
 
@@ -146,10 +158,10 @@ console.log('CPB concealer directory reconciled: 2 products, 9 shades, 5 explici
 // Full official CPB directory and source snapshots, including every selected package and shade.
 require('./cpb-inventory.cjs');
 const purchaseGuides=vm.runInNewContext(fs.readFileSync('products.js','utf8')+'\n'+fs.readFileSync('catalog-schema.js','utf8')+'\nIPC_PURCHASE_GUIDES');
-assert.equal(Object.keys(purchaseGuides).length,21);
+assert.equal(Object.keys(purchaseGuides).length,50);
 for(const [id,guide] of Object.entries(purchaseGuides)){
  const product=p.find(x=>x.id===id);
- assert.ok(product&&['Clé de Peau Beauté','CANMAKE'].includes(product.brand),id);
+ assert.ok(product&&['Clé de Peau Beauté','CANMAKE','FANCL'].includes(product.brand),id);
  assert.ok(guide.note&&guide.sources.includes(product.url),id);
  assert.ok(!(guide.requiredIds?.length&&guide.alternativeIds?.length),id);
  for(const relatedId of [...guide.requiredIds||[],...guide.alternativeIds||[],...guide.toolChoiceIds||[]]){
@@ -161,6 +173,6 @@ for(const [id,guide] of Object.entries(purchaseGuides)){
    assert.ok(related.compatibleWith?.includes(id),id+' must have official accessory compatibility');
   }else if(guide.alternativeIds?.includes(relatedId))assert.notEqual(related.package,'refill',relatedId+' must be a complete-product alternative');else{assert.equal(related.category,'彩妝工具');assert.ok(related.compatibleWith?.includes(id));}
  }
- for(const source of guide.sources)assert.match(source,/^https:\/\/www\.(?:cledepeau-beaute\.com|shiseido\.co\.jp|canmake\.com)\//);
+ for(const source of guide.sources)assert.match(source,/^https:\/\/www\.(?:cledepeau-beaute\.com|shiseido\.co\.jp|canmake\.com|fancl\.co\.jp)\//);
 }
-console.log('21 official-source purchase guides validated; required accessories and complete-product alternatives remain distinct');
+console.log('50 official-source purchase guides validated; required accessories and complete-product alternatives remain distinct');

@@ -1,5 +1,14 @@
 # Coverage and evidence — 2026-12-06
 
+## v2.11.0 | 2026-12-08
+
+Current dataset: **739 records / 525 cards / 774 shade, fragrance or other color options / 1,317 selectable variants / 26 brands / 135 explicit-source JANs**. FANCL adds 191 records from the eligible Japanese cosmetics navigation and outlet scope; all 392 ordinary order codes across 207 eligible pages are mapped. Five male-specific primary listings are excluded. The 135 prior FANCL records remain byte-equivalent at the normalized object level.
+
+Capacity reporting distinguishes nine remaining wholly unknown products from the previous release, 24 newly cataloged FANCL cosmetics without reliable capacities, per-shade gaps, tools, and compound sets. **33** is the current wholly unknown cosmetic-capacity count, not a count of every incomplete shade. New FANCL names remain labeled provisional translations.
+
+Detailed scope and exclusions: [v2.11 release](release-v2.11.md), [FANCL audit](fancl-audit-v2.11.md), [capacity/JAN review](source-gaps-review-v2.11.md). Historical sections below retain their original release counts.
+
+
 Catalog scope: 29 items, 102 shades, 8 categories. Not a comprehensive brand catalog. Prior product records retained; no fresh full re-audit of all 23 prior records.
 
 ## Phase II verified additions

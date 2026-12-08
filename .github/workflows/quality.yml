@@ -31,8 +31,11 @@ jobs:
           node tests/validate.cjs
           node tests/functional.cjs
           node tests/app-state.cjs
+          node tests/concurrent-state.cjs
           node tests/data-quality.cjs
           node tests/source-review.cjs
+          node tests/source-gaps.cjs
+          node tests/fancl-inventory.cjs
           node tests/catalog.cjs
           node tests/catalog-schema.cjs
           node scripts/catalog-maintenance.cjs report > test-results/catalog-report.json
@@ -59,6 +62,9 @@ jobs:
           done
           node tests/browser.cjs
           node tests/interaction-regressions.cjs
+          node tests/concurrent-browser.cjs
+          node tests/accessibility-regressions.cjs
+          node tests/fancl-browser.cjs
       - name: Real service worker and upgrade checks
         run: node tests/offline-browser.cjs
       - name: Retain validation reports and browser failure evidence

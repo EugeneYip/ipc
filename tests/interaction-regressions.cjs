@@ -4,13 +4,15 @@ const fs = require('node:fs');
 const path = require('node:path');
 const assert = require('node:assert/strict');
 const {chromium, webkit} = require('playwright');
+const requestedEngines = (process.env.IPC_TEST_ENGINES || 'chromium,webkit').split(',');
+if (!requestedEngines.length || requestedEngines.some(name => !['chromium', 'webkit'].includes(name))) throw Error('IPC_TEST_ENGINES must contain chromium and/or webkit');
 const base = process.env.IPC_TEST_URL || 'http://127.0.0.1:8000/';
 const results = path.resolve('test-results');
 fs.mkdirSync(results, {recursive: true});
 
 (async () => {
-  for (const [name, engine] of [['chromium', chromium], ['webkit', webkit]]) {
-    const browser = await engine.launch({headless: true});
+  for (const [name, engine] of [['chromium', chromium], ['webkit', webkit]].filter(([name]) => requestedEngines.includes(name))) {
+    const browser = await engine.launch({headless: true, ...(name === 'chromium' && process.env.IPC_CHROMIUM_EXECUTABLE ? {executablePath: process.env.IPC_CHROMIUM_EXECUTABLE} : {})});
     const context = await browser.newContext({viewport: {width: 390, height: 844}, isMobile: true, hasTouch: true,
       timezoneId: 'Asia/Tokyo', locale: 'zh-TW', acceptDownloads: true, serviceWorkers: 'block'});
     const page = await context.newPage(), errors = [];
@@ -133,7 +135,7 @@ fs.mkdirSync(results, {recursive: true});
       for (const [store, quantity] of [['visit-1', '1'], ['visit-2', '2']]) {
         const editor = page.locator('[data-visit-group=""] form[data-plan-allocation="cpb-lip-glorifier-n::1"]').locator('..');
         assert.equal(await editor.count(), 1, 'Use the pending-allocation form, independently of the purchased-attribution form');
-        await editor.locator('summary').click();
+        if (!await editor.evaluate(element => element.open)) await editor.locator('summary').click();
         await editor.locator('[name="store"]').selectOption(store);
         await editor.locator('[name="quantity"]').fill(quantity);
         await editor.locator('button[type="submit"]').click();

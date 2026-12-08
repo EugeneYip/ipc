@@ -11,6 +11,7 @@ const readJs = (file, expression) => JSON.parse(JSON.stringify(vm.runInNewContex
 const products = readJs('products.js', 'products');
 const discovery = readJs('discovery.js', 'IPC_DISCOVERY');
 const manifest = JSON.parse(fs.readFileSync(path.join(root, 'docs/canmake-inventory.json'), 'utf8'));
+const later = new Map(JSON.parse(fs.readFileSync(path.join(root, 'docs/source-gaps-review-v2.11.json'), 'utf8')).products.map(entry => [entry.id, entry]));
 const byId = new Map(products.map(p => [p.id, p]));
 const cm = products.filter(p => p.brand === 'CANMAKE');
 const sameSet = (a, b, message) => assert.deepEqual([...new Set(a)].sort(), [...new Set(b)].sort(), message);
@@ -56,7 +57,13 @@ for (const evidence of manifest.entries) {
   assert.equal(product.verified, manifest.verified);
   assert.equal(product.lifecycleStatus, 'listed');
   assert.equal(product.lifecycleSource, manifest.primaryUrl);
-  assert.deepEqual(product.shades, evidence.shades, `${product.id}: source-bound shade, photo and quantity identity`);
+  const expectedShades = evidence.shades.map(shade => {
+    const update = later.get(product.id)?.shadePatches?.find(entry => entry.code === shade.code);
+    const next = { ...shade, ...update?.patch };
+    for (const field of update?.removeFields || []) delete next[field];
+    return next;
+  });
+  assert.deepEqual(product.shades, expectedShades, `${product.id}: source-bound shade, photo and quantity identity with documented subsequent quantity evidence`);
   assert.equal(product.shades.length, evidence.selectedOptionCount);
   brandUrl(product.url);
 }
@@ -208,8 +215,8 @@ for (const group of manifest.proposedSeriesGroups) {
   assert.ok(group.productIds.some(id => byId.get(id).package === 'refill'));
   assert.ok(group.proof.every(e => new URL(e.url).hostname === 'www.canmake.com'));
 }
-assert.equal(products.length, manifest.counts.allProducts);
-assert.equal(products.reduce((n, p) => n + p.shades.length, 0), manifest.counts.allShadeOptions);
-assert.equal(products.reduce((n, p) => n + Math.max(1, p.shades.length), 0), manifest.counts.allPurchaseVariants);
-assert.equal(products.flatMap(p => [p, ...p.shades]).filter(p => p.jan).length, 128);
+assert.equal(manifest.counts.allProducts, 548, 'Preserve the historical audit totals; the current release is checked separately');
+assert.equal(manifest.counts.allShadeOptions, 681);
+assert.equal(manifest.counts.allPurchaseVariants, 1060);
+assert.equal(products.flatMap(p => [p, ...p.shades]).filter(p => p.jan).length, 135);
 console.log('CANMAKE source audit passed: 87 directory pages + 4 refills; 21 directories; 261 options; 215 exact SKU quantities; 40 Taiwan family names; 594 working images; all prior identities retained.');
