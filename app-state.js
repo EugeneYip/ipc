@@ -1,4 +1,4 @@
-/* Persistent shopping data. A single storage write keeps imports atomic. */
+/* Persistent shopping data. IndexedDB transactions keep updates and imports atomic. */
 (function (root) {
   'use strict';
   const RELEASE = Object.freeze({ version: '2.11.0', date: '2026-12-08' });
@@ -133,6 +133,26 @@
     if (!object(value) || value.schema !== 2) throw new Error('儲存資料格式不正確');
     return value;
   }
+  function readLegacy(storage) {
+    const snapshot = read(storage);
+    if (snapshot) return snapshot;
+    const raw = { schema: 2, favorites: [], cart: {}, purchased: {}, budget: 0,
+      observations: {}, customPrices: {}, visitPlan: {}, activeShop: '', displayMode: 'grid',
+      workspace: { recent: [], compare: [] } };
+    const take = (key, fallback) => {
+      const text = storage.getItem(key);
+      if (text === null) return fallback;
+      const value = JSON.parse(text);
+      const valid = Array.isArray(fallback) ? Array.isArray(value) : object(fallback) ? object(value) :
+        typeof value === typeof fallback;
+      if (!valid) throw new Error('舊版儲存資料格式不正確');
+      return value;
+    };
+    for (const [key, field] of Object.entries(LEGACY_KEYS)) raw[field] = take(key, raw[field]);
+    raw.workspace.recent = take('ipc-recent-v2', []);
+    raw.workspace.compare = take('ipc-compare-v2', []);
+    return raw;
+  }
   function write(storage, state) {
     // setItem is atomic: a quota error leaves the previous complete snapshot intact.
     storage.setItem(STORAGE_KEY, JSON.stringify({ ...state, schema: 2 }));
@@ -140,6 +160,85 @@
     if (typeof storage.removeItem === 'function') for (const key of Object.keys(LEGACY_KEYS)) {
       try { storage.removeItem(key); } catch { /* The authoritative snapshot is already safe. */ }
     }
+  }
+  function createPersistence(indexedDB, storage, migrate) {
+    if (!indexedDB || typeof indexedDB.open !== 'function') return null;
+    let connection;
+    function open() {
+      if (!connection) {
+        let failed = false;
+        const pending = new Promise((resolve, reject) => {
+          const request = indexedDB.open('ipc-state', 1);
+          request.onupgradeneeded = () => {
+            if (!request.result.objectStoreNames.contains('snapshots')) request.result.createObjectStore('snapshots');
+          };
+          request.onsuccess = () => {
+            const db = request.result;
+            if (failed) { db.close(); return; }
+            db.onversionchange = () => { db.close(); if (connection === pending) connection = null; };
+            resolve(db);
+          };
+          request.onerror = () => { failed = true; reject(request.error || new Error('無法開啟本機資料庫')); };
+          request.onblocked = () => { failed = true; reject(new Error('本機資料庫更新正被另一個分頁占用')); };
+        });
+        connection = pending;
+        pending.catch(() => { if (connection === pending) connection = null; });
+      }
+      return connection;
+    }
+    async function transact(updater, options = {}) {
+      const db = await open();
+      return new Promise((resolve, reject) => {
+        let transaction, outcome, failure, wrote = false;
+        const canceled = () => new DOMException('已取消資料寫入', 'AbortError');
+        if (options.signal?.aborted) { reject(canceled()); return; }
+        try { transaction = db.transaction('snapshots', 'readwrite'); }
+        catch (error) { reject(error); return; }
+        const abort = () => {
+          // Once the browser has committed, abort may be too late. The caller
+          // must then rebase any later edits against the committed snapshot.
+          try { transaction.abort(); failure = canceled(); } catch { /* oncomplete settles the committed result */ }
+        };
+        options.signal?.addEventListener('abort', abort, { once: true });
+        const cleanup = () => options.signal?.removeEventListener('abort', abort);
+        transaction.onabort = () => { cleanup(); reject(failure || transaction.error || new Error('本機資料寫入未完成')); };
+        transaction.onerror = () => { failure ||= transaction.error; };
+        transaction.oncomplete = () => {
+          cleanup();
+          let mirrorOK = true;
+          // IndexedDB is authoritative. A failed compatibility mirror cannot
+          // undo or misreport a transaction that is already durably committed.
+          if (wrote) try { write(storage, outcome.state); } catch { mirrorOK = false; }
+          resolve({ ...outcome, mirrorOK });
+        };
+        const store = transaction.objectStore('snapshots');
+        const request = store.get('current');
+        request.onsuccess = () => {
+          try {
+            const missing = request.result === undefined;
+            let raw = request.result;
+            // Migration happens once, within this same serialized transaction.
+            // An established database never falls back to a stale mirror.
+            // An unreadable legacy source is not an empty source. Abort first
+            // migration instead of making an empty database hide those data.
+            // Only a confirmed complete import may replace an absent record
+            // without reading legacy data; its updater supplies the full state.
+            if (missing && !(updater && options.replaceMissing)) raw = migrate();
+            outcome = updater ? updater(clone(raw)) : { state: clone(raw), result: null };
+            if (!object(outcome) || !object(outcome.state) || outcome.state.schema !== 2) throw new Error('儲存資料格式不正確');
+            outcome = { state: clone(outcome.state), result: outcome.result };
+            if (updater || missing) { store.put(outcome.state, 'current'); wrote = true; }
+          } catch (error) {
+            failure = error;
+            transaction.abort();
+          }
+        };
+      });
+    }
+    return {
+      read: async () => (await transact(null)).state,
+      update: (updater, options) => transact(updater, options)
+    };
   }
   function backupLimit(variantCount) {
     // Covers every allowed note, 20 observations per variant, escaped JSON and planning data.
@@ -231,7 +330,7 @@
     return {state: conflicts.length ? cleanFn(clone(remote)) : normalized, conflicts};
   }
   const api = { RELEASE, STORAGE_KEY, LEGACY_KEYS, clean, cleanWorkspace, cleanPrices, cleanObservations,
-    boughtCount, localDate, observationDate, read, write, backupLimit, validDate, equal, clone, merge, reconcile };
+    boughtCount, localDate, observationDate, read, readLegacy, write, createPersistence, backupLimit, validDate, equal, clone, merge, reconcile };
   root.IPC_STATE = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(globalThis);

@@ -16,11 +16,15 @@ fs.mkdirSync('test-results', { recursive: true });
     const a = await context.newPage(), b = await context.newPage(), errors = [];
     for (const page of [a, b]) page.on('pageerror', error => errors.push(error.message));
     // Reproduce a suspended tab whose storage notification has not yet been delivered.
-    await b.addInitScript(() => window.addEventListener('storage', event => event.stopImmediatePropagation(), true));
+    await b.addInitScript(() => {
+      window.addEventListener('storage', event => event.stopImmediatePropagation(), true);
+      Object.defineProperty(window, 'BroadcastChannel', { value: undefined, configurable: true });
+    });
     let failed = true;
     try {
       await Promise.all([a.goto(base), b.goto(base)]);
       for (const page of [a, b]) await page.locator('#grid .tile').first().waitFor();
+      for (const page of [a, b]) assert.equal(await page.evaluate(() => stateReady), true);
       assert.ok(await a.evaluate(() => !!navigator.locks?.request), 'This browser must exercise the actual cross-tab write lock');
       await a.evaluate(async () => { showProduct('cream-cheek', '16'); add(); await flushState(); });
       assert.deepEqual(await b.evaluate(() => ({ ...cart })), {});
@@ -57,16 +61,17 @@ fs.mkdirSync('test-results', { recursive: true });
       }), false, 'Settled state must not interrupt normal navigation');
       await a.waitForFunction(() => cart['cream-cheek::16'] === 3);
       assert.equal(await b.evaluate(() => cart['cream-cheek::16']), 3);
-      assert.equal(await b.evaluate(() => JSON.parse(localStorage.getItem(IPC_STATE.STORAGE_KEY)).cart['cream-cheek::16']), 3);
+      assert.equal(await b.evaluate(async () => (await readPersistedState()).cart['cream-cheek::16']), 3);
 
       const c = await context.newPage();
       c.on('pageerror', error => errors.push(error.message));
       await c.goto(base);
+      assert.equal(await c.evaluate(() => stateReady), true);
       await c.evaluate(async () => { showProduct('cezanne-cheek-blush', '01'); await flushState(); });
       await a.waitForFunction(() => IPC_WORKSPACE.exportState().recent[0] === 'cezanne-cheek-blush::01');
-      const settledRevision = await a.evaluate(() => JSON.parse(localStorage.getItem(IPC_STATE.STORAGE_KEY)).revision);
+      const settledRevision = await a.evaluate(async () => (await readPersistedState()).revision);
       await a.waitForTimeout(400);
-      assert.equal(await a.evaluate(() => JSON.parse(localStorage.getItem(IPC_STATE.STORAGE_KEY)).revision), settledRevision,
+      assert.equal(await a.evaluate(async () => (await readPersistedState()).revision), settledRevision,
         'Synchronizing two open product dialogs must not emit another user-selection event or cause a write loop');
       assert.equal(await a.evaluate(() => current.id), 'cream-cheek');
       assert.equal(await c.evaluate(() => current.id), 'cezanne-cheek-blush');
@@ -97,7 +102,7 @@ fs.mkdirSync('test-results', { recursive: true });
       assert.equal(recovered.budget, 2000);
       assert.equal(recovered.observations['cream-cheek::16'][0].note, 'A freshly entered note must remain recoverable.');
       assert.ok(recovered.recovery.conflicts.includes('budget'));
-      assert.equal(await b.evaluate(() => JSON.parse(localStorage.getItem(IPC_STATE.STORAGE_KEY)).budget), 1000,
+      assert.equal(await b.evaluate(async () => (await readPersistedState()).budget), 1000,
         'Downloading a rejected draft must not replace the accepted saved state');
       await b.locator('#productDismissSync').click();
       assert.equal(await b.locator('#syncStatus').isVisible(), false);
@@ -144,7 +149,22 @@ fs.mkdirSync('test-results', { recursive: true });
       failed = false;
       console.log(name + ': stale-tab preservation, concurrent same-SKU additions, rejected-note recovery, pending import protection, and import-generation protection passed.');
     } finally {
-      if (failed) await b.screenshot({ path: 'test-results/concurrent-' + name + '-failure.png', fullPage: true }).catch(() => {});
+      if (failed) {
+        const pages = await Promise.all([a, b].map(async (page, index) => {
+          try {
+            return { page: index ? 'b' : 'a', ...(await page.evaluate(async () => ({
+              current: snapshotState(), baseline: stateBaseline, stored: await readPersistedState(), mirror: IPC_STATE.read(localStorage),
+              storageOK, savePending: !!savePending, saveRequested, stateEpoch,
+              visibility: document.visibilityState, focused: document.hasFocus(),
+              conflicts: recoveryDrafts.map(draft => draft.conflicts),
+              locks: await navigator.locks.query()
+            }))) };
+          } catch (error) { return { page: index ? 'b' : 'a', error: error.message }; }
+        }));
+        fs.writeFileSync('test-results/concurrent-' + name + '-state.json', JSON.stringify({ errors, pages }, null, 2));
+        // A 525-card catalog can exceed WebKit's full-page image size limit.
+        await b.screenshot({ path: 'test-results/concurrent-' + name + '-failure.png' }).catch(() => {});
+      }
       await context.tracing.stop(failed ? { path: 'test-results/concurrent-' + name + '-trace.zip' } : {});
       await browser.close();
     }

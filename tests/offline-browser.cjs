@@ -39,6 +39,7 @@ const server = http.createServer((request, response) => {
 });
 async function assertBuild(label) {
   await page.waitForFunction(expected => globalThis.IPC_TEST_BUILD === expected, label);
+  assert.equal(await page.evaluate(async () => { await stateReady; return flushState(); }), true);
   assert.equal(await page.locator('meta[name="ipc-test-build"]').getAttribute('content'), label);
   assert.ok(await page.locator('#grid .tile').count() > 0);
 }
@@ -80,9 +81,9 @@ async function updateUntil(state) {
     showProduct('cream-cheek');
     add();
     document.getElementById('productDialog').close();
-    await flushState();
+    if (!await flushState()) throw Error('Shopping data did not commit');
     localStorage.setItem('ipc-offline-acceptance', 'keep through upgrade');
-    const snapshot = JSON.parse(localStorage.getItem(IPC_STATE.STORAGE_KEY));
+    const snapshot = await readPersistedState();
     if (!snapshot?.cart || !Object.keys(snapshot.cart).length) throw Error('Shopping data was not persisted');
     return JSON.stringify(snapshot.cart);
   });
@@ -102,11 +103,12 @@ async function updateUntil(state) {
 
   await context.setOffline(true);
   await page.goto(base + '#product/cpb-lip-glorifier-n/' + encodeURIComponent('ニュートラルピンク'));
+  assert.equal(await page.evaluate(() => flushState()), true);
   await page.reload();
   await assertBuild('A');
   await page.locator('#productDialog').waitFor({ state: 'visible' });
   assert.ok((await page.locator('.selected').innerText()).includes('ニュートラルピンク'));
-  assert.equal(await page.evaluate(() => JSON.stringify(JSON.parse(localStorage.getItem(IPC_STATE.STORAGE_KEY)).cart)), savedCart);
+  assert.equal(await page.evaluate(async () => JSON.stringify((await readPersistedState()).cart)), savedCart);
   await context.setOffline(false);
 
   // A failed deployment must never remove or partially replace release A.
@@ -121,7 +123,7 @@ async function updateUntil(state) {
   await page.waitForFunction(async () => !!(await navigator.serviceWorker.getRegistration())?.waiting);
   await page.reload();
   await assertBuild('A');
-  assert.equal(await page.evaluate(() => JSON.stringify(JSON.parse(localStorage.getItem(IPC_STATE.STORAGE_KEY)).cart)), savedCart);
+  assert.equal(await page.evaluate(async () => JSON.stringify((await readPersistedState()).cart)), savedCart);
 
   // Closing the last old client permits normal browser activation; no forced skipWaiting.
   await page.close();
@@ -130,7 +132,7 @@ async function updateUntil(state) {
   await page.goto(base);
   await assertBuild('B');
   await page.waitForFunction(() => !!navigator.serviceWorker.controller);
-  assert.equal(await page.evaluate(() => JSON.stringify(JSON.parse(localStorage.getItem(IPC_STATE.STORAGE_KEY)).cart)), savedCart);
+  assert.equal(await page.evaluate(async () => JSON.stringify((await readPersistedState()).cart)), savedCart);
   assert.equal(await page.evaluate(() => localStorage.getItem('ipc-offline-acceptance')), 'keep through upgrade');
   const cacheNames = await page.evaluate(() => caches.keys());
   assert.deepEqual(cacheNames.filter(name => name.startsWith('ipc-shell-')), ['ipc-shell-' + snapshots.B.manifest.version + '-' + snapshots.B.manifest.digest.slice(0, 12)]);

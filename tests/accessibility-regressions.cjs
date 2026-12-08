@@ -11,7 +11,7 @@ const results = path.resolve('test-results');
 const imageFixture = '<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40"><rect width="40" height="40" fill="#d5b6bb"/></svg>';
 fs.mkdirSync(results, {recursive: true});
 const isFocused = locator => locator.evaluate(element => element === document.activeElement);
-const flush = page => page.evaluate(async () => { if (typeof flushState === 'function') await flushState(); });
+const flush = async page => assert.equal(await page.evaluate(() => flushState()), true);
 
 (async () => {
   for (const [name, engine] of [['chromium', chromium], ['webkit', webkit]].filter(([name]) => requestedEngines.includes(name))) {
@@ -31,6 +31,7 @@ const flush = page => page.evaluate(async () => { if (typeof flushState === 'fun
     await context.tracing.start({screenshots: true, snapshots: true});
     try {
       await page.goto(base + '#product/cpb-lip-glorifier-n/1');
+      await page.evaluate(() => stateReady);
       const gallery = page.locator('#productDialog .gallery .photo');
       await page.waitForFunction(() => document.querySelector('#productDialog .gallery img')?.naturalWidth > 0);
       assert.equal(await gallery.locator('.fallbacktext').isVisible(), false);
@@ -157,12 +158,13 @@ const flush = page => page.evaluate(async () => { if (typeof flushState === 'fun
       otherTab.on('pageerror', error => errors.push(error.message));
       await otherTab.route('**/*', route => route.request().url().startsWith(base) ? route.continue() : route.abort());
       await otherTab.goto(base + '#store');
+      await otherTab.evaluate(() => stateReady);
       otherTab.on('dialog', dialog => dialog.accept());
       await otherTab.locator('[data-remove-visit="visit-2"]').click(); await flush(otherTab);
       await page.waitForFunction(() => !visitPlan.stops.some(stop => stop.id === 'visit-2'));
       assert.equal(await allocation.locator('[name="quantity"]').inputValue(), '1');
       assert.equal(await allocation.locator('[name="store"]').inputValue(), '');
-      assert.match(await allocation.locator('[name="store"]').innerText(), /原門市已變更/);
+      assert.equal(await allocation.locator('[name="store"]').evaluate(element => element.selectedOptions[0]?.textContent), '原門市已變更，請重新選擇');
       assert.equal(await allocation.locator('[name="store"]').evaluate(element => element.validity.valueMissing), true);
       const beforeMissingStoreSubmit = await page.evaluate(() => JSON.stringify(visitPlan));
       await allocation.evaluate(element => element.requestSubmit());

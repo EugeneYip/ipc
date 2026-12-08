@@ -63,6 +63,7 @@ jobs:
           node tests/browser.cjs
           node tests/interaction-regressions.cjs
           node tests/concurrent-browser.cjs
+          node tests/persistence-browser.cjs
           node tests/accessibility-regressions.cjs
           node tests/fancl-browser.cjs
       - name: Real service worker and upgrade checks

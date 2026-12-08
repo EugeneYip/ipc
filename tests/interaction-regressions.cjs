@@ -10,6 +10,78 @@ const base = process.env.IPC_TEST_URL || 'http://127.0.0.1:8000/';
 const results = path.resolve('test-results');
 fs.mkdirSync(results, {recursive: true});
 
+async function checkStorageMigration(browser, engineName) {
+  for (const source of ['snapshot', 'split-keys']) {
+    const context = await browser.newContext({serviceWorkers: 'block'});
+    const page = await context.newPage(), errors = [];
+    let failed = true;
+    const fixture = {
+      schema: 2, favorites: ['cream-cheek'], cart: {'cream-cheek::16': 3}, purchased: {'cream-cheek::16': 1}, budget: 32100,
+      observations: {'cream-cheek::16': [{store: '移轉測試門市', price: 600, trial: '已試用', note: '保留現場紀錄',
+        date: '2026-12-07T23:30:00.000Z', localDate: '2026-12-08', timeZone: 'Asia/Tokyo'}]},
+      customPrices: {'cream-cheek::16': 600}, activeShop: 'tokyo', displayMode: 'list',
+      visitPlan: {version: 2, stops: [{id: 'visit-1', name: '移轉測試門市', retailer: 'other'}],
+        assignments: {'cream-cheek::16': 'visit-1'}, allocations: {'cream-cheek::16': {'visit-1': 2}}, purchases: {'cream-cheek::16': {'visit-1': 1}}},
+      workspace: {compare: ['cream-cheek::16'], recent: ['cpb-lip-glorifier-n::ニュートラルピンク'], activeShop: 'tokyo', displayMode: 'list'}
+    };
+    const assertPreserved = snapshot => {
+      for (const key of Object.keys(fixture)) assert.deepEqual(snapshot[key], fixture[key], source + ' migration must preserve ' + key);
+    };
+    page.on('pageerror', error => errors.push(error.message));
+    await page.route('**/*', route => route.request().url().startsWith(base) ? route.continue() : route.abort());
+    await page.addInitScript(({source, fixture}) => {
+      if (location.origin === 'null' || sessionStorage.getItem('ipc-migration-fixture')) return;
+      sessionStorage.setItem('ipc-migration-fixture', 'seeded');
+      if (source === 'snapshot') localStorage.setItem('ipc-state-v2', JSON.stringify(fixture));
+      else {
+        const keys = {'jpbeauty-favorites-v1': fixture.favorites, 'jpbeauty-cart-v1': fixture.cart, 'ipc-purchased': fixture.purchased,
+          'ipc-budget': fixture.budget, 'ipc-observations': fixture.observations, 'ipc-custom-prices': fixture.customPrices,
+          'ipc-visit-plan-v2': fixture.visitPlan, 'ipc-active-shop': fixture.activeShop, 'ipc-display-mode': fixture.displayMode,
+          'ipc-compare-v2': fixture.workspace.compare, 'ipc-recent-v2': fixture.workspace.recent};
+        for (const [key, value] of Object.entries(keys)) localStorage.setItem(key, JSON.stringify(value));
+      }
+    }, {source, fixture});
+    await context.tracing.start({screenshots: true, snapshots: true});
+    try {
+      await page.goto(base);
+      await page.evaluate(() => stateReady);
+      assert.equal(await page.evaluate(() => flushState()), true);
+      assertPreserved(await page.evaluate(() => snapshotState()));
+      assertPreserved(await page.evaluate(() => readPersistedState()));
+      assert.ok(await page.locator('#grid').evaluate(element => element.classList.contains('list-view')));
+      await page.locator('#cartBtn').click();
+      await page.locator('#budget').fill('32200');
+      await page.locator('#budget').press('Tab');
+      assert.equal(await page.evaluate(() => flushState()), true);
+      fixture.budget = 32200;
+      assertPreserved(await page.evaluate(() => readPersistedState()));
+
+      // The compatibility mirror may lag behind another process. Once the
+      // database exists, neither that stale snapshot nor an invalid mirror
+      // may replace the complete canonical transaction on a later startup.
+      for (const mirror of ['stale', 'invalid']) {
+        await page.evaluate(mirror => localStorage.setItem(IPC_STATE.STORAGE_KEY, mirror === 'invalid' ? '{broken' : JSON.stringify({
+          schema: 2, favorites: [], cart: {}, purchased: {}, budget: 7, stateEpoch: 'obsolete-mirror', revision: 999999
+        })), mirror);
+        await page.reload();
+        await page.evaluate(() => stateReady);
+        assert.equal(await page.evaluate(() => flushState()), true);
+        assertPreserved(await page.evaluate(() => snapshotState()));
+        assertPreserved(await page.evaluate(() => readPersistedState()));
+      }
+      assert.deepEqual(errors, []);
+      failed = false;
+    } finally {
+      if (failed) {
+        await page.screenshot({path: path.join(results, 'migration-' + engineName + '-' + source + '.png'), fullPage: true}).catch(() => {});
+        fs.writeFileSync(path.join(results, 'migration-' + engineName + '-' + source + '-errors.json'), JSON.stringify(errors, null, 2));
+      }
+      await context.tracing.stop(failed ? {path: path.join(results, 'migration-' + engineName + '-' + source + '-trace.zip')} : {});
+      await context.close();
+    }
+  }
+}
+
 (async () => {
   for (const [name, engine] of [['chromium', chromium], ['webkit', webkit]].filter(([name]) => requestedEngines.includes(name))) {
     const browser = await engine.launch({headless: true, ...(name === 'chromium' && process.env.IPC_CHROMIUM_EXECUTABLE ? {executablePath: process.env.IPC_CHROMIUM_EXECUTABLE} : {})});
@@ -21,7 +93,9 @@ fs.mkdirSync(results, {recursive: true});
     await context.tracing.start({screenshots: true, snapshots: true});
     let failed = true;
     try {
+      await checkStorageMigration(browser, name);
       await page.goto(base);
+      await page.evaluate(() => stateReady);
       await page.locator('#grid .tile').first().waitFor();
 
       // One series keeps its favorite status even if price sorting picks a
@@ -62,11 +136,13 @@ fs.mkdirSync(results, {recursive: true});
       assert.ok(comparison.includes('共 4 色'));
 
       await page.goto(base + '#product/cpb-translucent-loose-powder-n-m/2');
+      await page.evaluate(() => stateReady);
       await page.locator('#productDialog').waitFor({state: 'visible'});
       await page.locator('[data-related="cpb-translucent-loose-powder-n-m-refill"]').click();
       await page.waitForFunction(() => location.hash === '#product/cpb-translucent-loose-powder-n-m-refill/2');
       assert.equal(await page.evaluate(() => flushState()), true);
       await page.reload();
+      await page.evaluate(() => stateReady);
       await page.locator('#productDialog').waitFor({state: 'visible'});
       assert.equal(await page.evaluate(() => current.id), 'cpb-translucent-loose-powder-n-m-refill');
       assert.ok((await page.locator('.selected').innerText()).includes('[2]'));
@@ -194,26 +270,27 @@ fs.mkdirSync(results, {recursive: true});
       assert.equal(await page.evaluate(() => IPC_WORKSPACE.exportState().compare.length), 2);
       assert.equal(await page.evaluate(() => purchasedQty('cpb-lip-glorifier-n::1')), 3);
       assert.equal(await page.evaluate(() => visitPlan.purchases['cpb-lip-glorifier-n::1']['visit-1']), 1);
-      assert.equal(await page.evaluate(() => Object.values(JSON.parse(localStorage.getItem('ipc-state-v2')).observations).reduce((sum, rows) => sum + rows.length, 0)), 1200);
+      assert.equal(await page.evaluate(async () => Object.values((await readPersistedState()).observations).reduce((sum, rows) => sum + rows.length, 0)), 1200);
 
-      // Simulate a real quota exception at the single storage write. Failed
-      // import must preserve both the current in-memory state and saved state.
+      // Abort the authoritative transaction after its put request is queued.
+      // Failed import must preserve both the runtime and saved snapshot.
       const quota = await page.evaluate(async () => {
-        const saved = localStorage.getItem(IPC_STATE.STORAGE_KEY), before = JSON.stringify(snapshotState());
+        const saved = JSON.stringify(await readPersistedState()), before = JSON.stringify(snapshotState());
         const candidate = {...snapshotState(), budget: budget + 123};
-        const originalSet = Storage.prototype.setItem, originalConfirm = window.confirm;
-        let imported;
+        const originalPut = IDBObjectStore.prototype.put, originalConfirm = window.confirm;
+        let imported, aborted = 0;
         try {
-          Storage.prototype.setItem = function (key, value) {
-            if (key === IPC_STATE.STORAGE_KEY) throw new DOMException('Simulated quota failure', 'QuotaExceededError');
-            return originalSet.call(this, key, value);
+          IDBObjectStore.prototype.put = function (...args) {
+            const request = originalPut.apply(this, args);
+            if (this.name === 'snapshots' && this.transaction.db.name === 'ipc-state') { aborted++; this.transaction.abort(); }
+            return request;
           };
           window.confirm = () => true;
           imported = await importBackup(new File([JSON.stringify(candidate)], 'valid-backup.json', {type: 'application/json'}));
-        } finally { Storage.prototype.setItem = originalSet; window.confirm = originalConfirm; }
-        return {imported, memoryUnchanged: before === JSON.stringify(snapshotState()), storageUnchanged: saved === localStorage.getItem(IPC_STATE.STORAGE_KEY)};
+        } finally { IDBObjectStore.prototype.put = originalPut; window.confirm = originalConfirm; }
+        return {imported, aborted, memoryUnchanged: before === JSON.stringify(snapshotState()), storageUnchanged: saved === JSON.stringify(await readPersistedState())};
       });
-      assert.deepEqual(quota, {imported: false, memoryUnchanged: true, storageUnchanged: true});
+      assert.deepEqual(quota, {imported: false, aborted: 1, memoryUnchanged: true, storageUnchanged: true});
 
       // Fully purchased items still allow a newly added store to be recorded.
       await page.locator('#closeCart').click();
@@ -233,7 +310,7 @@ fs.mkdirSync(results, {recursive: true});
       assert.equal(await page.evaluate(() => IPC_PLANNER.groups(visitPlan, entries(), purchased, effectivePrice).reduce((sum, group) => sum + group.remaining, 0)), 0);
       assert.deepEqual(errors, []);
       failed = false;
-      console.log(name + ': large backup, atomic failure, selections, focus, dates, purchases and split-store regressions passed');
+      console.log(name + ': storage migration, canonical startup, large backup, atomic failure, selections, focus, dates, purchases and split-store regressions passed');
     } finally {
       if (failed) {
         await page.screenshot({path: path.join(results, 'interaction-' + name + '.png'), fullPage: true}).catch(() => {});

@@ -26,17 +26,53 @@ const initial = cleanState({
   budget: Number.isInteger(rawBudget) ? Math.max(0, Math.min(99999999, rawBudget)) : 0,
   observations: load('ipc-observations', {}), customPrices: load('ipc-custom-prices', {}),
   visitPlan: load('ipc-visit-plan-v2', {}), activeShop: load('ipc-active-shop', ''),
-  displayMode: load('ipc-display-mode', 'grid'), workspace: storedSnapshot?.workspace || {}
+  displayMode: load('ipc-display-mode', 'grid'), workspace: storedSnapshot ? storedSnapshot.workspace || {} : {
+    recent: load('ipc-recent-v2', []), compare: load('ipc-compare-v2', [])
+  }
 });
 let favorites = new Set(initial.favorites), cart = initial.cart, purchased = initial.purchased;
 let budget = initial.budget, observations = initial.observations, customPrices = initial.customPrices;
 let visitPlan = initial.visitPlan, activeShop = initial.activeShop, displayMode = initial.displayMode;
-globalThis.IPC_SAVED_WORKSPACE = storedSnapshot ? initial.workspace : null;
+globalThis.IPC_SAVED_WORKSPACE = initial.workspace;
 let onlyFav = false, visible = [], current = null, shade = 0, photoIndex = 0, returnFocus = null, returnFocusState = null;
 let stateBaseline = IPC_STATE.clone(initial), stateEpoch = storedSnapshot?.stateEpoch || '';
+let stateRevision = Number.isSafeInteger(storedSnapshot?.revision) ? storedSnapshot.revision : 0;
 let stateWasStored = !!storedSnapshot, savePending = null, saveRequested = false, localMutation = 0;
 let importsPending = 0, syncMessage = '', recoverySequence = 0;
 const recoveryDrafts = [];
+const pendingImports = new Set();
+let storageHandle, databaseAPI, databaseInitializationFailed = false;
+try { storageHandle = localStorage; } catch { storageOK = false; }
+try { databaseAPI = globalThis.indexedDB; } catch { databaseInitializationFailed = true; storageOK = false; }
+const persistence = IPC_STATE.createPersistence(databaseAPI, storageHandle, () => {
+  // Read every legacy field afresh and validate before establishing the database.
+  // The provisional UI may contain fallbacks after a read failure; those must
+  // never become a replacement for inaccessible or malformed saved data.
+  const raw = IPC_STATE.readLegacy(storageHandle);
+  return { ...cleanState(raw), stateEpoch: raw.stateEpoch || '',
+    revision: Number.isSafeInteger(raw.revision) ? raw.revision : 0 };
+});
+let syncSequence = 0, startupPending = !!persistence;
+let canonicalReady = !persistence && !databaseInitializationFailed;
+const modulesReady = ['loading', 'interactive'].includes(document.readyState) ? new Promise(resolve =>
+  document.addEventListener('DOMContentLoaded', resolve, { once: true })) : Promise.resolve();
+const stateReady = persistence ? modulesReady.then(async () => {
+  const raw = await persistence.read(), canonical = cleanState(raw), draft = cleanState(snapshotState());
+  const rebased = localMutation && (raw.stateEpoch || '') !== stateEpoch ? { state: canonical, conflicts: ['import'] } :
+    IPC_STATE.reconcile(stateBaseline, draft, canonical, cleanState);
+  stateBaseline = IPC_STATE.clone(canonical); stateEpoch = raw.stateEpoch || ''; stateRevision = raw.revision || 0;
+  stateWasStored = true; storageOK = true; canonicalReady = true;
+  if (rebased.conflicts.length) {
+    preserveRejectedState(draft, rebased.conflicts);
+    showSyncConflict('已載入最新儲存資料。載入期間的操作與最新內容衝突，未自動套用；可下載未套用備份後核對。');
+  }
+  if (!IPC_STATE.equal(draft, rebased.state)) applyRuntimeState(rebased.state, { preserveActiveDraft: !rebased.conflicts.length });
+  startupPending = false; updateStorageStatus();
+  return true;
+}).catch(() => { startupPending = false; storageOK = false; updateStorageStatus(); return false; }) : Promise.resolve(!databaseInitializationFailed);
+let stateChannel = null;
+try { if (persistence && typeof BroadcastChannel === 'function') stateChannel = new BroadcastChannel('ipc-state-changed'); } catch { /* storage/focus events still work */ }
+if (stateChannel) stateChannel.onmessage = () => { syncExternalState(); };
 function snapshotState() {
   return {
     schema: 2, favorites: [...favorites], cart, purchased, budget, observations, customPrices, visitPlan,
@@ -45,13 +81,13 @@ function snapshotState() {
   };
 }
 function updateStorageStatus() {
-  const pending = !!(savePending || saveRequested || importsPending);
+  const pending = !!(savePending || saveRequested || importsPending || startupPending);
   for (const id of ['storageStatus', 'productStorageStatus', 'cartStorageStatus']) {
     const banner = $(id);
     if (!banner) continue;
     banner.hidden = storageOK && !pending;
     banner.setAttribute('role', storageOK ? 'status' : 'alert');
-    banner.textContent = storageOK ? importsPending ? '正在匯入備份，完成前請保留此頁。' : pending ? '正在儲存本次變更，完成前請保留此頁。' : '' :
+    banner.textContent = storageOK ? startupPending ? '正在載入已儲存資料，請稍候。' : importsPending ? '正在匯入備份，完成前請保留此頁。' : pending ? '正在儲存本次變更，完成前請保留此頁。' : '' :
       '本次變更目前只保留在這個頁面。請先匯出備份，避免關閉後遺失。';
   }
 }
@@ -107,7 +143,7 @@ function applyRuntimeState(next, options = {}) {
 function latestStoredState(raw) {
   return raw ? cleanState(raw) : stateWasStored ? cleanState({ schema: 2, favorites: [], cart: {}, purchased: {}, budget: 0 }) : IPC_STATE.clone(stateBaseline);
 }
-function persistStateNow() {
+function persistLegacyStateNow() {
   saveRequested = false;
   try {
     const raw = IPC_STATE.read(localStorage), latest = latestStoredState(raw);
@@ -128,32 +164,108 @@ function persistStateNow() {
   updateStorageStatus();
   return storageOK;
 }
+function nextRevision(raw) { return (Number.isSafeInteger(raw?.revision) ? raw.revision : 0) + 1; }
+async function readPersistedState() {
+  return persistence ? persistence.read() : IPC_STATE.read(localStorage);
+}
+function announceCommit() {
+  try { stateChannel?.postMessage({ revision: stateRevision }); } catch { /* Focus refresh still reads the canonical database. */ }
+}
+function acceptCommitted(raw, captured, options = {}) {
+  const next = cleanState(raw), currentDraft = cleanState(snapshotState());
+  const laterEdits = localMutation !== captured.mutation;
+  const rebased = laterEdits ? IPC_STATE.reconcile(captured.draft, currentDraft, next, cleanState) : { state: next, conflicts: [] };
+  stateBaseline = IPC_STATE.clone(next); stateEpoch = raw.stateEpoch || ''; stateRevision = raw.revision || 0;
+  stateWasStored = true; storageOK = true; canonicalReady = true;
+  if (captured.conflicts?.length) preserveRejectedState(captured.draft, captured.conflicts);
+  if (rebased.conflicts.length) preserveRejectedState(currentDraft, rebased.conflicts);
+  // Only changes made after the transaction captured its draft remain pending.
+  // The committed snapshot becomes the baseline, so additive edits are not
+  // applied twice by the next transaction.
+  saveRequested = laterEdits && !rebased.conflicts.length && !IPC_STATE.equal(rebased.state, next);
+  if (!IPC_STATE.equal(currentDraft, rebased.state)) applyRuntimeState(rebased.state, {
+    preserveActiveDraft: !options.imported && !captured.conflicts?.length && !rebased.conflicts.length
+  });
+  else if (options.imported) applyRuntimeState(rebased.state, { preserveActiveDraft: false });
+  if (rebased.conflicts.length) showSyncConflict(options.imported ?
+    '備份已匯入。完成期間的後續操作與備份內容衝突，未自動套用；已保留未套用備份，請核對後重新操作。' :
+    '較早的操作已儲存。等待完成期間的後續操作與最新內容衝突，未自動套用；可下載未套用備份後核對。');
+  else if (captured.conflicts?.length) showSyncConflict(captured.conflicts.includes('import') ?
+    '另一個 IPC 分頁已匯入備份。已載入該份資料，這個分頁尚未儲存的操作沒有覆蓋備份。請確認內容後再操作。' :
+    '另一個 IPC 分頁已變更相同項目。本次尚未儲存的變更未套用，已載入最新內容；請確認相關項目後重新操作。');
+  announceCommit();
+  updateStorageStatus();
+}
+async function persistDatabaseState() {
+  await stateReady;
+  if (!canonicalReady) { saveRequested = false; storageOK = false; updateStorageStatus(); return false; }
+  let captured;
+  try {
+    const committed = await persistence.update(raw => {
+      const latest = cleanState(raw), epoch = raw.stateEpoch || '';
+      const draft = cleanState(snapshotState());
+      const result = epoch === stateEpoch ? IPC_STATE.reconcile(stateBaseline, draft, latest, cleanState) : { state: latest, conflicts: ['import'] };
+      captured = { draft: IPC_STATE.clone(draft), mutation: localMutation, conflicts: result.conflicts };
+      saveRequested = false;
+      return { state: result.conflicts.length ? raw : { ...result.state, stateEpoch: epoch, revision: nextRevision(raw) }, result: null };
+    });
+    acceptCommitted(committed.state, captured);
+  } catch {
+    // A failed canonical transaction leaves the entire local draft available
+    // for export. Never fall back to a possibly stale localStorage mirror.
+    saveRequested = false; storageOK = false; updateStorageStatus();
+  }
+  return storageOK;
+}
+function persistStateNow() {
+  if (databaseInitializationFailed) { saveRequested = false; storageOK = false; updateStorageStatus(); return false; }
+  return persistence ? persistDatabaseState() : persistLegacyStateNow();
+}
+function scheduleSave() {
+  // A confirmed import owns this page's replacement boundary. Existing writes
+  // may finish, but new edits wait until cancellation or commit/rebase settles
+  // the epoch, including in browsers without Web Locks.
+  if (importsPending) return;
+  if (navigator.locks?.request || persistence) {
+    if (!savePending) {
+      const pending = navigator.locks?.request ? navigator.locks.request(IPC_STATE.STORAGE_KEY, persistStateNow) : Promise.resolve().then(persistStateNow);
+      savePending = pending.catch(() => {
+        saveRequested = false; storageOK = false; updateStorageStatus();
+      }).finally(() => {
+        savePending = null;
+        updateStorageStatus();
+        if (saveRequested) scheduleSave();
+        else syncExternalState();
+      });
+    }
+  } else persistStateNow();
+}
 function save() {
   localMutation++;
+  for (const controller of pendingImports) controller.abort();
   visitPlan = IPC_PLANNER.clean(visitPlan, cart, purchased);
   saveRequested = true;
-  if (navigator.locks?.request) {
-    if (!savePending) savePending = navigator.locks.request(IPC_STATE.STORAGE_KEY, persistStateNow).catch(() => {
-      saveRequested = false; storageOK = false; updateStorageStatus();
-    }).finally(() => {
-      savePending = null;
-      updateStorageStatus();
-      if (saveRequested) save();
-      else syncExternalState();
-    });
-  } else persistStateNow();
+  scheduleSave();
   updateStorageStatus();
   emitStateChanged();
   return storageOK;
 }
-async function flushState() { while (savePending) await savePending; return storageOK; }
-function syncExternalState() {
-  if (savePending || saveRequested || !storageOK) return;
+async function flushState() {
+  await stateReady;
+  while (savePending) await savePending;
+  return canonicalReady && storageOK;
+}
+async function syncExternalState() {
+  if (savePending || saveRequested || importsPending || !storageOK) return;
+  const request = ++syncSequence, mutation = localMutation;
   try {
-    const raw = IPC_STATE.read(localStorage), next = latestStoredState(raw);
-    const currentState = cleanState(snapshotState());
-    if (!IPC_STATE.equal(stateBaseline, currentState)) return;
-    stateBaseline = IPC_STATE.clone(next); stateEpoch = raw?.stateEpoch || ''; stateWasStored = !!raw;
+    await stateReady;
+    if (!canonicalReady) return;
+    const raw = await readPersistedState();
+    if (request !== syncSequence || mutation !== localMutation || savePending || saveRequested || importsPending || !storageOK) return;
+    const next = latestStoredState(raw), currentState = cleanState(snapshotState());
+    if (!IPC_STATE.equal(stateBaseline, currentState) || (raw?.revision || 0) < stateRevision) return;
+    stateBaseline = IPC_STATE.clone(next); stateEpoch = raw?.stateEpoch || ''; stateRevision = raw?.revision || 0; stateWasStored = !!raw;
     if (!IPC_STATE.equal(currentState, next)) applyRuntimeState(next);
   } catch { storageOK = false; updateStorageStatus(); }
 }
@@ -404,7 +516,7 @@ function drawCart() {
 function downloadText(t,type,name){const url=URL.createObjectURL(new Blob([t],{type}));const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1500)}
 async function exportBackup() {
   await flushState();
-  syncExternalState();
+  await syncExternalState();
   const payload = { ...snapshotState(), appVersion: IPC_RELEASE.version, exportedAt: new Date().toISOString() };
   downloadText(JSON.stringify(payload, null, 2), 'application/json', 'ipc-backup.json');
 }
@@ -418,35 +530,53 @@ async function importBackup(file) {
   catch { notify('無法匯入：備份格式錯誤。'); return false; }
   if (!window.confirm('匯入將取代目前收藏、購物清單、購買進度、預算、現場紀錄、自訂單價、門市規劃、比較清單、最近瀏覽與顯示設定。舊版備份未包含的項目將重設。' +
       (next.dropped ? '另有 ' + next.dropped + ' 筆無法對應的資料將略過。' : '') + ' 確定繼續？')) return false;
-  const confirmedMutation = localMutation;
+  const confirmedMutation = localMutation, controller = new AbortController();
+  pendingImports.add(controller);
   importsPending++;
   updateStorageStatus();
-  const replace = () => {
-    if (localMutation !== confirmedMutation) throw new Error('import-canceled-by-later-edit');
-    let raw;
-    try { raw = IPC_STATE.read(localStorage); } catch { raw = null; }
+  const canceled = () => controller.signal.aborted || localMutation !== confirmedMutation;
+  const replace = async () => {
+    if (canceled()) throw new Error('import-canceled-by-later-edit');
+    if (databaseInitializationFailed) throw new Error('本機資料庫無法使用');
     const epoch = globalThis.crypto?.randomUUID?.() || Date.now() + ':' + Math.random();
-    IPC_STATE.write(localStorage, { ...next, stateEpoch: epoch, revision: (Number.isSafeInteger(raw?.revision) ? raw.revision : 0) + 1 });
-    stateEpoch = epoch; stateBaseline = IPC_STATE.clone(next); stateWasStored = true; storageOK = true;
-    applyRuntimeState(next, { preserveActiveDraft: false }); updateStorageStatus();
+    let captured;
+    if (persistence) {
+      const committed = await persistence.update(raw => {
+        if (canceled()) throw new Error('import-canceled-by-later-edit');
+        captured = { draft: IPC_STATE.clone(cleanState(snapshotState())), mutation: localMutation, conflicts: [] };
+        return { state: { ...next, stateEpoch: epoch, revision: nextRevision(raw) }, result: null };
+      }, { signal: controller.signal, replaceMissing: true });
+      acceptCommitted(committed.state, captured, { imported: true });
+    } else {
+      let raw;
+      try { raw = IPC_STATE.read(localStorage); } catch { raw = null; }
+      IPC_STATE.write(localStorage, { ...next, stateEpoch: epoch, revision: nextRevision(raw) });
+      stateEpoch = epoch; stateRevision = nextRevision(raw); stateBaseline = IPC_STATE.clone(next); stateWasStored = true; storageOK = true;
+      applyRuntimeState(next, { preserveActiveDraft: false }); updateStorageStatus();
+    }
   };
   try {
     await flushState();
-    if (navigator.locks?.request) await navigator.locks.request(IPC_STATE.STORAGE_KEY, replace);
-    else replace();
+    if (navigator.locks?.request) await navigator.locks.request(IPC_STATE.STORAGE_KEY, { signal: controller.signal }, replace);
+    else await replace();
   } catch (error) {
-    notify(error.message === 'import-canceled-by-later-edit' ?
+    notify(error.message === 'import-canceled-by-later-edit' || canceled() ?
       '未匯入：等待期間有新的操作，已取消本次匯入並保留後來的變更。' :
       '未匯入：裝置儲存空間不足或不可用，原有資料未變更。請保留備份。');
     return false;
   } finally {
+    pendingImports.delete(controller);
     importsPending--;
     updateStorageStatus();
+    if (saveRequested && !savePending) scheduleSave();
   }
   notify('已完整匯入備份。'); return true;
 }
+
 function copyCart(){const e=entries().filter(x=>purchasedQty(x.key)<x.qty);const t=e.map(x=>`${x.p.brand} ${x.p.jp}${x.s?' ['+x.s.code+'] '+x.s.name:''} × ${x.qty-purchasedQty(x.key)}`).join('\n');if(!t){notify('沒有尚未購買的商品');return}if(navigator.clipboard)navigator.clipboard.writeText(t).then(()=>notify('已複製未購買清單')).catch(()=>window.prompt('請手動複製',t));else window.prompt('請手動複製',t)}
-function exportCart() {
+async function exportCart() {
+  await flushState();
+  await syncExternalState();
   const items = entries(), total = items.reduce((sum, item) => sum + item.qty * effectivePrice(item), 0);
   const text = ['日本彩妝購物清單', `IPC v${IPC_RELEASE.version}｜匯出 ${IPC_STATE.localDate()}｜日圓含稅參考價`, '',
     ...items.flatMap(item => [

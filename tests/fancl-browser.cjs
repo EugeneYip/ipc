@@ -24,14 +24,16 @@ const imageFixture = '<svg xmlns="http://www.w3.org/2000/svg" width="40" height=
       return request.resourceType() === 'image' ? route.fulfill({contentType: 'image/svg+xml', body: imageFixture}) : route.abort();
     });
     await context.tracing.start({screenshots: true, snapshots: true});
-    const flush = () => page.evaluate(() => flushState());
+    const flush = async () => assert.equal(await page.evaluate(() => flushState()), true);
     const open = async (id, code) => {
       await page.goto(base + '#product/' + id + (code ? '/' + code : ''));
+      await page.evaluate(() => stateReady);
       await page.waitForFunction(({id, code}) => current?.id === id && (!code || current.shades[shade]?.code === code), {id, code});
       await page.locator('#productDialog').waitFor({state: 'visible'});
     };
     try {
       await page.goto(base + '#catalog');
+      await page.evaluate(() => stateReady);
       await page.locator('#brand').selectOption('FANCL');
       await page.locator('#category').selectOption('粉底');
       for (const id of ['fancl-3913b', 'fancl-3700a', 'fancl-3209a']) assert.equal(await page.locator('#grid [data-open="' + id + '"]').count(), 1, id + ' belongs in the aggregate foundation filter');
@@ -64,6 +66,7 @@ const imageFixture = '<svg xmlns="http://www.w3.org/2000/svg" width="40" height=
       assert.equal(await page.locator('[data-custom-price="fancl-3225a-holder-set::12"]').inputValue(), '', 'The complete set must retain its independent reference price');
       await page.locator('#closeCart').click();
       await page.reload();
+      await page.evaluate(() => stateReady);
       assert.deepEqual(await page.evaluate(() => Object.keys(cart).sort()), cartKeys);
       assert.equal(await page.evaluate(() => customPrices['fancl-3225a-refill::12']), 700);
 
