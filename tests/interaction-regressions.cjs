@@ -65,6 +65,7 @@ fs.mkdirSync(results, {recursive: true});
       await page.locator('#productDialog').waitFor({state: 'visible'});
       await page.locator('[data-related="cpb-translucent-loose-powder-n-m-refill"]').click();
       await page.waitForFunction(() => location.hash === '#product/cpb-translucent-loose-powder-n-m-refill/2');
+      assert.equal(await page.evaluate(() => flushState()), true);
       await page.reload();
       await page.locator('#productDialog').waitFor({state: 'visible'});
       assert.equal(await page.evaluate(() => current.id), 'cpb-translucent-loose-powder-n-m-refill');
