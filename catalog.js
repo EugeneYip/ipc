@@ -34,8 +34,20 @@ function createCatalog(products, discovery) {
   }
   function keyValid(k){if(typeof k!=='string'||k.split('::').length!==2)return false;const [id,code]=k.split('::'),p=byId.get(id);return !!p&&(p.shades.length?p.shades.some(s=>s.code===code):code==='')}
   function findJan(value){return validJan(value)?byJan.get(normalizeJan(value))||null:null}
+  function matchShade(product, query) {
+    if (!product?.shades.length) return undefined;
+    const text = normalize(query).trim(), words = text.split(/\s+/);
+    if (!text) return undefined;
+    const ranked = product.shades.map(shade => {
+      const code = normalize(shade.code), name = normalize(shade.name);
+      const exact = text === code || text === name || shade.jan && normalizeJan(query) === shade.jan;
+      const nameMatch = name.length > 1 && text.includes(name);
+      return { code: shade.code, score: exact ? 1000 : nameMatch ? name.length + 100 : words.includes(code) ? code.length + 10 : 0 };
+    }).sort((a, b) => b.score - a.score);
+    return ranked[0].score && (!ranked[1] || ranked[0].score > ranked[1].score) ? ranked[0].code : undefined;
+  }
   function resolve(id,code){const p=byId.get(id);if(!p)return null;if(code==null||code==='')return {p,index:0};const index=p.shades.findIndex(s=>s.code===code);return index<0?null:{p,index}}
   const stats={products:products.length,shades:products.reduce((n,p)=>n+p.shades.length,0),brands:brands.length,jan:byJan.size,discovery:discovery.length,categories:categories.length};
-  return {normalize,normalizeJan,validJan,band,categoryMatches,select,keyValid,findJan,resolve,get:id=>byId.get(id),brands,categories,stats};
+  return {normalize,normalizeJan,validJan,band,categoryMatches,select,keyValid,findJan,matchShade,resolve,get:id=>byId.get(id),brands,categories,stats};
 }
 const IPC_CATALOG = createCatalog(products, typeof IPC_DISCOVERY==='undefined'?[]:IPC_DISCOVERY);

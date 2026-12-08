@@ -1,10 +1,15 @@
 name: IPC quality checks
 on:
   push:
-    branches: [main, 'development/v2.9.0-cpb-complete-catalog']
+    branches: [main, 'development/**']
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: ipc-quality-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   browser-smoke:
     runs-on: ubuntu-24.04
@@ -14,7 +19,7 @@ jobs:
     defaults:
       run:
         shell: bash
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -22,22 +27,30 @@ jobs:
           node-version: '22'
       - name: Validate catalog and logic
         run: |
+          mkdir -p test-results
           node tests/validate.cjs
           node tests/functional.cjs
+          node tests/app-state.cjs
+          node tests/data-quality.cjs
+          node tests/source-review.cjs
           node tests/catalog.cjs
           node tests/catalog-schema.cjs
-          node scripts/catalog-maintenance.cjs report > /tmp/ipc-catalog-report.json
+          node scripts/catalog-maintenance.cjs report > test-results/catalog-report.json
           node tests/awards.cjs
           node tests/retail-plan.cjs
+          node tests/workspace-regressions.cjs
+          node tests/ean-reader.cjs
+          node tests/sw.cjs
+          node tests/media.cjs
+          node scripts/build-offline.cjs --check
           node --check retail-ui.js
           node --check workspace.js
-          node tests/ean-reader.cjs
           node --check scanner.js
       - name: Install matching Playwright package
         run: npm install --no-save --package-lock=false playwright@1.56.1
-      - name: Real browser smoke test
+      - name: Chromium and WebKit interaction checks
         run: |
-          node tests/serve.cjs > /tmp/ipc-server.log 2>&1 &
+          node tests/serve.cjs > test-results/server.log 2>&1 &
           server=$!
           trap 'kill "$server" || true' EXIT
           for i in {1..15}; do
@@ -45,3 +58,14 @@ jobs:
             sleep 1
           done
           node tests/browser.cjs
+          node tests/interaction-regressions.cjs
+      - name: Real service worker and upgrade checks
+        run: node tests/offline-browser.cjs
+      - name: Retain validation reports and browser failure evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ipc-quality-${{ github.run_id }}-${{ github.run_attempt }}
+          path: test-results/
+          if-no-files-found: warn
+          retention-days: 14

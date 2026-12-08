@@ -1,0 +1,153 @@
+/* Persistent shopping data. A single storage write keeps imports atomic. */
+(function (root) {
+  'use strict';
+  const RELEASE = Object.freeze({ version: '2.10.0', date: '2026-12-08' });
+  const STORAGE_KEY = 'ipc-state-v2';
+  const LEGACY_KEYS = {
+    'jpbeauty-favorites-v1': 'favorites',
+    'jpbeauty-cart-v1': 'cart',
+    'ipc-budget': 'budget',
+    'ipc-purchased': 'purchased',
+    'ipc-observations': 'observations',
+    'ipc-active-shop': 'activeShop',
+    'ipc-custom-prices': 'customPrices',
+    'ipc-visit-plan-v2': 'visitPlan',
+    'ipc-display-mode': 'displayMode'
+  };
+  const object = value => value && typeof value === 'object' && !Array.isArray(value);
+  const own = (value, key) => Object.prototype.hasOwnProperty.call(value, key);
+  function validDate(value) {
+    if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
+    const date = new Date(value + 'T00:00:00Z');
+    return Number.isFinite(date.getTime()) && date.toISOString().slice(0, 10) === value;
+  }
+  function localDate(value = new Date(), timeZone) {
+    const date = value instanceof Date ? value : new Date(value);
+    if (!Number.isFinite(date.getTime())) return '';
+    try {
+      const parts = new Intl.DateTimeFormat('en-CA', {
+        year: 'numeric', month: '2-digit', day: '2-digit', ...(timeZone ? { timeZone } : {})
+      }).formatToParts(date);
+      const part = type => parts.find(p => p.type === type).value;
+      return [part('year'), part('month'), part('day')].join('-');
+    } catch { return localDate(date); }
+  }
+  function timeZoneValid(value) {
+    if (typeof value !== 'string' || value.length > 80) return false;
+    try { new Intl.DateTimeFormat('en', { timeZone: value }).format(); return true; }
+    catch { return false; }
+  }
+  function observationDate(row) {
+    return validDate(row.localDate) ? row.localDate : localDate(row.date, row.timeZone);
+  }
+  function cleanObservations(raw, keyValid) {
+    const out = Object.create(null);
+    if (!object(raw)) return out;
+    for (const [key, rows] of Object.entries(raw)) {
+      if (!keyValid(key) || !Array.isArray(rows)) continue;
+      const valid = [];
+      for (const row of rows) {
+        if (valid.length === 20) break;
+        if (!object(row) || typeof row.store !== 'string' || !row.store.trim() || row.store.length > 80 ||
+            !Number.isInteger(row.price) || row.price < 0 || row.price > 99999999 ||
+            !['未試用', '已試用', '待比較'].includes(row.trial) || typeof row.note !== 'string' || row.note.length > 300 ||
+            typeof row.date !== 'string' || row.date.length > 40 || !validDate(row.date.slice(0, 10)) ||
+            !Number.isFinite(Date.parse(row.date))) continue;
+        const clean = { store: row.store.trim(), price: row.price, trial: row.trial, note: row.note, date: row.date };
+        if (validDate(row.localDate)) clean.localDate = row.localDate;
+        if (timeZoneValid(row.timeZone)) clean.timeZone = row.timeZone;
+        valid.push(clean);
+      }
+      if (valid.length) out[key] = valid;
+    }
+    return out;
+  }
+  function boughtCount(value, quantity) {
+    if (value === true) return quantity;
+    return Number.isInteger(value) ? Math.max(0, Math.min(quantity, value)) : 0;
+  }
+  function cleanPrices(raw, cart, keyValid) {
+    const out = Object.create(null);
+    if (object(raw)) for (const [key, value] of Object.entries(raw)) {
+      if (own(cart, key) && keyValid(key) && Number.isInteger(value) && value >= 0 && value <= 99999999) out[key] = value;
+    }
+    return out;
+  }
+  function cleanWorkspace(raw, catalog, stores) {
+    raw = object(raw) ? raw : {};
+    const keys = (value, limit) => {
+      const out = [];
+      for (const item of Array.isArray(value) ? value : []) {
+        if (typeof item !== 'string') continue;
+        let key = item;
+        if (!item.includes('::')) {
+          const product = catalog.get(item);
+          if (!product) continue;
+          key = item + '::' + (product.shades[0]?.code || '');
+        }
+        if (catalog.keyValid(key) && !out.includes(key)) out.push(key);
+        if (out.length === limit) break;
+      }
+      return out;
+    };
+    return {
+      recent: keys(raw.recent, 12), compare: keys(raw.compare, 3),
+      activeShop: stores.some(store => store.id === raw.activeShop) ? raw.activeShop : '',
+      displayMode: raw.displayMode === 'list' ? 'list' : 'grid'
+    };
+  }
+  function clean(raw, catalog, planner, stores = []) {
+    if (!object(raw) || ![1, 2].includes(raw.schema) || !Array.isArray(raw.favorites) || !object(raw.cart) ||
+        !object(raw.purchased) || !Number.isInteger(raw.budget) || raw.budget < 0 || raw.budget > 99999999) {
+      throw new Error('備份格式不正確');
+    }
+    let dropped = 0;
+    const favorites = [...new Set(raw.favorites.filter(id => {
+      const valid = typeof id === 'string' && !!catalog.get(id);
+      if (!valid) dropped++;
+      return valid;
+    }))];
+    const cart = Object.create(null), purchased = Object.create(null);
+    for (const [key, quantity] of Object.entries(raw.cart)) {
+      if (!catalog.keyValid(key) || !Number.isInteger(quantity) || quantity < 1 || quantity > 999) { dropped++; continue; }
+      cart[key] = quantity;
+      const count = boughtCount(raw.purchased[key], quantity);
+      if (count) purchased[key] = count;
+    }
+    const workspace = cleanWorkspace({ ...raw.workspace,
+      activeShop: raw.activeShop ?? raw.workspace?.activeShop,
+      displayMode: raw.displayMode ?? raw.workspace?.displayMode
+    }, catalog, stores);
+    return {
+      schema: 2, favorites, cart, purchased, budget: raw.budget, dropped,
+      observations: cleanObservations(raw.observations, catalog.keyValid),
+      customPrices: cleanPrices(raw.customPrices, cart, catalog.keyValid),
+      visitPlan: planner.clean(raw.visitPlan, cart, purchased),
+      activeShop: workspace.activeShop, displayMode: workspace.displayMode, workspace
+    };
+  }
+  function read(storage) {
+    const text = storage.getItem(STORAGE_KEY);
+    if (text === null) return null;
+    const value = JSON.parse(text);
+    if (!object(value) || value.schema !== 2) throw new Error('儲存資料格式不正確');
+    return value;
+  }
+  function write(storage, state) {
+    // setItem is atomic: a quota error leaves the previous complete snapshot intact.
+    storage.setItem(STORAGE_KEY, JSON.stringify({ ...state, schema: 2 }));
+    // Remove superseded copies only after the complete replacement was saved.
+    if (typeof storage.removeItem === 'function') for (const key of Object.keys(LEGACY_KEYS)) {
+      try { storage.removeItem(key); } catch { /* The authoritative snapshot is already safe. */ }
+    }
+  }
+  function backupLimit(variantCount) {
+    // Covers every allowed note, 20 observations per variant, escaped JSON and planning data.
+    // The bound grows with the catalog instead of rejecting an app-generated valid backup.
+    return Math.max(16 * 1024 * 1024, variantCount * 128 * 1024);
+  }
+  const api = { RELEASE, STORAGE_KEY, LEGACY_KEYS, clean, cleanWorkspace, cleanPrices, cleanObservations,
+    boughtCount, localDate, observationDate, read, write, backupLimit, validDate };
+  root.IPC_STATE = api;
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+})(globalThis);

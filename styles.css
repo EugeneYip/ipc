@@ -47,3 +47,25 @@
 @media(max-width:650px){.category-chips{position:sticky;top:0;z-index:7;padding:8px 3px;box-shadow:0 3px 10px #33202910;overscroll-behavior-x:contain;border-bottom:1px solid var(--line);margin:0 -2px 8px}.category-chips .chip{flex-shrink:0;min-height:42px}.detail .gallery .photo{max-height:340px}.variant-options button{flex:1 1 auto}.lock .category-chips{z-index:1}}
 
 .shade-chart .chart-fallback{display:none;font-size:13px;padding:12px 0}.shade-chart img[hidden]{display:none}.shade-chart img[hidden]+.chart-fallback{display:block}
+
+/* v2.10: compact discovery, visible persistence errors and split shopping plans. */
+.storage-status{position:sticky;top:0;z-index:80;background:#fff0cf;color:#573b09;border-bottom:1px solid #c89632;padding:12px 20px;font-size:.9rem}
+.storage-status[hidden]{display:none}
+#page-catalog>.page-heading{margin-bottom:12px}
+#page-catalog>.page-heading p{margin:6px 0}
+.catalog-overview{margin-bottom:8px}
+.award-hub{padding:10px 14px;margin:8px 0}
+.award-hub details>summary{font-size:.9rem}
+.matched-shade{background:#f0e5ed;color:#57364d}
+.purchase-progress{color:#63474f}
+.visit-allocation{margin:10px 0;padding:10px;background:#faf6f7;border-radius:10px}
+.visit-allocation form{display:grid;grid-template-columns:minmax(0,1fr) minmax(80px,110px) auto;gap:8px;align-items:end;margin-top:10px}
+.visit-allocation form p{grid-column:1/-1;margin:0}
+.visit-allocation label,.visit-item label{display:grid;gap:5px;min-width:0}
+.visit-allocation input,.visit-allocation select,.visit-item input,.visit-item select{min-width:0;max-width:100%;width:100%;box-sizing:border-box}
+.visit-item{min-width:0}
+.visit-item>[data-plan-purchased],.visit-item input[data-plan-purchased]{max-width:130px}
+.brand-coverage{padding:10px;border-radius:8px;background:#f6f1f3;font-size:.82rem;line-height:1.5}
+.brand-coverage strong,.brand-coverage span{display:block}
+.brand-coverage p{margin:5px 0}
+@media(max-width:520px){.visit-allocation form{grid-template-columns:minmax(0,1fr) 90px}.visit-allocation button{grid-column:1/-1}.nav{gap:6px}.nav .pill{padding:8px 10px}}

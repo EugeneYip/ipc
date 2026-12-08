@@ -6,8 +6,12 @@ const IPC_SERIES_GROUPS=[
       "hadalabo-167012",
       "hadalabo-167463"
     ],
-    "basis": "existing-catalog-name-and-packaging",
-    "review": "provisional"
+    "basis": "official-manufacturer-package-and-JAN-table",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://jp.rohto.com/hadalabo/gokujun-premium-lotion/"
+    ]
   },
   {
     "id": "hadalabo-shirojyun-premium-lotion",
@@ -15,8 +19,12 @@ const IPC_SERIES_GROUPS=[
       "hadalabo-168446",
       "hadalabo-168460"
     ],
-    "basis": "existing-catalog-name-and-packaging",
-    "review": "provisional"
+    "basis": "official-manufacturer-package-and-JAN-table",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://jp.rohto.com/hadalabo/shirojun-premium-lotion/"
+    ]
   },
   {
     "id": "hadalabo-shirojyun-premium-milk",
@@ -24,8 +32,12 @@ const IPC_SERIES_GROUPS=[
       "hadalabo-168507",
       "hadalabo-168484"
     ],
-    "basis": "existing-catalog-name-and-packaging",
-    "review": "provisional"
+    "basis": "official-manufacturer-package-and-JAN-table",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://jp.rohto.com/hadalabo/shirojun-premium-milk/"
+    ]
   },
   {
     "id": "hadalabo-gokujyun-lotion",
@@ -34,8 +46,12 @@ const IPC_SERIES_GROUPS=[
       "hadalabo-155712",
       "hadalabo-155729"
     ],
-    "basis": "existing-catalog-name-and-packaging",
-    "review": "provisional"
+    "basis": "official-manufacturer-package-and-JAN-table",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://jp.rohto.com/hadalabo/gokujun-lotion/"
+    ]
   },
   {
     "id": "hadalabo-gokujyun-milk",
@@ -43,8 +59,12 @@ const IPC_SERIES_GROUPS=[
       "hadalabo-127054",
       "hadalabo-127061"
     ],
-    "basis": "existing-catalog-name-and-packaging",
-    "review": "provisional"
+    "basis": "official-manufacturer-package-and-JAN-table",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://jp.rohto.com/hadalabo/gokujun-milk/"
+    ]
   },
   {
     "id": "curel-face-cream",
@@ -52,8 +72,13 @@ const IPC_SERIES_GROUPS=[
       "curel-face-cream-40",
       "curel-face-cream-70"
     ],
-    "basis": "existing-catalog-name-and-packaging",
-    "review": "provisional"
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236210/",
+      "https://www.kao-kirei.com/ja/item/kbb/curel/4901301450555/"
+    ]
   },
   {
     "id": "curel-deep-moisture-spray",
@@ -61,8 +86,13 @@ const IPC_SERIES_GROUPS=[
       "curel-deep-moisture-spray-150",
       "curel-deep-moisture-spray-250"
     ],
-    "basis": "existing-catalog-name-and-packaging",
-    "review": "provisional"
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.kao-kirei.com/ja/item/kbb/curel/4901301382320/",
+      "https://www.kao-kirei.com/ja/item/kbb/curel/4901301379924/"
+    ]
   },
   {
     "id": "decorte-liposome-serum",
@@ -70,8 +100,13 @@ const IPC_SERIES_GROUPS=[
       "decorte-liposome-serum-30",
       "decorte-liposome-serum-50"
     ],
-    "basis": "existing-catalog-name-and-packaging",
-    "review": "provisional"
+    "basis": "official-product-page-size-options",
+    "review": "verified",
+    "verified": "2026-12-08",
+    "sources": [
+      "https://www.decorte.com/site/g/gJVAI/",
+      "https://www.decorte.com/site/g/gJVAN/"
+    ]
   },
   {
     "id": "obagi-c10",
@@ -1039,6 +1074,85 @@ const IPC_SERIES_GROUPS=[
     ],
     "basis": "official-taiwan-product-page-size-options-and-japanese-separate-skus",
     "review": "provisional"
+  },
+  {
+    "id": "canmake-marshmallow-finish-powder-family",
+    "productIds": [
+      "marshmallow-finish-powder",
+      "marshmallow-finish-powder-mini",
+      "marshmallow-finish-powder-refill"
+    ],
+    "displayName": "新棉花糖蜜粉餅",
+    "basis": "official-product-page-refill-and-mini-options",
+    "review": "provisional",
+    "proof": [
+      {
+        "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder/",
+        "evidence": "同一日本官網商品頁明列正裝及補充蕊價格。"
+      },
+      {
+        "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder-mini/",
+        "evidence": "日本官網商品名稱及說明明列同系列 mini 規格；不表示補充蕊適用於迷你容器。"
+      }
+    ]
+  },
+  {
+    "id": "canmake-marshmallow-finish-powder-abloom-family",
+    "productIds": [
+      "marshmallow-finish-powder-abloom",
+      "marshmallow-finish-powder-abloom-mini",
+      "marshmallow-finish-powder-abloom-refill"
+    ],
+    "displayName": "花漾棉花糖蜜粉餅",
+    "basis": "official-product-page-refill-and-mini-options",
+    "review": "provisional",
+    "proof": [
+      {
+        "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder-abloom/",
+        "evidence": "同一日本官網商品頁明列正裝及補充蕊價格。"
+      },
+      {
+        "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder-abloom-mini/",
+        "evidence": "日本官網商品名稱及說明明列同系列 mini 規格；不表示補充蕊適用於迷你容器。"
+      }
+    ]
+  },
+  {
+    "id": "canmake-illuminating-finish-powder-abloom-family",
+    "productIds": [
+      "illuminating-finish-powder-abloom",
+      "illuminating-finish-powder-abloom-mini",
+      "illuminating-finish-powder-abloom-refill"
+    ],
+    "displayName": "光透亮澤蜜粉餅",
+    "basis": "official-product-page-refill-and-mini-options",
+    "review": "provisional",
+    "proof": [
+      {
+        "url": "https://www.canmake.com/item/detail/illuminating-finish-powder-abloom/",
+        "evidence": "同一日本官網商品頁明列正裝及補充蕊價格。"
+      },
+      {
+        "url": "https://www.canmake.com/item/detail/illuminating-finish-powder-abloom-mini/",
+        "evidence": "日本官網商品名稱及說明明列同系列 mini 規格；不表示補充蕊適用於迷你容器。"
+      }
+    ]
+  },
+  {
+    "id": "canmake-fit-glow-cushion-family",
+    "productIds": [
+      "fit-glow-cushion",
+      "fit-glow-cushion-refill"
+    ],
+    "displayName": "水光服貼氣墊粉餅",
+    "basis": "official-product-page-refill-and-mini-options",
+    "review": "provisional",
+    "proof": [
+      {
+        "url": "https://www.canmake.com/item/detail/fit-glow-cushion/",
+        "evidence": "同一日本官網商品頁明列正裝及補充蕊價格。"
+      }
+    ]
   }
 ];
 /* Official packaging guidance. Required accessories and complete-product alternatives remain separate purchases. */
@@ -1173,6 +1287,94 @@ const IPC_PURCHASE_GUIDES={
       "https://www.cledepeau-beaute.com/jp/products/makeup/eyes/eyeshadow/J09101.html",
       "https://www.shiseido.co.jp/sw/onlinestore/products/J09101.html?event_modal=01&sweb_shohin_cd=4514254251997"
     ]
+  },
+  "marshmallow-finish-powder-refill": {
+    "alternativeIds": [
+      "marshmallow-finish-powder"
+    ],
+    "note": "此規格為補充蕊，需已有相容的同系列正裝容器；首次購買可改選正裝。未核實補充蕊適用於迷你容器。",
+    "sources": [
+      "https://www.canmake.com/item/detail/marshmallow-finish-powder/"
+    ]
+  },
+  "marshmallow-finish-powder-abloom-refill": {
+    "alternativeIds": [
+      "marshmallow-finish-powder-abloom"
+    ],
+    "note": "此規格為補充蕊，需已有相容的同系列正裝容器；首次購買可改選正裝。未核實補充蕊適用於迷你容器。",
+    "sources": [
+      "https://www.canmake.com/item/detail/marshmallow-finish-powder-abloom/"
+    ]
+  },
+  "illuminating-finish-powder-abloom-refill": {
+    "alternativeIds": [
+      "illuminating-finish-powder-abloom"
+    ],
+    "note": "此規格為補充蕊，需已有相容的同系列正裝容器；首次購買可改選正裝。未核實補充蕊適用於迷你容器。",
+    "sources": [
+      "https://www.canmake.com/item/detail/illuminating-finish-powder-abloom/"
+    ]
+  },
+  "fit-glow-cushion-refill": {
+    "alternativeIds": [
+      "fit-glow-cushion"
+    ],
+    "note": "此規格為補充蕊，需已有相容的同系列正裝容器；首次購買可改選正裝。未核實補充蕊適用於迷你容器。",
+    "sources": [
+      "https://www.canmake.com/item/detail/fit-glow-cushion/"
+    ]
+  },
+  "cpb-radiant-cushion-dewy-refill": {
+    "requiredIds": [
+      "cpb-radiant-cushion-dewy-case"
+    ],
+    "note": "補充蕊已附粉撲；首次購買需另購此款專用外盒。替換粉撲屬日後選購，不加入首次購買必備合計。",
+    "sources": [
+      "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/G61901.html",
+      "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254131350.html"
+    ]
+  },
+  "cpb-radiant-cushion-natural-refill": {
+    "requiredIds": [
+      "cpb-radiant-cushion-natural-case"
+    ],
+    "note": "補充蕊已附粉撲；首次購買需另購此款專用外盒。替換粉撲屬日後選購，不加入首次購買必備合計。",
+    "sources": [
+      "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/G12501.html",
+      "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254110034.html"
+    ]
+  },
+  "cpb-radiant-powder-foundation-ii-refill": {
+    "requiredIds": [
+      "cpb-radiant-powder-ii-case"
+    ],
+    "toolChoiceIds": [
+      "cpb-radiant-powder-ii-sponge",
+      "cpb-powder-foundation-brush"
+    ],
+    "note": "補充蕊不含專用粉盒與上妝工具。粉盒另購；海綿與粉底刷為可替代的選擇，已有適用工具時可省略。",
+    "sources": [
+      "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/H31801.html",
+      "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254200131.html",
+      "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254200148.html",
+      "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254200155.html"
+    ]
+  },
+  "cpb-brightening-powder-foundation-refill": {
+    "requiredIds": [
+      "cpb-brightening-powder-case"
+    ],
+    "toolChoiceIds": [
+      "cpb-brightening-powder-sponge",
+      "cpb-powder-foundation-brush"
+    ],
+    "note": "補充蕊不含專用粉盒與上妝工具。粉盒另購；海綿與粉底刷為可替代的選擇，已有適用工具時可省略。",
+    "sources": [
+      "https://www.cledepeau-beaute.com/jp/products/makeup/face/foundations/155301.html",
+      "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/cases/4514254181966.html",
+      "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254181973.html",
+      "https://www.cledepeau-beaute.com/jp/products/makeup/accessories/brushespuffs/4514254200155.html"
+    ]
   }
 };
 function createCatalogMetadata(products,groups=IPC_SERIES_GROUPS){
@@ -1180,21 +1382,30 @@ function createCatalogMetadata(products,groups=IPC_SERIES_GROUPS){
  if(byId.size!==products.length)throw Error('Duplicate catalog ID');
  const dateOK=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&Number.isFinite(Date.parse(s))&&new Date(s+'T00:00:00Z').toISOString().slice(0,10)===s;
  const measure=s=>{const m=String(s??'').match(/^([0-9]+(?:\.[0-9]+)?)\s*(mL|g)$/i);return m&&Number(m[1])>0?{amount:Number(m[1]),unit:m[2].toLowerCase()==='ml'?'mL':'g'}:null};
- for(const g of groups){if(!g.id||families.has(g.id)||!Array.isArray(g.productIds)||g.productIds.length<2||g.review!=='provisional')throw Error('Invalid family '+g.id);const ps=g.productIds.map(id=>byId.get(id));if(ps.some(x=>!x)||new Set(ps.map(x=>x.brand)).size!==1)throw Error('Family product mismatch '+g.id);for(const id of g.productIds){if(membership.has(id))throw Error('Duplicate family membership '+id);membership.set(id,g.id)}families.set(g.id,{...g,brand:ps[0].brand})}
+ for(const g of groups){if(!g.id||families.has(g.id)||!Array.isArray(g.productIds)||g.productIds.length<2||!['provisional','verified'].includes(g.review)||(g.review==='verified'&&(!dateOK(g.verified)||!Array.isArray(g.sources)||!g.sources.length||g.sources.some(source=>!/^https:\/\//.test(source)))))throw Error('Invalid family '+g.id);const ps=g.productIds.map(id=>byId.get(id));if(ps.some(x=>!x)||new Set(ps.map(x=>x.brand)).size!==1)throw Error('Family product mismatch '+g.id);for(const id of g.productIds){if(membership.has(id))throw Error('Duplicate family membership '+id);membership.set(id,g.id)}families.set(g.id,{...g,brand:ps[0].brand})}
  for(const p of products){
    if(!membership.has(p.id)){const id='single-'+p.id;if(families.has(id))throw Error('Family ID collision');membership.set(p.id,id);families.set(id,{id,productIds:[p.id],brand:p.brand,basis:'ungrouped',review:'unassessed'})}
    const slots=p.shades.length?p.shades:[null];
-   for(const s of slots){const key=p.id+'::'+(s?.code||'');if(variants.has(key))throw Error('Duplicate variant '+key);variants.set(key,{key,productId:p.id,seriesId:membership.get(p.id),shadeCode:s?.code??null,shadeName:s?.name??null,jan:s?s.jan??null:p.jan??null,janSource:s?.jan?(s.janSource||s.url||null):p.jan?(p.janSource||p.url):null,limited:s?.limited===true||p.limited===true})}
+   for(const s of slots){const key=p.id+'::'+(s?.code||'');if(variants.has(key))throw Error('Duplicate variant '+key);variants.set(key,{key,productId:p.id,seriesId:membership.get(p.id),shadeCode:s?.code??null,shadeName:s?.name??null,quantity:s?.netQuantity&&s?.netUnit?{amount:s.netQuantity,unit:s.netUnit}:p.netQuantity&&p.netUnit?{amount:p.netQuantity,unit:p.netUnit}:measure(s?.volume||p.volume),quantityLabel:s?.volume||p.volume||null,quantitySource:s?.volumeSource||p.volumeSource||null,quantityCheckedAt:s?.volumeVerified||p.volumeVerified||null,jan:s?s.jan??null:p.jan??null,janSource:s?.jan?(s.janSource||s.url||null):p.jan?(p.janSource||p.url):null,limited:s?.limited===true||p.limited===true})}
    const flags=[];
    if(!dateOK(p.priceVerified))flags.push('price-date-unconfirmed');
    if(!p.priceType)flags.push('price-type-unspecified');
    if(!dateOK(p.imageVerified))flags.push('image-date-unrecorded');
    if(!slots.every(s=>s?!!s.jan:!!p.jan))flags.push('jan-incomplete');
-   if(!measure(p.volume))flags.push('simple-quantity-unavailable');
+   const quantity=Number.isFinite(p.netQuantity)&&p.netQuantity>0&&['mL','g'].includes(p.netUnit)?{amount:p.netQuantity,unit:p.netUnit}:measure(p.volume);
+   if(!quantity&&p.category!=='彩妝工具')flags.push(p.volume?'compound-or-nonmass-quantity':'quantity-unavailable');
    if(!p.lifecycleVerified)flags.push('lifecycle-unverified');
-   records.set(p.id,{id:p.id,seriesId:membership.get(p.id),quantity:measure(p.volume),quantityLabel:p.volume||null,package:p.package||null,price:{amount:p.price,currency:'JPY',tax:'inclusive-reference',type:p.priceType||'legacy-unspecified',source:p.priceSource||p.url,checkedAt:dateOK(p.priceVerified)?p.priceVerified:null},evidence:{productSource:p.url,legacyRecordDate:dateOK(p.verified)?p.verified:null,imageRecordDate:dateOK(p.imageVerified)?p.imageVerified:null},lifecycle:{state:p.limited===true?'limited-marked':'unknown',checkedAt:null},flags})
+   records.set(p.id,{id:p.id,seriesId:membership.get(p.id),quantity,quantityLabel:p.volume||null,package:p.package||null,price:{amount:p.price,currency:'JPY',tax:'inclusive-reference',type:p.priceType||'legacy-unspecified',source:p.priceSource||p.url,checkedAt:dateOK(p.priceVerified)?p.priceVerified:null},evidence:{productSource:p.url,legacyRecordDate:dateOK(p.verified)?p.verified:null,imageRecordDate:dateOK(p.imageVerified)?p.imageVerified:null,nameSource:p.nameSource||null,nameStatus:p.nameTranslationStatus||'unrecorded'},lifecycle:{state:p.officialShopStatus==='unavailable'?'official-shop-unavailable':p.lifecycleState||p.lifecycleStatus|| (p.limited===true?'limited-marked':'unknown'),checkedAt:dateOK(p.lifecycleVerified)?p.lifecycleVerified:null},flags})
  }
- function cards(items){const out=new Map();for(const p of items){const id=membership.get(p.id);if(!id)continue;if(!out.has(id))out.set(id,{id,p,displayName:families.get(id).displayName||p.name,members:[]});out.get(id).members.push(p)}return [...out.values()]}
+ function cards(items){
+  const out=new Map();
+  for(const p of items){const id=membership.get(p.id);if(!id)continue;if(!out.has(id))out.set(id,{id,members:[]});out.get(id).members.push(p)}
+  return [...out.values()].map(card=>{
+   const family=families.get(card.id),order=new Map(family.productIds.map((id,index)=>[id,index]));
+   card.members.sort((a,b)=>order.get(a.id)-order.get(b.id));
+   return {...card,p:card.members[0],displayName:family.displayName||card.members[0].name};
+  });
+ }
  const stats={products:products.length,series:families.size,groupedFamilies:groups.length,variants:variants.size,jan:[...variants.values()].filter(v=>v.jan).length,imageDates:[...records.values()].filter(r=>r.evidence.imageRecordDate).length,priceDates:[...records.values()].filter(r=>r.price.checkedAt).length};
  return {stats,cards,record:id=>records.get(id),family:id=>families.get(membership.get(id)),related:id=>(families.get(membership.get(id))?.productIds||[]).filter(x=>x!==id).map(x=>byId.get(x)),variant:key=>variants.get(key),report:()=>({schema:1,stats,series:[...families.values()],products:[...records.values()],variants:[...variants.values()]})};
 }

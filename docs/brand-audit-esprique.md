@@ -90,3 +90,26 @@ Both official unfiltered pages rechecked 2026-12-06, 24 + 21 = 45 listings. Mach
 - esprique-liquid-foundation-sponge: リキッドファンデーション用 スポンジ; ¥440; no volume stated; https://maison.kose.co.jp/site/esprique/g/gMLLY/; https://maison.kose.co.jp/img/goods/L/MLLY_main_x.png; no coded shade.
 - esprique-foundation-brush: ファンデーションブラシ; ¥1320; no volume stated; https://maison.kose.co.jp/site/esprique/g/gMLAB/; https://maison.kose.co.jp/img/goods/L/MLAB_main.png; no coded shade.
 - esprique-multi-use-makeup-sponge: メイクアップスポンジ （マルチユース）; ¥660; no volume stated; https://maison.kose.co.jp/site/esprique/g/gMLKZ/; https://maison.kose.co.jp/img/goods/L/MLKZ_main.png; no coded shade.
+
+## v2.10.0 — 2026-12-08 focused shade-photo repairs
+
+Resolved 21 previously unverified shade-level product-photo mappings from the historical sections above. The earlier observations remain as dated history; the entries below supersede their specific missing-photo statements. This is a focused repair, not a new claim that every historical ESPRIQUE image gap or product field has been resolved.
+
+| Product | Newly verified shade photos | Count |
+| --- | --- | ---: |
+| Aquary Skinwear, natural refill | 01, 02, C20 | 3 |
+| Chiffon Matte Rouge | BE310, RD410, RD411, RO610, PK811, PK812 | 6 |
+| Vinyl Glow Rouge | SP002, OR200, RO601 | 3 |
+| Prime Tint Rouge | RD451, RD452, RO650, PK851, PK852, PK856 | 6 |
+| Lip Treatment Liquid | 002 | 1 |
+| Rich Fondue Rouge | RD464 | 1 |
+| Purely Veil Cheek | RO-7c | 1 |
+| **Total** | | **21** |
+
+The official product-page gallery script declares the variation request. Each mapping was obtained from that official variation response, matched to an explicit goods SKU and exact shade label, and confirmed on the selected-SKU page. The response's `src_l` value was retained rather than guessed from a filename convention. In particular, [Aquary 01](https://maison.kose.co.jp/site/esprique/g/gMLYE001/) and [Aquary 02](https://maison.kose.co.jp/site/esprique/g/gMLYE002/) use `/img/goods/1/MLYE001_main.png` and `/img/goods/1/MLYE002_main.png`; substituting `/img/goods/L/` would not preserve the observed official mapping.
+
+All 21 original images returned HTTP 200 with PNG content, decoded to 1200 × 1200, and were visually inspected for actual product or packaging content. The machine-readable review retains selected-page evidence, official API items, exact URLs, image hashes, dimensions, and the permitted field patches: [esprique-photo-review-v2.10.json](esprique-photo-review-v2.10.json).
+
+The repair adds `productPhoto`, the exact shade `url`, `productPhotoVerified`, and `productPhotoSource`. Existing swatch `image` and `imageType`, names, shade codes, JANs, prices, and availability claims remain independent. A photo showing a compact is not evidence that the refill includes the case. The review artifact records that its research process did not directly edit `products.js`; the approved patches are applied separately during release integration.
+
+The 21-photo source review is complete. The full v2.10 CI, Chromium/WebKit acceptance, and deployment verification remain pending at the time of this documentation; those release results must be recorded separately. Other earlier image exceptions, including selected brow and liquid-liner images, are not covered by this repair. The 45-entry, two-page brand-directory reconciliation remains the dated v2.6.6 snapshot above, not a newly repeated 2026-12-08 full-brand count.

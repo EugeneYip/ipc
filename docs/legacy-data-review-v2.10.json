@@ -1,0 +1,4204 @@
+{
+  "schema": 1,
+  "review": "IPC early non-CANMAKE catalog source review",
+  "version": "2.10",
+  "date": "2026-12-08",
+  "checked": true,
+  "scope": {
+    "productCount": 61,
+    "brandCounts": {
+      "CEZANNE": 17,
+      "肌研": 12,
+      "Melano CC": 6,
+      "ANESSA": 3,
+      "excel": 3,
+      "Curél": 9,
+      "DECORTÉ": 4,
+      "KATE": 1,
+      "Heroine Make": 4,
+      "OPERA": 1,
+      "IPSA": 1
+    },
+    "seriesCount": 8,
+    "sourceFile": "products.js",
+    "scopeDefinition": "原有 61 筆非 CANMAKE 早期資料；本文件提出經查證欄位更新，不直接覆寫原始資料檔。"
+  },
+  "methodology": [
+    "逐筆閱讀既有官方商品網址，核對日文身分、含稅價格與來源類型、容量及主圖關聯。直接抓取成功 43 頁，18 頁 ROHTO 官方商店直接回應 403，改由網頁檢索服務閱讀同一官方頁正文。",
+    "priceVerified 代表查核官方參考價格的日期；不代表即時門市庫存、促銷或結帳報價。Curél 的動態空價格欄不當成價格證據，另列實際使用的官方文章或可核實之官方索引內容。",
+    "12 筆原缺圖片日期的主圖均先確認現行官方商品頁關聯，再下載解碼及目視產品包裝；既有其他圖片日期保留，不以 HTTP 200 或單純圖片可達覆蓋。",
+    "容量僅在官方明列時補來源與日期；工具與無明列容量之化妝品分開記錄，未推測數值。",
+    "新增 JAN 僅來自官方明列的 JAN 表或成分變更通知，未由網址、圖片檔名或商品編號推算。",
+    "8 組系列關係以官方包裝選項、容量交叉連結或 JAN 表查核；確認關係不等於宣稱品牌或系列包裝全部收齊。"
+  ],
+  "summary": {
+    "reviewedProducts": 61,
+    "priceDatePatches": 61,
+    "imageDatePatches": 12,
+    "volumeDatePatches": 53,
+    "productJanPatches": 11,
+    "shadeJanPatches": 5,
+    "verifiedSeries": 8,
+    "priceAmountsChanged": 0,
+    "urlAndImageCorrections": [
+      "ipsa-time-r-aqua-e-200"
+    ],
+    "priceEvidenceWithIndexedLimitation": [
+      "curel-lotion-ii",
+      "curel-aging-lotion"
+    ],
+    "capacityNotApplicable": [
+      "excel-spring-power-curler"
+    ],
+    "capacityNotConfirmed": [
+      "cezanne-cheek-blush",
+      "cezanne-watery-tint-lip",
+      "cezanne-super-slim-eyebrow",
+      "cezanne-beige-tone-eye-shadow",
+      "cezanne-pearl-glow-highlight-n",
+      "excel-skinny-rich-shadow-n",
+      "opera-lip-tint-n"
+    ]
+  },
+  "applicationNotes": [
+    "products 各筆 patch 可依 id 合併；未列出的欄位保持原值。shadePatches 必須按 code 合併到既有色號，不可當成完整色號清單覆寫。",
+    "series 各筆 patch 可依 id 合併至 IPC_SERIES_GROUPS；productIds 保留既有成員，不新增未收錄容量。",
+    "IPSA 例外同時修改連結、主圖與舊警示備註；已有 200 mL 商品編號及官方容量選項證據，無須保留已排除的網址矛盾警示。",
+    "本次未做台灣官譯名稱對照、全色號完整性、店內即時庫存或全圖片逐張審核；文件未為這些項目標示完成。"
+  ],
+  "products": [
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "cezanne-cheek-blush",
+      "brand": "CEZANNE",
+      "url": "https://www.cezanne.co.jp/lineup/4939553042877/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "verified-current-official-main-image",
+        "volume": "not-stated-in-reviewed-sources"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.cezanne.co.jp/lineup/4939553042877/",
+          "method": "official-page-content",
+          "observedJapaneseName": "チークブラッシュ",
+          "pageTitle": "チークブラッシュ | CEZANNE/セザンヌ化粧品",
+          "htmlSha256": "68325eca9d72e703ce33d2cbbb79d847a62b14b80c9c660b2efb5f35e8a94399"
+        },
+        {
+          "field": "price",
+          "url": "https://www.cezanne.co.jp/lineup/4939553042877/",
+          "method": "brand-tax-inclusive-reference-price",
+          "observed": {
+            "amount": 550,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "brand"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "68325eca9d72e703ce33d2cbbb79d847a62b14b80c9c660b2efb5f35e8a94399"
+        },
+        {
+          "field": "main-image",
+          "url": "https://www.cezanne.co.jp/lineup/4939553042877/",
+          "imageUrl": "https://www.cezanne.co.jp/uploads/lineup/4939553042877/img1_01.png",
+          "method": "current-official-product-page-association-plus-decoded-image-and-visual-review",
+          "decodedDimensions": [
+            920,
+            920
+          ],
+          "observed": "包裝及產品類型與對應官方商品頁一致。",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "shade-jan",
+          "url": "https://www.cezanne.co.jp/lineup/4939553042877/",
+          "method": "explicit-brand-ingredient-change-notice",
+          "observed": [
+            {
+              "code": "01",
+              "jan": "4939553042877"
+            },
+            {
+              "code": "02",
+              "jan": "4939553042884"
+            },
+            {
+              "code": "03",
+              "jan": "4939553043058"
+            },
+            {
+              "code": "04",
+              "jan": "4939553043065"
+            },
+            {
+              "code": "05",
+              "jan": "4939553043072"
+            }
+          ],
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.cezanne.co.jp/lineup/4939553042877/",
+        "priceVerified": "2026-12-08",
+        "priceType": "brand",
+        "imageVerified": "2026-12-08",
+        "imageSource": "https://www.cezanne.co.jp/lineup/4939553042877/"
+      },
+      "unresolved": [
+        {
+          "field": "volume",
+          "reason": "已閱讀的品牌或官方商店頁未明列內容量；不採用推測或未驗證的第三方容量。"
+        },
+        {
+          "field": "shade-06-jan",
+          "reason": "同頁成分變更通知僅明列 01 至 05 的 JAN；06 未由該通知證實，保持空白。"
+        }
+      ],
+      "notes": [],
+      "shadePatches": [
+        {
+          "code": "01",
+          "patch": {
+            "jan": "4939553042877",
+            "janSource": "https://www.cezanne.co.jp/lineup/4939553042877/",
+            "janVerified": "2026-12-08"
+          }
+        },
+        {
+          "code": "02",
+          "patch": {
+            "jan": "4939553042884",
+            "janSource": "https://www.cezanne.co.jp/lineup/4939553042877/",
+            "janVerified": "2026-12-08"
+          }
+        },
+        {
+          "code": "03",
+          "patch": {
+            "jan": "4939553043058",
+            "janSource": "https://www.cezanne.co.jp/lineup/4939553042877/",
+            "janVerified": "2026-12-08"
+          }
+        },
+        {
+          "code": "04",
+          "patch": {
+            "jan": "4939553043065",
+            "janSource": "https://www.cezanne.co.jp/lineup/4939553042877/",
+            "janVerified": "2026-12-08"
+          }
+        },
+        {
+          "code": "05",
+          "patch": {
+            "jan": "4939553043072",
+            "janSource": "https://www.cezanne.co.jp/lineup/4939553042877/",
+            "janVerified": "2026-12-08"
+          }
+        }
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "cezanne-watery-tint-lip",
+      "brand": "CEZANNE",
+      "url": "https://www.cezanne.co.jp/lineup/4939553042013/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "verified-current-official-main-image",
+        "volume": "not-stated-in-reviewed-sources"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.cezanne.co.jp/lineup/4939553042013/",
+          "method": "official-page-content",
+          "observedJapaneseName": "ウォータリーティントリップ",
+          "pageTitle": "ウォータリーティントリップ：LIPS | CEZANNE/セザンヌ化粧品",
+          "htmlSha256": "2a35b7b8a96003a121140ca70a061c7d47ac7a391c53287ddcebe79663609a05"
+        },
+        {
+          "field": "price",
+          "url": "https://www.cezanne.co.jp/lineup/4939553042013/",
+          "method": "brand-tax-inclusive-reference-price",
+          "observed": {
+            "amount": 660,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "brand"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "2a35b7b8a96003a121140ca70a061c7d47ac7a391c53287ddcebe79663609a05"
+        },
+        {
+          "field": "main-image",
+          "url": "https://www.cezanne.co.jp/lineup/4939553042013/",
+          "imageUrl": "https://www.cezanne.co.jp/uploads/lineup/4939553042013/img1_01.png",
+          "method": "current-official-product-page-association-plus-decoded-image-and-visual-review",
+          "decodedDimensions": [
+            920,
+            920
+          ],
+          "observed": "包裝及產品類型與對應官方商品頁一致。",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.cezanne.co.jp/lineup/4939553042013/",
+        "priceVerified": "2026-12-08",
+        "priceType": "brand",
+        "imageVerified": "2026-12-08",
+        "imageSource": "https://www.cezanne.co.jp/lineup/4939553042013/"
+      },
+      "unresolved": [
+        {
+          "field": "volume",
+          "reason": "已閱讀的品牌或官方商店頁未明列內容量；不採用推測或未驗證的第三方容量。"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "cezanne-natural-lotion",
+      "brand": "CEZANNE",
+      "url": "https://www.cezanne.co.jp/lineup/4939553042587/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "verified-current-official-main-image",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.cezanne.co.jp/lineup/4939553042587/",
+          "method": "official-page-content",
+          "observedJapaneseName": "ナチュラルローション",
+          "pageTitle": "ナチュラルローション | CEZANNE/セザンヌ化粧品",
+          "htmlSha256": "ccd65162130d003ada0d2cd86bac3278134bddca32791ba89bcd924310b785fc"
+        },
+        {
+          "field": "price",
+          "url": "https://www.cezanne.co.jp/lineup/4939553042587/",
+          "method": "brand-tax-inclusive-reference-price",
+          "observed": {
+            "amount": 715,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "brand"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "ccd65162130d003ada0d2cd86bac3278134bddca32791ba89bcd924310b785fc"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.cezanne.co.jp/lineup/4939553042587/",
+          "observed": "360 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image",
+          "url": "https://www.cezanne.co.jp/lineup/4939553042587/",
+          "imageUrl": "https://www.cezanne.co.jp/uploads/lineup/4939553042587/img1.png",
+          "method": "current-official-product-page-association-plus-decoded-image-and-visual-review",
+          "decodedDimensions": [
+            920,
+            920
+          ],
+          "observed": "包裝及產品類型與對應官方商品頁一致。",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.cezanne.co.jp/lineup/4939553042587/",
+        "priceVerified": "2026-12-08",
+        "priceType": "brand",
+        "volumeSource": "https://www.cezanne.co.jp/lineup/4939553042587/",
+        "volumeVerified": "2026-12-08",
+        "imageVerified": "2026-12-08",
+        "imageSource": "https://www.cezanne.co.jp/lineup/4939553042587/"
+      },
+      "unresolved": [],
+      "notes": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "cezanne-super-slim-eyebrow",
+      "brand": "CEZANNE",
+      "url": "https://www.cezanne.co.jp/lineup/4939553040903/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "verified-current-official-main-image",
+        "volume": "not-stated-in-reviewed-sources"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.cezanne.co.jp/lineup/4939553040903/",
+          "method": "official-page-content",
+          "observedJapaneseName": "超細芯アイブロウ",
+          "pageTitle": "超細芯アイブロウ：EYES | CEZANNE/セザンヌ化粧品",
+          "htmlSha256": "e8dcdbef55c1d2edffebfe684de4a49d95e94b6df909b2918a6b492db1838069"
+        },
+        {
+          "field": "price",
+          "url": "https://www.cezanne.co.jp/lineup/4939553040903/",
+          "method": "brand-tax-inclusive-reference-price",
+          "observed": {
+            "amount": 550,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "brand"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "e8dcdbef55c1d2edffebfe684de4a49d95e94b6df909b2918a6b492db1838069"
+        },
+        {
+          "field": "main-image",
+          "url": "https://www.cezanne.co.jp/lineup/4939553040903/",
+          "imageUrl": "https://www.cezanne.co.jp/uploads/lineup/4939553040903/img1_01.png",
+          "method": "current-official-product-page-association-plus-decoded-image-and-visual-review",
+          "decodedDimensions": [
+            920,
+            920
+          ],
+          "observed": "包裝及產品類型與對應官方商品頁一致。",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.cezanne.co.jp/lineup/4939553040903/",
+        "priceVerified": "2026-12-08",
+        "priceType": "brand",
+        "imageVerified": "2026-12-08",
+        "imageSource": "https://www.cezanne.co.jp/lineup/4939553040903/"
+      },
+      "unresolved": [
+        {
+          "field": "volume",
+          "reason": "已閱讀的品牌或官方商店頁未明列內容量；不採用推測或未驗證的第三方容量。"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "cezanne-beige-tone-eye-shadow",
+      "brand": "CEZANNE",
+      "url": "https://www.cezanne.co.jp/lineup/4939553042334/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "verified-current-official-main-image",
+        "volume": "not-stated-in-reviewed-sources"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.cezanne.co.jp/lineup/4939553042334/",
+          "method": "official-page-content",
+          "observedJapaneseName": "ベージュトーンアイシャドウ",
+          "pageTitle": "ベージュトーンアイシャドウ：EYES｜CEZANNE/セザンヌ化粧品",
+          "htmlSha256": "23b83737f92a7621ecfe4e421025b2433a4e9ac2eb49603c4031e744eb282b38"
+        },
+        {
+          "field": "price",
+          "url": "https://www.cezanne.co.jp/lineup/4939553042334/",
+          "method": "brand-tax-inclusive-reference-price",
+          "observed": {
+            "amount": 748,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "brand"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "23b83737f92a7621ecfe4e421025b2433a4e9ac2eb49603c4031e744eb282b38"
+        },
+        {
+          "field": "main-image",
+          "url": "https://www.cezanne.co.jp/lineup/4939553042334/",
+          "imageUrl": "https://www.cezanne.co.jp/uploads/lineup/4939553042334/img1_01.png",
+          "method": "current-official-product-page-association-plus-decoded-image-and-visual-review",
+          "decodedDimensions": [
+            1840,
+            1840
+          ],
+          "observed": "包裝及產品類型與對應官方商品頁一致。",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.cezanne.co.jp/lineup/4939553042334/",
+        "priceVerified": "2026-12-08",
+        "priceType": "brand",
+        "imageVerified": "2026-12-08",
+        "imageSource": "https://www.cezanne.co.jp/lineup/4939553042334/"
+      },
+      "unresolved": [
+        {
+          "field": "volume",
+          "reason": "已閱讀的品牌或官方商店頁未明列內容量；不採用推測或未驗證的第三方容量。"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "cezanne-pearl-glow-highlight-n",
+      "brand": "CEZANNE",
+      "url": "https://www.cezanne.co.jp/lineup/4939553530817/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "verified-current-official-main-image",
+        "volume": "not-stated-in-reviewed-sources"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.cezanne.co.jp/lineup/4939553530817/",
+          "method": "official-page-content",
+          "observedJapaneseName": "パールグロウハイライトN",
+          "pageTitle": "パールグロウハイライトN | CEZANNE/セザンヌ化粧品",
+          "htmlSha256": "272e7c0d1d7475612e8dcb61312bb67404963a3e4666db52cf644c5798e7bd55"
+        },
+        {
+          "field": "price",
+          "url": "https://www.cezanne.co.jp/lineup/4939553530817/",
+          "method": "brand-tax-inclusive-reference-price",
+          "observed": {
+            "amount": 748,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "brand"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "272e7c0d1d7475612e8dcb61312bb67404963a3e4666db52cf644c5798e7bd55"
+        },
+        {
+          "field": "main-image",
+          "url": "https://www.cezanne.co.jp/lineup/4939553530817/",
+          "imageUrl": "https://www.cezanne.co.jp/uploads/lineup/4939553530817/img1_01.png",
+          "method": "current-official-product-page-association-plus-decoded-image-and-visual-review",
+          "decodedDimensions": [
+            920,
+            920
+          ],
+          "observed": "包裝及產品類型與對應官方商品頁一致。",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.cezanne.co.jp/lineup/4939553530817/",
+        "priceVerified": "2026-12-08",
+        "priceType": "brand",
+        "imageVerified": "2026-12-08",
+        "imageSource": "https://www.cezanne.co.jp/lineup/4939553530817/"
+      },
+      "unresolved": [
+        {
+          "field": "volume",
+          "reason": "已閱讀的品牌或官方商店頁未明列內容量；不採用推測或未驗證的第三方容量。"
+        }
+      ],
+      "notes": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "cezanne-moist-cleansing-balm",
+      "brand": "CEZANNE",
+      "url": "https://www.cezanne.co.jp/lineup/4939553043416/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.cezanne.co.jp/lineup/4939553043416/",
+          "method": "official-page-content",
+          "observedJapaneseName": "うるオフクレンジングバーム",
+          "pageTitle": "うるオフクレンジングバーム | CEZANNE/セザンヌ化粧品",
+          "htmlSha256": "2ee93666ff4797f0329bee9174aa6682b35b543344539f9ac53626942d1d05eb"
+        },
+        {
+          "field": "price",
+          "url": "https://www.cezanne.co.jp/lineup/4939553043416/",
+          "method": "brand-tax-inclusive-reference-price",
+          "observed": {
+            "amount": 1089,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "brand"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "2ee93666ff4797f0329bee9174aa6682b35b543344539f9ac53626942d1d05eb"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.cezanne.co.jp/lineup/4939553043416/",
+          "observed": "90 g",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image-association",
+          "url": "https://www.cezanne.co.jp/lineup/4939553043416/",
+          "imageUrl": "https://www.cezanne.co.jp/uploads/lineup/4939553043416/img1_01.png",
+          "method": "current-official-product-page-image-element",
+          "observed": "現行官方商品頁仍引用既有主圖；本次未重新目視全部既有圖片，因此保留原圖片日期。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.cezanne.co.jp/lineup/4939553043416/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.cezanne.co.jp/lineup/4939553043416/",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "cezanne-make-fix-mist",
+      "brand": "CEZANNE",
+      "url": "https://www.cezanne.co.jp/lineup/4939553042044/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.cezanne.co.jp/lineup/4939553042044/",
+          "method": "official-page-content",
+          "observedJapaneseName": "メイクフィックスミスト",
+          "pageTitle": "メイクフィックスミスト：SKIN CARE | CEZANNE/セザンヌ化粧品",
+          "htmlSha256": "e7729548579aec88fa909fd3842ab971b8505666bafbf3d9796e30726ce2fca0"
+        },
+        {
+          "field": "price",
+          "url": "https://www.cezanne.co.jp/lineup/4939553042044/",
+          "method": "brand-tax-inclusive-reference-price",
+          "observed": {
+            "amount": 638,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "brand"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "e7729548579aec88fa909fd3842ab971b8505666bafbf3d9796e30726ce2fca0"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.cezanne.co.jp/lineup/4939553042044/",
+          "observed": "48 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image-association",
+          "url": "https://www.cezanne.co.jp/lineup/4939553042044/",
+          "imageUrl": "https://www.cezanne.co.jp/uploads/lineup/4939553042044/img1.png",
+          "method": "current-official-product-page-image-element",
+          "observed": "現行官方商品頁仍引用既有主圖；本次未重新目視全部既有圖片，因此保留原圖片日期。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.cezanne.co.jp/lineup/4939553042044/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.cezanne.co.jp/lineup/4939553042044/",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "cezanne-natural-balancing-cream",
+      "brand": "CEZANNE",
+      "url": "https://www.cezanne.co.jp/lineup/4939553043171/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.cezanne.co.jp/lineup/4939553043171/",
+          "method": "official-page-content",
+          "observedJapaneseName": "ナチュラルバランシングクリーム",
+          "pageTitle": "ナチュラルバランシングクリーム | CEZANNE/セザンヌ化粧品",
+          "htmlSha256": "ac905f28b5323461cf22d1b324a8965801c3525486fd97ccc0ffffc57f34f26c"
+        },
+        {
+          "field": "price",
+          "url": "https://www.cezanne.co.jp/lineup/4939553043171/",
+          "method": "brand-tax-inclusive-reference-price",
+          "observed": {
+            "amount": 715,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "brand"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "ac905f28b5323461cf22d1b324a8965801c3525486fd97ccc0ffffc57f34f26c"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.cezanne.co.jp/lineup/4939553043171/",
+          "observed": "70 g",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image-association",
+          "url": "https://www.cezanne.co.jp/lineup/4939553043171/",
+          "imageUrl": "https://www.cezanne.co.jp/uploads/lineup/4939553043171/img1_01.png",
+          "method": "current-official-product-page-image-element",
+          "observed": "現行官方商品頁仍引用既有主圖；本次未重新目視全部既有圖片，因此保留原圖片日期。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.cezanne.co.jp/lineup/4939553043171/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.cezanne.co.jp/lineup/4939553043171/",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "cezanne-skin-conditioner",
+      "brand": "CEZANNE",
+      "url": "https://www.cezanne.co.jp/lineup/4939553013501/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.cezanne.co.jp/lineup/4939553013501/",
+          "method": "official-page-content",
+          "observedJapaneseName": "スキンコンディショナー",
+          "pageTitle": "スキンコンディショナー：SKIN CARE | CEZANNE/セザンヌ化粧品",
+          "htmlSha256": "5d51516366086454850b5ef04b8e178665151f092e370ef294c21ed9ae85278a"
+        },
+        {
+          "field": "price",
+          "url": "https://www.cezanne.co.jp/lineup/4939553013501/",
+          "method": "brand-tax-inclusive-reference-price",
+          "observed": {
+            "amount": 715,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "brand"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "5d51516366086454850b5ef04b8e178665151f092e370ef294c21ed9ae85278a"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.cezanne.co.jp/lineup/4939553013501/",
+          "observed": "500 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image-association",
+          "url": "https://www.cezanne.co.jp/lineup/4939553013501/",
+          "imageUrl": "https://www.cezanne.co.jp/uploads/lineup/4939553013501/img1.png",
+          "method": "current-official-product-page-image-element",
+          "observed": "現行官方商品頁仍引用既有主圖；本次未重新目視全部既有圖片，因此保留原圖片日期。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.cezanne.co.jp/lineup/4939553013501/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.cezanne.co.jp/lineup/4939553013501/",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "cezanne-skin-conditioner-high-moist",
+      "brand": "CEZANNE",
+      "url": "https://www.cezanne.co.jp/lineup/4939553040019/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.cezanne.co.jp/lineup/4939553040019/",
+          "method": "official-page-content",
+          "observedJapaneseName": "スキンコンディショナー高保湿",
+          "pageTitle": "スキンコンディショナー高保湿：SKIN CARE | CEZANNE/セザンヌ化粧品",
+          "htmlSha256": "650c61ce102a7fb7eac8287bd793ab9ee3833e4525cecf7d599a583c59ea72d2"
+        },
+        {
+          "field": "price",
+          "url": "https://www.cezanne.co.jp/lineup/4939553040019/",
+          "method": "brand-tax-inclusive-reference-price",
+          "observed": {
+            "amount": 715,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "brand"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "650c61ce102a7fb7eac8287bd793ab9ee3833e4525cecf7d599a583c59ea72d2"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.cezanne.co.jp/lineup/4939553040019/",
+          "observed": "500 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image-association",
+          "url": "https://www.cezanne.co.jp/lineup/4939553040019/",
+          "imageUrl": "https://www.cezanne.co.jp/uploads/lineup/4939553040019/img1.png",
+          "method": "current-official-product-page-image-element",
+          "observed": "現行官方商品頁仍引用既有主圖；本次未重新目視全部既有圖片，因此保留原圖片日期。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.cezanne.co.jp/lineup/4939553040019/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.cezanne.co.jp/lineup/4939553040019/",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "cezanne-deep-moisture-skin-conditioner",
+      "brand": "CEZANNE",
+      "url": "https://www.cezanne.co.jp/lineup/4939553041917/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.cezanne.co.jp/lineup/4939553041917/",
+          "method": "official-page-content",
+          "observedJapaneseName": "濃密スキンコンディショナー",
+          "pageTitle": "濃密スキンコンディショナー：SKIN CARE | CEZANNE/セザンヌ化粧品",
+          "htmlSha256": "32248aa7f18a268cd7302b7de2efe8a4e83189711a62df347e2d192ff2d51f49"
+        },
+        {
+          "field": "price",
+          "url": "https://www.cezanne.co.jp/lineup/4939553041917/",
+          "method": "brand-tax-inclusive-reference-price",
+          "observed": {
+            "amount": 638,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "brand"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "32248aa7f18a268cd7302b7de2efe8a4e83189711a62df347e2d192ff2d51f49"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.cezanne.co.jp/lineup/4939553041917/",
+          "observed": "410 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image-association",
+          "url": "https://www.cezanne.co.jp/lineup/4939553041917/",
+          "imageUrl": "https://www.cezanne.co.jp/uploads/lineup/4939553041917/img1.png",
+          "method": "current-official-product-page-image-element",
+          "observed": "現行官方商品頁仍引用既有主圖；本次未重新目視全部既有圖片，因此保留原圖片日期。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.cezanne.co.jp/lineup/4939553041917/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.cezanne.co.jp/lineup/4939553041917/",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "cezanne-deep-moisture-skin-conditioner-milk",
+      "brand": "CEZANNE",
+      "url": "https://www.cezanne.co.jp/lineup/4939553042198/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.cezanne.co.jp/lineup/4939553042198/",
+          "method": "official-page-content",
+          "observedJapaneseName": "濃密スキンコンディショナー ミルク",
+          "pageTitle": "濃密スキンコンディショナー ミルク：SKIN CARE | CEZANNE/セザンヌ化粧品",
+          "htmlSha256": "edafa0c03f7cc9f275347245f07472227abb54c42e948ebf465711f45d4eb9e6"
+        },
+        {
+          "field": "price",
+          "url": "https://www.cezanne.co.jp/lineup/4939553042198/",
+          "method": "brand-tax-inclusive-reference-price",
+          "observed": {
+            "amount": 638,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "brand"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "edafa0c03f7cc9f275347245f07472227abb54c42e948ebf465711f45d4eb9e6"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.cezanne.co.jp/lineup/4939553042198/",
+          "observed": "280 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image-association",
+          "url": "https://www.cezanne.co.jp/lineup/4939553042198/",
+          "imageUrl": "https://www.cezanne.co.jp/uploads/lineup/4939553042198/img1.png",
+          "method": "current-official-product-page-image-element",
+          "observed": "現行官方商品頁仍引用既有主圖；本次未重新目視全部既有圖片，因此保留原圖片日期。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.cezanne.co.jp/lineup/4939553042198/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.cezanne.co.jp/lineup/4939553042198/",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "cezanne-deep-moisture-hydro-mask",
+      "brand": "CEZANNE",
+      "url": "https://www.cezanne.co.jp/lineup/4939553530213/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.cezanne.co.jp/lineup/4939553530213/",
+          "method": "official-page-content",
+          "observedJapaneseName": "濃密ハイドロマスク",
+          "pageTitle": "濃密ハイドロマスク | CEZANNE/セザンヌ化粧品",
+          "htmlSha256": "3e659f56400e98473e748ab495661c49f3ec8aa11f970f944d1f5f130884d923"
+        },
+        {
+          "field": "price",
+          "url": "https://www.cezanne.co.jp/lineup/4939553530213/",
+          "method": "brand-tax-inclusive-reference-price",
+          "observed": {
+            "amount": 660,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "brand"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "3e659f56400e98473e748ab495661c49f3ec8aa11f970f944d1f5f130884d923"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.cezanne.co.jp/lineup/4939553530213/",
+          "observed": "7 片（130 mL）",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image-association",
+          "url": "https://www.cezanne.co.jp/lineup/4939553530213/",
+          "imageUrl": "https://www.cezanne.co.jp/uploads/lineup/4939553530213/img1_01.png",
+          "method": "current-official-product-page-image-element",
+          "observed": "現行官方商品頁仍引用既有主圖；本次未重新目視全部既有圖片，因此保留原圖片日期。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.cezanne.co.jp/lineup/4939553530213/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.cezanne.co.jp/lineup/4939553530213/",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "cezanne-natural-clear-mask",
+      "brand": "CEZANNE",
+      "url": "https://www.cezanne.co.jp/lineup/4939553530718/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.cezanne.co.jp/lineup/4939553530718/",
+          "method": "official-page-content",
+          "observedJapaneseName": "ナチュラルクリアマスク",
+          "pageTitle": "ナチュラルクリアマスク | CEZANNE/セザンヌ化粧品",
+          "htmlSha256": "a8163df1c8a963f4fcc8da3d5aa01bd68ebe7cdfe5eaaf3d765c7b573a6145f0"
+        },
+        {
+          "field": "price",
+          "url": "https://www.cezanne.co.jp/lineup/4939553530718/",
+          "method": "brand-tax-inclusive-reference-price",
+          "observed": {
+            "amount": 660,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "brand"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "a8163df1c8a963f4fcc8da3d5aa01bd68ebe7cdfe5eaaf3d765c7b573a6145f0"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.cezanne.co.jp/lineup/4939553530718/",
+          "observed": "7 片（130 mL）",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image-association",
+          "url": "https://www.cezanne.co.jp/lineup/4939553530718/",
+          "imageUrl": "https://www.cezanne.co.jp/uploads/lineup/4939553530718/img1_01.png",
+          "method": "current-official-product-page-image-element",
+          "observed": "現行官方商品頁仍引用既有主圖；本次未重新目視全部既有圖片，因此保留原圖片日期。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.cezanne.co.jp/lineup/4939553530718/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.cezanne.co.jp/lineup/4939553530718/",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "cezanne-brightening-clear-serum",
+      "brand": "CEZANNE",
+      "url": "https://www.cezanne.co.jp/lineup/4939553530183/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.cezanne.co.jp/lineup/4939553530183/",
+          "method": "official-page-content",
+          "observedJapaneseName": "薬用クリアセラム",
+          "pageTitle": "薬⽤クリアセラム 医薬部外品（販売名：セザンヌ 薬用美容液C） | CEZANNE/セザンヌ化粧品",
+          "htmlSha256": "036e28a139dfb21c57a3c6a1829fc453fc122a7bb2df16c9b81883cc2e7b3563"
+        },
+        {
+          "field": "price",
+          "url": "https://www.cezanne.co.jp/lineup/4939553530183/",
+          "method": "brand-tax-inclusive-reference-price",
+          "observed": {
+            "amount": 990,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "brand"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "036e28a139dfb21c57a3c6a1829fc453fc122a7bb2df16c9b81883cc2e7b3563"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.cezanne.co.jp/lineup/4939553530183/",
+          "observed": "30 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image-association",
+          "url": "https://www.cezanne.co.jp/lineup/4939553530183/",
+          "imageUrl": "https://www.cezanne.co.jp/uploads/lineup/4939553530183/img1_01.png",
+          "method": "current-official-product-page-image-element",
+          "observed": "現行官方商品頁仍引用既有主圖；本次未重新目視全部既有圖片，因此保留原圖片日期。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.cezanne.co.jp/lineup/4939553530183/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.cezanne.co.jp/lineup/4939553530183/",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "cezanne-wrinkle-white-eye-cream",
+      "brand": "CEZANNE",
+      "url": "https://www.cezanne.co.jp/lineup/4939553042570/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.cezanne.co.jp/lineup/4939553042570/",
+          "method": "official-page-content",
+          "observedJapaneseName": "リンクルホワイトアイクリーム",
+          "pageTitle": "リンクルホワイトアイクリーム 医薬部外品 | CEZANNE/セザンヌ化粧品",
+          "htmlSha256": "bc37a5445782bfb99de3d7ae179f73f9949dc202ea2765424baf91e69e4d9f27"
+        },
+        {
+          "field": "price",
+          "url": "https://www.cezanne.co.jp/lineup/4939553042570/",
+          "method": "brand-tax-inclusive-reference-price",
+          "observed": {
+            "amount": 990,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "brand"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "bc37a5445782bfb99de3d7ae179f73f9949dc202ea2765424baf91e69e4d9f27"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.cezanne.co.jp/lineup/4939553042570/",
+          "observed": "20 g",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image-association",
+          "url": "https://www.cezanne.co.jp/lineup/4939553042570/",
+          "imageUrl": "https://www.cezanne.co.jp/uploads/lineup/4939553042570/img1.png",
+          "method": "current-official-product-page-image-element",
+          "observed": "現行官方商品頁仍引用既有主圖；本次未重新目視全部既有圖片，因此保留原圖片日期。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.cezanne.co.jp/lineup/4939553042570/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.cezanne.co.jp/lineup/4939553042570/",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "hadalabo-173884",
+      "brand": "肌研",
+      "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun-premium-eyecream/173884.html",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun-premium-eyecream/173884.html",
+          "method": "rendered-official-page-via-web",
+          "observedJapaneseName": "肌ラボ 極潤プレミアム ヒアルロンアイクリーム",
+          "retrievalRef": "turn667976660view0"
+        },
+        {
+          "field": "price",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun-premium-eyecream/173884.html",
+          "method": "official-store-normal-tax-inclusive-price-via-web",
+          "observed": {
+            "amount": 1100,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "retrievalRef": "turn667976660view0",
+          "sourceSha256": "766ab1482aace79fea65281b20444f171eb9401db982d7dbed7cb9cb37d6fcdd"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun-premium-eyecream/173884.html",
+          "observed": "20 g",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun-premium-eyecream/173884.html",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun-premium-eyecream/173884.html",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": [
+        "官方商店直接請求回應 403；本次以網頁檢索服務取得並閱讀相同官方商品頁正文，核對通常購入價格與容量。",
+        "本次未重新目視既有主圖；保留原 imageVerified。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "hadalabo-167012",
+      "brand": "肌研",
+      "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun-premium/167012.html",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun-premium/167012.html",
+          "method": "rendered-official-page-via-web",
+          "observedJapaneseName": "肌ラボ 極潤プレミアム ヒアルロン液",
+          "retrievalRef": "turn667976660view1"
+        },
+        {
+          "field": "price",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun-premium/167012.html",
+          "method": "official-store-normal-tax-inclusive-price-via-web",
+          "observed": {
+            "amount": 1100,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "retrievalRef": "turn667976660view1",
+          "sourceSha256": "766ab1482aace79fea65281b20444f171eb9401db982d7dbed7cb9cb37d6fcdd"
+        },
+        {
+          "field": "volume",
+          "url": "https://jp.rohto.com/hadalabo/gokujun-premium-lotion/",
+          "observed": "170 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "jan-and-package",
+          "url": "https://jp.rohto.com/hadalabo/gokujun-premium-lotion/",
+          "observed": {
+            "jan": "4987241167012",
+            "package": "ボトル",
+            "volume": "170 mL"
+          },
+          "method": "explicit-manufacturer-JAN-table",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun-premium/167012.html",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://jp.rohto.com/hadalabo/gokujun-premium-lotion/",
+        "volumeVerified": "2026-12-08",
+        "jan": "4987241167012",
+        "janSource": "https://jp.rohto.com/hadalabo/gokujun-premium-lotion/",
+        "janVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": [
+        "官方商店直接請求回應 403；本次以網頁檢索服務取得並閱讀相同官方商品頁正文，核對通常購入價格與容量。",
+        "本次未重新目視既有主圖；保留原 imageVerified。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "hadalabo-167463",
+      "brand": "肌研",
+      "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun-premium/167463.html",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun-premium/167463.html",
+          "method": "rendered-official-page-via-web",
+          "observedJapaneseName": "肌ラボ 極潤プレミアム ヒアルロン液 つめかえ",
+          "retrievalRef": "turn667976660view2"
+        },
+        {
+          "field": "price",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun-premium/167463.html",
+          "method": "official-store-normal-tax-inclusive-price-via-web",
+          "observed": {
+            "amount": 979,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "retrievalRef": "turn667976660view2",
+          "sourceSha256": "766ab1482aace79fea65281b20444f171eb9401db982d7dbed7cb9cb37d6fcdd"
+        },
+        {
+          "field": "volume",
+          "url": "https://jp.rohto.com/hadalabo/gokujun-premium-lotion/",
+          "observed": "170 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "jan-and-package",
+          "url": "https://jp.rohto.com/hadalabo/gokujun-premium-lotion/",
+          "observed": {
+            "jan": "4987241167463",
+            "package": "つめかえ用",
+            "volume": "170 mL"
+          },
+          "method": "explicit-manufacturer-JAN-table",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun-premium/167463.html",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://jp.rohto.com/hadalabo/gokujun-premium-lotion/",
+        "volumeVerified": "2026-12-08",
+        "jan": "4987241167463",
+        "janSource": "https://jp.rohto.com/hadalabo/gokujun-premium-lotion/",
+        "janVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": [
+        "官方商店直接請求回應 403；本次以網頁檢索服務取得並閱讀相同官方商品頁正文，核對通常購入價格與容量。",
+        "本次未重新目視既有主圖；保留原 imageVerified。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "hadalabo-168446",
+      "brand": "肌研",
+      "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/shirojyun-premium/168446.html",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/shirojyun-premium/168446.html",
+          "method": "rendered-official-page-via-web",
+          "observedJapaneseName": "肌ラボ 白潤プレミアム 薬用浸透美白化粧水",
+          "retrievalRef": "turn667976660view3"
+        },
+        {
+          "field": "price",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/shirojyun-premium/168446.html",
+          "method": "official-store-normal-tax-inclusive-price-via-web",
+          "observed": {
+            "amount": 1100,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "retrievalRef": "turn667976660view3",
+          "sourceSha256": "766ab1482aace79fea65281b20444f171eb9401db982d7dbed7cb9cb37d6fcdd"
+        },
+        {
+          "field": "volume",
+          "url": "https://jp.rohto.com/hadalabo/shirojun-premium-lotion/",
+          "observed": "170 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "jan-and-package",
+          "url": "https://jp.rohto.com/hadalabo/shirojun-premium-lotion/",
+          "observed": {
+            "jan": "4987241168446",
+            "package": "ボトル",
+            "volume": "170 mL"
+          },
+          "method": "explicit-manufacturer-JAN-table",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/shirojyun-premium/168446.html",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://jp.rohto.com/hadalabo/shirojun-premium-lotion/",
+        "volumeVerified": "2026-12-08",
+        "jan": "4987241168446",
+        "janSource": "https://jp.rohto.com/hadalabo/shirojun-premium-lotion/",
+        "janVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": [
+        "官方商店直接請求回應 403；本次以網頁檢索服務取得並閱讀相同官方商品頁正文，核對通常購入價格與容量。",
+        "本次未重新目視既有主圖；保留原 imageVerified。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "hadalabo-168460",
+      "brand": "肌研",
+      "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/shirojyun-premium/168460.html",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/shirojyun-premium/168460.html",
+          "method": "rendered-official-page-via-web",
+          "observedJapaneseName": "肌ラボ 白潤プレミアム 薬用浸透美白化粧水 つめかえ",
+          "retrievalRef": "turn667976660view4"
+        },
+        {
+          "field": "price",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/shirojyun-premium/168460.html",
+          "method": "official-store-normal-tax-inclusive-price-via-web",
+          "observed": {
+            "amount": 979,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "retrievalRef": "turn667976660view4",
+          "sourceSha256": "766ab1482aace79fea65281b20444f171eb9401db982d7dbed7cb9cb37d6fcdd"
+        },
+        {
+          "field": "volume",
+          "url": "https://jp.rohto.com/hadalabo/shirojun-premium-lotion/",
+          "observed": "170 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "jan-and-package",
+          "url": "https://jp.rohto.com/hadalabo/shirojun-premium-lotion/",
+          "observed": {
+            "jan": "4987241168460",
+            "package": "つめかえ用",
+            "volume": "170 mL"
+          },
+          "method": "explicit-manufacturer-JAN-table",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/shirojyun-premium/168460.html",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://jp.rohto.com/hadalabo/shirojun-premium-lotion/",
+        "volumeVerified": "2026-12-08",
+        "jan": "4987241168460",
+        "janSource": "https://jp.rohto.com/hadalabo/shirojun-premium-lotion/",
+        "janVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": [
+        "官方商店直接請求回應 403；本次以網頁檢索服務取得並閱讀相同官方商品頁正文，核對通常購入價格與容量。",
+        "本次未重新目視既有主圖；保留原 imageVerified。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "hadalabo-168507",
+      "brand": "肌研",
+      "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/shirojyun-premium/168507.html",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/shirojyun-premium/168507.html",
+          "method": "rendered-official-page-via-web",
+          "observedJapaneseName": "肌ラボ 白潤プレミアム 薬用浸透美白乳液",
+          "retrievalRef": "turn667976660view5"
+        },
+        {
+          "field": "price",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/shirojyun-premium/168507.html",
+          "method": "official-store-normal-tax-inclusive-price-via-web",
+          "observed": {
+            "amount": 1100,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "retrievalRef": "turn667976660view5",
+          "sourceSha256": "766ab1482aace79fea65281b20444f171eb9401db982d7dbed7cb9cb37d6fcdd"
+        },
+        {
+          "field": "volume",
+          "url": "https://jp.rohto.com/hadalabo/shirojun-premium-milk/",
+          "observed": "140 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "jan-and-package",
+          "url": "https://jp.rohto.com/hadalabo/shirojun-premium-milk/",
+          "observed": {
+            "jan": "4987241168507",
+            "package": "ボトル",
+            "volume": "140 mL"
+          },
+          "method": "explicit-manufacturer-JAN-table",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/shirojyun-premium/168507.html",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://jp.rohto.com/hadalabo/shirojun-premium-milk/",
+        "volumeVerified": "2026-12-08",
+        "jan": "4987241168507",
+        "janSource": "https://jp.rohto.com/hadalabo/shirojun-premium-milk/",
+        "janVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": [
+        "官方商店直接請求回應 403；本次以網頁檢索服務取得並閱讀相同官方商品頁正文，核對通常購入價格與容量。",
+        "本次未重新目視既有主圖；保留原 imageVerified。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "hadalabo-168484",
+      "brand": "肌研",
+      "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/168484.html",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/168484.html",
+          "method": "rendered-official-page-via-web",
+          "observedJapaneseName": "肌ラボ 白潤プレミアム 薬用浸透美白乳液 つめかえ",
+          "retrievalRef": "turn626046428view0"
+        },
+        {
+          "field": "price",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/168484.html",
+          "method": "official-store-normal-tax-inclusive-price-via-web",
+          "observed": {
+            "amount": 979,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "retrievalRef": "turn626046428view0",
+          "sourceSha256": "04d4a832ea06f7985aba2f138f814da876d1a0a0ef098a0b73acf002875b349c"
+        },
+        {
+          "field": "volume",
+          "url": "https://jp.rohto.com/hadalabo/shirojun-premium-milk/",
+          "observed": "140 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "jan-and-package",
+          "url": "https://jp.rohto.com/hadalabo/shirojun-premium-milk/",
+          "observed": {
+            "jan": "4987241168484",
+            "package": "つめかえ用",
+            "volume": "140 mL"
+          },
+          "method": "explicit-manufacturer-JAN-table",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/168484.html",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://jp.rohto.com/hadalabo/shirojun-premium-milk/",
+        "volumeVerified": "2026-12-08",
+        "jan": "4987241168484",
+        "janSource": "https://jp.rohto.com/hadalabo/shirojun-premium-milk/",
+        "janVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": [
+        "官方商店直接請求回應 403；本次以網頁檢索服務取得並閱讀相同官方商品頁正文，核對通常購入價格與容量。",
+        "本次未重新目視既有主圖；保留原 imageVerified。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "hadalabo-155767",
+      "brand": "肌研",
+      "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun/155767.html",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun/155767.html",
+          "method": "rendered-official-page-via-web",
+          "observedJapaneseName": "肌ラボ 極潤ヒアルロン液 大容量ポンプタイプ",
+          "retrievalRef": "turn626046428view1"
+        },
+        {
+          "field": "price",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun/155767.html",
+          "method": "official-store-normal-tax-inclusive-price-via-web",
+          "observed": {
+            "amount": 1694,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "retrievalRef": "turn626046428view1",
+          "sourceSha256": "04d4a832ea06f7985aba2f138f814da876d1a0a0ef098a0b73acf002875b349c"
+        },
+        {
+          "field": "volume",
+          "url": "https://jp.rohto.com/hadalabo/gokujun-lotion/",
+          "observed": "400 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "jan-and-package",
+          "url": "https://jp.rohto.com/hadalabo/gokujun-lotion/",
+          "observed": {
+            "jan": "4987241155767",
+            "package": "ポンプ",
+            "volume": "400 mL"
+          },
+          "method": "explicit-manufacturer-JAN-table",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun/155767.html",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://jp.rohto.com/hadalabo/gokujun-lotion/",
+        "volumeVerified": "2026-12-08",
+        "jan": "4987241155767",
+        "janSource": "https://jp.rohto.com/hadalabo/gokujun-lotion/",
+        "janVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": [
+        "官方商店直接請求回應 403；本次以網頁檢索服務取得並閱讀相同官方商品頁正文，核對通常購入價格與容量。",
+        "本次未重新目視既有主圖；保留原 imageVerified。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "hadalabo-155712",
+      "brand": "肌研",
+      "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun/155712.html",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun/155712.html",
+          "method": "rendered-official-page-via-web",
+          "observedJapaneseName": "肌ラボ 極潤ヒアルロン液",
+          "retrievalRef": "turn626046428view2"
+        },
+        {
+          "field": "price",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun/155712.html",
+          "method": "official-store-normal-tax-inclusive-price-via-web",
+          "observed": {
+            "amount": 902,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "retrievalRef": "turn626046428view2",
+          "sourceSha256": "04d4a832ea06f7985aba2f138f814da876d1a0a0ef098a0b73acf002875b349c"
+        },
+        {
+          "field": "volume",
+          "url": "https://jp.rohto.com/hadalabo/gokujun-lotion/",
+          "observed": "170 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "jan-and-package",
+          "url": "https://jp.rohto.com/hadalabo/gokujun-lotion/",
+          "observed": {
+            "jan": "4987241155712",
+            "package": "ボトル",
+            "volume": "170 mL"
+          },
+          "method": "explicit-manufacturer-JAN-table",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun/155712.html",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://jp.rohto.com/hadalabo/gokujun-lotion/",
+        "volumeVerified": "2026-12-08",
+        "jan": "4987241155712",
+        "janSource": "https://jp.rohto.com/hadalabo/gokujun-lotion/",
+        "janVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": [
+        "官方商店直接請求回應 403；本次以網頁檢索服務取得並閱讀相同官方商品頁正文，核對通常購入價格與容量。",
+        "本次未重新目視既有主圖；保留原 imageVerified。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "hadalabo-155729",
+      "brand": "肌研",
+      "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun/155729.html",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun/155729.html",
+          "method": "rendered-official-page-via-web",
+          "observedJapaneseName": "肌ラボ 極潤ヒアルロン液 つめかえ",
+          "retrievalRef": "turn626046428view3"
+        },
+        {
+          "field": "price",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun/155729.html",
+          "method": "official-store-normal-tax-inclusive-price-via-web",
+          "observed": {
+            "amount": 781,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "retrievalRef": "turn626046428view3",
+          "sourceSha256": "04d4a832ea06f7985aba2f138f814da876d1a0a0ef098a0b73acf002875b349c"
+        },
+        {
+          "field": "volume",
+          "url": "https://jp.rohto.com/hadalabo/gokujun-lotion/",
+          "observed": "170 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "jan-and-package",
+          "url": "https://jp.rohto.com/hadalabo/gokujun-lotion/",
+          "observed": {
+            "jan": "4987241155729",
+            "package": "つめかえ用",
+            "volume": "170 mL"
+          },
+          "method": "explicit-manufacturer-JAN-table",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun/155729.html",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://jp.rohto.com/hadalabo/gokujun-lotion/",
+        "volumeVerified": "2026-12-08",
+        "jan": "4987241155729",
+        "janSource": "https://jp.rohto.com/hadalabo/gokujun-lotion/",
+        "janVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": [
+        "官方商店直接請求回應 403；本次以網頁檢索服務取得並閱讀相同官方商品頁正文，核對通常購入價格與容量。",
+        "本次未重新目視既有主圖；保留原 imageVerified。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "hadalabo-127054",
+      "brand": "肌研",
+      "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun/127054.html",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun/127054.html",
+          "method": "rendered-official-page-via-web",
+          "observedJapaneseName": "肌ラボ 極潤 ヒアルロン乳液",
+          "retrievalRef": "turn626046428view4"
+        },
+        {
+          "field": "price",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun/127054.html",
+          "method": "official-store-normal-tax-inclusive-price-via-web",
+          "observed": {
+            "amount": 902,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "retrievalRef": "turn626046428view4",
+          "sourceSha256": "04d4a832ea06f7985aba2f138f814da876d1a0a0ef098a0b73acf002875b349c"
+        },
+        {
+          "field": "volume",
+          "url": "https://jp.rohto.com/hadalabo/gokujun-milk/",
+          "observed": "140 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "jan-and-package",
+          "url": "https://jp.rohto.com/hadalabo/gokujun-milk/",
+          "observed": {
+            "jan": "4987241127054",
+            "package": "ボトル",
+            "volume": "140 mL"
+          },
+          "method": "explicit-manufacturer-JAN-table",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun/127054.html",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://jp.rohto.com/hadalabo/gokujun-milk/",
+        "volumeVerified": "2026-12-08",
+        "jan": "4987241127054",
+        "janSource": "https://jp.rohto.com/hadalabo/gokujun-milk/",
+        "janVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": [
+        "官方商店直接請求回應 403；本次以網頁檢索服務取得並閱讀相同官方商品頁正文，核對通常購入價格與容量。",
+        "本次未重新目視既有主圖；保留原 imageVerified。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "hadalabo-127061",
+      "brand": "肌研",
+      "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun/127061.html",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun/127061.html",
+          "method": "rendered-official-page-via-web",
+          "observedJapaneseName": "肌ラボ 極潤 ヒアルロン乳液 つめかえ用",
+          "retrievalRef": "turn626046428view5"
+        },
+        {
+          "field": "price",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun/127061.html",
+          "method": "official-store-normal-tax-inclusive-price-via-web",
+          "observed": {
+            "amount": 781,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "retrievalRef": "turn626046428view5",
+          "sourceSha256": "04d4a832ea06f7985aba2f138f814da876d1a0a0ef098a0b73acf002875b349c"
+        },
+        {
+          "field": "volume",
+          "url": "https://jp.rohto.com/hadalabo/gokujun-milk/",
+          "observed": "140 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "jan-and-package",
+          "url": "https://jp.rohto.com/hadalabo/gokujun-milk/",
+          "observed": {
+            "jan": "4987241127061",
+            "package": "つめかえ用",
+            "volume": "140 mL"
+          },
+          "method": "explicit-manufacturer-JAN-table",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun/127061.html",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://jp.rohto.com/hadalabo/gokujun-milk/",
+        "volumeVerified": "2026-12-08",
+        "jan": "4987241127061",
+        "janSource": "https://jp.rohto.com/hadalabo/gokujun-milk/",
+        "janVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": [
+        "官方商店直接請求回應 403；本次以網頁檢索服務取得並閱讀相同官方商品頁正文，核對通常購入價格與容量。",
+        "本次未重新目視既有主圖；保留原 imageVerified。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "melanocc-173242",
+      "brand": "Melano CC",
+      "url": "https://www.shop.rohto.co.jp/category/skincare/melanocc/173242.html",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/melanocc/173242.html",
+          "method": "rendered-official-page-via-web",
+          "observedJapaneseName": "メラノCC ディープクリア酵素洗顔",
+          "retrievalRef": "turn284074642view0"
+        },
+        {
+          "field": "price",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/melanocc/173242.html",
+          "method": "official-store-normal-tax-inclusive-price-via-web",
+          "observed": {
+            "amount": 787,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "retrievalRef": "turn284074642view0",
+          "sourceSha256": "a3ca6f91fa0cbeefe4d9e6eff381dba0ba5309787a7b5dafa558bb277a6dae52"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/melanocc/173242.html",
+          "observed": "130 g",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.shop.rohto.co.jp/category/skincare/melanocc/173242.html",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.shop.rohto.co.jp/category/skincare/melanocc/173242.html",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": [
+        "官方商店直接請求回應 403；本次以網頁檢索服務取得並閱讀相同官方商品頁正文，核對通常購入價格與容量。",
+        "本次未重新目視既有主圖；保留原 imageVerified。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "melanocc-191048",
+      "brand": "Melano CC",
+      "url": "https://www.shop.rohto.co.jp/category/skincare/melanocc/191048.html",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/melanocc/191048.html",
+          "method": "rendered-official-page-via-web",
+          "observedJapaneseName": "メラノCC ディープデイケアUV乳液",
+          "retrievalRef": "turn284074642view1"
+        },
+        {
+          "field": "price",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/melanocc/191048.html",
+          "method": "official-store-normal-tax-inclusive-price-via-web",
+          "observed": {
+            "amount": 1210,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "retrievalRef": "turn284074642view1",
+          "sourceSha256": "a3ca6f91fa0cbeefe4d9e6eff381dba0ba5309787a7b5dafa558bb277a6dae52"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/melanocc/191048.html",
+          "observed": "50 g",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.shop.rohto.co.jp/category/skincare/melanocc/191048.html",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.shop.rohto.co.jp/category/skincare/melanocc/191048.html",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": [
+        "官方商店直接請求回應 403；本次以網頁檢索服務取得並閱讀相同官方商品頁正文，核對通常購入價格與容量。",
+        "本次未重新目視既有主圖；保留原 imageVerified。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "melanocc-168583",
+      "brand": "Melano CC",
+      "url": "https://www.shop.rohto.co.jp/category/skincare/melanocc/168583.html",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/melanocc/168583.html",
+          "method": "rendered-official-page-via-web",
+          "observedJapaneseName": "メラノCC 薬用しみ 集中対策 プレミアム美容液",
+          "retrievalRef": "turn809181461view0"
+        },
+        {
+          "field": "price",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/melanocc/168583.html",
+          "method": "official-store-normal-tax-inclusive-price-via-web",
+          "observed": {
+            "amount": 1628,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "retrievalRef": "turn809181461view0",
+          "sourceSha256": "eafacd6c5973ff2cdffead3222d728c42ac415c88471c08e4dfc84913ba75cdb"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/melanocc/168583.html",
+          "observed": "20 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.shop.rohto.co.jp/category/skincare/melanocc/168583.html",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.shop.rohto.co.jp/category/skincare/melanocc/168583.html",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": [
+        "官方商店直接請求回應 403；本次以網頁檢索服務取得並閱讀相同官方商品頁正文，核對通常購入價格與容量。",
+        "本次未重新目視既有主圖；保留原 imageVerified。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "melanocc-169658",
+      "brand": "Melano CC",
+      "url": "https://www.shop.rohto.co.jp/category/skincare/melanocc/169658.html",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/melanocc/169658.html",
+          "method": "rendered-official-page-via-web",
+          "observedJapaneseName": "メラノCC 薬用 しみ 集中対策 美容液",
+          "retrievalRef": "turn284074642view3"
+        },
+        {
+          "field": "price",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/melanocc/169658.html",
+          "method": "official-store-normal-tax-inclusive-price-via-web",
+          "observed": {
+            "amount": 1210,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "retrievalRef": "turn284074642view3",
+          "sourceSha256": "a3ca6f91fa0cbeefe4d9e6eff381dba0ba5309787a7b5dafa558bb277a6dae52"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/melanocc/169658.html",
+          "observed": "20 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.shop.rohto.co.jp/category/skincare/melanocc/169658.html",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.shop.rohto.co.jp/category/skincare/melanocc/169658.html",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": [
+        "官方商店直接請求回應 403；本次以網頁檢索服務取得並閱讀相同官方商品頁正文，核對通常購入價格與容量。",
+        "本次未重新目視既有主圖；保留原 imageVerified。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "melanocc-188833",
+      "brand": "Melano CC",
+      "url": "https://www.shop.rohto.co.jp/category/skincare/melanocc/188833.html",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/melanocc/188833.html",
+          "method": "rendered-official-page-via-web",
+          "observedJapaneseName": "メラノCC 薬用しみ対策美白乳液",
+          "retrievalRef": "turn284074642view4"
+        },
+        {
+          "field": "price",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/melanocc/188833.html",
+          "method": "official-store-normal-tax-inclusive-price-via-web",
+          "observed": {
+            "amount": 990,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "retrievalRef": "turn284074642view4",
+          "sourceSha256": "a3ca6f91fa0cbeefe4d9e6eff381dba0ba5309787a7b5dafa558bb277a6dae52"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/melanocc/188833.html",
+          "observed": "120 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.shop.rohto.co.jp/category/skincare/melanocc/188833.html",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.shop.rohto.co.jp/category/skincare/melanocc/188833.html",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": [
+        "官方商店直接請求回應 403；本次以網頁檢索服務取得並閱讀相同官方商品頁正文，核對通常購入價格與容量。",
+        "本次未重新目視既有主圖；保留原 imageVerified。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "melanocc-169702",
+      "brand": "Melano CC",
+      "url": "https://www.shop.rohto.co.jp/category/skincare/melanocc/169702.html",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/melanocc/169702.html",
+          "method": "rendered-official-page-via-web",
+          "observedJapaneseName": "メラノCC 薬用しみ対策美白ジェル",
+          "retrievalRef": "turn284074642view5"
+        },
+        {
+          "field": "price",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/melanocc/169702.html",
+          "method": "official-store-normal-tax-inclusive-price-via-web",
+          "observed": {
+            "amount": 1210,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "retrievalRef": "turn284074642view5",
+          "sourceSha256": "a3ca6f91fa0cbeefe4d9e6eff381dba0ba5309787a7b5dafa558bb277a6dae52"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.shop.rohto.co.jp/category/skincare/melanocc/169702.html",
+          "observed": "100 g",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.shop.rohto.co.jp/category/skincare/melanocc/169702.html",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.shop.rohto.co.jp/category/skincare/melanocc/169702.html",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": [
+        "官方商店直接請求回應 403；本次以網頁檢索服務取得並閱讀相同官方商品頁正文，核對通常購入價格與容量。",
+        "本次未重新目視既有主圖；保留原 imageVerified。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "anessa-perfect-uv-milk-na",
+      "brand": "ANESSA",
+      "url": "https://www.shiseido.co.jp/anessa/products/suncare/perfect_uv_sm/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.shiseido.co.jp/anessa/products/suncare/perfect_uv_sm/",
+          "method": "official-page-content",
+          "observedJapaneseName": "アネッサ パーフェクトUV スキンケアミルク NA",
+          "pageTitle": "パーフェクトUV　スキンケアミルク　NA｜アネッサ（ANESSA）ブランドサイト｜資生堂",
+          "htmlSha256": "0806bc1ecc0d9a9ff7e100bdb4798e9aa3468476d39a4155f8209960a7abfcd6"
+        },
+        {
+          "field": "price",
+          "url": "https://www.shiseido.co.jp/anessa/products/suncare/perfect_uv_sm/",
+          "method": "brand-tax-inclusive-reference-price",
+          "observed": {
+            "amount": 3058,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "brand"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "0806bc1ecc0d9a9ff7e100bdb4798e9aa3468476d39a4155f8209960a7abfcd6"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.shiseido.co.jp/anessa/products/suncare/perfect_uv_sm/",
+          "observed": "60 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image-association",
+          "url": "https://www.shiseido.co.jp/anessa/products/suncare/perfect_uv_sm/",
+          "imageUrl": "https://www.shiseido.co.jp/anessa/products/suncare/common/img/new/cv-modal/gold-milk.png",
+          "method": "current-official-product-page-image-element",
+          "observed": "現行官方商品頁仍引用既有主圖；本次未重新目視全部既有圖片，因此保留原圖片日期。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.shiseido.co.jp/anessa/products/suncare/perfect_uv_sm/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.shiseido.co.jp/anessa/products/suncare/perfect_uv_sm/",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": [
+        "品牌標示為參考零售價格；各店實際成交價可能不同。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "anessa-perfect-uv-spray-na",
+      "brand": "ANESSA",
+      "url": "https://www.shiseido.co.jp/anessa/products/suncare/perfect_uv_spray_a_sk/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.shiseido.co.jp/anessa/products/suncare/perfect_uv_spray_a_sk/",
+          "method": "official-page-content",
+          "observedJapaneseName": "アネッサ パーフェクトUV スキンケアスプレー NA",
+          "pageTitle": "パーフェクトUV　スキンケアスプレー　NA｜アネッサ（ANESSA）ブランドサイト｜資生堂",
+          "htmlSha256": "c92e08b3085faf328a49f6e48361522cb54a5a16bec53c5f89bc249b37ff4e86"
+        },
+        {
+          "field": "price",
+          "url": "https://www.shiseido.co.jp/anessa/products/suncare/perfect_uv_spray_a_sk/",
+          "method": "brand-tax-inclusive-reference-price",
+          "observed": {
+            "amount": 1958,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "brand"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "c92e08b3085faf328a49f6e48361522cb54a5a16bec53c5f89bc249b37ff4e86"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.shiseido.co.jp/anessa/products/suncare/perfect_uv_spray_a_sk/",
+          "observed": "60 g",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image-association",
+          "url": "https://www.shiseido.co.jp/anessa/products/suncare/perfect_uv_spray_a_sk/",
+          "imageUrl": "https://www.shiseido.co.jp/anessa/products/suncare/common/img/new/cv-modal/gold-spray.png",
+          "method": "current-official-product-page-image-element",
+          "observed": "現行官方商品頁仍引用既有主圖；本次未重新目視全部既有圖片，因此保留原圖片日期。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.shiseido.co.jp/anessa/products/suncare/perfect_uv_spray_a_sk/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.shiseido.co.jp/anessa/products/suncare/perfect_uv_spray_a_sk/",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": [
+        "品牌標示為參考零售價格；各店實際成交價可能不同。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "anessa-perfect-uv-mild-milk-na",
+      "brand": "ANESSA",
+      "url": "https://www.shiseido.co.jp/anessa/products/suncare/perfect_uv_mild/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.shiseido.co.jp/anessa/products/suncare/perfect_uv_mild/",
+          "method": "official-page-content",
+          "observedJapaneseName": "アネッサ パーフェクトUV マイルドミルク NA",
+          "pageTitle": "パーフェクトUV　マイルドミルク　NA｜アネッサ（ANESSA）ブランドサイト｜資生堂",
+          "htmlSha256": "ce9ac30155660345b8b925bb50bc0972fe9b4fbf9df791b9071e5859b35c5bf4"
+        },
+        {
+          "field": "price",
+          "url": "https://www.shiseido.co.jp/anessa/products/suncare/perfect_uv_mild/",
+          "method": "brand-tax-inclusive-reference-price",
+          "observed": {
+            "amount": 3058,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "brand"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "ce9ac30155660345b8b925bb50bc0972fe9b4fbf9df791b9071e5859b35c5bf4"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.shiseido.co.jp/anessa/products/suncare/perfect_uv_mild/",
+          "observed": "60 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image-association",
+          "url": "https://www.shiseido.co.jp/anessa/products/suncare/perfect_uv_mild/",
+          "imageUrl": "https://www.shiseido.co.jp/anessa/products/suncare/common/img/new/cv-modal/mild-milk.png",
+          "method": "current-official-product-page-image-element",
+          "observed": "現行官方商品頁仍引用既有主圖；本次未重新目視全部既有圖片，因此保留原圖片日期。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.shiseido.co.jp/anessa/products/suncare/perfect_uv_mild/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.shiseido.co.jp/anessa/products/suncare/perfect_uv_mild/",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": [
+        "品牌標示為參考零售價格；各店實際成交價可能不同。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "excel-spring-power-curler",
+      "brand": "excel",
+      "url": "https://noevirgroup.jp/excel/g/g78142/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "not-applicable"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://noevirgroup.jp/excel/g/g78142/",
+          "method": "official-page-content",
+          "observedJapaneseName": "スプリングパワーカーラー",
+          "pageTitle": "スプリングパワーカーラー",
+          "htmlSha256": "70ed5e33866b572b1effab677a00319209b34f2123ecf83180e25eeaea0753c0"
+        },
+        {
+          "field": "price",
+          "url": "https://noevirgroup.jp/excel/g/g78142/",
+          "method": "official-store-normal-tax-inclusive-price",
+          "observed": {
+            "amount": 880,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "70ed5e33866b572b1effab677a00319209b34f2123ecf83180e25eeaea0753c0"
+        },
+        {
+          "field": "volume",
+          "url": "https://noevirgroup.jp/excel/g/g78142/",
+          "observed": "内容量 -",
+          "method": "official-tool-product-page"
+        },
+        {
+          "field": "main-image-association",
+          "url": "https://noevirgroup.jp/excel/g/g78142/",
+          "imageUrl": "https://noevirgroup.jp/img/goods/L/78142.jpg",
+          "method": "current-official-product-page-image-element",
+          "observed": "現行官方商品頁仍引用既有主圖；本次未重新目視全部既有圖片，因此保留原圖片日期。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://noevirgroup.jp/excel/g/g78142/",
+        "priceVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": [
+        "睫毛夾為工具；容量欄不適用，不填入推測數值。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "excel-serum-oil-cleanse",
+      "brand": "excel",
+      "url": "https://noevirgroup.jp/excel/g/g78107/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://noevirgroup.jp/excel/g/g78107/",
+          "method": "official-page-content",
+          "observedJapaneseName": "セラムオイルクレンズ",
+          "pageTitle": "セラムオイルクレンズ(やさしい使い心地のとろける美容オイルクレンジング): スキンケア | excel online shop",
+          "htmlSha256": "6c54fc477cde5d62e15e6034d7b6d17cc0ca7577fa60d2e8069b8906a3435e83"
+        },
+        {
+          "field": "price",
+          "url": "https://noevirgroup.jp/excel/g/g78107/",
+          "method": "official-store-normal-tax-inclusive-price",
+          "observed": {
+            "amount": 1980,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "6c54fc477cde5d62e15e6034d7b6d17cc0ca7577fa60d2e8069b8906a3435e83"
+        },
+        {
+          "field": "volume",
+          "url": "https://noevirgroup.jp/excel/g/g78107/",
+          "observed": "195 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image-association",
+          "url": "https://noevirgroup.jp/excel/g/g78107/",
+          "imageUrl": "https://noevirgroup.jp/img/goods/L/78107.jpg",
+          "method": "current-official-product-page-image-element",
+          "observed": "現行官方商品頁仍引用既有主圖；本次未重新目視全部既有圖片，因此保留原圖片日期。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://noevirgroup.jp/excel/g/g78107/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://noevirgroup.jp/excel/g/g78107/",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "excel-skinny-rich-shadow-n",
+      "brand": "excel",
+      "url": "https://noevirgroup.jp/excel/g/g78335/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "not-stated-in-reviewed-sources"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://noevirgroup.jp/excel/g/g78335/",
+          "method": "official-page-content",
+          "observedJapaneseName": "スキニーリッチシャドウ N",
+          "pageTitle": "スキニーリッチシャドウ　Ｎ　ＳＫ１０（ラブオアライク）",
+          "htmlSha256": "d96bee8468020b8754fdadf37b7c70889d55e3d2eeaae832e16e83adb387aebc"
+        },
+        {
+          "field": "price",
+          "url": "https://noevirgroup.jp/excel/g/g78335/",
+          "method": "official-store-normal-tax-inclusive-price",
+          "observed": {
+            "amount": 1650,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "d96bee8468020b8754fdadf37b7c70889d55e3d2eeaae832e16e83adb387aebc"
+        },
+        {
+          "field": "main-image-association",
+          "url": "https://noevirgroup.jp/excel/g/g78335/",
+          "imageUrl": "https://noevirgroup.jp/img/goods/L/78335.jpg",
+          "method": "current-official-product-page-image-element",
+          "observed": "現行官方商品頁仍引用既有主圖；本次未重新目視全部既有圖片，因此保留原圖片日期。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://noevirgroup.jp/excel/g/g78335/",
+        "priceVerified": "2026-12-08"
+      },
+      "unresolved": [
+        {
+          "field": "volume",
+          "reason": "已閱讀的品牌或官方商店頁未明列內容量；不採用推測或未驗證的第三方容量。"
+        }
+      ],
+      "notes": [
+        "官方商店連結預選 SK10，但同頁有系列色號選擇；本次未把限定色預選狀態套用為整個系列的限定狀態。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "curel-face-cream-40",
+      "brand": "Curél",
+      "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236210/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236210/",
+          "method": "official-page-content",
+          "observedJapaneseName": "キュレル 潤浸保湿 フェイスクリーム",
+          "pageTitle": "キュレル 潤浸保湿 フェイスクリーム | 花王公式通販 【My Kao Mall】",
+          "htmlSha256": "d316d1e9d55bafec2dd9f953f1a75026279838c01c579981e681741ad67d7c44"
+        },
+        {
+          "field": "price",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236210/",
+          "method": "official-store-normal-tax-inclusive-price",
+          "observed": {
+            "amount": 2970,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "d316d1e9d55bafec2dd9f953f1a75026279838c01c579981e681741ad67d7c44"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236210/",
+          "observed": "40 g",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image-association",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236210/",
+          "imageUrl": "https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3Aa7546f45-dd19-4cb4-a312-f4957a69102e/as/GG01.jpg?auto-format=false&t=1",
+          "method": "current-official-product-page-image-element",
+          "observed": "現行官方商品頁仍引用既有主圖；本次未重新目視全部既有圖片，因此保留原圖片日期。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236210/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236210/",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "curel-face-cream-70",
+      "brand": "Curél",
+      "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301450555/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301450555/",
+          "method": "official-page-content",
+          "observedJapaneseName": "キュレル 潤浸保湿 フェイスクリーム 70g",
+          "pageTitle": "キュレル　潤浸保湿　フェイスクリーム　７０ｇ | 花王公式通販 【My Kao Mall】",
+          "htmlSha256": "64120b637bc6b51e5624b093987e6a6d4605ef9fa1ad83f6bd1298b7d7ebcfa0"
+        },
+        {
+          "field": "price",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301450555/",
+          "method": "official-store-normal-tax-inclusive-price",
+          "observed": {
+            "amount": 4950,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "64120b637bc6b51e5624b093987e6a6d4605ef9fa1ad83f6bd1298b7d7ebcfa0"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301450555/",
+          "observed": "70 g",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image-association",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301450555/",
+          "imageUrl": "https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3A6cf1bd51-d42b-49c1-8c2c-8490acc2d696/as/GG01.jpg?auto-format=false&t=1",
+          "method": "current-official-product-page-image-element",
+          "observed": "現行官方商品頁仍引用既有主圖；本次未重新目視全部既有圖片，因此保留原圖片日期。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301450555/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301450555/",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "curel-deep-moisture-spray-150",
+      "brand": "Curél",
+      "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301382320/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301382320/",
+          "method": "official-page-content",
+          "observedJapaneseName": "キュレル ディープモイスチャースプレー 150g",
+          "pageTitle": "キュレル　ディープモイスチャースプレー　１５０ｇ | 花王公式通販 【My Kao Mall】",
+          "htmlSha256": "07453e2350be455490651090d69fac45987ea45df57b8538148bef8af0fdf489"
+        },
+        {
+          "field": "price",
+          "url": "https://webmember.kao-kirei.com/jp/kbbplaypark/recipe/playparkhenshubu-017/",
+          "method": "official-editorial-currently-published-reference-price",
+          "observed": {
+            "amount": 1980,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "evidenceSummary": "キュレル ディープモイスチャースプレー; 150g; 税込1,980円（My Kao Mall販売価格）",
+          "sourceSha256": "ea56460a99bd776acad9163637ba8b31d15ce922bd4f40ff139a0b364fb57ac4"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301382320/",
+          "observed": "150 g",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image-association",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301382320/",
+          "imageUrl": "https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3Abe3afda3-c455-4d10-9a1e-f155a5ecfe24/as/GG01.jpg?auto-format=false&t=1",
+          "method": "current-official-product-page-image-element",
+          "observed": "現行官方商品頁仍引用既有主圖；本次未重新目視全部既有圖片，因此保留原圖片日期。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://webmember.kao-kirei.com/jp/kbbplaypark/recipe/playparkhenshubu-017/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301382320/",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": [
+        "金額來自目前仍公開的花王官方文章，明列 My Kao Mall 販售價格；屬參考價格，非即時門市庫存或結帳報價。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "decorte-liposome-serum-30",
+      "brand": "DECORTÉ",
+      "url": "https://www.decorte.com/site/g/gJVAI/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.decorte.com/site/g/gJVAI/",
+          "method": "official-page-content",
+          "observedJapaneseName": "リポソーム アドバンスト リペアセラム",
+          "pageTitle": "リポソーム アドバンスト　リペアセラム〈30mL〉 | 導入美容液 | DECORTÉ（コスメデコルテ）公式オンラインブティック",
+          "htmlSha256": "d5c8758338cf26e26b9a68b770f0e512f1db3853a7ca29fcd60ebc955809131b"
+        },
+        {
+          "field": "price",
+          "url": "https://www.decorte.com/site/g/gJVAI/",
+          "method": "official-store-normal-tax-inclusive-price",
+          "observed": {
+            "amount": 8800,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "d5c8758338cf26e26b9a68b770f0e512f1db3853a7ca29fcd60ebc955809131b"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.decorte.com/site/g/gJVAI/",
+          "observed": "30 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image-association",
+          "url": "https://www.decorte.com/site/g/gJVAI/",
+          "imageUrl": "https://www.decorte.com/img/goods/L/JVAI_bestcosme261120_500x600.png",
+          "method": "current-official-product-page-image-element",
+          "observed": "現行官方商品頁仍引用既有主圖；本次未重新目視全部既有圖片，因此保留原圖片日期。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.decorte.com/site/g/gJVAI/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.decorte.com/site/g/gJVAI/",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "decorte-liposome-serum-50",
+      "brand": "DECORTÉ",
+      "url": "https://www.decorte.com/site/g/gJVAN/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.decorte.com/site/g/gJVAN/",
+          "method": "official-page-content",
+          "observedJapaneseName": "リポソーム アドバンスト リペアセラム",
+          "pageTitle": "リポソーム アドバンスト　リペアセラム〈50mL〉 | 導入美容液 | DECORTÉ（コスメデコルテ）公式オンラインブティック",
+          "htmlSha256": "00b1802aa22a247fadfb0c6c9a42968737783d4ae026eadcc37f586b5584cb72"
+        },
+        {
+          "field": "price",
+          "url": "https://www.decorte.com/site/g/gJVAN/",
+          "method": "official-store-normal-tax-inclusive-price",
+          "observed": {
+            "amount": 13200,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "00b1802aa22a247fadfb0c6c9a42968737783d4ae026eadcc37f586b5584cb72"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.decorte.com/site/g/gJVAN/",
+          "observed": "50 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image-association",
+          "url": "https://www.decorte.com/site/g/gJVAN/",
+          "imageUrl": "https://www.decorte.com/img/goods/L/JVAN_bestcosme261120_500x600.png",
+          "method": "current-official-product-page-image-element",
+          "observed": "現行官方商品頁仍引用既有主圖；本次未重新目視全部既有圖片，因此保留原圖片日期。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.decorte.com/site/g/gJVAN/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.decorte.com/site/g/gJVAN/",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "decorte-liposome-cream",
+      "brand": "DECORTÉ",
+      "url": "https://www.decorte.com/site/g/gJVAW/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.decorte.com/site/g/gJVAW/",
+          "method": "official-page-content",
+          "observedJapaneseName": "リポソーム アドバンスト リペアクリーム",
+          "pageTitle": "リポソーム アドバンスト　リペアクリーム　  | DECORTÉ（コスメデコルテ）公式オンラインブティック",
+          "htmlSha256": "779d3b751ebc42c6051c342e62ff5a005a7c5cd516fe6224bbb0efdf11495033"
+        },
+        {
+          "field": "price",
+          "url": "https://www.decorte.com/site/g/gJVAW/",
+          "method": "official-store-normal-tax-inclusive-price",
+          "observed": {
+            "amount": 12100,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "779d3b751ebc42c6051c342e62ff5a005a7c5cd516fe6224bbb0efdf11495033"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.decorte.com/site/g/gJVAW/",
+          "observed": "50 g",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image-association",
+          "url": "https://www.decorte.com/site/g/gJVAW/",
+          "imageUrl": "https://www.decorte.com/img/goods/L/JVAW_bestcosme251219_500x600.png",
+          "method": "current-official-product-page-image-element",
+          "observed": "現行官方商品頁仍引用既有主圖；本次未重新目視全部既有圖片，因此保留原圖片日期。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.decorte.com/site/g/gJVAW/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.decorte.com/site/g/gJVAW/",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "decorte-liposome-lip-serum",
+      "brand": "DECORTÉ",
+      "url": "https://www.decorte.com/site/g/gJVAK/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.decorte.com/site/g/gJVAK/",
+          "method": "official-page-content",
+          "observedJapaneseName": "リポソーム アドバンスト リペアリップセラム",
+          "pageTitle": "リポソーム アドバンスト　リペアリップセラム | DECORTÉ（コスメデコルテ）公式オンラインブティック",
+          "htmlSha256": "d2aeeb7834f69a5e63b7e35a6ad567cb986f135e109cf1c665360e34cd65b728"
+        },
+        {
+          "field": "price",
+          "url": "https://www.decorte.com/site/g/gJVAK/",
+          "method": "official-store-normal-tax-inclusive-price",
+          "observed": {
+            "amount": 8800,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "d2aeeb7834f69a5e63b7e35a6ad567cb986f135e109cf1c665360e34cd65b728"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.decorte.com/site/g/gJVAK/",
+          "observed": "7 g",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image-association",
+          "url": "https://www.decorte.com/site/g/gJVAK/",
+          "imageUrl": "https://www.decorte.com/img/goods/L/JVAK_500x600.png",
+          "method": "current-official-product-page-image-element",
+          "observed": "現行官方商品頁仍引用既有主圖；本次未重新目視全部既有圖片，因此保留原圖片日期。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.decorte.com/site/g/gJVAK/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.decorte.com/site/g/gJVAK/",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "kate-lip-monster",
+      "brand": "KATE",
+      "url": "https://www.nomorerules.net/pickup/lip_monster/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.nomorerules.net/pickup/lip_monster/",
+          "method": "official-page-content",
+          "observedJapaneseName": "ケイト リップモンスター",
+          "pageTitle": "KATE | PICK UP | LIP MONSTER",
+          "htmlSha256": "8f57e301d9f63679d99669607ca8879be8dac7068848cfbebdffdb2ee6569f01"
+        },
+        {
+          "field": "price",
+          "url": "https://www.nomorerules.net/pickup/lip_monster/",
+          "method": "official-store-normal-tax-inclusive-price",
+          "observed": {
+            "amount": 1540,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "8f57e301d9f63679d99669607ca8879be8dac7068848cfbebdffdb2ee6569f01"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/kate/4973167820193/",
+          "observed": "3 g",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.nomorerules.net/pickup/lip_monster/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.kao-kirei.com/ja/item/kbb/kate/4973167820193/",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": [
+        "本次未完成既有主圖的逐張重新驗證；保留原 imageVerified，未以網址可達性覆寫日期。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "heroine-long-up-wp-n",
+      "brand": "Heroine Make",
+      "url": "https://www.isehan.co.jp/heroine/product/mascara/longcurlmascarasuperwp/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "verified-current-official-main-image",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.isehan.co.jp/heroine/product/mascara/longcurlmascarasuperwp/",
+          "method": "official-page-content",
+          "observedJapaneseName": "ロングUPマスカラ スーパーWP N",
+          "pageTitle": "ロングUPマスカラ スーパーWP N｜ヒロインメイク N",
+          "htmlSha256": "7fd99b035a44a3135a20a147385d29b8ff4a0742015064a2abb38e59c7ba241a"
+        },
+        {
+          "field": "price",
+          "url": "https://www.isehan.co.jp/heroine/product/mascara/longcurlmascarasuperwp/",
+          "method": "brand-tax-inclusive-reference-price",
+          "observed": {
+            "amount": 1320,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "brand"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "7fd99b035a44a3135a20a147385d29b8ff4a0742015064a2abb38e59c7ba241a"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.isehan.co.jp/heroine/product/mascara/longcurlmascarasuperwp/",
+          "observed": "6 g",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image",
+          "url": "https://www.isehan.co.jp/heroine/product/mascara/longcurlmascarasuperwp/",
+          "imageUrl": "https://www.isehan.co.jp/heroine/wp-content/uploads/2025/02/swpL_slide_01_01_v3.png",
+          "method": "current-official-product-page-association-plus-decoded-image-and-visual-review",
+          "decodedDimensions": [
+            605,
+            963
+          ],
+          "observed": "包裝及產品類型與對應官方商品頁一致。",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.isehan.co.jp/heroine/product/mascara/longcurlmascarasuperwp/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.isehan.co.jp/heroine/product/mascara/longcurlmascarasuperwp/",
+        "volumeVerified": "2026-12-08",
+        "imageVerified": "2026-12-08",
+        "imageSource": "https://www.isehan.co.jp/heroine/product/mascara/longcurlmascarasuperwp/"
+      },
+      "unresolved": [],
+      "notes": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "heroine-volume-up-wp-n",
+      "brand": "Heroine Make",
+      "url": "https://onlinestore.isehangroup.jp/products/000000000221/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "verified-current-official-main-image",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://onlinestore.isehangroup.jp/products/000000000221/",
+          "method": "official-page-content",
+          "observedJapaneseName": "ボリュームUPマスカラ スーパーWP N",
+          "pageTitle": "【伊勢半公式通販】キスミー ヒロインメイク ボリュームUPマスカラ スーパーWP N | 商品情報 | 伊勢半オンラインストア\n– ISEHAN online store\n",
+          "htmlSha256": "d60be55704f57811c54664271a460ac6aabae909a0964d0f7dd5ec0684c62a0d"
+        },
+        {
+          "field": "price",
+          "url": "https://onlinestore.isehangroup.jp/products/000000000221/",
+          "method": "official-store-normal-tax-inclusive-price",
+          "observed": {
+            "amount": 1320,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "d60be55704f57811c54664271a460ac6aabae909a0964d0f7dd5ec0684c62a0d"
+        },
+        {
+          "field": "volume",
+          "url": "https://onlinestore.isehangroup.jp/products/000000000221/",
+          "observed": "6 g",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image",
+          "url": "https://onlinestore.isehangroup.jp/products/000000000221/",
+          "imageUrl": "https://onlinestore.isehangroup.jp/cdn/shop/files/HM_027448-01_package.jpg?v=1772414536",
+          "method": "current-official-product-page-association-plus-decoded-image-and-visual-review",
+          "decodedDimensions": [
+            1000,
+            1000
+          ],
+          "observed": "包裝及產品類型與對應官方商品頁一致。",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://onlinestore.isehangroup.jp/products/000000000221/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://onlinestore.isehangroup.jp/products/000000000221/",
+        "volumeVerified": "2026-12-08",
+        "imageVerified": "2026-12-08",
+        "imageSource": "https://onlinestore.isehangroup.jp/products/000000000221/"
+      },
+      "unresolved": [],
+      "notes": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "heroine-speedy-remover",
+      "brand": "Heroine Make",
+      "url": "https://www.isehan.co.jp/heroine/product/care_remover/speedymascararemover/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "verified-current-official-main-image",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.isehan.co.jp/heroine/product/care_remover/speedymascararemover/",
+          "method": "official-page-content",
+          "observedJapaneseName": "スピーディーマスカラリムーバー",
+          "pageTitle": "スピーディーマスカラリムーバー | ヒロインメイク",
+          "htmlSha256": "48d4cff0a9a35524de86f9f47e22255a14ee30fa084aeaedfbd9cb1fc60be85e"
+        },
+        {
+          "field": "price",
+          "url": "https://www.isehan.co.jp/heroine/product/care_remover/speedymascararemover/",
+          "method": "brand-tax-inclusive-reference-price",
+          "observed": {
+            "amount": 924,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "brand"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "48d4cff0a9a35524de86f9f47e22255a14ee30fa084aeaedfbd9cb1fc60be85e"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.isehan.co.jp/heroine/product/care_remover/speedymascararemover/",
+          "observed": "6.6 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image",
+          "url": "https://www.isehan.co.jp/heroine/product/care_remover/speedymascararemover/",
+          "imageUrl": "https://www.isehan.co.jp/heroine/wp-content/uploads/2025/02/remover_slide_01_01-1.png",
+          "method": "current-official-product-page-association-plus-decoded-image-and-visual-review",
+          "decodedDimensions": [
+            600,
+            960
+          ],
+          "observed": "包裝及產品類型與對應官方商品頁一致。",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.isehan.co.jp/heroine/product/care_remover/speedymascararemover/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.isehan.co.jp/heroine/product/care_remover/speedymascararemover/",
+        "volumeVerified": "2026-12-08",
+        "imageVerified": "2026-12-08",
+        "imageSource": "https://www.isehan.co.jp/heroine/product/care_remover/speedymascararemover/"
+      },
+      "unresolved": [],
+      "notes": [
+        "目前品牌頁亦介紹限定香味 02；藍管一般版主圖仍在同一商品頁，保留一般版商品，不將其誤改為限定版。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "heroine-lash-lift",
+      "brand": "Heroine Make",
+      "url": "https://www.isehan.co.jp/heroine/product/mascara/lashliftmascara/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "verified-current-official-main-image",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.isehan.co.jp/heroine/product/mascara/lashliftmascara/",
+          "method": "official-page-content",
+          "observedJapaneseName": "ラッシュリフトマスカラ",
+          "pageTitle": "ラッシュリフトマスカラ | ヒロインメイク",
+          "htmlSha256": "f1eac0bcb02ffd6bd76851de1d3d4bd2f330a33a0f65414fbb251fb6bfebaa9a"
+        },
+        {
+          "field": "price",
+          "url": "https://www.isehan.co.jp/heroine/product/mascara/lashliftmascara/",
+          "method": "brand-tax-inclusive-reference-price",
+          "observed": {
+            "amount": 1540,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "brand"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "f1eac0bcb02ffd6bd76851de1d3d4bd2f330a33a0f65414fbb251fb6bfebaa9a"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.isehan.co.jp/heroine/product/mascara/lashliftmascara/",
+          "observed": "5.5 g",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image",
+          "url": "https://www.isehan.co.jp/heroine/product/mascara/lashliftmascara/",
+          "imageUrl": "https://www.isehan.co.jp/heroine/wp-content/uploads/2026/11/lashlift_slide_02_01.png",
+          "method": "current-official-product-page-association-plus-decoded-image-and-visual-review",
+          "decodedDimensions": [
+            596,
+            958
+          ],
+          "observed": "包裝及產品類型與對應官方商品頁一致。",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.isehan.co.jp/heroine/product/mascara/lashliftmascara/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.isehan.co.jp/heroine/product/mascara/lashliftmascara/",
+        "volumeVerified": "2026-12-08",
+        "imageVerified": "2026-12-08",
+        "imageSource": "https://www.isehan.co.jp/heroine/product/mascara/lashliftmascara/"
+      },
+      "unresolved": [],
+      "notes": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "opera-lip-tint-n",
+      "brand": "OPERA",
+      "url": "https://www.opera-net.jp/item/liptint/?guid=ON",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "verified-current-official-main-image",
+        "volume": "not-stated-in-reviewed-sources"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.opera-net.jp/item/liptint/?guid=ON",
+          "method": "official-page-content",
+          "observedJapaneseName": "オペラ リップティント N",
+          "pageTitle": "リップティント N | OPERA（オペラ） | コスメティック[公式]",
+          "htmlSha256": "45c6ef3b4d8e75f2a864861f071495e060af476693478574c4aeaf1659aa234c"
+        },
+        {
+          "field": "price",
+          "url": "https://www.opera-net.jp/item/liptint/?guid=ON",
+          "method": "brand-tax-inclusive-reference-price",
+          "observed": {
+            "amount": 1760,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "brand"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "45c6ef3b4d8e75f2a864861f071495e060af476693478574c4aeaf1659aa234c"
+        },
+        {
+          "field": "main-image",
+          "url": "https://www.imju.jp/shop/g/g4903335261664/",
+          "imageUrl": "https://www.imju.jp/img/goods/L/4903335261473.jpg",
+          "method": "current-official-product-page-association-plus-decoded-image-and-visual-review",
+          "decodedDimensions": [
+            800,
+            800
+          ],
+          "observed": "包裝及產品類型與對應官方商品頁一致。",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.opera-net.jp/item/liptint/?guid=ON",
+        "priceVerified": "2026-12-08",
+        "imageVerified": "2026-12-08",
+        "imageSource": "https://www.imju.jp/shop/g/g4903335261664/"
+      },
+      "unresolved": [
+        {
+          "field": "volume",
+          "reason": "已閱讀的品牌或官方商店頁未明列內容量；不採用推測或未驗證的第三方容量。"
+        }
+      ],
+      "notes": [
+        "品牌頁現行九色與官方商店含舊色 19 的清單不同；本次維持品牌頁九色，未把官方商店舊色自動補入現行色號。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "ipsa-time-r-aqua-e-200",
+      "brand": "IPSA",
+      "url": "https://www.ipsa.co.jp/products/skincare/toner/AQ2604A.html?pid=43828&size=100mL",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "verified-current-official-main-image",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.ipsa.co.jp/products/skincare/toner/AQ2604A.html?pid=43828&size=200mL",
+          "method": "official-page-content",
+          "observedJapaneseName": "ザ・タイムR アクア e",
+          "pageTitle": "ザ・タイムR アクア e 200mL | IPSA 公式サイト",
+          "htmlSha256": "d5798f5c7e2f04bf31343dcaa108608c8f02e87b8679d16a31d5c9cdcaea2c6b"
+        },
+        {
+          "field": "price",
+          "url": "https://www.ipsa.co.jp/products/skincare/toner/AQ2604A.html?pid=43828&size=200mL",
+          "method": "official-store-normal-tax-inclusive-price",
+          "observed": {
+            "amount": 5500,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "sourceSha256": "d5798f5c7e2f04bf31343dcaa108608c8f02e87b8679d16a31d5c9cdcaea2c6b"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.ipsa.co.jp/products/skincare/toner/AQ2604A.html?pid=43828&size=200mL",
+          "observed": "200 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image",
+          "url": "https://www.ipsa.co.jp/products/skincare/toner/AQ2604A.html?pid=43828&size=200mL",
+          "imageUrl": "https://img.ipsa.co.jp/products/43828_01_l.jpg",
+          "method": "current-official-product-page-association-plus-decoded-image-and-visual-review",
+          "decodedDimensions": [
+            810,
+            810
+          ],
+          "observed": "包裝及產品類型與對應官方商品頁一致。",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "correction",
+          "url": "https://www.ipsa.co.jp/products/skincare/toner/AQ2604A.html?pid=43828&size=200mL",
+          "observed": {
+            "officialProductId": "43828",
+            "officialCapacity": "200mL",
+            "taxInclusivePrice": 5500,
+            "correctMainImage": "https://img.ipsa.co.jp/products/43828_01_l.jpg"
+          },
+          "supersedes": {
+            "url": "https://www.ipsa.co.jp/products/skincare/toner/AQ2604A.html?pid=43828&size=100mL",
+            "mainImage": "https://img.ipsa.co.jp/products/43827_01_l.jpg"
+          },
+          "reason": "既有網址的 size=100mL 與 200 mL 商品編號不一致，主圖也屬 43827 的 100 mL 選項；改用官方 200 mL 選項及其實際圖片。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.ipsa.co.jp/products/skincare/toner/AQ2604A.html?pid=43828&size=200mL",
+        "priceVerified": "2026-12-08",
+        "priceType": "official-store",
+        "volumeSource": "https://www.ipsa.co.jp/products/skincare/toner/AQ2604A.html?pid=43828&size=200mL",
+        "volumeVerified": "2026-12-08",
+        "imageVerified": "2026-12-08",
+        "imageSource": "https://www.ipsa.co.jp/products/skincare/toner/AQ2604A.html?pid=43828&size=200mL",
+        "url": "https://www.ipsa.co.jp/products/skincare/toner/AQ2604A.html?pid=43828&size=200mL",
+        "images": [
+          "https://img.ipsa.co.jp/products/43828_01_l.jpg"
+        ],
+        "note": "2026 年改版；日本官網 200 mL 選項商品編號 43828，含稅參考價格 ¥5,500。日本分類：醫藥部外品。",
+        "sourceId": "43828"
+      },
+      "unresolved": [],
+      "notes": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "curel-lotion-i",
+      "brand": "Curél",
+      "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236043/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236043/",
+          "method": "official-page-content",
+          "observedJapaneseName": "キュレル 潤浸保湿 化粧水 Ⅰややしっとり 150ml",
+          "pageTitle": "キュレル　潤浸保湿　化粧水　Ⅰややしっとり　１５０ｍｌ | 花王公式通販 【My Kao Mall】",
+          "htmlSha256": "5c38382fe88b1fa1aca97ef00af4258759e7a4d24fb9e45f1b7a4317d05a0ca6"
+        },
+        {
+          "field": "price",
+          "url": "https://webmember.kao-kirei.com/jp/kbbplaypark/recipe/playparkhenshubu-015/",
+          "method": "official-editorial-currently-published-reference-price",
+          "observed": {
+            "amount": 2090,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "evidenceSummary": "キュレル 潤浸保湿 化粧水 Ⅰややしっとり; 150ml; 税込2,090円（My Kao Mall販売価格）",
+          "sourceSha256": "78ad782cfe26b3fb436d274437b2324c492993619c714a1efab21700b6146ed4"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236043/",
+          "observed": "150 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image-association",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236043/",
+          "imageUrl": "https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3A5169672d-f0ed-4ea6-9d90-f07a79b72b1b/as/GG01.jpg?auto-format=false&t=1",
+          "method": "current-official-product-page-image-element",
+          "observed": "現行官方商品頁仍引用既有主圖；本次未重新目視全部既有圖片，因此保留原圖片日期。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://webmember.kao-kirei.com/jp/kbbplaypark/recipe/playparkhenshubu-015/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236043/",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": [
+        "金額來自目前仍公開的花王官方文章，明列 My Kao Mall 販售價格；屬參考價格，非即時門市庫存或結帳報價。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "curel-lotion-ii",
+      "brand": "Curél",
+      "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236197/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236197/",
+          "method": "official-page-content",
+          "observedJapaneseName": "キュレル 潤浸保湿 化粧水 Ⅱしっとり 150ml",
+          "pageTitle": "キュレル　潤浸保湿　化粧水　Ⅱしっとり　１５０ｍｌ | 花王公式通販 【My Kao Mall】",
+          "htmlSha256": "3eb2c45e8f83b517b6810eb03916705374d8ac3f4844a0a33647ac944b456a93"
+        },
+        {
+          "field": "price",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236197/?tw=kbb",
+          "method": "indexed-official-product-page",
+          "observed": {
+            "amount": 2090,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "evidenceSummary": "キュレル 潤浸保湿 化粧水 Ⅱしっとり; 150ml; 税込2,090円",
+          "sourceSha256": "bb00fd1df0252610e8499aa1697ba453e17edb1fc4403966779df72f84bc7f4b",
+          "retrievalRef": "turn608517191search1"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236197/",
+          "observed": "150 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image-association",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236197/",
+          "imageUrl": "https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3A5914e3e6-4cb0-4616-9373-ee7d099801d5/as/GG01.jpg?auto-format=false&t=1",
+          "method": "current-official-product-page-image-element",
+          "observed": "現行官方商品頁仍引用既有主圖；本次未重新目視全部既有圖片，因此保留原圖片日期。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236197/?tw=kbb",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236197/",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": [
+        "官方商品頁的檢索正文列出含稅價格；直接抓取 HTML 的動態價格欄空白，另以官方首頁清單交叉核對相同金額。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "curel-lotion-iii",
+      "brand": "Curél",
+      "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236180/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236180/",
+          "method": "official-page-content",
+          "observedJapaneseName": "キュレル 潤浸保湿 化粧水 Ⅲとてもしっとり 150ml",
+          "pageTitle": "キュレル　潤浸保湿　化粧水　Ⅲとてもしっとり　１５０ｍｌ | 花王公式通販 【My Kao Mall】",
+          "htmlSha256": "cf9cc2d27a388775511ba52338f10c4dae8665e1a67f1052f0c5758fda02d2a6"
+        },
+        {
+          "field": "price",
+          "url": "https://webmember.kao-kirei.com/jp/kbbplaypark/recipe/playparkhenshubu-053/",
+          "method": "official-editorial-currently-published-reference-price",
+          "observed": {
+            "amount": 2090,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "evidenceSummary": "キュレル 潤浸保湿 化粧水 Ⅲとてもしっとり; 150ml; 税込2,090円（My Kao Mall販売価格）",
+          "sourceSha256": "61d83d44e1959be7d9fd8dd4c84fed8a7738d820a847255c1d40657b405e47b8"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236180/",
+          "observed": "150 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image-association",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236180/",
+          "imageUrl": "https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3A62b9709a-3f6a-432e-88e6-cd02454dfbce/as/GG01.jpg?auto-format=false&t=1",
+          "method": "current-official-product-page-image-element",
+          "observed": "現行官方商品頁仍引用既有主圖；本次未重新目視全部既有圖片，因此保留原圖片日期。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://webmember.kao-kirei.com/jp/kbbplaypark/recipe/playparkhenshubu-053/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236180/",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": [
+        "金額來自目前仍公開的花王官方文章，明列 My Kao Mall 販售價格；屬參考價格，非即時門市庫存或結帳報價。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "curel-aging-lotion",
+      "brand": "Curél",
+      "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301334510/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301334510/",
+          "method": "official-page-content",
+          "observedJapaneseName": "キュレル エイジングケアシリーズ 化粧水 140ml",
+          "pageTitle": "キュレル　エイジングケアシリーズ　化粧水　１４０ｍｌ | 花王公式通販 【My Kao Mall】",
+          "htmlSha256": "ab8fd22ff8705150847290ab461bd5c46363b69323e3b8efb98932473483056d"
+        },
+        {
+          "field": "price",
+          "url": "https://www.kao-kirei.com/ja/recommend/?brand=kirei&inStock=1&isOutlet=0&modelId=411&rc=001&specifyUser=1",
+          "method": "indexed-official-product-list",
+          "observed": {
+            "amount": 2530,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "evidenceSummary": "キュレル エイジングケアシリーズ 化粧水 140ml; 2,530円",
+          "sourceSha256": "bb00fd1df0252610e8499aa1697ba453e17edb1fc4403966779df72f84bc7f4b",
+          "retrievalRef": "turn608517191search0",
+          "indexCrawlAgeAtReview": "3 days"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301334510/",
+          "observed": "140 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image-association",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301334510/",
+          "imageUrl": "https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3Aaff7dd38-ef49-4714-b86d-8ceffe3d949f/as/GG01.jpg?auto-format=false&t=1",
+          "method": "current-official-product-page-image-element",
+          "observed": "現行官方商品頁仍引用既有主圖；本次未重新目視全部既有圖片，因此保留原圖片日期。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://www.kao-kirei.com/ja/recommend/?brand=kirei&inStock=1&isOutlet=0&modelId=411&rc=001&specifyUser=1",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301334510/",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": [
+        "價格由官方推薦清單的已索引內容核實；商品詳情原始 HTML 之動態價格欄空白。本次不把索引價格當成即時結帳報價。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "curel-sebum-lotion",
+      "brand": "Curél",
+      "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301264343/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301264343/",
+          "method": "official-page-content",
+          "observedJapaneseName": "キュレル 皮脂トラブルケア 化粧水 150ml",
+          "pageTitle": "キュレル　皮脂トラブルケア　化粧水　１５０ｍｌ | 花王公式通販 【My Kao Mall】",
+          "htmlSha256": "dd1c73516779533294ad6e84f52fb66445a50329bc50a5fc610f800c2373db8f"
+        },
+        {
+          "field": "price",
+          "url": "https://webmember.kao-kirei.com/jp/kbbplaypark/recipe/playparkhenshubu-017/",
+          "method": "official-editorial-currently-published-reference-price",
+          "observed": {
+            "amount": 2090,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "evidenceSummary": "キュレル 皮脂トラブルケア 化粧水; 150ml; 税込2,090円（My Kao Mall販売価格）",
+          "sourceSha256": "ea56460a99bd776acad9163637ba8b31d15ce922bd4f40ff139a0b364fb57ac4"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301264343/",
+          "observed": "150 mL",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image-association",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301264343/",
+          "imageUrl": "https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3A66b699bc-decc-4102-b6b7-6fe089c3d63d/as/GG01.jpg?auto-format=false&t=1",
+          "method": "current-official-product-page-image-element",
+          "observed": "現行官方商品頁仍引用既有主圖；本次未重新目視全部既有圖片，因此保留原圖片日期。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://webmember.kao-kirei.com/jp/kbbplaypark/recipe/playparkhenshubu-017/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301264343/",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": [
+        "金額來自目前仍公開的花王官方文章，明列 My Kao Mall 販售價格；屬參考價格，非即時門市庫存或結帳報價。"
+      ]
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "curel-deep-moisture-spray-250",
+      "brand": "Curél",
+      "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301379924/",
+      "fieldStatus": {
+        "identity": "verified",
+        "price": "verified-reference-price",
+        "image": "prior-dated-image-retained",
+        "volume": "verified"
+      },
+      "evidence": [
+        {
+          "field": "identity",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301379924/",
+          "method": "official-page-content",
+          "observedJapaneseName": "キュレル ディープモイスチャースプレー 250g",
+          "pageTitle": "キュレル　ディープモイスチャースプレー　２５０ｇ | 花王公式通販 【My Kao Mall】",
+          "htmlSha256": "4f8c236ce61aae7090d6bac50d3a4247c944698ac399f3e4f7a13b466a7f3441"
+        },
+        {
+          "field": "price",
+          "url": "https://webmember.kao-kirei.com/jp/kbbplaypark/recipe/playparkhenshubu-017/",
+          "method": "official-editorial-currently-published-reference-price",
+          "observed": {
+            "amount": 2750,
+            "currency": "JPY",
+            "tax": "inclusive",
+            "priceType": "official-store"
+          },
+          "checkedAt": "2026-12-08",
+          "evidenceSummary": "キュレル ディープモイスチャースプレー; 250g; 税込2,750円（My Kao Mall販売価格）",
+          "sourceSha256": "ea56460a99bd776acad9163637ba8b31d15ce922bd4f40ff139a0b364fb57ac4"
+        },
+        {
+          "field": "volume",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301379924/",
+          "observed": "250 g",
+          "method": "explicit-official-capacity-label",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "field": "main-image-association",
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301379924/",
+          "imageUrl": "https://delivery-p179456-e1885092.adobeaemcloud.com/adobe/assets/urn%3Aaaid%3Aaem%3A925481d5-075f-4df9-bf12-ed1814c458ac/as/25992302_01.jpg?auto-format=false&t=1",
+          "method": "current-official-product-page-image-element",
+          "observed": "現行官方商品頁仍引用既有主圖；本次未重新目視全部既有圖片，因此保留原圖片日期。"
+        }
+      ],
+      "patch": {
+        "priceSource": "https://webmember.kao-kirei.com/jp/kbbplaypark/recipe/playparkhenshubu-017/",
+        "priceVerified": "2026-12-08",
+        "volumeSource": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301379924/",
+        "volumeVerified": "2026-12-08"
+      },
+      "unresolved": [],
+      "notes": [
+        "金額來自目前仍公開的花王官方文章，明列 My Kao Mall 販售價格；屬參考價格，非即時門市庫存或結帳報價。"
+      ]
+    }
+  ],
+  "series": [
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "hadalabo-gokujyun-premium-lotion",
+      "productIds": [
+        "hadalabo-167012",
+        "hadalabo-167463"
+      ],
+      "url": "https://jp.rohto.com/hadalabo/gokujun-premium-lotion/",
+      "evidence": [
+        {
+          "url": "https://jp.rohto.com/hadalabo/gokujun-premium-lotion/",
+          "method": "explicit-manufacturer-package-and-JAN-table",
+          "retrievalRef": "turn171590898view0",
+          "observed": [
+            {
+              "id": "hadalabo-167012",
+              "jan": "4987241167012",
+              "officialPackage": "ボトル",
+              "volume": "170 mL"
+            },
+            {
+              "id": "hadalabo-167463",
+              "jan": "4987241167463",
+              "officialPackage": "つめかえ用",
+              "volume": "170 mL"
+            }
+          ]
+        }
+      ],
+      "patch": {
+        "basis": "official-manufacturer-package-and-JAN-table",
+        "review": "verified",
+        "verified": "2026-12-08",
+        "sources": [
+          "https://jp.rohto.com/hadalabo/gokujun-premium-lotion/"
+        ]
+      },
+      "unresolved": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "hadalabo-shirojyun-premium-lotion",
+      "productIds": [
+        "hadalabo-168446",
+        "hadalabo-168460"
+      ],
+      "url": "https://jp.rohto.com/hadalabo/shirojun-premium-lotion/",
+      "evidence": [
+        {
+          "url": "https://jp.rohto.com/hadalabo/shirojun-premium-lotion/",
+          "method": "explicit-manufacturer-package-and-JAN-table",
+          "retrievalRef": "turn171590898view1",
+          "observed": [
+            {
+              "id": "hadalabo-168446",
+              "jan": "4987241168446",
+              "officialPackage": "ボトル",
+              "volume": "170 mL"
+            },
+            {
+              "id": "hadalabo-168460",
+              "jan": "4987241168460",
+              "officialPackage": "つめかえ用",
+              "volume": "170 mL"
+            }
+          ]
+        }
+      ],
+      "patch": {
+        "basis": "official-manufacturer-package-and-JAN-table",
+        "review": "verified",
+        "verified": "2026-12-08",
+        "sources": [
+          "https://jp.rohto.com/hadalabo/shirojun-premium-lotion/"
+        ]
+      },
+      "unresolved": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "hadalabo-shirojyun-premium-milk",
+      "productIds": [
+        "hadalabo-168507",
+        "hadalabo-168484"
+      ],
+      "url": "https://jp.rohto.com/hadalabo/shirojun-premium-milk/",
+      "evidence": [
+        {
+          "url": "https://jp.rohto.com/hadalabo/shirojun-premium-milk/",
+          "method": "explicit-manufacturer-package-and-JAN-table",
+          "retrievalRef": "turn171590898view2",
+          "observed": [
+            {
+              "id": "hadalabo-168507",
+              "jan": "4987241168507",
+              "officialPackage": "ボトル",
+              "volume": "140 mL"
+            },
+            {
+              "id": "hadalabo-168484",
+              "jan": "4987241168484",
+              "officialPackage": "つめかえ用",
+              "volume": "140 mL"
+            }
+          ]
+        }
+      ],
+      "patch": {
+        "basis": "official-manufacturer-package-and-JAN-table",
+        "review": "verified",
+        "verified": "2026-12-08",
+        "sources": [
+          "https://jp.rohto.com/hadalabo/shirojun-premium-milk/"
+        ]
+      },
+      "unresolved": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "hadalabo-gokujyun-lotion",
+      "productIds": [
+        "hadalabo-155767",
+        "hadalabo-155712",
+        "hadalabo-155729"
+      ],
+      "url": "https://jp.rohto.com/hadalabo/gokujun-lotion/",
+      "evidence": [
+        {
+          "url": "https://jp.rohto.com/hadalabo/gokujun-lotion/",
+          "method": "explicit-manufacturer-package-and-JAN-table",
+          "retrievalRef": "turn171590898view3",
+          "observed": [
+            {
+              "id": "hadalabo-155767",
+              "jan": "4987241155767",
+              "officialPackage": "ポンプ",
+              "volume": "400 mL"
+            },
+            {
+              "id": "hadalabo-155712",
+              "jan": "4987241155712",
+              "officialPackage": "ボトル",
+              "volume": "170 mL"
+            },
+            {
+              "id": "hadalabo-155729",
+              "jan": "4987241155729",
+              "officialPackage": "つめかえ用",
+              "volume": "170 mL"
+            }
+          ]
+        }
+      ],
+      "patch": {
+        "basis": "official-manufacturer-package-and-JAN-table",
+        "review": "verified",
+        "verified": "2026-12-08",
+        "sources": [
+          "https://jp.rohto.com/hadalabo/gokujun-lotion/"
+        ]
+      },
+      "unresolved": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "hadalabo-gokujyun-milk",
+      "productIds": [
+        "hadalabo-127054",
+        "hadalabo-127061"
+      ],
+      "url": "https://jp.rohto.com/hadalabo/gokujun-milk/",
+      "evidence": [
+        {
+          "url": "https://jp.rohto.com/hadalabo/gokujun-milk/",
+          "method": "explicit-manufacturer-package-and-JAN-table",
+          "retrievalRef": "turn171590898view4",
+          "observed": [
+            {
+              "id": "hadalabo-127054",
+              "jan": "4987241127054",
+              "officialPackage": "ボトル",
+              "volume": "140 mL"
+            },
+            {
+              "id": "hadalabo-127061",
+              "jan": "4987241127061",
+              "officialPackage": "つめかえ用",
+              "volume": "140 mL"
+            }
+          ]
+        }
+      ],
+      "patch": {
+        "basis": "official-manufacturer-package-and-JAN-table",
+        "review": "verified",
+        "verified": "2026-12-08",
+        "sources": [
+          "https://jp.rohto.com/hadalabo/gokujun-milk/"
+        ]
+      },
+      "unresolved": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "curel-face-cream",
+      "productIds": [
+        "curel-face-cream-40",
+        "curel-face-cream-70"
+      ],
+      "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236210/",
+      "evidence": [
+        {
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236210/",
+          "method": "official-product-page-size-options-and-crosslinks",
+          "observed": [
+            {
+              "id": "curel-face-cream-40",
+              "volume": "40 g",
+              "price": 2970
+            },
+            {
+              "id": "curel-face-cream-70",
+              "volume": "70 g",
+              "price": 4950
+            }
+          ],
+          "detail": "同一官方商品頁並列 40 g 與 70 g 容量按鈕，且分別連至對應商品頁；定期配送屬購買方式，未另建為包裝變體。"
+        }
+      ],
+      "patch": {
+        "basis": "official-product-page-size-options",
+        "review": "verified",
+        "verified": "2026-12-08",
+        "sources": [
+          "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236210/",
+          "https://www.kao-kirei.com/ja/item/kbb/curel/4901301450555/"
+        ]
+      },
+      "unresolved": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "curel-deep-moisture-spray",
+      "productIds": [
+        "curel-deep-moisture-spray-150",
+        "curel-deep-moisture-spray-250"
+      ],
+      "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301382320/",
+      "evidence": [
+        {
+          "url": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301382320/",
+          "method": "official-product-page-size-options-and-crosslinks",
+          "observed": [
+            "250 g",
+            "150 g",
+            "60 g"
+          ],
+          "detail": "官方同一商品頁的「バリエーション」列出 250 g、150 g、60 g 並互相連結；本次僅確認目錄已收錄的 150 g 與 250 g 關係，未聲稱收齊全部包裝。"
+        }
+      ],
+      "patch": {
+        "basis": "official-product-page-size-options",
+        "review": "verified",
+        "verified": "2026-12-08",
+        "sources": [
+          "https://www.kao-kirei.com/ja/item/kbb/curel/4901301382320/",
+          "https://www.kao-kirei.com/ja/item/kbb/curel/4901301379924/"
+        ]
+      },
+      "unresolved": []
+    },
+    {
+      "checked": true,
+      "date": "2026-12-08",
+      "id": "decorte-liposome-serum",
+      "productIds": [
+        "decorte-liposome-serum-30",
+        "decorte-liposome-serum-50"
+      ],
+      "url": "https://www.decorte.com/site/g/gJVAI/",
+      "evidence": [
+        {
+          "url": "https://www.decorte.com/site/g/gJVAI/",
+          "method": "official-product-page-size-options",
+          "observed": [
+            {
+              "volume": "30 mL",
+              "price": 8800
+            },
+            {
+              "volume": "50 mL",
+              "price": 13200
+            },
+            {
+              "volume": "75 mL",
+              "price": 17600
+            },
+            {
+              "volume": "75 mL 付けかえ用",
+              "price": 17050
+            }
+          ],
+          "detail": "官方「選べる3サイズ」列出同系列三種容量，另列 75 mL 替換裝；本次確認既有 30 mL 與 50 mL 關係，未宣稱目錄收齊 75 mL 及替換裝。"
+        }
+      ],
+      "patch": {
+        "basis": "official-product-page-size-options",
+        "review": "verified",
+        "verified": "2026-12-08",
+        "sources": [
+          "https://www.decorte.com/site/g/gJVAI/",
+          "https://www.decorte.com/site/g/gJVAN/"
+        ]
+      },
+      "unresolved": []
+    }
+  ]
+}

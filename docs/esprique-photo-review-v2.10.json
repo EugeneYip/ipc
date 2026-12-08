@@ -1,0 +1,1251 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-08",
+  "brand": "ESPRIQUE",
+  "scope": "The 21 previously unresolved shade-level productPhoto gaps in docs/brand-audit-esprique.md: Aquary Skinwear 3, lip products 17, Purely Veil Cheek 1.",
+  "summary": {
+    "requested": 21,
+    "verifiedOfficialSkuAndProductPhoto": 21,
+    "unresolved": 0,
+    "proposedShadePatches": 21,
+    "productsJsModifiedByThisReview": false
+  },
+  "method": {
+    "galleryScript": "https://maison.kose.co.jp/js/usr/goods_sku1.js",
+    "galleryScriptSha256": "ded3125f4ab909547b38552cbf792efd3ce023704a89b629ee8545d0b71dc2b5",
+    "galleryContract": "The published official page script POSTs hidden_variation_group and type=json to the HTTPS variation endpoint, selects the matching goods item, and inserts its src_l value as the first main gallery image.",
+    "steps": [
+      "Read the official product page and extract its declared hidden_variation_group.",
+      "Use the POST endpoint and parameter names observed in the official gallery script.",
+      "Match each requested shade code exactly to variation_name2 of an explicit goods SKU; retain the returned src_l and goods_path values.",
+      "Fetch that selected-SKU page and confirm hidden_goods and the displayed selected color label match the mapped SKU and requested shade.",
+      "Download the returned photo URL; check HTTP 200, image/png MIME, successful image decoding and 1200 by 1200 dimensions, and record its SHA-256.",
+      "Visually inspect every original image to confirm visible product or packaging rather than an empty, broken, placeholder, chart or swatch-only asset."
+    ],
+    "identityBasis": "An explicit official goods SKU, selected page and color label, and that SKU item’s src_l mapping; HTTP success or a filename pattern alone was not accepted as identity evidence.",
+    "filenameCorrection": "The authoritative src_l values for MLYE001 and MLYE002 use /img/goods/1/. They must not be rewritten to /img/goods/L/."
+  },
+  "patchPolicy": {
+    "allowedShadeFields": [
+      "productPhoto",
+      "url",
+      "productPhotoVerified",
+      "productPhotoSource"
+    ],
+    "applyBy": [
+      "id",
+      "code"
+    ],
+    "preserveExistingFields": [
+      "image",
+      "imageType",
+      "name",
+      "jp",
+      "ean",
+      "jan",
+      "status",
+      "inStock",
+      "price"
+    ],
+    "note": "Apply only each entry.patch to the exact matching shade. The original swatch image remains available for the shade selector. No name, barcode, availability, price, image-rights or case-inclusion inference is proposed."
+  },
+  "entries": [
+    {
+      "id": "esprique-aquary-skinwear",
+      "code": "01",
+      "checkedAt": "2026-12-08",
+      "officialSku": "MLYE001",
+      "officialJapaneseName": "【レフィル】アクアリー スキンウェア",
+      "officialShadeLabel": "01",
+      "officialVolume": "13g",
+      "productPhoto": "https://maison.kose.co.jp/img/goods/1/MLYE001_main.png",
+      "source": "https://maison.kose.co.jp/site/esprique/g/gMLYE001/",
+      "variationGroup": "MLYE",
+      "status": "verified-official-sku-and-product-photo",
+      "pageEvidence": {
+        "selectedSku": "MLYE001",
+        "selectedLabel": "01",
+        "status": 200,
+        "sha256": "81377217a59b7ba4a638d47623fd51f3161a829f204be75780d0d60a36125e78"
+      },
+      "imageEvidence": {
+        "status": 200,
+        "mime": "image/png",
+        "bytes": 390045,
+        "width": 1200,
+        "height": 1200,
+        "sha256": "4a5bb354a910733df0908e6faec4cb2e706b30e23665ba1965087210e6064550",
+        "visuallyInspected": true,
+        "visualAssessment": "Official product photo of an opened cushion refill with visible mesh and product; C20 also includes the lavender carton.",
+        "notBlankPlaceholderOrSwatch": true
+      },
+      "patch": {
+        "productPhoto": "https://maison.kose.co.jp/img/goods/1/MLYE001_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMLYE001/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMLYE001/"
+      },
+      "apiEvidence": {
+        "endpoint": "https://maison.kose.co.jp/site/goods/goodsapissl.aspx",
+        "method": "POST",
+        "parameters": {
+          "variation_group": "MLYE",
+          "type": "json"
+        },
+        "responseSha256": "c1ceea8eb1f77dc675715fcc669407ab5cbe0de52a8126ec6506f2f4733c3087",
+        "item": {
+          "goods": "MLYE001",
+          "name": "【レフィル】アクアリー スキンウェア",
+          "variation_name1": "13g",
+          "variation_name2": "01",
+          "src_l": "/img/goods/1/MLYE001_main.png",
+          "goods_path": "/site/esprique/g/gMLYE001/"
+        }
+      },
+      "patchTarget": {
+        "productId": "esprique-aquary-skinwear",
+        "shadeCode": "01"
+      }
+    },
+    {
+      "id": "esprique-aquary-skinwear",
+      "code": "02",
+      "checkedAt": "2026-12-08",
+      "officialSku": "MLYE002",
+      "officialJapaneseName": "【レフィル】アクアリー スキンウェア",
+      "officialShadeLabel": "02",
+      "officialVolume": "13g",
+      "productPhoto": "https://maison.kose.co.jp/img/goods/1/MLYE002_main.png",
+      "source": "https://maison.kose.co.jp/site/esprique/g/gMLYE002/",
+      "variationGroup": "MLYE",
+      "status": "verified-official-sku-and-product-photo",
+      "pageEvidence": {
+        "selectedSku": "MLYE002",
+        "selectedLabel": "02",
+        "status": 200,
+        "sha256": "13d1997f595f8e888d288814b63243a872336dcb81d98e700bbcf4866eeffba7"
+      },
+      "imageEvidence": {
+        "status": 200,
+        "mime": "image/png",
+        "bytes": 387340,
+        "width": 1200,
+        "height": 1200,
+        "sha256": "13d3fc41314f09355244f196fa3719c2418efdcd486535092a3f14521b28c59b",
+        "visuallyInspected": true,
+        "visualAssessment": "Official product photo of an opened cushion refill with visible mesh and product; C20 also includes the lavender carton.",
+        "notBlankPlaceholderOrSwatch": true
+      },
+      "patch": {
+        "productPhoto": "https://maison.kose.co.jp/img/goods/1/MLYE002_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMLYE002/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMLYE002/"
+      },
+      "apiEvidence": {
+        "endpoint": "https://maison.kose.co.jp/site/goods/goodsapissl.aspx",
+        "method": "POST",
+        "parameters": {
+          "variation_group": "MLYE",
+          "type": "json"
+        },
+        "responseSha256": "c1ceea8eb1f77dc675715fcc669407ab5cbe0de52a8126ec6506f2f4733c3087",
+        "item": {
+          "goods": "MLYE002",
+          "name": "【レフィル】アクアリー スキンウェア",
+          "variation_name1": "13g",
+          "variation_name2": "02",
+          "src_l": "/img/goods/1/MLYE002_main.png",
+          "goods_path": "/site/esprique/g/gMLYE002/"
+        }
+      },
+      "patchTarget": {
+        "productId": "esprique-aquary-skinwear",
+        "shadeCode": "02"
+      }
+    },
+    {
+      "id": "esprique-aquary-skinwear",
+      "code": "C20",
+      "checkedAt": "2026-12-08",
+      "officialSku": "MLYE020",
+      "officialJapaneseName": "【レフィル】アクアリー スキンウェア",
+      "officialShadeLabel": "C20 ラベンダー",
+      "officialVolume": "13g",
+      "productPhoto": "https://maison.kose.co.jp/img/goods/L/MLYE020_main.png",
+      "source": "https://maison.kose.co.jp/site/esprique/g/gMLYE020/",
+      "variationGroup": "MLYE",
+      "status": "verified-official-sku-and-product-photo",
+      "pageEvidence": {
+        "selectedSku": "MLYE020",
+        "selectedLabel": "C20 ラベンダー",
+        "status": 200,
+        "sha256": "d28447567fb7ab436069c41e93abf3a5f65cd35743de87d9f0e37dc2ed31c25c"
+      },
+      "imageEvidence": {
+        "status": 200,
+        "mime": "image/png",
+        "bytes": 381418,
+        "width": 1200,
+        "height": 1200,
+        "sha256": "f4f87e186e841ee6abc1925265e552f60be34dd17590dc426d3f2a2d293b49b9",
+        "visuallyInspected": true,
+        "visualAssessment": "Official product photo of an opened cushion refill with visible mesh and product; C20 also includes the lavender carton.",
+        "notBlankPlaceholderOrSwatch": true
+      },
+      "patch": {
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MLYE020_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMLYE020/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMLYE020/"
+      },
+      "apiEvidence": {
+        "endpoint": "https://maison.kose.co.jp/site/goods/goodsapissl.aspx",
+        "method": "POST",
+        "parameters": {
+          "variation_group": "MLYE",
+          "type": "json"
+        },
+        "responseSha256": "c1ceea8eb1f77dc675715fcc669407ab5cbe0de52a8126ec6506f2f4733c3087",
+        "item": {
+          "goods": "MLYE020",
+          "name": "【レフィル】アクアリー スキンウェア",
+          "variation_name1": "13g",
+          "variation_name2": "C20 ラベンダー",
+          "src_l": "/img/goods/L/MLYE020_main.png",
+          "goods_path": "/site/esprique/g/gMLYE020/"
+        }
+      },
+      "patchTarget": {
+        "productId": "esprique-aquary-skinwear",
+        "shadeCode": "C20"
+      }
+    },
+    {
+      "id": "esprique-chiffon-matte-rouge",
+      "code": "BE310",
+      "checkedAt": "2026-12-08",
+      "officialSku": "MHYW310",
+      "officialJapaneseName": "シフォンマット ルージュ",
+      "officialShadeLabel": "BE310",
+      "officialVolume": "6g",
+      "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHYW310_main.png",
+      "source": "https://maison.kose.co.jp/site/esprique/g/gMHYW310/",
+      "variationGroup": "MHYW",
+      "status": "verified-official-sku-and-product-photo",
+      "pageEvidence": {
+        "selectedSku": "MHYW310",
+        "selectedLabel": "BE310",
+        "status": 200,
+        "sha256": "90a76992f49de8f48cc0240d00eddc5c650931b9bf34f2a71395232bb4b4c780"
+      },
+      "imageEvidence": {
+        "status": 200,
+        "mime": "image/png",
+        "bytes": 151540,
+        "width": 1200,
+        "height": 1200,
+        "sha256": "7476756eefe2611dcf1f267e9c60f3d1bbd5bcec59b6d7c00eee03c23accddc6",
+        "visuallyInspected": true,
+        "visualAssessment": "Official product photo of the gray lip container and opened applicator carrying the selected color.",
+        "notBlankPlaceholderOrSwatch": true
+      },
+      "patch": {
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHYW310_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHYW310/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHYW310/"
+      },
+      "apiEvidence": {
+        "endpoint": "https://maison.kose.co.jp/site/goods/goodsapissl.aspx",
+        "method": "POST",
+        "parameters": {
+          "variation_group": "MHYW",
+          "type": "json"
+        },
+        "responseSha256": "0d17ccd2bf0a56ce34aafbbf5f7750235b4e4bfc17f752251f3cd81e87a48322",
+        "item": {
+          "goods": "MHYW310",
+          "name": "シフォンマット ルージュ",
+          "variation_name1": "6g",
+          "variation_name2": "BE310",
+          "src_l": "/img/goods/L/MHYW310_main.png",
+          "goods_path": "/site/esprique/g/gMHYW310/"
+        }
+      },
+      "patchTarget": {
+        "productId": "esprique-chiffon-matte-rouge",
+        "shadeCode": "BE310"
+      }
+    },
+    {
+      "id": "esprique-chiffon-matte-rouge",
+      "code": "RD410",
+      "checkedAt": "2026-12-08",
+      "officialSku": "MHYW410",
+      "officialJapaneseName": "シフォンマット ルージュ",
+      "officialShadeLabel": "RD410",
+      "officialVolume": "6g",
+      "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHYW410_main.png",
+      "source": "https://maison.kose.co.jp/site/esprique/g/gMHYW410/",
+      "variationGroup": "MHYW",
+      "status": "verified-official-sku-and-product-photo",
+      "pageEvidence": {
+        "selectedSku": "MHYW410",
+        "selectedLabel": "RD410",
+        "status": 200,
+        "sha256": "3f216448f8f4bbf9f4e0f79e47d12be8a73978ed3b4be45b0588bd63a576bb2d"
+      },
+      "imageEvidence": {
+        "status": 200,
+        "mime": "image/png",
+        "bytes": 146264,
+        "width": 1200,
+        "height": 1200,
+        "sha256": "62fc0b354adbea84a34a6bb73cb6f734cf934f69d06874eb4c1940e107916ab9",
+        "visuallyInspected": true,
+        "visualAssessment": "Official product photo of the gray lip container and opened applicator carrying the selected color.",
+        "notBlankPlaceholderOrSwatch": true
+      },
+      "patch": {
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHYW410_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHYW410/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHYW410/"
+      },
+      "apiEvidence": {
+        "endpoint": "https://maison.kose.co.jp/site/goods/goodsapissl.aspx",
+        "method": "POST",
+        "parameters": {
+          "variation_group": "MHYW",
+          "type": "json"
+        },
+        "responseSha256": "0d17ccd2bf0a56ce34aafbbf5f7750235b4e4bfc17f752251f3cd81e87a48322",
+        "item": {
+          "goods": "MHYW410",
+          "name": "シフォンマット ルージュ",
+          "variation_name1": "6g",
+          "variation_name2": "RD410",
+          "src_l": "/img/goods/L/MHYW410_main.png",
+          "goods_path": "/site/esprique/g/gMHYW410/"
+        }
+      },
+      "patchTarget": {
+        "productId": "esprique-chiffon-matte-rouge",
+        "shadeCode": "RD410"
+      }
+    },
+    {
+      "id": "esprique-chiffon-matte-rouge",
+      "code": "RD411",
+      "checkedAt": "2026-12-08",
+      "officialSku": "MHYW411",
+      "officialJapaneseName": "シフォンマット ルージュ",
+      "officialShadeLabel": "RD411",
+      "officialVolume": "6g",
+      "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHYW411_main.png",
+      "source": "https://maison.kose.co.jp/site/esprique/g/gMHYW411/",
+      "variationGroup": "MHYW",
+      "status": "verified-official-sku-and-product-photo",
+      "pageEvidence": {
+        "selectedSku": "MHYW411",
+        "selectedLabel": "RD411",
+        "status": 200,
+        "sha256": "7d40eb7f0ba0edb26b1b4ea8265114bd9ae12e683717e16bd23934063602234f"
+      },
+      "imageEvidence": {
+        "status": 200,
+        "mime": "image/png",
+        "bytes": 156090,
+        "width": 1200,
+        "height": 1200,
+        "sha256": "b3818fe4edb7115c2915e1119f3e2c022bfa5e24c46b1d025445822e703c0f04",
+        "visuallyInspected": true,
+        "visualAssessment": "Official product photo of the gray lip container and opened applicator carrying the selected color.",
+        "notBlankPlaceholderOrSwatch": true
+      },
+      "patch": {
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHYW411_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHYW411/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHYW411/"
+      },
+      "apiEvidence": {
+        "endpoint": "https://maison.kose.co.jp/site/goods/goodsapissl.aspx",
+        "method": "POST",
+        "parameters": {
+          "variation_group": "MHYW",
+          "type": "json"
+        },
+        "responseSha256": "0d17ccd2bf0a56ce34aafbbf5f7750235b4e4bfc17f752251f3cd81e87a48322",
+        "item": {
+          "goods": "MHYW411",
+          "name": "シフォンマット ルージュ",
+          "variation_name1": "6g",
+          "variation_name2": "RD411",
+          "src_l": "/img/goods/L/MHYW411_main.png",
+          "goods_path": "/site/esprique/g/gMHYW411/"
+        }
+      },
+      "patchTarget": {
+        "productId": "esprique-chiffon-matte-rouge",
+        "shadeCode": "RD411"
+      }
+    },
+    {
+      "id": "esprique-chiffon-matte-rouge",
+      "code": "RO610",
+      "checkedAt": "2026-12-08",
+      "officialSku": "MHYW610",
+      "officialJapaneseName": "シフォンマット ルージュ",
+      "officialShadeLabel": "RO610",
+      "officialVolume": "6g",
+      "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHYW610_main.png",
+      "source": "https://maison.kose.co.jp/site/esprique/g/gMHYW610/",
+      "variationGroup": "MHYW",
+      "status": "verified-official-sku-and-product-photo",
+      "pageEvidence": {
+        "selectedSku": "MHYW610",
+        "selectedLabel": "RO610",
+        "status": 200,
+        "sha256": "fec5aa4a6c6901b49a8e76e639c6d570ff30a21d3d16e6c532654145c78ea1e7"
+      },
+      "imageEvidence": {
+        "status": 200,
+        "mime": "image/png",
+        "bytes": 155633,
+        "width": 1200,
+        "height": 1200,
+        "sha256": "b1a438899d7c38dfd1f6fc3e775c6c7a3f3559a6cc80c9376fb3ba1179e3a5f6",
+        "visuallyInspected": true,
+        "visualAssessment": "Official product photo of the gray lip container and opened applicator carrying the selected color.",
+        "notBlankPlaceholderOrSwatch": true
+      },
+      "patch": {
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHYW610_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHYW610/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHYW610/"
+      },
+      "apiEvidence": {
+        "endpoint": "https://maison.kose.co.jp/site/goods/goodsapissl.aspx",
+        "method": "POST",
+        "parameters": {
+          "variation_group": "MHYW",
+          "type": "json"
+        },
+        "responseSha256": "0d17ccd2bf0a56ce34aafbbf5f7750235b4e4bfc17f752251f3cd81e87a48322",
+        "item": {
+          "goods": "MHYW610",
+          "name": "シフォンマット ルージュ",
+          "variation_name1": "6g",
+          "variation_name2": "RO610",
+          "src_l": "/img/goods/L/MHYW610_main.png",
+          "goods_path": "/site/esprique/g/gMHYW610/"
+        }
+      },
+      "patchTarget": {
+        "productId": "esprique-chiffon-matte-rouge",
+        "shadeCode": "RO610"
+      }
+    },
+    {
+      "id": "esprique-chiffon-matte-rouge",
+      "code": "PK811",
+      "checkedAt": "2026-12-08",
+      "officialSku": "MHYW811",
+      "officialJapaneseName": "シフォンマット ルージュ",
+      "officialShadeLabel": "PK811",
+      "officialVolume": "6g",
+      "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHYW811_main.png",
+      "source": "https://maison.kose.co.jp/site/esprique/g/gMHYW811/",
+      "variationGroup": "MHYW",
+      "status": "verified-official-sku-and-product-photo",
+      "pageEvidence": {
+        "selectedSku": "MHYW811",
+        "selectedLabel": "PK811",
+        "status": 200,
+        "sha256": "bc79169650433714afb51ff3afa5b14c2f373589f24bfe546af3106b2e1f0f2b"
+      },
+      "imageEvidence": {
+        "status": 200,
+        "mime": "image/png",
+        "bytes": 152001,
+        "width": 1200,
+        "height": 1200,
+        "sha256": "a6e632d5dce04d7daf6a178f6f32a7ffcfc0205dab76a46e88e02db1df47c9df",
+        "visuallyInspected": true,
+        "visualAssessment": "Official product photo of the gray lip container and opened applicator carrying the selected color.",
+        "notBlankPlaceholderOrSwatch": true
+      },
+      "patch": {
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHYW811_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHYW811/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHYW811/"
+      },
+      "apiEvidence": {
+        "endpoint": "https://maison.kose.co.jp/site/goods/goodsapissl.aspx",
+        "method": "POST",
+        "parameters": {
+          "variation_group": "MHYW",
+          "type": "json"
+        },
+        "responseSha256": "0d17ccd2bf0a56ce34aafbbf5f7750235b4e4bfc17f752251f3cd81e87a48322",
+        "item": {
+          "goods": "MHYW811",
+          "name": "シフォンマット ルージュ",
+          "variation_name1": "6g",
+          "variation_name2": "PK811",
+          "src_l": "/img/goods/L/MHYW811_main.png",
+          "goods_path": "/site/esprique/g/gMHYW811/"
+        }
+      },
+      "patchTarget": {
+        "productId": "esprique-chiffon-matte-rouge",
+        "shadeCode": "PK811"
+      }
+    },
+    {
+      "id": "esprique-chiffon-matte-rouge",
+      "code": "PK812",
+      "checkedAt": "2026-12-08",
+      "officialSku": "MHYW812",
+      "officialJapaneseName": "シフォンマット ルージュ",
+      "officialShadeLabel": "PK812",
+      "officialVolume": "6g",
+      "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHYW812_main.png",
+      "source": "https://maison.kose.co.jp/site/esprique/g/gMHYW812/",
+      "variationGroup": "MHYW",
+      "status": "verified-official-sku-and-product-photo",
+      "pageEvidence": {
+        "selectedSku": "MHYW812",
+        "selectedLabel": "PK812",
+        "status": 200,
+        "sha256": "be319435744cc98c4fa7cb8ae799b1da65c8784795b44cb7a85c8aec0995cd63"
+      },
+      "imageEvidence": {
+        "status": 200,
+        "mime": "image/png",
+        "bytes": 150795,
+        "width": 1200,
+        "height": 1200,
+        "sha256": "1b7554a1365785fd8133eb222a6a6bafe6c8297ac2e0b800e1f9c2069e7aea00",
+        "visuallyInspected": true,
+        "visualAssessment": "Official product photo of the gray lip container and opened applicator carrying the selected color.",
+        "notBlankPlaceholderOrSwatch": true
+      },
+      "patch": {
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHYW812_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHYW812/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHYW812/"
+      },
+      "apiEvidence": {
+        "endpoint": "https://maison.kose.co.jp/site/goods/goodsapissl.aspx",
+        "method": "POST",
+        "parameters": {
+          "variation_group": "MHYW",
+          "type": "json"
+        },
+        "responseSha256": "0d17ccd2bf0a56ce34aafbbf5f7750235b4e4bfc17f752251f3cd81e87a48322",
+        "item": {
+          "goods": "MHYW812",
+          "name": "シフォンマット ルージュ",
+          "variation_name1": "6g",
+          "variation_name2": "PK812",
+          "src_l": "/img/goods/L/MHYW812_main.png",
+          "goods_path": "/site/esprique/g/gMHYW812/"
+        }
+      },
+      "patchTarget": {
+        "productId": "esprique-chiffon-matte-rouge",
+        "shadeCode": "PK812"
+      }
+    },
+    {
+      "id": "esprique-vinyl-glow-rouge",
+      "code": "SP002",
+      "checkedAt": "2026-12-08",
+      "officialSku": "MHOR002",
+      "officialJapaneseName": "ヴィニルグロウ  ルージュ",
+      "officialShadeLabel": "SP002",
+      "officialVolume": "6g",
+      "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHOR002_main.png",
+      "source": "https://maison.kose.co.jp/site/esprique/g/gMHOR002/",
+      "variationGroup": "MHOR",
+      "status": "verified-official-sku-and-product-photo",
+      "pageEvidence": {
+        "selectedSku": "MHOR002",
+        "selectedLabel": "SP002",
+        "status": 200,
+        "sha256": "57d13d1709054d16b1f81322d6ac200af5313394ddb3d4d017c3312b5bfbce1c"
+      },
+      "imageEvidence": {
+        "status": 200,
+        "mime": "image/png",
+        "bytes": 177942,
+        "width": 1200,
+        "height": 1200,
+        "sha256": "62dd3e527297251e98efcac306773abe60485fb1b08b3e12565d406ee8e1bb2b",
+        "visuallyInspected": true,
+        "visualAssessment": "Official product photo of the black and pink lip container and opened applicator carrying the selected color.",
+        "notBlankPlaceholderOrSwatch": true
+      },
+      "patch": {
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHOR002_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHOR002/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHOR002/"
+      },
+      "apiEvidence": {
+        "endpoint": "https://maison.kose.co.jp/site/goods/goodsapissl.aspx",
+        "method": "POST",
+        "parameters": {
+          "variation_group": "MHOR",
+          "type": "json"
+        },
+        "responseSha256": "8d0c8454d3f6bf002578a5cfa0cd7683f70fe99d75b36fab73a5a1e9eb712614",
+        "item": {
+          "goods": "MHOR002",
+          "name": "ヴィニルグロウ  ルージュ",
+          "variation_name1": "6g",
+          "variation_name2": "SP002",
+          "src_l": "/img/goods/L/MHOR002_main.png",
+          "goods_path": "/site/esprique/g/gMHOR002/"
+        }
+      },
+      "patchTarget": {
+        "productId": "esprique-vinyl-glow-rouge",
+        "shadeCode": "SP002"
+      }
+    },
+    {
+      "id": "esprique-vinyl-glow-rouge",
+      "code": "OR200",
+      "checkedAt": "2026-12-08",
+      "officialSku": "MHOR200",
+      "officialJapaneseName": "ヴィニルグロウ  ルージュ",
+      "officialShadeLabel": "OR200",
+      "officialVolume": "6g",
+      "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHOR200_main.png",
+      "source": "https://maison.kose.co.jp/site/esprique/g/gMHOR200/",
+      "variationGroup": "MHOR",
+      "status": "verified-official-sku-and-product-photo",
+      "pageEvidence": {
+        "selectedSku": "MHOR200",
+        "selectedLabel": "OR200",
+        "status": 200,
+        "sha256": "746f7ee1d76898ea10828666b460a4f4a0be694585ae1fa6cf5b753908e6c54a"
+      },
+      "imageEvidence": {
+        "status": 200,
+        "mime": "image/png",
+        "bytes": 174871,
+        "width": 1200,
+        "height": 1200,
+        "sha256": "51b01cd83884afee397ad24ae034437245b017c70a69f3f9c60f96505d1ff555",
+        "visuallyInspected": true,
+        "visualAssessment": "Official product photo of the black and pink lip container and opened applicator carrying the selected color.",
+        "notBlankPlaceholderOrSwatch": true
+      },
+      "patch": {
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHOR200_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHOR200/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHOR200/"
+      },
+      "apiEvidence": {
+        "endpoint": "https://maison.kose.co.jp/site/goods/goodsapissl.aspx",
+        "method": "POST",
+        "parameters": {
+          "variation_group": "MHOR",
+          "type": "json"
+        },
+        "responseSha256": "8d0c8454d3f6bf002578a5cfa0cd7683f70fe99d75b36fab73a5a1e9eb712614",
+        "item": {
+          "goods": "MHOR200",
+          "name": "ヴィニルグロウ  ルージュ",
+          "variation_name1": "6g",
+          "variation_name2": "OR200",
+          "src_l": "/img/goods/L/MHOR200_main.png",
+          "goods_path": "/site/esprique/g/gMHOR200/"
+        }
+      },
+      "patchTarget": {
+        "productId": "esprique-vinyl-glow-rouge",
+        "shadeCode": "OR200"
+      }
+    },
+    {
+      "id": "esprique-vinyl-glow-rouge",
+      "code": "RO601",
+      "checkedAt": "2026-12-08",
+      "officialSku": "MHOR601",
+      "officialJapaneseName": "ヴィニルグロウ  ルージュ",
+      "officialShadeLabel": "RO601",
+      "officialVolume": "6g",
+      "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHOR601_main.png",
+      "source": "https://maison.kose.co.jp/site/esprique/g/gMHOR601/",
+      "variationGroup": "MHOR",
+      "status": "verified-official-sku-and-product-photo",
+      "pageEvidence": {
+        "selectedSku": "MHOR601",
+        "selectedLabel": "RO601",
+        "status": 200,
+        "sha256": "f8f4515bf541cf1817785508b1b4e3979b569f3a887df25e172da31b2cc3ff24"
+      },
+      "imageEvidence": {
+        "status": 200,
+        "mime": "image/png",
+        "bytes": 174737,
+        "width": 1200,
+        "height": 1200,
+        "sha256": "1b62a34f2dbe5306f89145816b3eae673c643f1be0d8f84d72a86ba58095904d",
+        "visuallyInspected": true,
+        "visualAssessment": "Official product photo of the black and pink lip container and opened applicator carrying the selected color.",
+        "notBlankPlaceholderOrSwatch": true
+      },
+      "patch": {
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHOR601_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHOR601/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHOR601/"
+      },
+      "apiEvidence": {
+        "endpoint": "https://maison.kose.co.jp/site/goods/goodsapissl.aspx",
+        "method": "POST",
+        "parameters": {
+          "variation_group": "MHOR",
+          "type": "json"
+        },
+        "responseSha256": "8d0c8454d3f6bf002578a5cfa0cd7683f70fe99d75b36fab73a5a1e9eb712614",
+        "item": {
+          "goods": "MHOR601",
+          "name": "ヴィニルグロウ  ルージュ",
+          "variation_name1": "6g",
+          "variation_name2": "RO601",
+          "src_l": "/img/goods/L/MHOR601_main.png",
+          "goods_path": "/site/esprique/g/gMHOR601/"
+        }
+      },
+      "patchTarget": {
+        "productId": "esprique-vinyl-glow-rouge",
+        "shadeCode": "RO601"
+      }
+    },
+    {
+      "id": "esprique-prime-tint-rouge",
+      "code": "RD451",
+      "checkedAt": "2026-12-08",
+      "officialSku": "MHVL451",
+      "officialJapaneseName": "プライムティント ルージュ",
+      "officialShadeLabel": "RD451",
+      "officialVolume": "2.2g",
+      "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHVL451_main.png",
+      "source": "https://maison.kose.co.jp/site/esprique/g/gMHVL451/",
+      "variationGroup": "MHVL",
+      "status": "verified-official-sku-and-product-photo",
+      "pageEvidence": {
+        "selectedSku": "MHVL451",
+        "selectedLabel": "RD451",
+        "status": 200,
+        "sha256": "478467c3d2b8868829555a80a386afa9ed2945f8756e055481460ef46cdc4cca"
+      },
+      "imageEvidence": {
+        "status": 200,
+        "mime": "image/png",
+        "bytes": 108708,
+        "width": 1200,
+        "height": 1200,
+        "sha256": "736d8359b0e8c4abd21b5efbb43d5645a5a28740395eb33e7850fe13247412fd",
+        "visuallyInspected": true,
+        "visualAssessment": "Official product photo of the gold and pink lip container and exposed lipstick bullet for the selected color.",
+        "notBlankPlaceholderOrSwatch": true
+      },
+      "patch": {
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHVL451_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHVL451/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHVL451/"
+      },
+      "apiEvidence": {
+        "endpoint": "https://maison.kose.co.jp/site/goods/goodsapissl.aspx",
+        "method": "POST",
+        "parameters": {
+          "variation_group": "MHVL",
+          "type": "json"
+        },
+        "responseSha256": "70cbc97d75f268562ae0aabfb52f35ff7f683297384aa9cd86dcdf41c6059de9",
+        "item": {
+          "goods": "MHVL451",
+          "name": "プライムティント ルージュ",
+          "variation_name1": "2.2g",
+          "variation_name2": "RD451",
+          "src_l": "/img/goods/L/MHVL451_main.png",
+          "goods_path": "/site/esprique/g/gMHVL451/"
+        }
+      },
+      "patchTarget": {
+        "productId": "esprique-prime-tint-rouge",
+        "shadeCode": "RD451"
+      }
+    },
+    {
+      "id": "esprique-prime-tint-rouge",
+      "code": "RD452",
+      "checkedAt": "2026-12-08",
+      "officialSku": "MHVL452",
+      "officialJapaneseName": "プライムティント ルージュ",
+      "officialShadeLabel": "RD452",
+      "officialVolume": "2.2g",
+      "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHVL452_main.png",
+      "source": "https://maison.kose.co.jp/site/esprique/g/gMHVL452/",
+      "variationGroup": "MHVL",
+      "status": "verified-official-sku-and-product-photo",
+      "pageEvidence": {
+        "selectedSku": "MHVL452",
+        "selectedLabel": "RD452",
+        "status": 200,
+        "sha256": "669706394b2ec67ed453829d283d5c3a5af58f7e84ec558f83d8fa0fbabfbc86"
+      },
+      "imageEvidence": {
+        "status": 200,
+        "mime": "image/png",
+        "bytes": 111390,
+        "width": 1200,
+        "height": 1200,
+        "sha256": "231802cea3f930c8edc3cedce7f87d2afbb6f474061b9adde8877404cd15ad8d",
+        "visuallyInspected": true,
+        "visualAssessment": "Official product photo of the gold and pink lip container and exposed lipstick bullet for the selected color.",
+        "notBlankPlaceholderOrSwatch": true
+      },
+      "patch": {
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHVL452_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHVL452/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHVL452/"
+      },
+      "apiEvidence": {
+        "endpoint": "https://maison.kose.co.jp/site/goods/goodsapissl.aspx",
+        "method": "POST",
+        "parameters": {
+          "variation_group": "MHVL",
+          "type": "json"
+        },
+        "responseSha256": "70cbc97d75f268562ae0aabfb52f35ff7f683297384aa9cd86dcdf41c6059de9",
+        "item": {
+          "goods": "MHVL452",
+          "name": "プライムティント ルージュ",
+          "variation_name1": "2.2g",
+          "variation_name2": "RD452",
+          "src_l": "/img/goods/L/MHVL452_main.png",
+          "goods_path": "/site/esprique/g/gMHVL452/"
+        }
+      },
+      "patchTarget": {
+        "productId": "esprique-prime-tint-rouge",
+        "shadeCode": "RD452"
+      }
+    },
+    {
+      "id": "esprique-prime-tint-rouge",
+      "code": "RO650",
+      "checkedAt": "2026-12-08",
+      "officialSku": "MHVL650",
+      "officialJapaneseName": "プライムティント ルージュ",
+      "officialShadeLabel": "RO650",
+      "officialVolume": "2.2g",
+      "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHVL650_main.png",
+      "source": "https://maison.kose.co.jp/site/esprique/g/gMHVL650/",
+      "variationGroup": "MHVL",
+      "status": "verified-official-sku-and-product-photo",
+      "pageEvidence": {
+        "selectedSku": "MHVL650",
+        "selectedLabel": "RO650",
+        "status": 200,
+        "sha256": "0cabf05c9ce9e9ee546d56e5f3e046fa8172c1ac11c26925298ecd48c193b76a"
+      },
+      "imageEvidence": {
+        "status": 200,
+        "mime": "image/png",
+        "bytes": 107594,
+        "width": 1200,
+        "height": 1200,
+        "sha256": "c84116c13e48c506380703bb51db92256df69c473597fe3949a3e3e357d3e857",
+        "visuallyInspected": true,
+        "visualAssessment": "Official product photo of the gold and pink lip container and exposed lipstick bullet for the selected color.",
+        "notBlankPlaceholderOrSwatch": true
+      },
+      "patch": {
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHVL650_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHVL650/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHVL650/"
+      },
+      "apiEvidence": {
+        "endpoint": "https://maison.kose.co.jp/site/goods/goodsapissl.aspx",
+        "method": "POST",
+        "parameters": {
+          "variation_group": "MHVL",
+          "type": "json"
+        },
+        "responseSha256": "70cbc97d75f268562ae0aabfb52f35ff7f683297384aa9cd86dcdf41c6059de9",
+        "item": {
+          "goods": "MHVL650",
+          "name": "プライムティント ルージュ",
+          "variation_name1": "2.2g",
+          "variation_name2": "RO650",
+          "src_l": "/img/goods/L/MHVL650_main.png",
+          "goods_path": "/site/esprique/g/gMHVL650/"
+        }
+      },
+      "patchTarget": {
+        "productId": "esprique-prime-tint-rouge",
+        "shadeCode": "RO650"
+      }
+    },
+    {
+      "id": "esprique-prime-tint-rouge",
+      "code": "PK851",
+      "checkedAt": "2026-12-08",
+      "officialSku": "MHVL851",
+      "officialJapaneseName": "プライムティント ルージュ",
+      "officialShadeLabel": "PK851",
+      "officialVolume": "2.2g",
+      "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHVL851_main.png",
+      "source": "https://maison.kose.co.jp/site/esprique/g/gMHVL851/",
+      "variationGroup": "MHVL",
+      "status": "verified-official-sku-and-product-photo",
+      "pageEvidence": {
+        "selectedSku": "MHVL851",
+        "selectedLabel": "PK851",
+        "status": 200,
+        "sha256": "c4b92f96d2e257743a70774ec8012482f611656416a971e8d980bf43cae107b8"
+      },
+      "imageEvidence": {
+        "status": 200,
+        "mime": "image/png",
+        "bytes": 108470,
+        "width": 1200,
+        "height": 1200,
+        "sha256": "d6f11663d1af6858fa7769f021c552f47154be5b9ffe92a0c3b7012dc947edad",
+        "visuallyInspected": true,
+        "visualAssessment": "Official product photo of the gold and pink lip container and exposed lipstick bullet for the selected color.",
+        "notBlankPlaceholderOrSwatch": true
+      },
+      "patch": {
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHVL851_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHVL851/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHVL851/"
+      },
+      "apiEvidence": {
+        "endpoint": "https://maison.kose.co.jp/site/goods/goodsapissl.aspx",
+        "method": "POST",
+        "parameters": {
+          "variation_group": "MHVL",
+          "type": "json"
+        },
+        "responseSha256": "70cbc97d75f268562ae0aabfb52f35ff7f683297384aa9cd86dcdf41c6059de9",
+        "item": {
+          "goods": "MHVL851",
+          "name": "プライムティント ルージュ",
+          "variation_name1": "2.2g",
+          "variation_name2": "PK851",
+          "src_l": "/img/goods/L/MHVL851_main.png",
+          "goods_path": "/site/esprique/g/gMHVL851/"
+        }
+      },
+      "patchTarget": {
+        "productId": "esprique-prime-tint-rouge",
+        "shadeCode": "PK851"
+      }
+    },
+    {
+      "id": "esprique-prime-tint-rouge",
+      "code": "PK852",
+      "checkedAt": "2026-12-08",
+      "officialSku": "MHVL852",
+      "officialJapaneseName": "プライムティント ルージュ",
+      "officialShadeLabel": "PK852",
+      "officialVolume": "2.2g",
+      "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHVL852_main.png",
+      "source": "https://maison.kose.co.jp/site/esprique/g/gMHVL852/",
+      "variationGroup": "MHVL",
+      "status": "verified-official-sku-and-product-photo",
+      "pageEvidence": {
+        "selectedSku": "MHVL852",
+        "selectedLabel": "PK852",
+        "status": 200,
+        "sha256": "24da6b48df3d7cebd4c034ef5b360ba0e4995f878b34161412a8ad16e71de16a"
+      },
+      "imageEvidence": {
+        "status": 200,
+        "mime": "image/png",
+        "bytes": 108864,
+        "width": 1200,
+        "height": 1200,
+        "sha256": "f50494e4c116a4b84ac50deeb446af9bafad3637a30058dd291887d72c57baad",
+        "visuallyInspected": true,
+        "visualAssessment": "Official product photo of the gold and pink lip container and exposed lipstick bullet for the selected color.",
+        "notBlankPlaceholderOrSwatch": true
+      },
+      "patch": {
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHVL852_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHVL852/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHVL852/"
+      },
+      "apiEvidence": {
+        "endpoint": "https://maison.kose.co.jp/site/goods/goodsapissl.aspx",
+        "method": "POST",
+        "parameters": {
+          "variation_group": "MHVL",
+          "type": "json"
+        },
+        "responseSha256": "70cbc97d75f268562ae0aabfb52f35ff7f683297384aa9cd86dcdf41c6059de9",
+        "item": {
+          "goods": "MHVL852",
+          "name": "プライムティント ルージュ",
+          "variation_name1": "2.2g",
+          "variation_name2": "PK852",
+          "src_l": "/img/goods/L/MHVL852_main.png",
+          "goods_path": "/site/esprique/g/gMHVL852/"
+        }
+      },
+      "patchTarget": {
+        "productId": "esprique-prime-tint-rouge",
+        "shadeCode": "PK852"
+      }
+    },
+    {
+      "id": "esprique-prime-tint-rouge",
+      "code": "PK856",
+      "checkedAt": "2026-12-08",
+      "officialSku": "MHVL856",
+      "officialJapaneseName": "プライムティント ルージュ",
+      "officialShadeLabel": "PK856",
+      "officialVolume": "2.2g",
+      "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHVL856_main.png",
+      "source": "https://maison.kose.co.jp/site/esprique/g/gMHVL856/",
+      "variationGroup": "MHVL",
+      "status": "verified-official-sku-and-product-photo",
+      "pageEvidence": {
+        "selectedSku": "MHVL856",
+        "selectedLabel": "PK856",
+        "status": 200,
+        "sha256": "dcb390845de709075637da0346889b99f6843a8aad0f60a2303b39383c042e65"
+      },
+      "imageEvidence": {
+        "status": 200,
+        "mime": "image/png",
+        "bytes": 110047,
+        "width": 1200,
+        "height": 1200,
+        "sha256": "01232d88fa751fc0c0b6d4d8ad2c5b23e0f13d98612b90d5aa0462c521dbfdc4",
+        "visuallyInspected": true,
+        "visualAssessment": "Official product photo of the gold and pink lip container and exposed lipstick bullet for the selected color.",
+        "notBlankPlaceholderOrSwatch": true
+      },
+      "patch": {
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHVL856_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHVL856/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHVL856/"
+      },
+      "apiEvidence": {
+        "endpoint": "https://maison.kose.co.jp/site/goods/goodsapissl.aspx",
+        "method": "POST",
+        "parameters": {
+          "variation_group": "MHVL",
+          "type": "json"
+        },
+        "responseSha256": "70cbc97d75f268562ae0aabfb52f35ff7f683297384aa9cd86dcdf41c6059de9",
+        "item": {
+          "goods": "MHVL856",
+          "name": "プライムティント ルージュ",
+          "variation_name1": "2.2g",
+          "variation_name2": "PK856",
+          "src_l": "/img/goods/L/MHVL856_main.png",
+          "goods_path": "/site/esprique/g/gMHVL856/"
+        }
+      },
+      "patchTarget": {
+        "productId": "esprique-prime-tint-rouge",
+        "shadeCode": "PK856"
+      }
+    },
+    {
+      "id": "esprique-lip-treatment-liquid",
+      "code": "002",
+      "checkedAt": "2026-12-08",
+      "officialSku": "MHQL002",
+      "officialJapaneseName": "リップトリートメント リキッド",
+      "officialShadeLabel": "002",
+      "officialVolume": "6g",
+      "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHQL002_main.png",
+      "source": "https://maison.kose.co.jp/site/esprique/g/gMHQL002/",
+      "variationGroup": "MHQL",
+      "status": "verified-official-sku-and-product-photo",
+      "pageEvidence": {
+        "selectedSku": "MHQL002",
+        "selectedLabel": "002",
+        "status": 200,
+        "sha256": "e0f87ffa215871160d77c6e8e633e72f2cdbc21ab5e93fa6aeb0893a52ca349a"
+      },
+      "imageEvidence": {
+        "status": 200,
+        "mime": "image/png",
+        "bytes": 126129,
+        "width": 1200,
+        "height": 1200,
+        "sha256": "3eb0c8e41892a66c9475268e2e0341edb4c83623764c6771632f57db862d06c4",
+        "visuallyInspected": true,
+        "visualAssessment": "Official product photo of the white and gold lip-treatment container and opened pink applicator.",
+        "notBlankPlaceholderOrSwatch": true
+      },
+      "patch": {
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHQL002_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHQL002/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHQL002/"
+      },
+      "apiEvidence": {
+        "endpoint": "https://maison.kose.co.jp/site/goods/goodsapissl.aspx",
+        "method": "POST",
+        "parameters": {
+          "variation_group": "MHQL",
+          "type": "json"
+        },
+        "responseSha256": "54b562b926dbc52ca726f38ac2d33cc81874eff9846991b59bd93ebe25664c10",
+        "item": {
+          "goods": "MHQL002",
+          "name": "リップトリートメント リキッド",
+          "variation_name1": "6g",
+          "variation_name2": "002",
+          "src_l": "/img/goods/L/MHQL002_main.png",
+          "goods_path": "/site/esprique/g/gMHQL002/"
+        }
+      },
+      "patchTarget": {
+        "productId": "esprique-lip-treatment-liquid",
+        "shadeCode": "002"
+      }
+    },
+    {
+      "id": "esprique-rich-fondue-rouge",
+      "code": "RD464",
+      "checkedAt": "2026-12-08",
+      "officialSku": "MHDL464",
+      "officialJapaneseName": "リッチフォンデュ ルージュ",
+      "officialShadeLabel": "RD464",
+      "officialVolume": "4g",
+      "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHDL464_main.png",
+      "source": "https://maison.kose.co.jp/site/esprique/g/gMHDL464/",
+      "variationGroup": "MHDL",
+      "status": "verified-official-sku-and-product-photo",
+      "pageEvidence": {
+        "selectedSku": "MHDL464",
+        "selectedLabel": "RD464",
+        "status": 200,
+        "sha256": "890a84f41acd49998801c6b451050d3e9688e6bedd5513fef9aaff80987ba65b"
+      },
+      "imageEvidence": {
+        "status": 200,
+        "mime": "image/png",
+        "bytes": 135323,
+        "width": 1200,
+        "height": 1200,
+        "sha256": "6063c480b3bd3760ed1215073640a69c355e4c3df2a30e099bde31d06fec5cae",
+        "visuallyInspected": true,
+        "visualAssessment": "Official product photo of the black and silver lipstick container and exposed RD464 lipstick bullet.",
+        "notBlankPlaceholderOrSwatch": true
+      },
+      "patch": {
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHDL464_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHDL464/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHDL464/"
+      },
+      "apiEvidence": {
+        "endpoint": "https://maison.kose.co.jp/site/goods/goodsapissl.aspx",
+        "method": "POST",
+        "parameters": {
+          "variation_group": "MHDL",
+          "type": "json"
+        },
+        "responseSha256": "a598f96443c06ada05bafbef055e37626ea2113807f4b588b13f05e0d1e4e51a",
+        "item": {
+          "goods": "MHDL464",
+          "name": "リッチフォンデュ ルージュ",
+          "variation_name1": "4g",
+          "variation_name2": "RD464",
+          "src_l": "/img/goods/L/MHDL464_main.png",
+          "goods_path": "/site/esprique/g/gMHDL464/"
+        }
+      },
+      "patchTarget": {
+        "productId": "esprique-rich-fondue-rouge",
+        "shadeCode": "RD464"
+      }
+    },
+    {
+      "id": "esprique-purely-veil-cheek",
+      "code": "RO-7c",
+      "checkedAt": "2026-12-08",
+      "officialSku": "MHCQ007",
+      "officialJapaneseName": "【レフィル】ピュアリーベール チーク",
+      "officialShadeLabel": "RO-7c",
+      "officialVolume": "3.3g",
+      "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHCQ007_main.png",
+      "source": "https://maison.kose.co.jp/site/esprique/g/gMHCQ007/",
+      "variationGroup": "MHCQ",
+      "status": "verified-official-sku-and-product-photo",
+      "pageEvidence": {
+        "selectedSku": "MHCQ007",
+        "selectedLabel": "RO-7c",
+        "status": 200,
+        "sha256": "b75c62aba003a72358ccdd8feebe0472a4f48c2d3484ea06c88015b9fd59f586"
+      },
+      "imageEvidence": {
+        "status": 200,
+        "mime": "image/png",
+        "bytes": 352838,
+        "width": 1200,
+        "height": 1200,
+        "sha256": "c44ad5d07e85c3018489c0c67b54dbb2a5d19992b1fcb0addf3b0d7262e35390",
+        "visuallyInspected": true,
+        "visualAssessment": "Official product photo of RO-7c blush shown in an assembled compact with a brush. The selected merchandise is a refill; the pictured case does not establish that a case is included.",
+        "notBlankPlaceholderOrSwatch": true
+      },
+      "patch": {
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHCQ007_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHCQ007/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHCQ007/"
+      },
+      "apiEvidence": {
+        "endpoint": "https://maison.kose.co.jp/site/goods/goodsapissl.aspx",
+        "method": "POST",
+        "parameters": {
+          "variation_group": "MHCQ",
+          "type": "json"
+        },
+        "responseSha256": "88d0031e213750db21c3804a4acc1361f32e994b44a90067dc130d8cd270ca98",
+        "item": {
+          "goods": "MHCQ007",
+          "name": "【レフィル】ピュアリーベール チーク",
+          "variation_name1": "3.3g",
+          "variation_name2": "RO-7c",
+          "src_l": "/img/goods/L/MHCQ007_main.png",
+          "goods_path": "/site/esprique/g/gMHCQ007/"
+        }
+      },
+      "patchTarget": {
+        "productId": "esprique-purely-veil-cheek",
+        "shadeCode": "RO-7c"
+      }
+    }
+  ]
+}

@@ -2,7 +2,7 @@ const products=[
   {
     "id": "cream-cheek",
     "brand": "CANMAKE",
-    "name": "奶油腮紅",
+    "name": "腮紅霜",
     "jp": "クリームチーク",
     "category": "腮紅",
     "price": 638,
@@ -15,36 +15,113 @@ const products=[
       {
         "code": "05",
         "name": "スウィートアプリコット",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/B00_69_col05_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/B00_69_col05_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/10/B00_69_col05_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/cream-cheek/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色"
       },
       {
         "code": "16",
         "name": "アーモンドテラコッタ",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/B00_69_col16_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/B00_69_col16_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/10/B00_69_col16_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/cream-cheek/",
+        "verified": "2026-12-08",
+        "volume": "2.2 g",
+        "netQuantity": 2.2,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008310879",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "21",
         "name": "タンジェリンティー",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/B00_69_col21_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/B00_69_col21_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/10/B00_69_col21_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/cream-cheek/",
+        "verified": "2026-12-08",
+        "volume": "2.4 g",
+        "netQuantity": 2.4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008313931",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "23",
         "name": "キューピッドピンク",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/B00_69_col23_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/B00_69_col23_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/10/B00_69_col23_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/cream-cheek/",
+        "verified": "2026-12-08",
+        "volume": "2.2 g",
+        "netQuantity": 2.2,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008313016",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "24",
         "name": "ピーチムース",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/ee10d4e8a5de677df6a248ae5c640960.png"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/ee10d4e8a5de677df6a248ae5c640960.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/CreamCheek24_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/cream-cheek/",
+        "verified": "2026-12-08",
+        "volume": "2.2 g",
+        "netQuantity": 2.2,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008312170",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "25",
         "name": "さくらんぼホイップ",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/908f41916e530308b7ba22b68db783f6-1.png"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/908f41916e530308b7ba22b68db783f6-1.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/Cream-Cheek25_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/cream-cheek/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年2月下旬先行発売予定\r\n※2026年7月以降定番導入予定",
+        "volume": "2.2 g",
+        "netQuantity": 2.2,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008313481",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
-    "note": "",
-    "verified": "2026-12-06"
+    "note": "中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/cream-cheek/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "cream-cheek",
+    "officialCategories": [
+      "cat02"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/285",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "volumeStatus": "per-option",
+    "volume": "依色號",
+    "aliases": [
+      "奶油腮紅"
+    ],
+    "nameVerified": "2026-12-08"
   },
   {
     "id": "glow-fleur-cheeks-blend-type",
@@ -62,42 +139,117 @@ const products=[
       {
         "code": "B01",
         "name": "コットンコーラル",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/B00_145_colB01_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/B00_145_colB01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/B00_145_colB01_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/glow-fleur-cheeks-blend-type/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色",
+        "volume": "5.43 g",
+        "netQuantity": 5.43,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008315027",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "B02",
         "name": "ローズバレリーナ",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/B00_145_colB02_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/B00_145_colB02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/B00_145_colB02_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/glow-fleur-cheeks-blend-type/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色",
+        "volume": "5.43 g",
+        "netQuantity": 5.43,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008315034",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "B03",
         "name": "ラベンダードリーム",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/B00_145_colB03_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/B00_145_colB03_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/B00_145_colB03_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/glow-fleur-cheeks-blend-type/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色",
+        "volume": "5.4 g",
+        "netQuantity": 5.4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008315041",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
-    "note": "",
-    "verified": "2026-12-06"
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/glow-fleur-cheeks-blend-type/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "glow-fleur-cheeks-blend-type",
+    "officialCategories": [
+      "cat02"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/glow-fleur-cheeks-blend-type/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "volumeStatus": "per-option",
+    "volume": "依色號"
   },
   {
     "id": "cream-cheek-clear-type",
     "brand": "CANMAKE",
-    "name": "透色奶油腮紅",
+    "name": "透感腮紅霜",
     "jp": "クリームチーク(クリアタイプ)",
     "category": "腮紅",
     "price": 638,
     "url": "https://www.canmake.com/item/detail/cream-cheek-clear-type/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2025/10/B00_126_colCL01_img_00.jpg"
+      "https://www.canmake.com/wp-content/uploads/2025/10/B00_126_colCL01_img_00.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/10/B00_126_colCL01_img_01.jpg"
     ],
     "shades": [
       {
         "code": "CL01",
         "name": "クリアレッドハート",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/B00_126_colCL01_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/B00_126_colCL01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/10/B00_126_colCL01_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/cream-cheek-clear-type/",
+        "verified": "2026-12-08"
       }
     ],
-    "note": "",
-    "verified": "2026-12-06"
+    "note": "中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/cream-cheek-clear-type/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "cream-cheek-clear-type",
+    "officialCategories": [
+      "cat02"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/334",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "volumeStatus": "not-stated-in-brand-page",
+    "aliases": [
+      "透色奶油腮紅"
+    ],
+    "nameVerified": "2026-12-08"
   },
   {
     "id": "gradation-cheeks",
@@ -115,205 +267,553 @@ const products=[
       {
         "code": "01",
         "name": "ベリーヨーグルト",
-        "image": "https://www.canmake.com/wp-content/uploads/2026/02/31c4d0f328c2ab9175579e6b1b2316fe.png"
+        "image": "https://www.canmake.com/wp-content/uploads/2026/02/31c4d0f328c2ab9175579e6b1b2316fe.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2026/02/GradationCheeks01_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/gradation-cheeks/",
+        "verified": "2026-12-08",
+        "volume": "5.2 g",
+        "netQuantity": 5.2,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316338",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "02",
         "name": "モモミルクティー",
-        "image": "https://www.canmake.com/wp-content/uploads/2026/02/a9f0cf3d96d23d151ff8b7fecca12bf5.png"
+        "image": "https://www.canmake.com/wp-content/uploads/2026/02/a9f0cf3d96d23d151ff8b7fecca12bf5.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2026/02/GradationCheeks02_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/gradation-cheeks/",
+        "verified": "2026-12-08",
+        "volume": "5.2 g",
+        "netQuantity": 5.2,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316345",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "03",
         "name": "メロウブロッサム",
-        "image": "https://www.canmake.com/wp-content/uploads/2026/02/GDC03.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2026/02/GDC03.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2026/02/Gradation-Cheeks-03_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/gradation-cheeks/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年12月下旬先行発売予定\r\n※2027年4月以降定番導入予定"
       }
     ],
-    "note": "官網標示部分色號先行販售。",
-    "verified": "2026-12-06"
+    "note": "官網標示部分色號先行販售。 中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/gradation-cheeks/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "gradation-cheeks",
+    "officialCategories": [
+      "cat02"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/gradation-cheeks/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "volumeStatus": "per-option",
+    "volume": "依色號"
   },
   {
     "id": "powder-cheeks",
     "brand": "CANMAKE",
-    "name": "單色粉質腮紅",
+    "name": "新巧麗腮紅組",
     "jp": "パウダーチークス",
     "category": "腮紅",
     "price": 660,
     "url": "https://www.canmake.com/item/detail/powder-cheeks/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2025/08/83cad52c8f05cd835503ec0ada6b83af.jpg"
+      "https://www.canmake.com/wp-content/uploads/2025/08/83cad52c8f05cd835503ec0ada6b83af.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/B00_183_colP01_img_02.jpg"
     ],
     "shades": [
       {
         "code": "P01",
         "name": "パワフルピンク",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/B00_183_colP01_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/B00_183_colP01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/83cad52c8f05cd835503ec0ada6b83af.jpg",
+        "url": "https://www.canmake.com/item/detail/powder-cheeks/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色",
+        "volume": "1.8 g",
+        "netQuantity": 1.8,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317755",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "P02",
         "name": "リトルシャイピンク",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/B00_183_colP02_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/B00_183_colP02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/98b84cd780f0d594faa8e680e3a7dc2a.jpg",
+        "url": "https://www.canmake.com/item/detail/powder-cheeks/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色",
+        "volume": "1.8 g",
+        "netQuantity": 1.8,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317762",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "P03",
         "name": "チアフルピーチ",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/B00_183_colP03_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/B00_183_colP03_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/b1b318e5b753f599a094dda2407571cf.jpg",
+        "url": "https://www.canmake.com/item/detail/powder-cheeks/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色",
+        "volume": "1.8 g",
+        "netQuantity": 1.8,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317779",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "P05",
         "name": "クラッシーモーヴピンク",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/B00_183_colP05_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/B00_183_colP05_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/00f403f80704fd1ab3210ec9e9c30464.jpg",
+        "url": "https://www.canmake.com/item/detail/powder-cheeks/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色",
+        "volume": "1.8 g",
+        "netQuantity": 1.8,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317793",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "P40thx",
         "name": "キューティーベリー",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/B00_183_clo40th_chip_01.png"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/B00_183_clo40th_chip_01.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/PowderCheeks_P40thx_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/powder-cheeks/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色",
+        "volume": "1.8 g",
+        "netQuantity": 1.8,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318608",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "P06",
         "name": "ジューシーコーラル",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/69bdd027accf67678210496aa7fcd2a5.png"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/69bdd027accf67678210496aa7fcd2a5.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/PW06_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/powder-cheeks/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色",
+        "volume": "1.8 g",
+        "netQuantity": 1.8,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318615",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
-    "note": "",
-    "verified": "2026-12-06"
+    "note": "中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/powder-cheeks/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "powder-cheeks",
+    "officialCategories": [
+      "cat02"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/284",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "volumeStatus": "verified-all-options",
+    "volume": "1.8 g",
+    "netQuantity": 1.8,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317755",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317755",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317762",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317779",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317793",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318608",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318615"
+    ],
+    "volumeVerified": "2026-12-08",
+    "aliases": [
+      "單色粉質腮紅"
+    ],
+    "nameVerified": "2026-12-08"
   },
   {
     "id": "glow-fleur-cheeks",
     "brand": "CANMAKE",
-    "name": "花漾光感腮紅",
+    "name": "花漾戀愛修容組（珠光版）",
     "jp": "グロウフルールチークス",
     "category": "腮紅",
     "price": 880,
     "url": "https://www.canmake.com/item/detail/glow-fleur-cheeks/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2025/08/B00_72_col01_img_01.jpg"
+      "https://www.canmake.com/wp-content/uploads/2025/08/B00_72_col01_img_01.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/B00_72_col01_img_02.jpg"
     ],
     "shades": [
       {
         "code": "01",
         "name": "ピーチフルール",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/c5b930396effa85e70da5057920b6443.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/c5b930396effa85e70da5057920b6443.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/B00_72_col01_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/glow-fleur-cheeks/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色"
       },
       {
         "code": "02",
         "name": "アプリコットフルール",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/f74c12374083d3b59736b559b040067a.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/f74c12374083d3b59736b559b040067a.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/B00_72_col02_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/glow-fleur-cheeks/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色"
       },
       {
         "code": "17",
         "name": "いちごミルクフルール",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/0ed83d20e70d4bf7a7172ff299aa64b5.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/0ed83d20e70d4bf7a7172ff299aa64b5.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/e7497608d7d2221b591ea45ec5bed8a2.jpg",
+        "url": "https://www.canmake.com/item/detail/glow-fleur-cheeks/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色"
       },
       {
         "code": "18",
         "name": "ももホイップフルール",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/a6752fb3de5de3b30f1fd870a6d88f8a.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/a6752fb3de5de3b30f1fd870a6d88f8a.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/B00_72_col18_img_01-1.jpg",
+        "url": "https://www.canmake.com/item/detail/glow-fleur-cheeks/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色",
+        "volume": "5 g",
+        "netQuantity": 5,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318493",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "19",
         "name": "さくらんぼソーダフルール",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/601b069a031a451a973f5bfe723cd18b.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/601b069a031a451a973f5bfe723cd18b.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/Glow-Fleur-Cheeks19_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/glow-fleur-cheeks/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色",
+        "volume": "5 g",
+        "netQuantity": 5,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318509",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "20",
         "name": "バニラローズフルール",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/015b82da6e13fd47eb2c14d652f5d936.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/015b82da6e13fd47eb2c14d652f5d936.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/7373af24459149586ae522788a01762a.jpg",
+        "url": "https://www.canmake.com/item/detail/glow-fleur-cheeks/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年8月下旬ロフト先行発売予定\r\n※2026年9月下旬発売予定\r\n※パール・ラメ配合色",
+        "volume": "4.8 g",
+        "netQuantity": 4.8,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318516",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
-    "note": "",
-    "verified": "2026-12-06"
+    "note": "中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/glow-fleur-cheeks/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "glow-fleur-cheeks",
+    "officialCategories": [
+      "cat02"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/283",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "volumeStatus": "per-option",
+    "volume": "依色號",
+    "aliases": [
+      "花漾光感腮紅"
+    ],
+    "nameVerified": "2026-12-08"
   },
   {
     "id": "cream-cheek-pearl-type",
     "brand": "CANMAKE",
-    "name": "珠光奶油腮紅",
+    "name": "水潤柔光腮紅霜",
     "jp": "クリームチーク(パールタイプ)",
     "category": "腮紅",
     "price": 638,
     "url": "https://www.canmake.com/item/detail/cream-cheek-pearl-type/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2025/08/B00_129_colP01_img_00.jpg"
+      "https://www.canmake.com/wp-content/uploads/2025/08/B00_129_colP01_img_00.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/B00_129_colP01_img_02.jpg"
     ],
     "shades": [
       {
         "code": "P01",
         "name": "ピーチダズル",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/CCP01.png"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/CCP01.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/B00_129_colP01_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/cream-cheek-pearl-type/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色\r\n※充填時に入った気泡が点や線状に黒く見えることがありますが、品質上問題はございません\r\n※中身の片寄りの原因になりますので、落下などの強い衝撃を与えないでください。",
+        "volume": "4 g",
+        "netQuantity": 4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314976",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "P05",
         "name": "ペールライラック",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/CCP05_.png"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/CCP05_.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/B00_129_colP05_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/cream-cheek-pearl-type/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色\r\n※充填時に入った気泡が点や線状に黒く見えることがありますが、品質上問題はございません\r\n※中身の片寄りの原因になりますので、落下などの強い衝撃を与えないでください。",
+        "volume": "4 g",
+        "netQuantity": 4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008315010",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "P06",
         "name": "スウィートコーラル",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/B00_129_colP06_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/B00_129_colP06_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/B00_129_colP06_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/cream-cheek-pearl-type/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色\r\n※充填時に入った気泡が点や線状に黒く見えることがありますが、品質上問題はございません\r\n※中身の片寄りの原因になりますので、落下などの強い衝撃を与えないでください。",
+        "volume": "3.8 g",
+        "netQuantity": 3.8,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317670",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "P07",
         "name": "ストロベリーキャンディ",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/CCP06.png"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/CCP06.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/Cream-Cheek-Pearl-TypeP07_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/cream-cheek-pearl-type/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年7月下旬先行発売予定\r\n※2026年10月以降定番導入予定\r\n\r\n※パール・ラメ配合色\r\n※充填時に入った気泡が点や線状に黒く見えることがありますが、品質上問題はございません\r\n※中身の片寄りの原因になりますので、落下などの強い衝撃を与えないでください。",
+        "volume": "3.8 g",
+        "netQuantity": 3.8,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318691",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
-    "note": "",
-    "verified": "2026-12-06"
+    "note": "中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/cream-cheek-pearl-type/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "cream-cheek-pearl-type",
+    "officialCategories": [
+      "cat02"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/286",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "volumeStatus": "per-option",
+    "volume": "依色號",
+    "aliases": [
+      "珠光奶油腮紅"
+    ],
+    "nameVerified": "2026-12-08"
   },
   {
     "id": "marshmallow-finish-powder-mini",
     "brand": "CANMAKE",
-    "name": "棉花糖蜜粉餅・迷你款",
+    "name": "新棉花糖蜜粉餅（迷你款）",
     "jp": "マシュマロフィニッシュパウダー mini",
     "category": "蜜粉",
     "price": 880,
     "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder-mini/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2025/08/A03_196_common_img_01.png"
+      "https://www.canmake.com/wp-content/uploads/2025/08/A03_196_common_img_01.png",
+      "https://www.canmake.com/wp-content/uploads/2025/08/A03_196_colMO_img_01-1.jpg"
     ],
     "shades": [
       {
         "code": "MO",
         "name": "マットオークル",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_196_colMO_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_196_colMO_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A03_196_colMO_img_01-1.jpg",
+        "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder-mini/",
+        "verified": "2026-12-08"
       },
       {
         "code": "MB",
         "name": "マットベージュオークル",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_196_colMB_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_196_colMB_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A03_196_colMB_img_01-1.jpg",
+        "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder-mini/",
+        "verified": "2026-12-08"
       },
       {
         "code": "ML",
         "name": "マットライトオークル",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_196_colML_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_196_colML_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A03_196_colML_img_01-1.jpg",
+        "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder-mini/",
+        "verified": "2026-12-08"
       },
       {
         "code": "MI",
         "name": "マットアイボリーオークル",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_196_colMI_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_196_colMI_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A03_196_colMI_img_01-1.jpg",
+        "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder-mini/",
+        "verified": "2026-12-08"
       }
     ],
-    "note": "SPF50・PA+++",
-    "verified": "2026-12-06"
+    "note": "SPF50・PA+++ 中文系列名稱依臺灣總代理官方商城，規格描述依日本官網。",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/marshmallow-finish-powder-mini/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "marshmallow-finish-powder-mini",
+    "officialCategories": [
+      "cat01_03"
+    ],
+    "nameTranslationStatus": "official-tw-family-with-jp-packaging",
+    "nameSource": "https://beautyfull.com.tw/products_detail/217",
+    "nameEvidence": "採用臺灣官方系列名稱，迷你款或配件描述依日本官網；不表示臺灣有販售此規格。",
+    "volumeStatus": "not-stated-in-brand-page",
+    "spf": "SPF50・PA+++",
+    "spfSource": "https://www.canmake.com/item/detail/marshmallow-finish-powder-mini/",
+    "variantLabel": "迷你款",
+    "aliases": [
+      "棉花糖蜜粉餅・迷你款"
+    ],
+    "nameVerified": "2026-12-08"
   },
   {
     "id": "marshmallow-finish-powder-puff",
     "brand": "CANMAKE",
-    "name": "棉花糖蜜粉餅替換粉撲",
+    "name": "新棉花糖蜜粉餅替換粉撲",
     "jp": "マシュマロフィニッシュパウダー替えパフ",
-    "category": "蜜粉",
+    "category": "彩妝工具",
     "price": 330,
     "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder-puff/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2025/08/A03_62_common_img_02.jpg"
+      "https://www.canmake.com/wp-content/uploads/2025/08/A03_62_common_img_02.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/A07_191_col00_img_01.jpg"
     ],
     "shades": [],
-    "note": "2 入；官方指定網路商店限定，實體店不販售。",
-    "verified": "2026-12-06"
+    "note": "2 入；官方指定網路商店限定，實體店不販售。 中文系列名稱依臺灣總代理官方商城，規格描述依日本官網。",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/marshmallow-finish-powder-puff/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "marshmallow-finish-powder-puff",
+    "officialCategories": [
+      "cat01_03",
+      "cat01_07"
+    ],
+    "nameTranslationStatus": "official-tw-family-with-jp-packaging",
+    "nameSource": "https://beautyfull.com.tw/products_detail/217",
+    "nameEvidence": "採用臺灣官方系列名稱，迷你款或配件描述依日本官網；不表示臺灣有販售此規格。",
+    "volumeStatus": "verified",
+    "subtype": "粉撲",
+    "volume": "2 入",
+    "onlineOnly": true,
+    "volumeSource": "https://www.canmake.com/item/detail/marshmallow-finish-powder-puff/",
+    "volumeVerified": "2026-12-08",
+    "compatibleWith": [
+      "marshmallow-finish-powder"
+    ],
+    "aliases": [
+      "棉花糖蜜粉餅替換粉撲"
+    ],
+    "nameVerified": "2026-12-08"
   },
   {
     "id": "illuminating-finish-powder-abloom",
     "brand": "CANMAKE",
-    "name": "花漾光感提亮蜜粉餅",
+    "name": "光透亮澤蜜粉餅",
     "jp": "イルミネイティングフィニッシュパウダー ～Abloom～",
     "category": "蜜粉",
     "price": 1034,
@@ -326,80 +826,239 @@ const products=[
       {
         "code": "01",
         "name": "ハイドレンジアガーデン",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_182_col01_chip_01-1.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_182_col01_chip_01-1.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A03_182_col01_img_01-1.jpg",
+        "url": "https://www.canmake.com/item/detail/illuminating-finish-powder-abloom/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。\r\n※パウダー表面に丸い跡が見えることがあります。これはパウダーを充填する際にできる跡です。\r\n※使用されていくうちに、グレー色のような硬い部分が出てきますが こちらは、お皿の底面になります。ケーキングや不良品ではなく標準品です。\r\nいずれも品質上問題はございません。",
+        "volume": "6.5 g",
+        "netQuantity": 6.5,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317823",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "02",
         "name": "エメラルドハーバリウム",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_182_col02_chip_01-1.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_182_col02_chip_01-1.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A03_182_col02_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/illuminating-finish-powder-abloom/",
+        "verified": "2026-12-08",
+        "officialNote": "※パウダー表面に丸い跡が見えることがあります。これはパウダーを充填する際にできる跡です。\r\n※使用されていくうちに、グレー色のような硬い部分が出てきますが こちらは、お皿の底面になります。ケーキングや不良品ではなく標準品です。\r\nいずれも品質上問題はございません。",
+        "volume": "6.5 g",
+        "netQuantity": 6.5,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317830",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
-    "note": "SPF24・PA++；補充蕊 ¥770。部分店舖販售。",
-    "verified": "2026-12-06"
+    "note": "SPF24・PA++；補充蕊 ¥770。部分店舖販售。 中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/illuminating-finish-powder-abloom/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "illuminating-finish-powder-abloom",
+    "officialCategories": [
+      "cat01_03"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/424",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "volumeStatus": "verified-all-options",
+    "spf": "SPF24・PA++",
+    "spfSource": "https://www.canmake.com/item/detail/illuminating-finish-powder-abloom/",
+    "variantLabel": "正裝",
+    "package": "standard",
+    "volume": "6.5 g",
+    "netQuantity": 6.5,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317823",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317823",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317830"
+    ],
+    "volumeVerified": "2026-12-08",
+    "aliases": [
+      "花漾光感提亮蜜粉餅"
+    ],
+    "nameVerified": "2026-12-08"
   },
   {
     "id": "secret-beauty-powder",
     "brand": "CANMAKE",
-    "name": "透明美肌蜜粉餅",
+    "name": "肌秘美顏蜜粉餅（晚安蜜粉餅）",
     "jp": "シークレットビューティーパウダー",
     "category": "蜜粉",
     "price": 935,
     "url": "https://www.canmake.com/item/detail/secret-beauty-powder/",
     "images": [
       "https://www.canmake.com/wp-content/uploads/2025/08/A03_55_common_img_001.png",
-      "https://www.canmake.com/wp-content/uploads/2025/08/A03_55_col01_img_01.jpg",
-      "https://www.canmake.com/wp-content/uploads/2025/08/A03_55_common_img_02.jpg"
+      "https://www.canmake.com/wp-content/uploads/2025/08/A03_55_col01_img_01.jpg"
     ],
     "shades": [
       {
         "code": "01",
         "name": "クリア",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_55_col01_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_55_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A03_55_col01_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/secret-beauty-powder/",
+        "verified": "2026-12-08"
       },
       {
         "code": "02",
         "name": "ナチュラル",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_55_col02_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_55_col02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A03_55_col02_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/secret-beauty-powder/",
+        "verified": "2026-12-08",
+        "volume": "5.5 g",
+        "netQuantity": 5.5,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008309873",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
-    "note": "",
-    "verified": "2026-12-06"
+    "note": "中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/secret-beauty-powder/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "secret-beauty-powder",
+    "officialCategories": [
+      "cat01_03"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/219",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "volumeStatus": "per-option",
+    "volume": "依色號",
+    "aliases": [
+      "透明美肌蜜粉餅"
+    ],
+    "nameVerified": "2026-12-08"
   },
   {
     "id": "marshmallow-finish-powder",
     "brand": "CANMAKE",
-    "name": "棉花糖蜜粉餅",
+    "name": "新棉花糖蜜粉餅",
     "jp": "マシュマロフィニッシュパウダー",
     "category": "蜜粉",
     "price": 1034,
     "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2025/08/A03_62_common_img_01_.jpg"
+      "https://www.canmake.com/wp-content/uploads/2025/08/A03_62_common_img_01_.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/A03_62_colMO_img_01.jpg"
     ],
     "shades": [
       {
         "code": "MO",
         "name": "マットオークル",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_62_colMO_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_62_colMO_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A03_62_colMO_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder/",
+        "verified": "2026-12-08",
+        "volume": "10 g",
+        "netQuantity": 10,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008304533",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "MB",
         "name": "マットベージュオークル",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_62_colMB_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_62_colMB_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A03_62_colMB_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder/",
+        "verified": "2026-12-08",
+        "volume": "10 g",
+        "netQuantity": 10,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008305318",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "ML",
         "name": "マットライトオークル",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_62_colML_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_62_colML_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A03_62_colML_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder/",
+        "verified": "2026-12-08",
+        "volume": "10 g",
+        "netQuantity": 10,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008308661",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "MI",
         "name": "マットアイボリーオークル",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_62_colMI_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_62_colMI_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A03_62_colMI_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder/",
+        "verified": "2026-12-08",
+        "volume": "10 g",
+        "netQuantity": 10,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316246",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
-    "note": "SPF50・PA+++；10 g；補充蕊 ¥770。",
-    "verified": "2026-12-06"
+    "note": "SPF50・PA+++；10 g；補充蕊 ¥770。 中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/marshmallow-finish-powder/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "marshmallow-finish-powder",
+    "officialCategories": [
+      "cat01_03"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/217",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "volumeStatus": "verified",
+    "volume": "10 g",
+    "volumeSource": "https://www.canmake.com/item/detail/marshmallow-finish-powder/",
+    "volumeVerified": "2026-12-08",
+    "spf": "SPF50・PA+++",
+    "spfSource": "https://www.canmake.com/item/detail/marshmallow-finish-powder/",
+    "variantLabel": "正裝",
+    "package": "standard",
+    "aliases": [
+      "棉花糖蜜粉餅"
+    ],
+    "nameVerified": "2026-12-08",
+    "netQuantity": 10.0,
+    "netUnit": "g"
   },
   {
     "id": "marshmallow-finish-powder-abloom",
@@ -410,27 +1069,91 @@ const products=[
     "price": 1034,
     "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder-abloom/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2025/08/A03_131_common_img_00.jpg"
+      "https://www.canmake.com/wp-content/uploads/2025/08/A03_131_common_img_00.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/A03_131_col01_img_01.jpg"
     ],
     "shades": [
       {
         "code": "01",
         "name": "ディアレストブーケ",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_131_col01_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_131_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A03_131_col01_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder-abloom/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。\r\n※使用されていくうちに、グレー色のような硬い部分が出てきますが こちらは、お皿の底面になります。ケーキングや不良品ではなく標準品のため、品質上問題ございません。",
+        "volume": "4 g",
+        "netQuantity": 4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314037",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "02",
         "name": "サクラチュール",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_131_col02_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_131_col02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A03_131_col02_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder-abloom/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。\r\n※使用されていくうちに、グレー色のような硬い部分が出てきますが こちらは、お皿の底面になります。ケーキングや不良品ではなく標準品のため、品質上問題ございません。",
+        "volume": "4 g",
+        "netQuantity": 4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314693",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "03",
         "name": "プルメリアリース",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_131_col03_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_131_col03_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A03_131_col03_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder-abloom/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。\r\n※使用されていくうちに、グレー色のような硬い部分が出てきますが こちらは、お皿の底面になります。ケーキングや不良品ではなく標準品のため、品質上問題ございません。",
+        "volume": "4 g",
+        "netQuantity": 4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314709",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
-    "note": "SPF19・PA++；補充蕊 ¥770；部分店舖販售。",
-    "verified": "2026-12-06"
+    "note": "SPF19・PA++；補充蕊 ¥770；部分店舖販售。 中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/marshmallow-finish-powder-abloom/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "marshmallow-finish-powder-abloom",
+    "officialCategories": [
+      "cat01_03"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/marshmallow-finish-powder-abloom/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "volumeStatus": "verified-all-options",
+    "spf": "SPF19・PA++",
+    "spfSource": "https://www.canmake.com/item/detail/marshmallow-finish-powder-abloom/",
+    "variantLabel": "正裝",
+    "package": "standard",
+    "volume": "4 g",
+    "netQuantity": 4.0,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314037",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008314037",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008314693",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008314709"
+    ],
+    "volumeVerified": "2026-12-08"
   },
   {
     "id": "silky-loose-moist-powder",
@@ -441,22 +1164,70 @@ const products=[
     "price": 968,
     "url": "https://www.canmake.com/item/detail/silky-loose-moist-powder/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2025/08/A03_134_col01_img_00.jpg"
+      "https://www.canmake.com/wp-content/uploads/2025/08/A03_134_col01_img_00.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/A03_134_col01_img_01.jpg"
     ],
     "shades": [
       {
         "code": "01",
         "name": "シルキーベージュ",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_134_col01_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_134_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A03_134_col01_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/silky-loose-moist-powder/",
+        "verified": "2026-12-08",
+        "volume": "6 g",
+        "netQuantity": 6,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314723",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "02",
         "name": "シアーラベンダー",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_134_col02_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_134_col02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A03_134_col02_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/silky-loose-moist-powder/",
+        "verified": "2026-12-08",
+        "volume": "6 g",
+        "netQuantity": 6,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314730",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
-    "note": "SPF23・PA++。",
-    "verified": "2026-12-06"
+    "note": "SPF23・PA++。 中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/silky-loose-moist-powder/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "silky-loose-moist-powder",
+    "officialCategories": [
+      "cat01_03"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/silky-loose-moist-powder/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "volumeStatus": "verified-all-options",
+    "spf": "SPF23・PA++",
+    "spfSource": "https://www.canmake.com/item/detail/silky-loose-moist-powder/",
+    "volume": "6 g",
+    "netQuantity": 6.0,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314723",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008314723",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008314730"
+    ],
+    "volumeVerified": "2026-12-08"
   },
   {
     "id": "marshmallow-finish-powder-abloom-mini",
@@ -467,156 +1238,441 @@ const products=[
     "price": 880,
     "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder-abloom-mini/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2026/02/3f310e56cc2d77e359e7d232ee1647a1.jpg"
+      "https://www.canmake.com/wp-content/uploads/2026/02/3f310e56cc2d77e359e7d232ee1647a1.jpg",
+      "https://www.canmake.com/wp-content/uploads/2026/02/1653d2ebf45d22a418c56585d73cf4be.jpg"
     ],
     "shades": [
       {
         "code": "01",
         "name": "ディアレストブーケ",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_131_col01_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_131_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2026/02/3f310e56cc2d77e359e7d232ee1647a1.jpg",
+        "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder-abloom-mini/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。\r\n※使用されていくうちに、グレー色のような硬い部分が出てきますが こちらは、お皿の底面になります。ケーキングや不良品ではなく標準品のため、品質上問題ございません。",
+        "volume": "1.4 g",
+        "netQuantity": 1.4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317694",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
-    "note": "SPF19・PA++；部分店舖販售。",
-    "verified": "2026-12-06"
+    "note": "SPF19・PA++；部分店舖販售。 中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/marshmallow-finish-powder-abloom-mini/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "marshmallow-finish-powder-abloom-mini",
+    "officialCategories": [
+      "cat01_03"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/marshmallow-finish-powder-abloom-mini/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "volumeStatus": "verified-all-options",
+    "spf": "SPF19・PA++",
+    "spfSource": "https://www.canmake.com/item/detail/marshmallow-finish-powder-abloom-mini/",
+    "variantLabel": "迷你款",
+    "volume": "1.4 g",
+    "netQuantity": 1.4,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317694",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317694"
+    ],
+    "volumeVerified": "2026-12-08"
   },
   {
     "id": "illuminating-finish-powder-abloom-mini",
     "brand": "CANMAKE",
-    "name": "花漾光感提亮蜜粉餅・迷你款",
+    "name": "光透亮澤蜜粉餅（迷你款）",
     "jp": "イルミネイティングフィニッシュパウダー ～Abloom～ mini",
     "category": "蜜粉",
     "price": 880,
     "url": "https://www.canmake.com/item/detail/illuminating-finish-powder-abloom-mini/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2026/02/f8f479f88bba21af90fc522f348011bb.jpg"
+      "https://www.canmake.com/wp-content/uploads/2026/02/f8f479f88bba21af90fc522f348011bb.jpg",
+      "https://www.canmake.com/wp-content/uploads/2026/02/ec1fb770bd19e01722edeaae3a28d641.jpg"
     ],
     "shades": [
       {
         "code": "01",
         "name": "ハイドレンジアガーデン",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_182_col01_chip_01-1.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_182_col01_chip_01-1.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2026/02/f8f479f88bba21af90fc522f348011bb.jpg",
+        "url": "https://www.canmake.com/item/detail/illuminating-finish-powder-abloom-mini/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。\r\n※パウダー表面に丸い跡が見えることがあります。これはパウダーを充填する際にできる跡です。\r\n※使用されていくうちに、グレー色のような硬い部分が出てきますが こちらは、お皿の底面になります。ケーキングや不良品ではなく標準品です。\r\nいずれも品質上問題はございません。",
+        "volume": "2.2 g",
+        "netQuantity": 2.2,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317731",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
-    "note": "SPF24・PA++；部分店舖販售。",
-    "verified": "2026-12-06"
+    "note": "SPF24・PA++；部分店舖販售。 中文系列名稱依臺灣總代理官方商城，規格描述依日本官網。",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/illuminating-finish-powder-abloom-mini/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "illuminating-finish-powder-abloom-mini",
+    "officialCategories": [
+      "cat01_03"
+    ],
+    "nameTranslationStatus": "official-tw-family-with-jp-packaging",
+    "nameSource": "https://beautyfull.com.tw/products_detail/424",
+    "nameEvidence": "採用臺灣官方系列名稱，迷你款或配件描述依日本官網；不表示臺灣有販售此規格。",
+    "volumeStatus": "verified-all-options",
+    "spf": "SPF24・PA++",
+    "spfSource": "https://www.canmake.com/item/detail/illuminating-finish-powder-abloom-mini/",
+    "variantLabel": "迷你款",
+    "volume": "2.2 g",
+    "netQuantity": 2.2,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317731",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317731"
+    ],
+    "volumeVerified": "2026-12-08",
+    "aliases": [
+      "花漾光感提亮蜜粉餅・迷你款"
+    ],
+    "nameVerified": "2026-12-08"
   },
   {
     "id": "clear-veil-setting-powder",
     "brand": "CANMAKE",
-    "name": "透明輕霧定妝蜜粉",
+    "name": "清透薄紗定妝蜜粉餅",
     "jp": "クリアヴェールセッティングパウダー",
     "category": "蜜粉",
     "price": 1078,
     "url": "https://www.canmake.com/item/detail/clear-veil-setting-powder/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2026/03/CVSP_RGB.jpg"
+      "https://www.canmake.com/wp-content/uploads/2026/03/CVSP_RGB.jpg",
+      "https://www.canmake.com/wp-content/uploads/2026/03/CVSP_open_RGB.jpg"
     ],
     "shades": [
       {
         "code": "01",
         "name": "ミスティッククリア",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/E00_89_col00_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/E00_89_col00_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2026/03/CVSP_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/clear-veil-setting-powder/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年3月上旬プラザ先行発売予定\r\n※2026年3月下旬ロフト先行発売予定\r\n※2026年4月上旬一部イオン先行発売予定\r\n※2026年4月下旬先行発売予定\r\n※2026年10月以降定番導入予定",
+        "volume": "6.2 g",
+        "netQuantity": 6.2,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318707",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
-    "note": "官網列為新品；不代表各店有庫存。",
-    "verified": "2026-12-06"
+    "note": "官網列為新品；不代表各店有庫存。 中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/clear-veil-setting-powder/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "clear-veil-setting-powder",
+    "officialCategories": [
+      "cat01_03"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/442",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "volumeStatus": "verified-all-options",
+    "volume": "6.2 g",
+    "netQuantity": 6.2,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318707",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318707"
+    ],
+    "volumeVerified": "2026-12-08",
+    "aliases": [
+      "透明輕霧定妝蜜粉"
+    ],
+    "nameVerified": "2026-12-08"
   },
   {
     "id": "petit-palette-eyes",
     "brand": "CANMAKE",
-    "name": "八色迷你眼影盤",
+    "name": "小巧眼影調色盤",
     "jp": "プティパレットアイズ",
     "category": "眼影",
     "price": 1078,
     "url": "https://www.canmake.com/item/detail/petit-palette-eyes/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2025/08/C01_163_col01_img_00.jpg"
+      "https://www.canmake.com/wp-content/uploads/2025/08/C01_163_col01_img_00.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/63b6665126477fe1bef0cd43fd35f173.jpg"
     ],
     "shades": [
       {
         "code": "01",
         "name": "プリュムフラワー",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_163_col01_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_163_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C01_163_col01_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/petit-palette-eyes/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色",
+        "volume": "2 g",
+        "netQuantity": 2,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008315959",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "02",
         "name": "ボヌールマロン",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_163_col02_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_163_col02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C01_163_col02_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/petit-palette-eyes/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色",
+        "volume": "2 g",
+        "netQuantity": 2,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008315966",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "03",
         "name": "ミニョンヌリボン",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_163_col03_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_163_col03_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C01_163_col03_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/petit-palette-eyes/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色",
+        "volume": "2 g",
+        "netQuantity": 2,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008315973",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "04",
         "name": "アマンドブリュレ",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_163_col04_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_163_col04_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C01_185_colM04_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/petit-palette-eyes/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色",
+        "volume": "2 g",
+        "netQuantity": 2,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317465",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "05",
         "name": "ストロベリーペシェ",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_163_col05_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_163_col05_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C01_163_col05_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/petit-palette-eyes/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色",
+        "volume": "2 g",
+        "netQuantity": 2,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318448",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "06",
         "name": "シュガーラルム",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/6630fa30c767ce58fbc63db24e877bda.png"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/6630fa30c767ce58fbc63db24e877bda.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/PetitPaletteEyes06_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/petit-palette-eyes/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色",
+        "volume": "2 g",
+        "netQuantity": 2,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317502",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "07",
         "name": "スウィートアムール",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/ac06266f08eeadf70ad20c41942a2dd9.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/ac06266f08eeadf70ad20c41942a2dd9.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/Petit-Palette-Eyes-07_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/petit-palette-eyes/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年11月下旬先行発売予定\r\n※通常パッケージにて2027年4月以降順次定番導入予定\r\n\r\n※パール・ラメ配合色",
+        "volume": "2 g",
+        "netQuantity": 2,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318950",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
-    "note": "官網分類標示部分色號先行販售。",
-    "verified": "2026-12-06"
+    "note": "官網分類標示部分色號先行販售。 中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/petit-palette-eyes/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "petit-palette-eyes",
+    "officialCategories": [
+      "cat03_01"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/253",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "volumeStatus": "verified-all-options",
+    "volume": "2 g",
+    "netQuantity": 2.0,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008315959",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008315959",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008315966",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008315973",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317465",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318448",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317502",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318950"
+    ],
+    "volumeVerified": "2026-12-08",
+    "aliases": [
+      "八色迷你眼影盤"
+    ],
+    "nameVerified": "2026-12-08"
   },
   {
     "id": "muchi-puru-tint",
     "brand": "CANMAKE",
-    "name": "水潤豐唇染色唇膏",
+    "name": "ㄉㄨㄞ ㄉㄨㄞ 潤澤唇膏",
     "jp": "むちぷるティント",
     "category": "唇彩",
     "price": 770,
     "url": "https://www.canmake.com/item/detail/muchi-puru-tint/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2025/08/D02_167_col02_img_00.jpg"
+      "https://www.canmake.com/wp-content/uploads/2025/08/D02_167_col02_img_00.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/D02_167_col02_img_01.jpg"
     ],
     "shades": [
       {
         "code": "02",
         "name": "モモ",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/D02_167_col02_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/D02_167_col02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/D02_167_col02_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/muchi-puru-tint/",
+        "verified": "2026-12-08",
+        "officialNote": "※一度くり出した中身は戻りませんので、出し過ぎにご注意ください。\r\n※清涼感のあるすーっとした使い心地です。"
       },
       {
         "code": "05",
         "name": "フィグピューレ",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/D02_167_col05_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/D02_167_col05_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/D02_167_col05_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/muchi-puru-tint/",
+        "verified": "2026-12-08",
+        "officialNote": "※一度くり出した中身は戻りませんので、出し過ぎにご注意ください。\r\n※清涼感のあるすーっとした使い心地です。"
       },
       {
         "code": "06",
         "name": "ラズベリーケーキ",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/D02_167_col06_chip_01.png"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/D02_167_col06_chip_01.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/D02_167_col06_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/muchi-puru-tint/",
+        "verified": "2026-12-08",
+        "officialNote": "※一度くり出した中身は戻りませんので、出し過ぎにご注意ください。\r\n※清涼感のあるすーっとした使い心地です。"
       },
       {
         "code": "07",
         "name": "フルーツオレ",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/D02_167_col07_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/D02_167_col07_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/D02_167_col07_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/muchi-puru-tint/",
+        "verified": "2026-12-08",
+        "officialNote": "※一度くり出した中身は戻りませんので、出し過ぎにご注意ください。\r\n※清涼感のあるすーっとした使い心地です。"
       },
       {
         "code": "40thx",
         "name": "ストロベリーボンボン",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/D02_167_col40th_chip_01-1.png"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/D02_167_col40th_chip_01-1.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/Muchi-Puru-Tint-40thx_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/muchi-puru-tint/",
+        "verified": "2026-12-08",
+        "officialNote": "※一度くり出した中身は戻りませんので、出し過ぎにご注意ください。\r\n※清涼感のあるすーっとした使い心地です。"
       },
       {
         "code": "08",
         "name": "サクラロール",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/f668012c965be89d01c430641acc07c8.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/f668012c965be89d01c430641acc07c8.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/Muchi-Puru-Tint-08_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/muchi-puru-tint/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年5月下旬発売予定\r\n※2026年7月以降定番導入予定\r\n\r\n※一度くり出した中身は戻りませんので、出し過ぎにご注意ください。\r\n※清涼感のあるすーっとした使い心地です。"
       }
     ],
-    "note": "旋出的膏體無法轉回。",
-    "verified": "2026-12-06"
+    "note": "旋出的膏體無法轉回。 中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/muchi-puru-tint/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "muchi-puru-tint",
+    "officialCategories": [
+      "cat04_02"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/314",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "volumeStatus": "not-stated-in-brand-page",
+    "aliases": [
+      "水潤豐唇染色唇膏"
+    ],
+    "nameVerified": "2026-12-08"
   },
   {
     "id": "silky-souffle-eyes",
@@ -627,22 +1683,70 @@ const products=[
     "price": 825,
     "url": "https://www.canmake.com/item/detail/silky-souffle-eyes/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2025/08/C01_105_col07_img_00-1.jpg"
+      "https://www.canmake.com/wp-content/uploads/2025/08/C01_105_col07_img_00-1.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/C01_105_col07_img_01.jpg"
     ],
     "shades": [
       {
         "code": "07",
         "name": "ネクタリンオレンジ",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_105_col07_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_105_col07_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C01_105_col07_img_00-1.jpg",
+        "url": "https://www.canmake.com/item/detail/silky-souffle-eyes/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色",
+        "volume": "4.8 g",
+        "netQuantity": 4.8,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314143",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "10",
         "name": "スウィートラブレター",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_105_col10_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_105_col10_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C01_105_col10_img_00-1.jpg",
+        "url": "https://www.canmake.com/item/detail/silky-souffle-eyes/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色",
+        "volume": "4.8 g",
+        "netQuantity": 4.8,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314556",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
-    "note": "",
-    "verified": "2026-12-06"
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/silky-souffle-eyes/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "silky-souffle-eyes",
+    "officialCategories": [
+      "cat03_01"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/silky-souffle-eyes/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "volumeStatus": "verified-all-options",
+    "volume": "4.8 g",
+    "netQuantity": 4.8,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314143",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008314143",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008314556"
+    ],
+    "volumeVerified": "2026-12-08"
   },
   {
     "id": "cezanne-cheek-blush",
@@ -659,27 +1763,42 @@ const products=[
       {
         "code": "01",
         "name": "フォギーローズ",
-        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042877/img3_01.png"
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042877/img3_01.png",
+        "jan": "4939553042877",
+        "janSource": "https://www.cezanne.co.jp/lineup/4939553042877/",
+        "janVerified": "2026-12-08"
       },
       {
         "code": "02",
         "name": "シナモンブラウン",
-        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042877/img3_02.png"
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042877/img3_02.png",
+        "jan": "4939553042884",
+        "janSource": "https://www.cezanne.co.jp/lineup/4939553042877/",
+        "janVerified": "2026-12-08"
       },
       {
         "code": "03",
         "name": "ミルクモーヴ",
-        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042877/img3_03.png"
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042877/img3_03.png",
+        "jan": "4939553043058",
+        "janSource": "https://www.cezanne.co.jp/lineup/4939553042877/",
+        "janVerified": "2026-12-08"
       },
       {
         "code": "04",
         "name": "ピュアピンク",
-        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042877/img3_04.png"
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042877/img3_04.png",
+        "jan": "4939553043065",
+        "janSource": "https://www.cezanne.co.jp/lineup/4939553042877/",
+        "janVerified": "2026-12-08"
       },
       {
         "code": "05",
         "name": "メープルアプリコット",
-        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042877/img3_05.png"
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042877/img3_05.png",
+        "jan": "4939553043072",
+        "janSource": "https://www.cezanne.co.jp/lineup/4939553042877/",
+        "janVerified": "2026-12-08"
       },
       {
         "code": "06",
@@ -688,7 +1807,13 @@ const products=[
       }
     ],
     "note": "附刷具。",
-    "verified": "2026-12-06"
+    "verified": "2026-12-06",
+    "priceSource": "https://www.cezanne.co.jp/lineup/4939553042877/",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "imageVerified": "2026-12-08",
+    "imageSource": "https://www.cezanne.co.jp/lineup/4939553042877/",
+    "priceEvidenceMethod": "brand-tax-inclusive-reference-price"
   },
   {
     "id": "cezanne-watery-tint-lip",
@@ -749,7 +1874,13 @@ const products=[
       }
     ],
     "note": "色票為官網唇部示意照片。",
-    "verified": "2026-12-06"
+    "verified": "2026-12-06",
+    "priceSource": "https://www.cezanne.co.jp/lineup/4939553042013/",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "imageVerified": "2026-12-08",
+    "imageSource": "https://www.cezanne.co.jp/lineup/4939553042013/",
+    "priceEvidenceMethod": "brand-tax-inclusive-reference-price"
   },
   {
     "id": "cezanne-natural-lotion",
@@ -765,48 +1896,105 @@ const products=[
     "shades": [],
     "note": "360 mL；可用於臉部、身體及頭皮。",
     "verified": "2026-12-06",
-    "volume": "360 mL"
+    "volume": "360 mL",
+    "priceSource": "https://www.cezanne.co.jp/lineup/4939553042587/",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "volumeSource": "https://www.cezanne.co.jp/lineup/4939553042587/",
+    "volumeVerified": "2026-12-08",
+    "imageVerified": "2026-12-08",
+    "imageSource": "https://www.cezanne.co.jp/lineup/4939553042587/",
+    "priceEvidenceMethod": "brand-tax-inclusive-reference-price"
   },
   {
     "id": "color-mixing-concealer",
     "brand": "CANMAKE",
-    "name": "三色調色遮瑕盤",
+    "name": "全方位遮瑕組",
     "jp": "カラーミキシングコンシーラー",
     "category": "遮瑕",
     "price": 825,
     "url": "https://www.canmake.com/item/detail/color-mixing-concealer/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2025/08/A01_52_col01_img_01.jpg"
+      "https://www.canmake.com/wp-content/uploads/2025/08/A01_52_col01_img_01.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/A01_52_col01_img_02.jpg"
     ],
     "shades": [
       {
         "code": "01",
         "name": "ライトベージュ",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A01_52_col01_chip.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A01_52_col01_chip.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A01_52_col01_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/color-mixing-concealer/",
+        "verified": "2026-12-08"
       },
       {
         "code": "02",
         "name": "ナチュラルベージュ",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A01_52_col02_chip.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A01_52_col02_chip.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A01_52_col02_img_01-1.jpg",
+        "url": "https://www.canmake.com/item/detail/color-mixing-concealer/",
+        "verified": "2026-12-08"
       },
       {
         "code": "03",
         "name": "オレンジベージュ",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A01_52_col03_chip.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A01_52_col03_chip.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A01_52_col03_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/color-mixing-concealer/",
+        "verified": "2026-12-08",
+        "volume": "3.9 g",
+        "netQuantity": 3.9,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008312699",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "04",
         "name": "レッドベージュ",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A01_52_col04_chip.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A01_52_col04_chip.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A01_52_col04_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/color-mixing-concealer/",
+        "verified": "2026-12-08",
+        "volume": "4.2 g",
+        "netQuantity": 4.2,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008313498",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
-    "note": "附鏡及雙頭刷具、調色區。",
-    "verified": "2026-12-06",
-    "spf": "SPF50+ PA++++",
+    "note": "附鏡及雙頭刷具、調色區。 中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "verified": "2026-12-08",
+    "spf": "SPF50+・PA++++",
     "aliases": [
       "Color Mixing Concealer",
-      "遮瑕膏"
-    ]
+      "遮瑕膏",
+      "三色調色遮瑕盤"
+    ],
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/color-mixing-concealer/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "color-mixing-concealer",
+    "officialCategories": [
+      "cat01_01"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/231",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "volumeStatus": "per-option",
+    "spfSource": "https://www.canmake.com/item/detail/color-mixing-concealer/",
+    "volume": "依色號",
+    "nameVerified": "2026-12-08"
   },
   {
     "id": "color-stick-concealer",
@@ -817,60 +2005,165 @@ const products=[
     "price": 715,
     "url": "https://www.canmake.com/item/detail/color-stick-concealer/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2025/08/A01_113_col01_img_00.jpg"
+      "https://www.canmake.com/wp-content/uploads/2025/08/A01_113_col01_img_00.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/A01_113_col01_img_01.jpg"
     ],
     "shades": [
       {
         "code": "01",
         "name": "ナチュラルベージュ",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A01_113_col01_chip.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A01_113_col01_chip.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A01_113_col01_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/color-stick-concealer/",
+        "verified": "2026-12-08",
+        "volume": "1.9 g",
+        "netQuantity": 1.9,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008313962",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "02",
         "name": "ベージュオークル",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A01_113_col02_chip.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A01_113_col02_chip.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A01_113_col02_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/color-stick-concealer/",
+        "verified": "2026-12-08",
+        "volume": "1.9 g",
+        "netQuantity": 1.9,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008313979",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
-    "note": "棒狀遮瑕。",
-    "verified": "2026-12-06",
+    "note": "棒狀遮瑕。 中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "verified": "2026-12-08",
     "aliases": [
       "Color Stick Concealer"
-    ]
+    ],
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/color-stick-concealer/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "color-stick-concealer",
+    "officialCategories": [
+      "cat01_01"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/color-stick-concealer/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "volumeStatus": "verified-all-options",
+    "volume": "1.9 g",
+    "netQuantity": 1.9,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008313962",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008313962",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008313979"
+    ],
+    "volumeVerified": "2026-12-08"
   },
   {
     "id": "eye-bags-concealer",
     "brand": "CANMAKE",
-    "name": "臥蠶遮瑕筆",
+    "name": "眼袋擦擦筆",
     "jp": "アイバッグコンシーラー",
     "category": "遮瑕",
     "price": 715,
     "url": "https://www.canmake.com/item/detail/eye-bags-concealer/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2025/08/A01_142_col01_img_00.jpg"
+      "https://www.canmake.com/wp-content/uploads/2025/08/A01_142_col01_img_00.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/A01_142_col01_img_01.jpg"
     ],
     "shades": [
       {
         "code": "01",
         "name": "イエローベージュ",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A01_142_col01_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A01_142_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A01_142_col01_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/eye-bags-concealer/",
+        "verified": "2026-12-08",
+        "volume": "0.27 g",
+        "netQuantity": 0.27,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008315294",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "02",
         "name": "ピンクベージュ",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A01_142_col02_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A01_142_col02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A01_142_col02_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/eye-bags-concealer/",
+        "verified": "2026-12-08",
+        "volume": "0.27 g",
+        "netQuantity": 0.27,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008315300",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "04",
         "name": "フォギーローズ",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A01_142_col04_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A01_142_col04_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A01_142_col04_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/eye-bags-concealer/",
+        "verified": "2026-12-08",
+        "volume": "0.27 g",
+        "netQuantity": 0.27,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316802",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
-    "note": "3 mm 細芯；旋出後無法轉回。",
-    "verified": "2026-12-06",
+    "note": "3 mm 細芯；旋出後無法轉回。 中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "verified": "2026-12-08",
     "aliases": [
       "Eye Bags Concealer",
-      "臥蠶筆"
-    ]
+      "臥蠶筆",
+      "臥蠶遮瑕筆"
+    ],
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/eye-bags-concealer/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "eye-bags-concealer",
+    "officialCategories": [
+      "cat01_01"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/251",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "volumeStatus": "verified-all-options",
+    "volume": "0.27 g",
+    "netQuantity": 0.27,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008315294",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008315294",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008315300",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008316802"
+    ],
+    "volumeVerified": "2026-12-08",
+    "nameVerified": "2026-12-08"
   },
   {
     "id": "cezanne-super-slim-eyebrow",
@@ -930,7 +2223,13 @@ const products=[
     "aliases": [
       "Super Slim Eyebrow",
       "眉毛"
-    ]
+    ],
+    "priceSource": "https://www.cezanne.co.jp/lineup/4939553040903/",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "imageVerified": "2026-12-08",
+    "imageSource": "https://www.cezanne.co.jp/lineup/4939553040903/",
+    "priceEvidenceMethod": "brand-tax-inclusive-reference-price"
   },
   {
     "id": "cezanne-beige-tone-eye-shadow",
@@ -969,7 +2268,13 @@ const products=[
     "verified": "2026-12-06",
     "aliases": [
       "Beige Tone Eye Shadow"
-    ]
+    ],
+    "priceSource": "https://www.cezanne.co.jp/lineup/4939553042334/",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "imageVerified": "2026-12-08",
+    "imageSource": "https://www.cezanne.co.jp/lineup/4939553042334/",
+    "priceEvidenceMethod": "brand-tax-inclusive-reference-price"
   },
   {
     "id": "cezanne-pearl-glow-highlight-n",
@@ -999,7 +2304,13 @@ const products=[
     "aliases": [
       "Pearl Glow Highlight N",
       "提亮"
-    ]
+    ],
+    "priceSource": "https://www.cezanne.co.jp/lineup/4939553530817/",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "imageVerified": "2026-12-08",
+    "imageSource": "https://www.cezanne.co.jp/lineup/4939553530817/",
+    "priceEvidenceMethod": "brand-tax-inclusive-reference-price"
   },
   {
     "id": "cezanne-moist-cleansing-balm",
@@ -1023,7 +2334,12 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "sourceId": "4939553043416",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.cezanne.co.jp/lineup/4939553043416/",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.cezanne.co.jp/lineup/4939553043416/",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "brand-tax-inclusive-reference-price"
   },
   {
     "id": "cezanne-make-fix-mist",
@@ -1047,7 +2363,12 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "sourceId": "4939553042044",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.cezanne.co.jp/lineup/4939553042044/",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.cezanne.co.jp/lineup/4939553042044/",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "brand-tax-inclusive-reference-price"
   },
   {
     "id": "cezanne-natural-balancing-cream",
@@ -1071,7 +2392,12 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "sourceId": "4939553043171",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.cezanne.co.jp/lineup/4939553043171/",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.cezanne.co.jp/lineup/4939553043171/",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "brand-tax-inclusive-reference-price"
   },
   {
     "id": "cezanne-skin-conditioner",
@@ -1095,7 +2421,12 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "sourceId": "4939553013501",
-    "availability": "selected-stores"
+    "availability": "selected-stores",
+    "priceSource": "https://www.cezanne.co.jp/lineup/4939553013501/",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.cezanne.co.jp/lineup/4939553013501/",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "brand-tax-inclusive-reference-price"
   },
   {
     "id": "cezanne-skin-conditioner-high-moist",
@@ -1119,7 +2450,12 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "sourceId": "4939553040019",
-    "availability": "selected-stores"
+    "availability": "selected-stores",
+    "priceSource": "https://www.cezanne.co.jp/lineup/4939553040019/",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.cezanne.co.jp/lineup/4939553040019/",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "brand-tax-inclusive-reference-price"
   },
   {
     "id": "cezanne-deep-moisture-skin-conditioner",
@@ -1143,7 +2479,12 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "sourceId": "4939553041917",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.cezanne.co.jp/lineup/4939553041917/",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.cezanne.co.jp/lineup/4939553041917/",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "brand-tax-inclusive-reference-price"
   },
   {
     "id": "cezanne-deep-moisture-skin-conditioner-milk",
@@ -1167,7 +2508,12 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "sourceId": "4939553042198",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.cezanne.co.jp/lineup/4939553042198/",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.cezanne.co.jp/lineup/4939553042198/",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "brand-tax-inclusive-reference-price"
   },
   {
     "id": "cezanne-deep-moisture-hydro-mask",
@@ -1191,7 +2537,12 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "sourceId": "4939553530213",
-    "availability": "selected-stores"
+    "availability": "selected-stores",
+    "priceSource": "https://www.cezanne.co.jp/lineup/4939553530213/",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.cezanne.co.jp/lineup/4939553530213/",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "brand-tax-inclusive-reference-price"
   },
   {
     "id": "cezanne-natural-clear-mask",
@@ -1215,7 +2566,12 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "sourceId": "4939553530718",
-    "availability": "selected-stores"
+    "availability": "selected-stores",
+    "priceSource": "https://www.cezanne.co.jp/lineup/4939553530718/",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.cezanne.co.jp/lineup/4939553530718/",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "brand-tax-inclusive-reference-price"
   },
   {
     "id": "cezanne-brightening-clear-serum",
@@ -1239,7 +2595,12 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "sourceId": "4939553530183",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.cezanne.co.jp/lineup/4939553530183/",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.cezanne.co.jp/lineup/4939553530183/",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "brand-tax-inclusive-reference-price"
   },
   {
     "id": "cezanne-wrinkle-white-eye-cream",
@@ -1263,7 +2624,12 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "sourceId": "4939553042570",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.cezanne.co.jp/lineup/4939553042570/",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.cezanne.co.jp/lineup/4939553042570/",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "brand-tax-inclusive-reference-price"
   },
   {
     "id": "hadalabo-173884",
@@ -1290,7 +2656,12 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "sourceId": "173884",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun-premium-eyecream/173884.html",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun-premium-eyecream/173884.html",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web"
   },
   {
     "id": "hadalabo-167012",
@@ -1317,7 +2688,15 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "sourceId": "167012",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun-premium/167012.html",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://jp.rohto.com/hadalabo/gokujun-premium-lotion/",
+    "volumeVerified": "2026-12-08",
+    "jan": "4987241167012",
+    "janSource": "https://jp.rohto.com/hadalabo/gokujun-premium-lotion/",
+    "janVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web"
   },
   {
     "id": "hadalabo-167463",
@@ -1344,7 +2723,15 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "sourceId": "167463",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun-premium/167463.html",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://jp.rohto.com/hadalabo/gokujun-premium-lotion/",
+    "volumeVerified": "2026-12-08",
+    "jan": "4987241167463",
+    "janSource": "https://jp.rohto.com/hadalabo/gokujun-premium-lotion/",
+    "janVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web"
   },
   {
     "id": "hadalabo-168446",
@@ -1371,7 +2758,15 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "sourceId": "168446",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/shirojyun-premium/168446.html",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://jp.rohto.com/hadalabo/shirojun-premium-lotion/",
+    "volumeVerified": "2026-12-08",
+    "jan": "4987241168446",
+    "janSource": "https://jp.rohto.com/hadalabo/shirojun-premium-lotion/",
+    "janVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web"
   },
   {
     "id": "hadalabo-168460",
@@ -1398,7 +2793,15 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "sourceId": "168460",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/shirojyun-premium/168460.html",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://jp.rohto.com/hadalabo/shirojun-premium-lotion/",
+    "volumeVerified": "2026-12-08",
+    "jan": "4987241168460",
+    "janSource": "https://jp.rohto.com/hadalabo/shirojun-premium-lotion/",
+    "janVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web"
   },
   {
     "id": "hadalabo-168507",
@@ -1425,7 +2828,15 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "sourceId": "168507",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/shirojyun-premium/168507.html",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://jp.rohto.com/hadalabo/shirojun-premium-milk/",
+    "volumeVerified": "2026-12-08",
+    "jan": "4987241168507",
+    "janSource": "https://jp.rohto.com/hadalabo/shirojun-premium-milk/",
+    "janVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web"
   },
   {
     "id": "hadalabo-168484",
@@ -1452,7 +2863,15 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "sourceId": "168484",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/168484.html",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://jp.rohto.com/hadalabo/shirojun-premium-milk/",
+    "volumeVerified": "2026-12-08",
+    "jan": "4987241168484",
+    "janSource": "https://jp.rohto.com/hadalabo/shirojun-premium-milk/",
+    "janVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web"
   },
   {
     "id": "hadalabo-155767",
@@ -1479,7 +2898,15 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "sourceId": "155767",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun/155767.html",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://jp.rohto.com/hadalabo/gokujun-lotion/",
+    "volumeVerified": "2026-12-08",
+    "jan": "4987241155767",
+    "janSource": "https://jp.rohto.com/hadalabo/gokujun-lotion/",
+    "janVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web"
   },
   {
     "id": "hadalabo-155712",
@@ -1506,7 +2933,15 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "sourceId": "155712",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun/155712.html",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://jp.rohto.com/hadalabo/gokujun-lotion/",
+    "volumeVerified": "2026-12-08",
+    "jan": "4987241155712",
+    "janSource": "https://jp.rohto.com/hadalabo/gokujun-lotion/",
+    "janVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web"
   },
   {
     "id": "hadalabo-155729",
@@ -1533,7 +2968,15 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "sourceId": "155729",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun/155729.html",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://jp.rohto.com/hadalabo/gokujun-lotion/",
+    "volumeVerified": "2026-12-08",
+    "jan": "4987241155729",
+    "janSource": "https://jp.rohto.com/hadalabo/gokujun-lotion/",
+    "janVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web"
   },
   {
     "id": "hadalabo-127054",
@@ -1560,7 +3003,15 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "sourceId": "127054",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun/127054.html",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://jp.rohto.com/hadalabo/gokujun-milk/",
+    "volumeVerified": "2026-12-08",
+    "jan": "4987241127054",
+    "janSource": "https://jp.rohto.com/hadalabo/gokujun-milk/",
+    "janVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web"
   },
   {
     "id": "hadalabo-127061",
@@ -1587,7 +3038,15 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "sourceId": "127061",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun/127061.html",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://jp.rohto.com/hadalabo/gokujun-milk/",
+    "volumeVerified": "2026-12-08",
+    "jan": "4987241127061",
+    "janSource": "https://jp.rohto.com/hadalabo/gokujun-milk/",
+    "janVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web"
   },
   {
     "id": "melanocc-173242",
@@ -1614,7 +3073,12 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "sourceId": "173242",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.shop.rohto.co.jp/category/skincare/melanocc/173242.html",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.shop.rohto.co.jp/category/skincare/melanocc/173242.html",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web"
   },
   {
     "id": "melanocc-191048",
@@ -1641,7 +3105,12 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "sourceId": "191048",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.shop.rohto.co.jp/category/skincare/melanocc/191048.html",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.shop.rohto.co.jp/category/skincare/melanocc/191048.html",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web"
   },
   {
     "id": "melanocc-168583",
@@ -1668,7 +3137,12 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "sourceId": "168583",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.shop.rohto.co.jp/category/skincare/melanocc/168583.html",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.shop.rohto.co.jp/category/skincare/melanocc/168583.html",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web"
   },
   {
     "id": "melanocc-169658",
@@ -1695,7 +3169,12 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "sourceId": "169658",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.shop.rohto.co.jp/category/skincare/melanocc/169658.html",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.shop.rohto.co.jp/category/skincare/melanocc/169658.html",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web"
   },
   {
     "id": "melanocc-188833",
@@ -1722,7 +3201,12 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "sourceId": "188833",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.shop.rohto.co.jp/category/skincare/melanocc/188833.html",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.shop.rohto.co.jp/category/skincare/melanocc/188833.html",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web"
   },
   {
     "id": "melanocc-169702",
@@ -1749,7 +3233,12 @@ const products=[
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
     "sourceId": "169702",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.shop.rohto.co.jp/category/skincare/melanocc/169702.html",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.shop.rohto.co.jp/category/skincare/melanocc/169702.html",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web"
   },
   {
     "id": "anessa-perfect-uv-milk-na",
@@ -1776,7 +3265,12 @@ const products=[
     "imageVerified": "2026-12-06",
     "availability": "not-checked",
     "package": "standard",
-    "sourceId": "anessa-perfect-uv-milk-na"
+    "sourceId": "anessa-perfect-uv-milk-na",
+    "priceSource": "https://www.shiseido.co.jp/anessa/products/suncare/perfect_uv_sm/",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.shiseido.co.jp/anessa/products/suncare/perfect_uv_sm/",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "brand-tax-inclusive-reference-price"
   },
   {
     "id": "anessa-perfect-uv-spray-na",
@@ -1803,7 +3297,12 @@ const products=[
     "imageVerified": "2026-12-06",
     "availability": "not-checked",
     "package": "standard",
-    "sourceId": "anessa-perfect-uv-spray-na"
+    "sourceId": "anessa-perfect-uv-spray-na",
+    "priceSource": "https://www.shiseido.co.jp/anessa/products/suncare/perfect_uv_spray_a_sk/",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.shiseido.co.jp/anessa/products/suncare/perfect_uv_spray_a_sk/",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "brand-tax-inclusive-reference-price"
   },
   {
     "id": "anessa-perfect-uv-mild-milk-na",
@@ -1830,7 +3329,12 @@ const products=[
     "imageVerified": "2026-12-06",
     "availability": "not-checked",
     "package": "standard",
-    "sourceId": "anessa-perfect-uv-mild-milk-na"
+    "sourceId": "anessa-perfect-uv-mild-milk-na",
+    "priceSource": "https://www.shiseido.co.jp/anessa/products/suncare/perfect_uv_mild/",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.shiseido.co.jp/anessa/products/suncare/perfect_uv_mild/",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "brand-tax-inclusive-reference-price"
   },
   {
     "id": "excel-spring-power-curler",
@@ -1856,7 +3360,10 @@ const products=[
     "imageVerified": "2026-12-06",
     "availability": "not-checked",
     "package": "standard",
-    "sourceId": "excel-spring-power-curler"
+    "sourceId": "excel-spring-power-curler",
+    "priceSource": "https://noevirgroup.jp/excel/g/g78142/",
+    "priceVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price"
   },
   {
     "id": "excel-serum-oil-cleanse",
@@ -1882,7 +3389,12 @@ const products=[
     "imageVerified": "2026-12-06",
     "availability": "not-checked",
     "package": "standard",
-    "sourceId": "excel-serum-oil-cleanse"
+    "sourceId": "excel-serum-oil-cleanse",
+    "priceSource": "https://noevirgroup.jp/excel/g/g78107/",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://noevirgroup.jp/excel/g/g78107/",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price"
   },
   {
     "id": "excel-skinny-rich-shadow-n",
@@ -1961,7 +3473,10 @@ const products=[
     "imageVerified": "2026-12-06",
     "availability": "not-checked",
     "package": "standard",
-    "sourceId": "excel-skinny-rich-shadow-n"
+    "sourceId": "excel-skinny-rich-shadow-n",
+    "priceSource": "https://noevirgroup.jp/excel/g/g78335/",
+    "priceVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price"
   },
   {
     "id": "curel-face-cream-40",
@@ -1989,7 +3504,12 @@ const products=[
     "note": "日本分類：醫藥部外品。",
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236210/",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236210/",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price"
   },
   {
     "id": "curel-face-cream-70",
@@ -2017,7 +3537,12 @@ const products=[
     "note": "日本分類：醫藥部外品。",
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301450555/",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301450555/",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price"
   },
   {
     "id": "curel-deep-moisture-spray-150",
@@ -2045,7 +3570,12 @@ const products=[
     "note": "日本分類：醫藥部外品。加壓噴霧，航空攜帶規定請另向航空公司確認。",
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://webmember.kao-kirei.com/jp/kbbplaypark/recipe/playparkhenshubu-017/",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301382320/",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-editorial-currently-published-reference-price"
   },
   {
     "id": "decorte-liposome-serum-30",
@@ -2073,7 +3603,12 @@ const products=[
     "note": "官方線上精品店含稅單次售價；不代表實體店庫存。",
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.decorte.com/site/g/gJVAI/",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.decorte.com/site/g/gJVAI/",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price"
   },
   {
     "id": "decorte-liposome-serum-50",
@@ -2101,7 +3636,12 @@ const products=[
     "note": "官方線上精品店含稅單次售價；不代表實體店庫存。",
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.decorte.com/site/g/gJVAN/",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.decorte.com/site/g/gJVAN/",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price"
   },
   {
     "id": "decorte-liposome-cream",
@@ -2129,7 +3669,12 @@ const products=[
     "note": "官方線上精品店含稅單次售價；不代表實體店庫存。",
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.decorte.com/site/g/gJVAW/",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.decorte.com/site/g/gJVAW/",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price"
   },
   {
     "id": "decorte-liposome-lip-serum",
@@ -2157,7 +3702,12 @@ const products=[
     "note": "官方線上精品店含稅單次售價；不代表實體店庫存。",
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.decorte.com/site/g/gJVAK/",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.decorte.com/site/g/gJVAK/",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price"
   },
   {
     "id": "kate-lip-monster",
@@ -2217,7 +3767,12 @@ const products=[
     "note": "目前選錄 02、03、05、07 四色；官網另列其他色號、網路限定及未上市品項。色號圖片為官方外盒，不是實際試色。",
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceSource": "https://www.nomorerules.net/pickup/lip_monster/",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.kao-kirei.com/ja/item/kbb/kate/4973167820193/",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price"
   },
   {
     "priceType": "brand",
@@ -2264,7 +3819,14 @@ const products=[
     "images": [
       "https://www.isehan.co.jp/heroine/wp-content/uploads/2025/02/swpL_slide_01_01_v3.png"
     ],
-    "note": "2026 年改版 N。條碼來自伊勢半官方商店各色號資料；非門市庫存。"
+    "note": "2026 年改版 N。條碼來自伊勢半官方商店各色號資料；非門市庫存。",
+    "priceSource": "https://www.isehan.co.jp/heroine/product/mascara/longcurlmascarasuperwp/",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.isehan.co.jp/heroine/product/mascara/longcurlmascarasuperwp/",
+    "volumeVerified": "2026-12-08",
+    "imageVerified": "2026-12-08",
+    "imageSource": "https://www.isehan.co.jp/heroine/product/mascara/longcurlmascarasuperwp/",
+    "priceEvidenceMethod": "brand-tax-inclusive-reference-price"
   },
   {
     "priceType": "official-store",
@@ -2299,7 +3861,14 @@ const products=[
     "images": [
       "https://onlinestore.isehangroup.jp/cdn/shop/files/HM_027448-01_package.jpg?v=1772414536"
     ],
-    "note": "官方商店列示一色；色號圖片為包裝。"
+    "note": "官方商店列示一色；色號圖片為包裝。",
+    "priceSource": "https://onlinestore.isehangroup.jp/products/000000000221/",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://onlinestore.isehangroup.jp/products/000000000221/",
+    "volumeVerified": "2026-12-08",
+    "imageVerified": "2026-12-08",
+    "imageSource": "https://onlinestore.isehangroup.jp/products/000000000221/",
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price"
   },
   {
     "priceType": "brand",
@@ -2326,7 +3895,14 @@ const products=[
     "images": [
       "https://www.isehan.co.jp/heroine/wp-content/uploads/2025/02/remover_slide_01_01-1.png"
     ],
-    "note": "一般水藍色瓶裝；條碼來源為伊勢半官方商店。"
+    "note": "一般水藍色瓶裝；條碼來源為伊勢半官方商店。",
+    "priceSource": "https://www.isehan.co.jp/heroine/product/care_remover/speedymascararemover/",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.isehan.co.jp/heroine/product/care_remover/speedymascararemover/",
+    "volumeVerified": "2026-12-08",
+    "imageVerified": "2026-12-08",
+    "imageSource": "https://www.isehan.co.jp/heroine/product/care_remover/speedymascararemover/",
+    "priceEvidenceMethod": "brand-tax-inclusive-reference-price"
   },
   {
     "priceType": "brand",
@@ -2365,7 +3941,14 @@ const products=[
       "https://www.isehan.co.jp/heroine/wp-content/uploads/2026/11/lashlift_slide_02_01.png"
     ],
     "limited": true,
-    "note": "2026-11-27 數量限定上市，01 不在官方網路商店販售；現場庫存未確認。"
+    "note": "2026-11-27 數量限定上市，01 不在官方網路商店販售；現場庫存未確認。",
+    "priceSource": "https://www.isehan.co.jp/heroine/product/mascara/lashliftmascara/",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.isehan.co.jp/heroine/product/mascara/lashliftmascara/",
+    "volumeVerified": "2026-12-08",
+    "imageVerified": "2026-12-08",
+    "imageSource": "https://www.isehan.co.jp/heroine/product/mascara/lashliftmascara/",
+    "priceEvidenceMethod": "brand-tax-inclusive-reference-price"
   },
   {
     "priceType": "brand",
@@ -2434,10 +4017,15 @@ const products=[
     "images": [
       "https://www.imju.jp/img/goods/L/4903335261473.jpg"
     ],
-    "note": "以品牌現行九色清單為準；官方商店仍列舊色 19，未納入。色號圖取自官方商店。圖片檔名不視作 JAN 證據。"
+    "note": "以品牌現行九色清單為準；官方商店仍列舊色 19，未納入。色號圖取自官方商店。圖片檔名不視作 JAN 證據。",
+    "priceSource": "https://www.opera-net.jp/item/liptint/?guid=ON",
+    "priceVerified": "2026-12-08",
+    "imageVerified": "2026-12-08",
+    "imageSource": "https://www.imju.jp/shop/g/g4903335261664/",
+    "priceEvidenceMethod": "brand-tax-inclusive-reference-price"
   },
   {
-    "priceType": "brand",
+    "priceType": "official-store",
     "package": "standard",
     "availability": "not-checked",
     "shades": [],
@@ -2455,11 +4043,19 @@ const products=[
     "subtype": "化妝水",
     "price": 5500,
     "volume": "200 mL",
-    "url": "https://www.ipsa.co.jp/products/skincare/toner/AQ2604A.html?pid=43828&size=100mL",
+    "url": "https://www.ipsa.co.jp/products/skincare/toner/AQ2604A.html?pid=43828&size=200mL",
     "images": [
-      "https://img.ipsa.co.jp/products/43827_01_l.jpg"
+      "https://img.ipsa.co.jp/products/43828_01_l.jpg"
     ],
-    "note": "2026 年改版；200 mL 官網分類定價 ¥5,500。詳情頁網址容量參數與頁面商品標題不一致，以商品標題及分類清單為準，購買前請再次確認容量。日本分類：醫藥部外品。"
+    "note": "2026 年改版；日本官網 200 mL 選項商品編號 43828，含稅參考價格 ¥5,500。日本分類：醫藥部外品。",
+    "priceSource": "https://www.ipsa.co.jp/products/skincare/toner/AQ2604A.html?pid=43828&size=200mL",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.ipsa.co.jp/products/skincare/toner/AQ2604A.html?pid=43828&size=200mL",
+    "volumeVerified": "2026-12-08",
+    "imageVerified": "2026-12-08",
+    "imageSource": "https://www.ipsa.co.jp/products/skincare/toner/AQ2604A.html?pid=43828&size=200mL",
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price",
+    "sourceId": "43828"
   },
   {
     "id": "tokaseru-mascara-remover",
@@ -2471,250 +4067,546 @@ const products=[
     "priceType": "brand",
     "url": "https://www.canmake.com/item/detail/tokaseru-mascara-remover/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2025/12/Tokaseru-Mascara-Remover_RGB.jpg"
+      "https://www.canmake.com/wp-content/uploads/2025/12/Tokaseru-Mascara-Remover_RGB.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/12/Tokaseru-Mascara-Remover_BODYCAP_RGB.jpg"
     ],
     "shades": [],
-    "note": "透明卸除液；梳齒型刷頭。",
+    "note": "透明卸除液；梳齒型刷頭。 中文名稱為識別譯名，非已核實的臺灣官方品名。",
     "aliases": [
       "Tokaseru Mascara Remover",
       "卸妝"
     ],
-    "verified": "2026-12-06",
-    "imageVerified": "2026-12-06",
-    "availability": "not-checked"
+    "verified": "2026-12-08",
+    "imageVerified": "2026-12-08",
+    "availability": "not-checked",
+    "priceVerified": "2026-12-08",
+    "priceSource": "https://www.canmake.com/item/detail/tokaseru-mascara-remover/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "tokaseru-mascara-remover",
+    "officialCategories": [
+      "cat03_02"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/tokaseru-mascara-remover/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "volumeStatus": "verified",
+    "volume": "4.6 mL",
+    "netQuantity": 4.6,
+    "netUnit": "mL",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008315218",
+    "volumeVerified": "2026-12-08"
   },
   {
     "id": "metalook-mascara-volume-look",
     "brand": "CANMAKE",
-    "name": "金屬梳濃密睫毛膏",
+    "name": "精緻濃密睫毛膏",
     "jp": "メタルックマスカラ～ボリュームルック～",
     "category": "睫毛膏",
     "price": 990,
     "priceType": "brand",
     "url": "https://www.canmake.com/item/detail/metalook-mascara-volume-look/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2025/08/C02_189_common_img_01.jpg"
+      "https://www.canmake.com/wp-content/uploads/2025/08/C02_189_common_img_01.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/C02_189_colV01_img_01.jpg"
     ],
     "shades": [
       {
         "code": "V01",
         "name": "ブラック",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_180_col01_chip_01.png"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_180_col01_chip_01.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C02_189_common_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/metalook-mascara-volume-look/",
+        "verified": "2026-12-08",
+        "volume": "4 g",
+        "netQuantity": 4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318455",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
-    "note": "濃密型。",
+    "note": "濃密型。 中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
     "aliases": [
-      "Metalook Mascara Volume Look"
+      "Metalook Mascara Volume Look",
+      "金屬梳濃密睫毛膏"
     ],
-    "verified": "2026-12-06",
-    "imageVerified": "2026-12-06",
-    "availability": "not-checked"
+    "verified": "2026-12-08",
+    "imageVerified": "2026-12-08",
+    "availability": "not-checked",
+    "priceVerified": "2026-12-08",
+    "priceSource": "https://www.canmake.com/item/detail/metalook-mascara-volume-look/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "metalook-mascara-volume-look",
+    "officialCategories": [
+      "cat03_02"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/401",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "volumeStatus": "verified-all-options",
+    "volume": "4 g",
+    "netQuantity": 4.0,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318455",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318455"
+    ],
+    "volumeVerified": "2026-12-08",
+    "nameVerified": "2026-12-08"
   },
   {
     "id": "quick-lash-curler",
     "brand": "CANMAKE",
-    "name": "持久捲翹睫毛膏／打底膏",
+    "name": "睫毛復活液（睫毛雨衣）",
     "jp": "クイックラッシュカーラー",
     "category": "睫毛膏",
     "price": 748,
     "priceType": "brand",
     "url": "https://www.canmake.com/item/detail/quick-lash-curler/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2025/08/C02_40_col00_img_00.jpg"
+      "https://www.canmake.com/wp-content/uploads/2025/08/C02_40_col00_img_00.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/C02_40_col00_img_01.jpg"
     ],
     "shades": [
       {
         "code": "CLEAR",
-        "name": "透明タイプ",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_40_col00_chip_01.jpg"
+        "name": "透明",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_40_col00_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C02_40_col00_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/quick-lash-curler/",
+        "verified": "2026-12-08",
+        "officialNote": "※コーム形状随時リニューアル"
       },
       {
         "code": "BK",
         "name": "ブラック",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_40_colBK_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_40_colBK_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C02_40_colBK_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/quick-lash-curler/",
+        "verified": "2026-12-08"
       },
       {
         "code": "BR",
         "name": "ブラウン",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_40_colBR_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_40_colBR_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C02_40_colBR_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/quick-lash-curler/",
+        "verified": "2026-12-08",
+        "volume": "3.4 g",
+        "netQuantity": 3.4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008311340",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
-    "note": "CLEAR 為 IPC 透明款識別碼，官網未列正式色號。透明款梳頭陸續改版。",
+    "note": "CLEAR 為 IPC 透明款識別碼，官網未列正式色號。透明款梳頭陸續改版。 中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
     "aliases": [
-      "Quick Lash Curler"
+      "Quick Lash Curler",
+      "持久捲翹睫毛膏／打底膏"
     ],
-    "verified": "2026-12-06",
-    "imageVerified": "2026-12-06",
-    "availability": "not-checked"
+    "verified": "2026-12-08",
+    "imageVerified": "2026-12-08",
+    "availability": "not-checked",
+    "priceVerified": "2026-12-08",
+    "priceSource": "https://www.canmake.com/item/detail/quick-lash-curler/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "quick-lash-curler",
+    "officialCategories": [
+      "cat03_02",
+      "cat03_03"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/221",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "volumeStatus": "per-option",
+    "volume": "依色號",
+    "nameVerified": "2026-12-08"
   },
   {
     "id": "creamy-touch-liner",
     "brand": "CANMAKE",
-    "name": "柔滑極細眼線膠筆",
+    "name": "激細滑順眼線膠筆",
     "jp": "クリーミータッチライナー",
     "category": "眼線",
     "price": 715,
     "priceType": "brand",
     "url": "https://www.canmake.com/item/detail/creamy-touch-liner/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col01_img_00.jpg"
+      "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col01_img_00.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col01_img_01.jpg"
     ],
     "shades": [
       {
         "code": "01",
         "name": "ディープブラック",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col01_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col01_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/creamy-touch-liner/",
+        "verified": "2026-12-08"
       },
       {
         "code": "02",
         "name": "ミディアムブラウン",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col02_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col02_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/creamy-touch-liner/",
+        "verified": "2026-12-08"
       },
       {
         "code": "03",
         "name": "ダークブラウン",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col03_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col03_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col03_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/creamy-touch-liner/",
+        "verified": "2026-12-08"
       },
       {
         "code": "04",
         "name": "ガーネットバーガンディ",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col04_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col04_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col04_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/creamy-touch-liner/",
+        "verified": "2026-12-08"
       },
       {
         "code": "06",
         "name": "フォギープラム",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col06_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col06_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col06_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/creamy-touch-liner/",
+        "verified": "2026-12-08"
       },
       {
         "code": "07",
         "name": "アズキブラウン",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col07_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col07_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col07_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/creamy-touch-liner/",
+        "verified": "2026-12-08",
+        "volume": "0.1 g",
+        "netQuantity": 0.1,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314563",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "09",
         "name": "ダージリンピンク",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col09_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col09_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col09_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/creamy-touch-liner/",
+        "verified": "2026-12-08",
+        "volume": "0.08 g",
+        "netQuantity": 0.08,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008315225",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "11",
         "name": "クラウディーグレー",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col11_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col11_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col011_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/creamy-touch-liner/",
+        "verified": "2026-12-08",
+        "volume": "0.08 g",
+        "netQuantity": 0.08,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008315249",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "15",
         "name": "カプチーノピンク",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col15_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col15_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C05_36_col15_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/creamy-touch-liner/",
+        "verified": "2026-12-08",
+        "volume": "0.1 g",
+        "netQuantity": 0.1,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008312798",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "16",
         "name": "プリティミルクティー",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/5481679ffc721767733285b9ccff10dc.png"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/5481679ffc721767733285b9ccff10dc.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/Creamy-Touch-Liner16_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/creamy-touch-liner/",
+        "verified": "2026-12-08",
+        "volume": "0.08 g",
+        "netQuantity": 0.08,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317410",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "17",
         "name": "キャンディピンク",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/2a526cee2905a25add9db5f27c5313cf.png"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/2a526cee2905a25add9db5f27c5313cf.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/Creamy-Touch-Liner-17_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/creamy-touch-liner/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年6月下旬発売予定",
+        "volume": "0.08 g",
+        "netQuantity": 0.08,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317427",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
-    "note": "1.5 mm 筆芯，旋出後不可轉回。PLAZA 限定包裝 10 不在本次常態色號清單。",
+    "note": "1.5 mm 筆芯，旋出後不可轉回。PLAZA 限定包裝 10 不在本次常態色號清單。 中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
     "aliases": [
       "Creamy Touch Liner",
-      "眼線筆"
+      "眼線筆",
+      "柔滑極細眼線膠筆"
     ],
-    "verified": "2026-12-06",
-    "imageVerified": "2026-12-06",
-    "availability": "not-checked"
+    "verified": "2026-12-08",
+    "imageVerified": "2026-12-08",
+    "availability": "not-checked",
+    "priceVerified": "2026-12-08",
+    "priceSource": "https://www.canmake.com/item/detail/creamy-touch-liner/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "creamy-touch-liner",
+    "officialCategories": [
+      "cat03_05"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/252",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "volumeStatus": "per-option",
+    "volume": "依色號",
+    "nameVerified": "2026-12-08"
   },
   {
     "id": "lasting-multi-brow-coat",
     "brand": "CANMAKE",
-    "name": "持久眉妝定型液",
+    "name": "持久眉毛定型液",
     "jp": "ラスティングマルチブロウコート",
     "category": "眉妝",
     "price": 550,
     "priceType": "brand",
     "url": "https://www.canmake.com/item/detail/lasting-multi-brow-coat/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2025/08/C04_33_col01_img_01.jpg"
+      "https://www.canmake.com/wp-content/uploads/2025/08/C04_33_col01_img_01.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/C04_33_common_img_01.jpg"
     ],
     "shades": [
       {
         "code": "01",
         "name": "クリア",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_109_col01_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_109_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C04_33_col01_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/lasting-multi-brow-coat/",
+        "verified": "2026-12-08"
       }
     ],
-    "note": "透明眉妝定型液。",
+    "note": "透明眉妝定型液。 中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
     "aliases": [
-      "Lasting Multi Brow Coat"
+      "Lasting Multi Brow Coat",
+      "持久眉妝定型液"
     ],
-    "verified": "2026-12-06",
-    "imageVerified": "2026-12-06",
-    "availability": "not-checked"
+    "verified": "2026-12-08",
+    "imageVerified": "2026-12-08",
+    "availability": "not-checked",
+    "priceVerified": "2026-12-08",
+    "priceSource": "https://www.canmake.com/item/detail/lasting-multi-brow-coat/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "lasting-multi-brow-coat",
+    "officialCategories": [
+      "cat03_04"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/299",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "volumeStatus": "not-stated-in-brand-page",
+    "nameVerified": "2026-12-08"
   },
   {
     "id": "quick-lash-curler-separate",
     "brand": "CANMAKE",
-    "name": "纖細分明捲翹睫毛膏",
+    "name": "多功能復活睫毛膏",
     "jp": "クイックラッシュカーラーセパレート",
     "category": "睫毛膏",
     "price": 748,
     "priceType": "brand",
     "url": "https://www.canmake.com/item/detail/quick-lash-curler-separate/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2025/08/C02_109_col01_img_00.jpg"
+      "https://www.canmake.com/wp-content/uploads/2025/08/C02_109_col01_img_00.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/C02_109_col01_img_01.jpg"
     ],
     "shades": [
       {
         "code": "01",
         "name": "クリア",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_109_col01_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_109_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C02_109_col01_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/quick-lash-curler-separate/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。",
+        "volume": "4 g",
+        "netQuantity": 4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314082",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "02",
         "name": "ブラック",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_109_col02_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_109_col02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C02_109_col02_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/quick-lash-curler-separate/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。",
+        "volume": "4 g",
+        "netQuantity": 4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314099",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "03",
         "name": "ブラウン",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_109_col03_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_109_col03_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C02_109_col03_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/quick-lash-curler-separate/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。",
+        "volume": "4 g",
+        "netQuantity": 4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314105",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
-    "note": "01 色為部分店舖販售。",
+    "note": "01 色為部分店舖販售。 中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
     "aliases": [
-      "Quick Lash Curler Separate"
+      "Quick Lash Curler Separate",
+      "纖細分明捲翹睫毛膏"
     ],
-    "verified": "2026-12-06",
-    "imageVerified": "2026-12-06",
-    "availability": "not-checked"
+    "verified": "2026-12-08",
+    "imageVerified": "2026-12-08",
+    "availability": "not-checked",
+    "priceVerified": "2026-12-08",
+    "priceSource": "https://www.canmake.com/item/detail/quick-lash-curler-separate/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "quick-lash-curler-separate",
+    "officialCategories": [
+      "cat03_02",
+      "cat03_03"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/269",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "volumeStatus": "verified-all-options",
+    "volume": "4 g",
+    "netQuantity": 4.0,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314082",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008314082",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008314099",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008314105"
+    ],
+    "volumeVerified": "2026-12-08",
+    "nameVerified": "2026-12-08"
   },
   {
     "id": "quick-lash-curler-er",
     "brand": "CANMAKE",
-    "name": "溫水卸除捲翹睫毛膏 ER",
+    "name": "持久捲翹睫毛底膏（睫毛復活液 易卸型）",
     "jp": "クイックラッシュカーラー ER",
     "category": "睫毛膏",
     "price": 748,
     "priceType": "brand",
     "url": "https://www.canmake.com/item/detail/quick-lash-curler-er/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2025/08/C03_41_common_img_01.jpg"
+      "https://www.canmake.com/wp-content/uploads/2025/08/C03_41_common_img_01.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/C03_41_col01_img_01.jpg"
     ],
     "shades": [
       {
         "code": "01",
         "name": "クリア",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C03_41_col01_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C03_41_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C03_41_common_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/quick-lash-curler-er/",
+        "verified": "2026-12-08"
       }
     ],
-    "note": "單獨使用時可溫水卸除；刷頭陸續改版。",
+    "note": "單獨使用時可溫水卸除；刷頭陸續改版。 中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
     "aliases": [
-      "Quick Lash Curler ER"
+      "Quick Lash Curler ER",
+      "溫水卸除捲翹睫毛膏 ER"
     ],
-    "verified": "2026-12-06",
-    "imageVerified": "2026-12-06",
-    "availability": "not-checked"
+    "verified": "2026-12-08",
+    "imageVerified": "2026-12-08",
+    "availability": "not-checked",
+    "priceVerified": "2026-12-08",
+    "priceSource": "https://www.canmake.com/item/detail/quick-lash-curler-er/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "quick-lash-curler-er",
+    "officialCategories": [
+      "cat03_02",
+      "cat03_03"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/270",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "volumeStatus": "not-stated-in-brand-page",
+    "nameVerified": "2026-12-08"
   },
   {
     "id": "quick-lash-curler-remover",
@@ -2726,14 +4618,34 @@ const products=[
     "priceType": "brand",
     "url": "https://www.canmake.com/item/detail/quick-lash-curler-remover/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2025/08/C03_104_common_img_01.jpg"
+      "https://www.canmake.com/wp-content/uploads/2025/08/C03_104_common_img_01.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/C03_104_col01_img_01.jpg"
     ],
     "shades": [],
-    "note": "透明卸除液；梳頭陸續改版。",
-    "verified": "2026-12-06",
-    "imageVerified": "2026-12-06",
+    "note": "透明卸除液；梳頭陸續改版。 中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "verified": "2026-12-08",
+    "imageVerified": "2026-12-08",
     "availability": "not-checked",
-    "sourceListing": "https://www.canmake.com/item/category/cat03_02/"
+    "sourceListing": "https://www.canmake.com/item/category/cat03_02/",
+    "priceVerified": "2026-12-08",
+    "priceSource": "https://www.canmake.com/item/detail/quick-lash-curler-remover/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "quick-lash-curler-remover",
+    "officialCategories": [
+      "cat03_02"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/quick-lash-curler-remover/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "volumeStatus": "verified",
+    "volume": "4.6 mL",
+    "netQuantity": 4.6,
+    "netUnit": "mL",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008312521",
+    "volumeVerified": "2026-12-08"
   },
   {
     "id": "curl-sniper-mascara",
@@ -2745,30 +4657,86 @@ const products=[
     "priceType": "brand",
     "url": "https://www.canmake.com/item/detail/curl-sniper-mascara/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2025/08/C02_200_col01_img_00_01.jpg"
+      "https://www.canmake.com/wp-content/uploads/2025/08/C02_200_col01_img_00_01.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/C02_200_col01_img_00_02.jpg"
     ],
     "shades": [
       {
         "code": "01",
         "name": "ブラック",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_200_col01_chip_01-1.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_200_col01_chip_01-1.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C02_200_col01_img_00_01.jpg",
+        "url": "https://www.canmake.com/item/detail/curl-sniper-mascara/",
+        "verified": "2026-12-08",
+        "volume": "4 g",
+        "netQuantity": 4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318479",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "02",
         "name": "ナチュラルブラウン",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/Curl-Sniper-Mascara-02.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/Curl-Sniper-Mascara-02.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C02_200_col02_img_00_01.jpg",
+        "url": "https://www.canmake.com/item/detail/curl-sniper-mascara/",
+        "verified": "2026-12-08",
+        "volume": "4 g",
+        "netQuantity": 4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318486",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "03",
         "name": "スウィートブラック",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/Curl-Sniper-Mascara-03.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/Curl-Sniper-Mascara-03.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/Curl-Sniper-Mascara-03_CANMAKE_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/curl-sniper-mascara/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年8月下旬発売予定",
+        "volume": "4 g",
+        "netQuantity": 4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317298",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
-    "note": "極細刷頭；無纖維。",
-    "verified": "2026-12-06",
-    "imageVerified": "2026-12-06",
+    "note": "極細刷頭；無纖維。 中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "verified": "2026-12-08",
+    "imageVerified": "2026-12-08",
     "availability": "not-checked",
-    "sourceListing": "https://www.canmake.com/item/category/cat03_02/"
+    "sourceListing": "https://www.canmake.com/item/category/cat03_02/",
+    "priceVerified": "2026-12-08",
+    "priceSource": "https://www.canmake.com/item/detail/curl-sniper-mascara/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "curl-sniper-mascara",
+    "officialCategories": [
+      "cat03_02"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/curl-sniper-mascara/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "volumeStatus": "verified-all-options",
+    "volume": "4 g",
+    "netQuantity": 4.0,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318479",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318479",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318486",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317298"
+    ],
+    "volumeVerified": "2026-12-08"
   },
   {
     "id": "metalook-mascara-clear-look",
@@ -2780,20 +4748,53 @@ const products=[
     "priceType": "brand",
     "url": "https://www.canmake.com/item/detail/metalook-mascara-clear-look/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2025/12/MetalookMascara-Clear-Look-_BODY_RGB.jpg"
+      "https://www.canmake.com/wp-content/uploads/2025/12/MetalookMascara-Clear-Look-_BODY_RGB.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/12/MetalookMascara-Clear-Look-_BODYCAP_RGB.jpg"
     ],
     "shades": [
       {
         "code": "C01",
         "name": "クリア",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/E00_201_col00_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/E00_201_col00_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/12/MetalookMascara-Clear-Look-_BODY_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/metalook-mascara-clear-look/",
+        "verified": "2026-12-08",
+        "volume": "3.2 g",
+        "netQuantity": 3.2,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318462",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
-    "note": "透明款；含金屬梳頭，金屬過敏者請留意。",
-    "verified": "2026-12-06",
-    "imageVerified": "2026-12-06",
+    "note": "透明款；含金屬梳頭，金屬過敏者請留意。 中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "verified": "2026-12-08",
+    "imageVerified": "2026-12-08",
     "availability": "not-checked",
-    "sourceListing": "https://www.canmake.com/item/category/cat03_02/"
+    "sourceListing": "https://www.canmake.com/item/category/cat03_02/",
+    "priceVerified": "2026-12-08",
+    "priceSource": "https://www.canmake.com/item/detail/metalook-mascara-clear-look/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "metalook-mascara-clear-look",
+    "officialCategories": [
+      "cat03_02"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/metalook-mascara-clear-look/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "volumeStatus": "verified-all-options",
+    "volume": "3.2 g",
+    "netQuantity": 3.2,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318462",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318462"
+    ],
+    "volumeVerified": "2026-12-08"
   },
   {
     "id": "3way-slim-shade-liner",
@@ -2805,25 +4806,70 @@ const products=[
     "priceType": "brand",
     "url": "https://www.canmake.com/item/detail/3way-slim-shade-liner/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2025/08/C04_115_col01_img_00.jpg"
+      "https://www.canmake.com/wp-content/uploads/2025/08/C04_115_col01_img_00.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/C04_115_col01_img_01.jpg"
     ],
     "shades": [
       {
         "code": "01",
         "name": "ナチュラルブラウン",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_115_col01_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_115_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C04_115_col01_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/3way-slim-shade-liner/",
+        "verified": "2026-12-08",
+        "volume": "0.72 mL",
+        "netQuantity": 0.72,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008313405",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "02",
         "name": "アッシュブラウン",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_115_col02_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_115_col02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C04_115_col02_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/3way-slim-shade-liner/",
+        "verified": "2026-12-08",
+        "volume": "0.72 mL",
+        "netQuantity": 0.72,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008313412",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
-    "note": "可用於雙眼皮線、臥蠶陰影及眉妝。",
-    "verified": "2026-12-06",
-    "imageVerified": "2026-12-06",
+    "note": "可用於雙眼皮線、臥蠶陰影及眉妝。 中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "verified": "2026-12-08",
+    "imageVerified": "2026-12-08",
     "availability": "not-checked",
-    "sourceListing": "https://www.canmake.com/item/category/cat03_05/"
+    "sourceListing": "https://www.canmake.com/item/category/cat03_05/",
+    "priceVerified": "2026-12-08",
+    "priceSource": "https://www.canmake.com/item/detail/3way-slim-shade-liner/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "3way-slim-shade-liner",
+    "officialCategories": [
+      "cat03_04",
+      "cat03_05"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/3way-slim-shade-liner/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "volumeStatus": "verified-all-options",
+    "volume": "0.72 mL",
+    "netQuantity": 0.72,
+    "netUnit": "mL",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008313405",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008313405",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008313412"
+    ],
+    "volumeVerified": "2026-12-08"
   },
   {
     "id": "slim-liquid-eyeliner",
@@ -2835,25 +4881,69 @@ const products=[
     "priceType": "brand",
     "url": "https://www.canmake.com/item/detail/slim-liquid-eyeliner/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2025/08/C05_116_col01_img_00.jpg"
+      "https://www.canmake.com/wp-content/uploads/2025/08/C05_116_col01_img_00.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/C05_116_col01_img_01.jpg"
     ],
     "shades": [
       {
         "code": "01",
         "name": "ブラック",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_116_col01_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_116_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C05_116_col01_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/slim-liquid-eyeliner/",
+        "verified": "2026-12-08",
+        "volume": "0.67 mL",
+        "netQuantity": 0.67,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008312576",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "02",
         "name": "ブラウン",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_116_col02_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_116_col02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C05_116_col02_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/slim-liquid-eyeliner/",
+        "verified": "2026-12-08",
+        "volume": "0.67 mL",
+        "netQuantity": 0.67,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008312583",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
-    "note": "短毛極細筆。",
-    "verified": "2026-12-06",
-    "imageVerified": "2026-12-06",
+    "note": "短毛極細筆。 中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "verified": "2026-12-08",
+    "imageVerified": "2026-12-08",
     "availability": "not-checked",
-    "sourceListing": "https://www.canmake.com/item/category/cat03_05/"
+    "sourceListing": "https://www.canmake.com/item/category/cat03_05/",
+    "priceVerified": "2026-12-08",
+    "priceSource": "https://www.canmake.com/item/detail/slim-liquid-eyeliner/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "slim-liquid-eyeliner",
+    "officialCategories": [
+      "cat03_05"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/slim-liquid-eyeliner/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "volumeStatus": "verified-all-options",
+    "volume": "0.67 mL",
+    "netQuantity": 0.67,
+    "netUnit": "mL",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008312576",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008312576",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008312583"
+    ],
+    "volumeVerified": "2026-12-08"
   },
   {
     "id": "lasting-liquid-liner",
@@ -2865,30 +4955,64 @@ const products=[
     "priceType": "brand",
     "url": "https://www.canmake.com/item/detail/lasting-liquid-liner/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2025/08/C05_39_col01_img_00.jpg"
+      "https://www.canmake.com/wp-content/uploads/2025/08/C05_39_col01_img_00.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/C05_39_col01_img_01.jpg"
     ],
     "shades": [
       {
         "code": "01",
         "name": "ブラック",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_39_col01_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_39_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C05_39_col01_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/lasting-liquid-liner/",
+        "verified": "2026-12-08"
       },
       {
         "code": "02",
         "name": "ビターチョコブラウン",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_39_col02_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_39_col02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C05_39_col02_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/lasting-liquid-liner/",
+        "verified": "2026-12-08"
       },
       {
         "code": "05",
         "name": "グレージュ",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_39_col05_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_39_col05_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C05_39_col05_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/lasting-liquid-liner/",
+        "verified": "2026-12-08",
+        "volume": "0.5 mL",
+        "netQuantity": 0.5,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008313641",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
-    "note": "0.1 mm 極細筆；單獨使用可溫水卸除。",
-    "verified": "2026-12-06",
-    "imageVerified": "2026-12-06",
+    "note": "0.1 mm 極細筆；單獨使用可溫水卸除。 中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "verified": "2026-12-08",
+    "imageVerified": "2026-12-08",
     "availability": "not-checked",
-    "sourceListing": "https://www.canmake.com/item/category/cat03_05/"
+    "sourceListing": "https://www.canmake.com/item/category/cat03_05/",
+    "priceVerified": "2026-12-08",
+    "priceSource": "https://www.canmake.com/item/detail/lasting-liquid-liner/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "lasting-liquid-liner",
+    "officialCategories": [
+      "cat03_05"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/lasting-liquid-liner/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "volumeStatus": "per-option",
+    "volume": "依色號"
   },
   {
     "id": "perfect-airy-eyebrow",
@@ -2900,30 +5024,88 @@ const products=[
     "priceType": "brand",
     "url": "https://www.canmake.com/item/detail/perfect-airy-eyebrow/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2025/08/Perfect-Airy-Eyebrow-01_RGB-1.jpg"
+      "https://www.canmake.com/wp-content/uploads/2025/08/Perfect-Airy-Eyebrow-01_RGB-1.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/C04_120_col01_img_02.jpg"
     ],
     "shades": [
       {
         "code": "01",
         "name": "ビターブラウン",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_120_col01_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_120_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/Perfect-Airy-Eyebrow-01_RGB-1.jpg",
+        "url": "https://www.canmake.com/item/detail/perfect-airy-eyebrow/",
+        "verified": "2026-12-08",
+        "officialNote": "※芯の性質上、高温にさらされると芯が縮んでしまい、容器から抜ける原因となることがあります。\r\n夏場の車内など、高温になる場所に製品を保管しないようご注意ください。",
+        "volume": "0.29 g",
+        "netQuantity": 0.29,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008313887",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "02",
         "name": "ナチュラルブラウン",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_120_col02_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_120_col02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/Perfect-Airy-Eyebrow-02_RGB-1.jpg",
+        "url": "https://www.canmake.com/item/detail/perfect-airy-eyebrow/",
+        "verified": "2026-12-08",
+        "officialNote": "※芯の性質上、高温にさらされると芯が縮んでしまい、容器から抜ける原因となることがあります。\r\n夏場の車内など、高温になる場所に製品を保管しないようご注意ください。",
+        "volume": "0.29 g",
+        "netQuantity": 0.29,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008313894",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "03",
         "name": "シナモンブラウン",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_120_col03_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_120_col03_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/Perfect-Airy-Eyebrow-03_RGB-1.jpg",
+        "url": "https://www.canmake.com/item/detail/perfect-airy-eyebrow/",
+        "verified": "2026-12-08",
+        "officialNote": "※芯の性質上、高温にさらされると芯が縮んでしまい、容器から抜ける原因となることがあります。\r\n夏場の車内など、高温になる場所に製品を保管しないようご注意ください。",
+        "volume": "0.29 g",
+        "netQuantity": 0.29,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008313900",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
-    "note": "橢圓形旋轉筆芯，附眉刷；包裝陸續更新。",
-    "verified": "2026-12-06",
-    "imageVerified": "2026-12-06",
+    "note": "橢圓形旋轉筆芯，附眉刷；包裝陸續更新。 中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "verified": "2026-12-08",
+    "imageVerified": "2026-12-08",
     "availability": "not-checked",
-    "sourceListing": "https://www.canmake.com/item/category/cat03_04/"
+    "sourceListing": "https://www.canmake.com/item/category/cat03_04/",
+    "priceVerified": "2026-12-08",
+    "priceSource": "https://www.canmake.com/item/detail/perfect-airy-eyebrow/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "perfect-airy-eyebrow",
+    "officialCategories": [
+      "cat03_04"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/perfect-airy-eyebrow/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "volumeStatus": "verified-all-options",
+    "volume": "0.29 g",
+    "netQuantity": 0.29,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008313887",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008313887",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008313894",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008313900"
+    ],
+    "volumeVerified": "2026-12-08"
   },
   {
     "id": "smart-mini-eyebrow-color",
@@ -2935,25 +5117,69 @@ const products=[
     "priceType": "brand",
     "url": "https://www.canmake.com/item/detail/smart-mini-eyebrow-color/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2025/08/C02_146_col02_img_01.jpg"
+      "https://www.canmake.com/wp-content/uploads/2025/08/C02_146_col02_img_01.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/C04_146_col02_img_02.jpg"
     ],
     "shades": [
       {
         "code": "02",
         "name": "やわらかアッシュ",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_146_col02_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_146_col02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C02_146_col02_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/smart-mini-eyebrow-color/",
+        "verified": "2026-12-08",
+        "volume": "4.9 g",
+        "netQuantity": 4.9,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008315140",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "03",
         "name": "さくらブラウン",
-        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_146_col03_chip_01.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_146_col03_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C04_146_col02_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/smart-mini-eyebrow-color/",
+        "verified": "2026-12-08",
+        "volume": "4.9 g",
+        "netQuantity": 4.9,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317083",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
-    "note": "迷你刷頭；單獨使用可溫水卸除。",
-    "verified": "2026-12-06",
-    "imageVerified": "2026-12-06",
+    "note": "迷你刷頭；單獨使用可溫水卸除。 中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "verified": "2026-12-08",
+    "imageVerified": "2026-12-08",
     "availability": "not-checked",
-    "sourceListing": "https://www.canmake.com/item/category/cat03_04/"
+    "sourceListing": "https://www.canmake.com/item/category/cat03_04/",
+    "priceVerified": "2026-12-08",
+    "priceSource": "https://www.canmake.com/item/detail/smart-mini-eyebrow-color/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "smart-mini-eyebrow-color",
+    "officialCategories": [
+      "cat03_04"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/smart-mini-eyebrow-color/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "volumeStatus": "verified-all-options",
+    "volume": "4.9 g",
+    "netQuantity": 4.9,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008315140",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008315140",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317083"
+    ],
+    "volumeVerified": "2026-12-08"
   },
   {
     "id": "airy-extension-liner",
@@ -2965,25 +5191,71 @@ const products=[
     "priceType": "brand",
     "url": "https://www.canmake.com/item/detail/airy-extension-liner/",
     "images": [
-      "https://www.canmake.com/wp-content/uploads/2026/07/Airy-Extension-Liner-01_RGB.jpg"
+      "https://www.canmake.com/wp-content/uploads/2026/07/Airy-Extension-Liner-01_RGB.jpg",
+      "https://www.canmake.com/wp-content/uploads/2026/07/Airy-Extension-Liner-01_open_RGB.jpg"
     ],
     "shades": [
       {
         "code": "01",
         "name": "メイプルパンケーキ",
-        "image": "https://www.canmake.com/wp-content/uploads/2026/07/2a13ddd3757c3d7ed60ba17d07151669.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2026/07/2a13ddd3757c3d7ed60ba17d07151669.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2026/07/Airy-Extension-Liner-01_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/airy-extension-liner/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年7月上旬ロフト先行発売予定\r\n※2026年8月上旬プラザ先行発売予定\r\n※2026年8月下旬発売予定",
+        "volume": "0.09 g",
+        "netQuantity": 0.09,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316123",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "02",
         "name": "ブルーベリースモア",
-        "image": "https://www.canmake.com/wp-content/uploads/2026/07/c863836000348b052f790e0d8b8f2f36.jpg"
+        "image": "https://www.canmake.com/wp-content/uploads/2026/07/c863836000348b052f790e0d8b8f2f36.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2026/07/Airy-Extension-Liner-02_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/airy-extension-liner/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年7月上旬ロフト先行発売予定\r\n※2026年8月上旬プラザ先行発売予定\r\n※2026年8月下旬発売予定",
+        "volume": "0.09 g",
+        "netQuantity": 0.09,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316130",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
-    "note": "1 × 3 mm 斜切筆芯；品牌公告曾列 LOFT、PLAZA 先行販售日期，不代表現時門市庫存。",
-    "verified": "2026-12-06",
-    "imageVerified": "2026-12-06",
+    "note": "1 × 3 mm 斜切筆芯；品牌公告曾列 LOFT、PLAZA 先行販售日期，不代表現時門市庫存。 中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "verified": "2026-12-08",
+    "imageVerified": "2026-12-08",
     "availability": "not-checked",
-    "sourceListing": "https://www.canmake.com/item/category/cat03_05/"
+    "sourceListing": "https://www.canmake.com/item/category/cat03_05/",
+    "priceVerified": "2026-12-08",
+    "priceSource": "https://www.canmake.com/item/detail/airy-extension-liner/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "airy-extension-liner",
+    "officialCategories": [
+      "cat03_05"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/airy-extension-liner/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "volumeStatus": "verified-all-options",
+    "volume": "0.09 g",
+    "netQuantity": 0.09,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316123",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008316123",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008316130"
+    ],
+    "volumeVerified": "2026-12-08"
   },
   {
     "id": "curel-lotion-i",
@@ -2994,7 +5266,7 @@ const products=[
     "subtype": "化妝水",
     "price": 2090,
     "priceType": "official-store",
-    "priceSource": "https://www.kao-kirei.com/ja/news/information/2023/20230601-01/",
+    "priceSource": "https://webmember.kao-kirei.com/jp/kbbplaypark/recipe/playparkhenshubu-015/",
     "volume": "150 mL",
     "package": "standard",
     "jan": "4901301236043",
@@ -3012,7 +5284,11 @@ const products=[
     "note": "日本醫藥部外品。參考價來自花王官方商店清單或價格公告；商品頁動態價格及現時販售狀態未確認。",
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236043/",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-editorial-currently-published-reference-price"
   },
   {
     "id": "curel-lotion-ii",
@@ -3023,7 +5299,7 @@ const products=[
     "subtype": "化妝水",
     "price": 2090,
     "priceType": "official-store",
-    "priceSource": "https://www.kao-kirei.com/ja/",
+    "priceSource": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236197/?tw=kbb",
     "volume": "150 mL",
     "package": "standard",
     "jan": "4901301236197",
@@ -3041,7 +5317,12 @@ const products=[
     "note": "日本醫藥部外品。參考價來自花王官方商店清單或價格公告；商品頁動態價格及現時販售狀態未確認。",
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236197/",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "indexed-official-product-page",
+    "priceEvidence": "價格依官方已索引內容核對；官方商品頁價格欄位為動態載入，本次未能直接擷取。此為含稅參考價格，非即時結帳報價。"
   },
   {
     "id": "curel-lotion-iii",
@@ -3052,7 +5333,7 @@ const products=[
     "subtype": "化妝水",
     "price": 2090,
     "priceType": "official-store",
-    "priceSource": "https://www.kao-kirei.com/ja/",
+    "priceSource": "https://webmember.kao-kirei.com/jp/kbbplaypark/recipe/playparkhenshubu-053/",
     "volume": "150 mL",
     "package": "standard",
     "jan": "4901301236180",
@@ -3070,7 +5351,11 @@ const products=[
     "note": "日本醫藥部外品。參考價來自花王官方商店清單或價格公告；商品頁動態價格及現時販售狀態未確認。",
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301236180/",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-editorial-currently-published-reference-price"
   },
   {
     "id": "curel-aging-lotion",
@@ -3099,7 +5384,12 @@ const products=[
     "note": "日本醫藥部外品。參考價來自花王官方商店清單或價格公告；商品頁動態價格及現時販售狀態未確認。",
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301334510/",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "indexed-official-product-list",
+    "priceEvidence": "價格依官方已索引內容核對；官方商品頁價格欄位為動態載入，本次未能直接擷取。此為含稅參考價格，非即時結帳報價。"
   },
   {
     "id": "curel-sebum-lotion",
@@ -3110,7 +5400,7 @@ const products=[
     "subtype": "化妝水",
     "price": 2090,
     "priceType": "official-store",
-    "priceSource": "https://www.kao-kirei.com/ja/news/information/2025/20250325-01/",
+    "priceSource": "https://webmember.kao-kirei.com/jp/kbbplaypark/recipe/playparkhenshubu-017/",
     "volume": "150 mL",
     "package": "standard",
     "jan": "4901301264343",
@@ -3128,7 +5418,11 @@ const products=[
     "note": "日本醫藥部外品。參考價來自花王官方商店清單或價格公告；商品頁動態價格及現時販售狀態未確認。",
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301264343/",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-editorial-currently-published-reference-price"
   },
   {
     "id": "curel-deep-moisture-spray-250",
@@ -3139,7 +5433,7 @@ const products=[
     "subtype": "化妝水",
     "price": 2750,
     "priceType": "official-store",
-    "priceSource": "https://www.kao-kirei.com/ja/",
+    "priceSource": "https://webmember.kao-kirei.com/jp/kbbplaypark/recipe/playparkhenshubu-017/",
     "volume": "250 g",
     "package": "large",
     "jan": "4901301379924",
@@ -3157,7 +5451,11 @@ const products=[
     "note": "日本醫藥部外品。參考價來自花王官方商店清單或價格公告；商品頁動態價格及現時販售狀態未確認。 加壓噴霧，攜帶規定請另向航空公司確認。",
     "verified": "2026-12-06",
     "imageVerified": "2026-12-06",
-    "availability": "not-checked"
+    "availability": "not-checked",
+    "priceVerified": "2026-12-08",
+    "volumeSource": "https://www.kao-kirei.com/ja/item/kbb/curel/4901301379924/",
+    "volumeVerified": "2026-12-08",
+    "priceEvidenceMethod": "official-editorial-currently-published-reference-price"
   },
   {
     "id": "obagi-c5",
@@ -5273,13 +7571,21 @@ const products=[
         "code": "01",
         "name": "ライトベージュ",
         "image": "https://maison.kose.co.jp/img/goods/9/MLYE001_tama.png",
-        "imageType": "swatch"
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/1/MLYE001_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMLYE001/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMLYE001/"
       },
       {
         "code": "02",
         "name": "ナチュラルベージュ",
         "image": "https://maison.kose.co.jp/img/goods/9/MLYE002_tama.png",
-        "imageType": "swatch"
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/1/MLYE002_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMLYE002/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMLYE002/"
       },
       {
         "code": "C10",
@@ -5292,7 +7598,11 @@ const products=[
         "code": "C20",
         "name": "ラベンダー",
         "image": "https://maison.kose.co.jp/img/goods/9/MLYA020_tama.jpg",
-        "imageType": "swatch"
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MLYE020_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMLYE020/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMLYE020/"
       }
     ],
     "verified": "2026-12-06",
@@ -5300,7 +7610,7 @@ const products=[
     "aliases": [
       "エスプリーク"
     ],
-    "note": "補充蕊附粉撲，粉盒 B 另售。代表照片為 C10；其他三色的獨立商品照片未能確認，保留官網色票。",
+    "note": "補充蕊附粉撲，粉盒 B 另售。四個色號皆有經確認的官方獨立商品照；色票仍可另外查看。",
     "variantLabel": "自然款",
     "spf": "SPF50 / PA++++"
   },
@@ -6369,25 +8679,41 @@ const products=[
         "code": "BE310",
         "name": "BE310",
         "image": "https://maison.kose.co.jp/img/goods/9/MHYW310_tama.png",
-        "imageType": "swatch"
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHYW310_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHYW310/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHYW310/"
       },
       {
         "code": "RD410",
         "name": "RD410",
         "image": "https://maison.kose.co.jp/img/goods/9/MHYW410_tama.png",
-        "imageType": "swatch"
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHYW410_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHYW410/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHYW410/"
       },
       {
         "code": "RD411",
         "name": "RD411",
         "image": "https://maison.kose.co.jp/img/goods/9/MHYW411_tama.png",
-        "imageType": "swatch"
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHYW411_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHYW411/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHYW411/"
       },
       {
         "code": "RO610",
         "name": "RO610",
         "image": "https://maison.kose.co.jp/img/goods/9/MHYW610_tama.png",
-        "imageType": "swatch"
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHYW610_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHYW610/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHYW610/"
       },
       {
         "code": "PK810",
@@ -6400,13 +8726,21 @@ const products=[
         "code": "PK811",
         "name": "PK811",
         "image": "https://maison.kose.co.jp/img/goods/9/MHYW811_tama.png",
-        "imageType": "swatch"
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHYW811_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHYW811/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHYW811/"
       },
       {
         "code": "PK812",
         "name": "PK812",
         "image": "https://maison.kose.co.jp/img/goods/9/MHYW812_tama.png",
-        "imageType": "swatch"
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHYW812_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHYW812/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHYW812/"
       }
     ],
     "verified": "2026-12-06",
@@ -6448,13 +8782,21 @@ const products=[
         "code": "SP002",
         "name": "パールがきらめくクリアタイプ",
         "image": "https://maison.kose.co.jp/img/goods/9/MHOR002_tama.png",
-        "imageType": "swatch"
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHOR002_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHOR002/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHOR002/"
       },
       {
         "code": "OR200",
         "name": "ヘルシーなブラウンオレンジ",
         "image": "https://maison.kose.co.jp/img/goods/9/MHOR200_tama.png",
-        "imageType": "swatch"
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHOR200_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHOR200/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHOR200/"
       },
       {
         "code": "BE300",
@@ -6495,7 +8837,11 @@ const products=[
         "code": "RO601",
         "name": "ダークなカシスローズ",
         "image": "https://maison.kose.co.jp/img/goods/9/MHOR601_tama.png",
-        "imageType": "swatch"
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHOR601_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHOR601/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHOR601/"
       },
       {
         "code": "PK800",
@@ -6567,19 +8913,31 @@ const products=[
         "code": "RD451",
         "name": "クリアなカメリアレッド",
         "image": "https://maison.kose.co.jp/img/goods/9/MHVL451_tama.png",
-        "imageType": "swatch"
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHVL451_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHVL451/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHVL451/"
       },
       {
         "code": "RD452",
         "name": "黄みのオレンジレッド",
         "image": "https://maison.kose.co.jp/img/goods/9/MHVL452_tama.png",
-        "imageType": "swatch"
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHVL452_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHVL452/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHVL452/"
       },
       {
         "code": "RO650",
         "name": "落ち着いたカレンズローズ",
         "image": "https://maison.kose.co.jp/img/goods/9/MHVL650_tama.png",
-        "imageType": "swatch"
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHVL650_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHVL650/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHVL650/"
       },
       {
         "code": "RO651",
@@ -6606,13 +8964,21 @@ const products=[
         "code": "PK851",
         "name": "華やいだブロッサムピンク",
         "image": "https://maison.kose.co.jp/img/goods/9/MHVL851_tama.png",
-        "imageType": "swatch"
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHVL851_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHVL851/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHVL851/"
       },
       {
         "code": "PK852",
         "name": "やわらかいフェアリーピンク",
         "image": "https://maison.kose.co.jp/img/goods/9/MHVL852_tama.png",
-        "imageType": "swatch"
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHVL852_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHVL852/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHVL852/"
       },
       {
         "code": "PK853",
@@ -6625,7 +8991,11 @@ const products=[
         "code": "PK856",
         "name": "やわらかなベージュピンク",
         "image": "https://maison.kose.co.jp/img/goods/9/MHVL856_tama.png",
-        "imageType": "swatch"
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHVL856_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHVL856/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHVL856/"
       }
     ],
     "verified": "2026-12-06",
@@ -6667,7 +9037,11 @@ const products=[
         "code": "002",
         "name": "クリアピンク",
         "image": "https://maison.kose.co.jp/img/goods/9/MHQL002_tama.png",
-        "imageType": "swatch"
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHQL002_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHQL002/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHQL002/"
       }
     ],
     "verified": "2026-12-06",
@@ -6709,7 +9083,11 @@ const products=[
         "code": "RD464",
         "name": "おだやかなメルティレッド",
         "image": "https://maison.kose.co.jp/img/goods/9/MHDL464_tama.png",
-        "imageType": "swatch"
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHDL464_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHDL464/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHDL464/"
       },
       {
         "code": "RO660",
@@ -6898,7 +9276,12 @@ const products=[
         "code": "RO-7c",
         "name": "モデレートローズ",
         "image": "https://maison.kose.co.jp/img/goods/9/MHCQ007_tama.png",
-        "imageType": "swatch"
+        "imageType": "swatch",
+        "productPhoto": "https://maison.kose.co.jp/img/goods/L/MHCQ007_main.png",
+        "url": "https://maison.kose.co.jp/site/esprique/g/gMHCQ007/",
+        "productPhotoVerified": "2026-12-08",
+        "productPhotoSource": "https://maison.kose.co.jp/site/esprique/g/gMHCQ007/",
+        "productPhotoNote": "官網組裝示意照；本品為蕊心，粉盒需另購。"
       }
     ],
     "verified": "2026-12-06",
@@ -6906,7 +9289,7 @@ const products=[
     "aliases": [
       "エスプリーク"
     ],
-    "note": "粉盒與刷具另購；商品照為裝入專用粉盒的外觀。PK-2c、PK-3c、OR-4c、RO-7c 為柔霧顯色款；PK-1、RD-5、RD-6 為光澤款。RO-7c 使用已確認的官方粉蕊色票與系列代表照。",
+    "note": "粉盒與刷具另購；商品照為裝入專用粉盒的外觀。PK-2c、PK-3c、OR-4c、RO-7c 為柔霧顯色款；PK-1、RD-5、RD-6 為光澤款。",
     "volume": "3.3 g",
     "representativeShade": "PK-1",
     "shadeChart": "https://maison.kose.co.jp/img/esprique/pointmake/images/02/face_color_02_img11.png"
@@ -18548,6 +20931,4524 @@ const products=[
       "cpb-light-coverage-foundation-brush",
       "cpb-powder-brush",
       "cpb-high-coverage-foundation-brush"
+    ]
+  },
+  {
+    "id": "airy-cover-fit-concealer",
+    "brand": "CANMAKE",
+    "name": "輕盈服貼遮瑕液",
+    "jp": "エアリーカバーフィットコンシーラー",
+    "price": 880,
+    "url": "https://www.canmake.com/item/detail/airy-cover-fit-concealer/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/airy-cover-fit-concealer/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "airy-cover-fit-concealer",
+    "category": "遮瑕",
+    "subtype": "遮瑕",
+    "officialCategories": [
+      "cat01_01"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/airy-cover-fit-concealer/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2026/04/Airy-Cover-Fit-Concealer-01__RGB.jpg",
+      "https://www.canmake.com/wp-content/uploads/2026/04/6f330bf3b4a98876b3fac47f8a8e55c3.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "verified-all-options",
+    "spf": "SPF50+PA++++",
+    "spfSource": "https://www.canmake.com/item/detail/airy-cover-fit-concealer/",
+    "shades": [
+      {
+        "code": "01",
+        "name": "ライトベージュ",
+        "image": "https://www.canmake.com/wp-content/uploads/2026/04/98671ba22bc03446cf6d5532bdda8521.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2026/04/Airy-Cover-Fit-Concealer-01__RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/airy-cover-fit-concealer/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年5月下旬発売予定\r\n※2026年7月以降定番導入予定",
+        "volume": "6.3 mL",
+        "netQuantity": 6.3,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318714",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "02",
+        "name": "ナチュラルベージュ",
+        "image": "https://www.canmake.com/wp-content/uploads/2026/04/5039e4589018a0172e5800c4df658b0c.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2026/04/Airy-Cover-Fit-Concealer-02__RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/airy-cover-fit-concealer/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年5月下旬発売予定\r\n※2026年7月以降定番導入予定",
+        "volume": "6.3 mL",
+        "netQuantity": 6.3,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318721",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "volume": "6.3 mL",
+    "netQuantity": 6.3,
+    "netUnit": "mL",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318714",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318714",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318721"
+    ],
+    "volumeVerified": "2026-12-08"
+  },
+  {
+    "id": "fit-glow-cushion",
+    "brand": "CANMAKE",
+    "name": "水光服貼氣墊粉餅",
+    "jp": "フィットグロウクッション",
+    "price": 1650,
+    "url": "https://www.canmake.com/item/detail/fit-glow-cushion/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/fit-glow-cushion/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "fit-glow-cushion",
+    "category": "底妝",
+    "subtype": "氣墊粉餅",
+    "officialCategories": [
+      "cat01_02"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/fit-glow-cushion/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/A02_190_common_img_01.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/A02_190_col02_img_01.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "verified-all-options",
+    "spf": "SPF50+・PA+++",
+    "spfSource": "https://www.canmake.com/item/detail/fit-glow-cushion/",
+    "shades": [
+      {
+        "code": "02",
+        "name": "ナチュラル",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A02_190_col02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A02_190_col02_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/fit-glow-cushion/",
+        "verified": "2026-12-08",
+        "volume": "10 g",
+        "netQuantity": 10,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318547",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "03",
+        "name": "ピンクナチュラル",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/FGC03.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A02_190_col03_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/fit-glow-cushion/",
+        "verified": "2026-12-08",
+        "volume": "10 g",
+        "netQuantity": 10,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314464",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "04",
+        "name": "ニュートラルベージュ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/FGC04.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/efec2058050dfa7997e7b39488a6b025.jpg",
+        "url": "https://www.canmake.com/item/detail/fit-glow-cushion/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年9月下旬発売予定",
+        "volume": "10 g",
+        "netQuantity": 10,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316253",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "variantLabel": "正裝",
+    "package": "standard",
+    "volume": "10 g",
+    "netQuantity": 10.0,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318547",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318547",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008314464",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008316253"
+    ],
+    "volumeVerified": "2026-12-08"
+  },
+  {
+    "id": "moon-glow-hightlighter",
+    "brand": "CANMAKE",
+    "name": "月光打亮粉",
+    "jp": "ムーングロウハイライター",
+    "price": 880,
+    "url": "https://www.canmake.com/item/detail/moon-glow-hightlighter/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/moon-glow-hightlighter/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "moon-glow-hightlighter",
+    "category": "打亮",
+    "subtype": "打亮",
+    "officialCategories": [
+      "cat01_04"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/moon-glow-hightlighter/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/A04_197_col01_img_01.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/A04_197_col01_img_02.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "verified-all-options",
+    "shades": [
+      {
+        "code": "01",
+        "name": "ムーングロウホワイト",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A04_197_col01_chip_01-1.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A04_197_col01_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/moon-glow-hightlighter/",
+        "verified": "2026-12-08",
+        "volume": "3.7 g",
+        "netQuantity": 3.7,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314433",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "02",
+        "name": "ムーングロウピンク",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A04_197_col02_chip_01-1.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A04_197_col02_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/moon-glow-hightlighter/",
+        "verified": "2026-12-08",
+        "volume": "3.7 g",
+        "netQuantity": 3.7,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314440",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "03",
+        "name": "ムーングロウライラック",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A04_197_col03_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A04_197_col03_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/moon-glow-hightlighter/",
+        "verified": "2026-12-08",
+        "volume": "3.7 g",
+        "netQuantity": 3.7,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318806",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "volume": "3.7 g",
+    "netQuantity": 3.7,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314433",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008314433",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008314440",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318806"
+    ],
+    "volumeVerified": "2026-12-08"
+  },
+  {
+    "id": "munyutto-highlighter",
+    "brand": "CANMAKE",
+    "name": "水潤柔光打亮霜",
+    "jp": "むにゅっとハイライター",
+    "price": 638,
+    "url": "https://www.canmake.com/item/detail/munyutto-highlighter/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/munyutto-highlighter/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "munyutto-highlighter",
+    "category": "打亮",
+    "subtype": "打亮",
+    "officialCategories": [
+      "cat01_04"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/287",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/A04_152_col01_img_01-1.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/83d9811263a00b2a25353f4c1eea9260.jpg"
+    ],
+    "note": "中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "volumeStatus": "verified-all-options",
+    "shades": [
+      {
+        "code": "01",
+        "name": "ムーンライトジェム",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A04_152_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A04_152_col01_img_01-1.jpg",
+        "url": "https://www.canmake.com/item/detail/munyutto-highlighter/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色\r\n※充填時に入った気泡が点や線状に黒または白く見えることがありますが、品質上問題はございません。\r\n※指で強く押しすぎると、中身が崩れる可能性がございますので、ご注意ください。\r\n※中身の片寄りの原因になりますので、落下などの強い衝撃を与えないでください。",
+        "volume": "3.8 g",
+        "netQuantity": 3.8,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316307",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "02",
+        "name": "ローズクォーツ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A04_152_col02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A04_152_col02_img_01-1.jpg",
+        "url": "https://www.canmake.com/item/detail/munyutto-highlighter/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色\r\n※充填時に入った気泡が点や線状に黒または白く見えることがありますが、品質上問題はございません。\r\n※指で強く押しすぎると、中身が崩れる可能性がございますので、ご注意ください。\r\n※中身の片寄りの原因になりますので、落下などの強い衝撃を与えないでください。",
+        "volume": "3.8 g",
+        "netQuantity": 3.8,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316314",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "03",
+        "name": "ウォームルチル",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A04_152_col03_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A04_152_col03_img_01-1.jpg",
+        "url": "https://www.canmake.com/item/detail/munyutto-highlighter/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色\r\n※充填時に入った気泡が点や線状に黒または白く見えることがありますが、品質上問題はございません。\r\n※指で強く押しすぎると、中身が崩れる可能性がございますので、ご注意ください。\r\n※中身の片寄りの原因になりますので、落下などの強い衝撃を与えないでください。",
+        "volume": "3.8 g",
+        "netQuantity": 3.8,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316321",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "04",
+        "name": "ブルートパーズ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A04_152_col04_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A04_152_col04_img_01-1.jpg",
+        "url": "https://www.canmake.com/item/detail/munyutto-highlighter/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色\r\n※充填時に入った気泡が点や線状に黒または白く見えることがありますが、品質上問題はございません。\r\n※指で強く押しすぎると、中身が崩れる可能性がございますので、ご注意ください。\r\n※中身の片寄りの原因になりますので、落下などの強い衝撃を与えないでください。",
+        "volume": "3.8 g",
+        "netQuantity": 3.8,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317809",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "05",
+        "name": "アメジストブルーム",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/13d0a46fa2cb40815e561c0053664d51.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/Munyutto-Highlighter05_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/munyutto-highlighter/",
+        "verified": "2026-12-08",
+        "officialNote": "※充填時に入った気泡が点や線状に黒または白く見えることがありますが、品質上問題はございません。\r\n※指で強く押しすぎると、中身が崩れる可能性がございますので、ご注意ください。\r\n※中身の片寄りの原因になりますので、落下などの強い衝撃を与えないでください。",
+        "volume": "3.8 g",
+        "netQuantity": 3.8,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317816",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "06",
+        "name": "ピンクトパーズ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/MH06.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/Munyutto-Highlighter-06_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/munyutto-highlighter/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年11月下旬先行発売予定\r\n※2027年4月以降順次定番導入予定\r\n\r\n※パール・ラメ配合色\r\n※充填時に入った気泡が点や線状に黒または白く見えることがありますが、品質上問題はございません。\r\n※指で強く押しすぎると、中身が崩れる可能性がございますので、ご注意ください。\r\n※中身の片寄りの原因になりますので、落下などの強い衝撃を与えないでください。",
+        "volume": "3.8 g",
+        "netQuantity": 3.8,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318790",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "volume": "3.8 g",
+    "netQuantity": 3.8,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316307",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008316307",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008316314",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008316321",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317809",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317816",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318790"
+    ],
+    "volumeVerified": "2026-12-08",
+    "aliases": [
+      "柔潤打亮霜"
+    ],
+    "nameVerified": "2026-12-08"
+  },
+  {
+    "id": "star-lumiere-highlighter",
+    "brand": "CANMAKE",
+    "name": "星光打亮液",
+    "jp": "スタールミエールハイライター",
+    "price": 880,
+    "url": "https://www.canmake.com/item/detail/star-lumiere-highlighter/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/star-lumiere-highlighter/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "star-lumiere-highlighter",
+    "category": "打亮",
+    "subtype": "打亮液",
+    "officialCategories": [
+      "cat01_04"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/star-lumiere-highlighter/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2026/07/Star-Lumiere-Highlighter-01_RGB.jpg",
+      "https://www.canmake.com/wp-content/uploads/2026/07/Star-Lumiere-Highlighter-01-open_RGB.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "verified-all-options",
+    "shades": [
+      {
+        "code": "01",
+        "name": "スターダストホワイト",
+        "image": "https://www.canmake.com/wp-content/uploads/2026/07/SLH01.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2026/07/Star-Lumiere-Highlighter-01_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/star-lumiere-highlighter/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年8月下旬ロフト先行発売予定\r\n※2026年9月下旬プラザ先行発売予定\r\n※2026年10月下旬先行発売予定\r\n※2026年12月下旬以降順次定番導入予定",
+        "volume": "2.3 g",
+        "netQuantity": 2.3,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318592",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "volume": "2.3 g",
+    "netQuantity": 2.3,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318592",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318592"
+    ],
+    "volumeVerified": "2026-12-08"
+  },
+  {
+    "id": "shading-powder",
+    "brand": "CANMAKE",
+    "name": "小顏粉餅",
+    "jp": "シェーディングパウダー",
+    "price": 748,
+    "url": "https://www.canmake.com/item/detail/shading-powder/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/shading-powder/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "shading-powder",
+    "category": "修容",
+    "subtype": "修容",
+    "officialCategories": [
+      "cat01_05"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/289",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/A05_53_col01_img_01.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/8a17d71e7ff93311375dca3f75331704.jpg"
+    ],
+    "note": "中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "volumeStatus": "per-option",
+    "shades": [
+      {
+        "code": "01",
+        "name": "デニッシュブラウン",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/d40a0f2906748d4ee240cd7d69d52177.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A05_53_col01_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/shading-powder/",
+        "verified": "2026-12-08"
+      },
+      {
+        "code": "04",
+        "name": "アイスグレーブラウン",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/43b5a4d75117c022e02967e373a224dc.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A05_53_col04_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/shading-powder/",
+        "verified": "2026-12-08",
+        "volume": "5 g",
+        "netQuantity": 5,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008311005",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "05",
+        "name": "ムーングレージュ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/aa9ef752d109ed76fbcfc6750344fda8.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A05_53_col05_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/shading-powder/",
+        "verified": "2026-12-08",
+        "volume": "5 g",
+        "netQuantity": 5,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008313535",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "volume": "依色號",
+    "aliases": [
+      "修容粉"
+    ],
+    "nameVerified": "2026-12-08"
+  },
+  {
+    "id": "nose-shadow-maker",
+    "brand": "CANMAKE",
+    "name": "精緻鼻影組",
+    "jp": "ノーズシャドウメーカー",
+    "price": 748,
+    "url": "https://www.canmake.com/item/detail/nose-shadow-maker/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/nose-shadow-maker/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "nose-shadow-maker",
+    "category": "修容",
+    "subtype": "修容",
+    "officialCategories": [
+      "cat01_05"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/290",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/A05_165_col01_img_00-1.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/A05_165_col01_img_01.jpg"
+    ],
+    "note": "中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "volumeStatus": "verified-all-options",
+    "shades": [
+      {
+        "code": "01",
+        "name": "グレージュイエロー",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A05_165_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A05_165_col01_img_00-1.jpg",
+        "url": "https://www.canmake.com/item/detail/nose-shadow-maker/",
+        "verified": "2026-12-08",
+        "volume": "2.7 g",
+        "netQuantity": 2.7,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314747",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "02",
+        "name": "グレイッシュピンク",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A05_165_col02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A05_165_col02_img_00-1.jpg",
+        "url": "https://www.canmake.com/item/detail/nose-shadow-maker/",
+        "verified": "2026-12-08",
+        "volume": "2.7 g",
+        "netQuantity": 2.7,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314754",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "volume": "2.7 g",
+    "netQuantity": 2.7,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314747",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008314747",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008314754"
+    ],
+    "volumeVerified": "2026-12-08",
+    "aliases": [
+      "立體鼻影盤"
+    ],
+    "nameVerified": "2026-12-08"
+  },
+  {
+    "id": "moist-prism-primer",
+    "brand": "CANMAKE",
+    "name": "保濕提亮妝前乳",
+    "jp": "モイストプリズムプライマー",
+    "price": 990,
+    "url": "https://www.canmake.com/item/detail/moist-prism-primer/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/moist-prism-primer/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "moist-prism-primer",
+    "category": "底妝",
+    "subtype": "妝前乳",
+    "officialCategories": [
+      "cat01_06"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/216",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/A06_186_col01_img_01.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/A06_186_col01_img_02.jpg"
+    ],
+    "note": "中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "volumeStatus": "verified-all-options",
+    "spf": "SPF28・PA++",
+    "spfSource": "https://www.canmake.com/item/detail/moist-prism-primer/",
+    "shades": [
+      {
+        "code": "01",
+        "name": "ライトベージュ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A06_186_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A06_186_col01_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/moist-prism-primer/",
+        "verified": "2026-12-08",
+        "volume": "25 g",
+        "netQuantity": 25,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316659",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "02",
+        "name": "スウィートピンク",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A06_186_col02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A06_186_col02_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/moist-prism-primer/",
+        "verified": "2026-12-08",
+        "volume": "25 g",
+        "netQuantity": 25,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316666",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "03",
+        "name": "ペールブルー",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A06_186_col03_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A06_186_col03_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/moist-prism-primer/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。",
+        "volume": "25 g",
+        "netQuantity": 25,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317748",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "volume": "25 g",
+    "netQuantity": 25.0,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316659",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008316659",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008316666",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317748"
+    ],
+    "volumeVerified": "2026-12-08",
+    "aliases": [
+      "保濕柔光妝前乳"
+    ],
+    "nameVerified": "2026-12-08"
+  },
+  {
+    "id": "mermaid-skin-gel-uv",
+    "brand": "CANMAKE",
+    "name": "美人魚防曬凝膠",
+    "jp": "マーメイドスキンジェルUV",
+    "price": 770,
+    "url": "https://www.canmake.com/item/detail/mermaid-skin-gel-uv/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/mermaid-skin-gel-uv/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "mermaid-skin-gel-uv",
+    "category": "防曬",
+    "subtype": "防曬凝膠",
+    "officialCategories": [
+      "cat01_06"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/mermaid-skin-gel-uv/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/A06_67_col01_img_00-2.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/A06_67_col01_img_02.png"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "verified",
+    "spf": "SPF50+・PA++++",
+    "spfSource": "https://www.canmake.com/item/detail/mermaid-skin-gel-uv/",
+    "volume": "40 g",
+    "volumeSource": "https://www.canmake.com/item/detail/mermaid-skin-gel-uv/",
+    "volumeVerified": "2026-12-08",
+    "shades": [
+      {
+        "code": "01",
+        "name": "透明",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A06_67_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A06_67_col01_img_00-2.jpg",
+        "url": "https://www.canmake.com/item/detail/mermaid-skin-gel-uv/",
+        "verified": "2026-12-08",
+        "volume": "40 g",
+        "netQuantity": 40,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008306957",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "02",
+        "name": "ホワイト",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A06_67_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A06_67_col02_img_00-2.jpg",
+        "url": "https://www.canmake.com/item/detail/mermaid-skin-gel-uv/",
+        "verified": "2026-12-08"
+      },
+      {
+        "code": "C01",
+        "name": "CICAミント",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A06_67_colC01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A06_67_colc01_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/mermaid-skin-gel-uv/",
+        "verified": "2026-12-08",
+        "volume": "40 g",
+        "netQuantity": 40,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008312132",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "C03",
+        "name": "ピュアパープル",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A06_67_colC03_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A06_67_colC3_img_00-2.jpg",
+        "url": "https://www.canmake.com/item/detail/mermaid-skin-gel-uv/",
+        "verified": "2026-12-08",
+        "volume": "40 g",
+        "netQuantity": 40,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317717",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "netQuantity": 40.0,
+    "netUnit": "g"
+  },
+  {
+    "id": "poreless-airy-base",
+    "brand": "CANMAKE",
+    "name": "毛孔修飾慕斯",
+    "jp": "ポアレスエアリーベース",
+    "price": 770,
+    "url": "https://www.canmake.com/item/detail/poreless-airy-base/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/poreless-airy-base/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "poreless-airy-base",
+    "category": "底妝",
+    "subtype": "妝前乳",
+    "officialCategories": [
+      "cat01_06"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/244",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/A06_108_common_img_01.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/A06_108_col01_img_01.jpg"
+    ],
+    "note": "中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "volumeStatus": "verified-all-options",
+    "shades": [
+      {
+        "code": "01",
+        "name": "ピュアホワイト",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A06_108_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A06_108_col01_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/poreless-airy-base/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。",
+        "volume": "9 g",
+        "netQuantity": 9,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008312163",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "02",
+        "name": "ナチュラルベージュ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A06_108_col02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A06_108_col02_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/poreless-airy-base/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。",
+        "volume": "9 g",
+        "netQuantity": 9,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008312262",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "volume": "9 g",
+    "netQuantity": 9.0,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008312163",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008312163",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008312262"
+    ],
+    "volumeVerified": "2026-12-08",
+    "aliases": [
+      "輕盈毛孔修飾霜"
+    ],
+    "nameVerified": "2026-12-08"
+  },
+  {
+    "id": "mermaid-skin-gel-uv-oil-block",
+    "brand": "CANMAKE",
+    "name": "美人魚防曬凝膠（控油款）",
+    "jp": "マーメイドスキンジェルUV(オイルブロック)",
+    "price": 770,
+    "url": "https://www.canmake.com/item/detail/mermaid-skin-gel-uv-oil-block/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/mermaid-skin-gel-uv-oil-block/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "mermaid-skin-gel-uv-oil-block",
+    "category": "防曬",
+    "subtype": "防曬凝膠",
+    "officialCategories": [
+      "cat01_06"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/mermaid-skin-gel-uv-oil-block/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2026/03/4cc3b71d73d6c4678879c0ca30a9e4d3.jpg",
+      "https://www.canmake.com/wp-content/uploads/2026/03/4901008314792_2.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "verified",
+    "spf": "SPF50+・PA++++",
+    "spfSource": "https://www.canmake.com/item/detail/mermaid-skin-gel-uv-oil-block/",
+    "volume": "40 g",
+    "volumeSource": "https://www.canmake.com/item/detail/mermaid-skin-gel-uv-oil-block/",
+    "volumeVerified": "2026-12-08",
+    "shades": [
+      {
+        "code": "01",
+        "name": "クリアホワイト",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/E00_201_col00_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2026/03/4cc3b71d73d6c4678879c0ca30a9e4d3.jpg",
+        "url": "https://www.canmake.com/item/detail/mermaid-skin-gel-uv-oil-block/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年4月下旬先行発売予定\r\n※2026年7月以降定番導入予定",
+        "volume": "40 g",
+        "netQuantity": 40,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314792",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "netQuantity": 40.0,
+    "netUnit": "g"
+  },
+  {
+    "id": "marshmallow-finish-powder-brush",
+    "brand": "CANMAKE",
+    "name": "新棉花糖粉刷",
+    "jp": "マシュマロフィニッシュパウダーブラシ",
+    "price": 528,
+    "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder-brush/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/marshmallow-finish-powder-brush/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "marshmallow-finish-powder-brush",
+    "category": "彩妝工具",
+    "subtype": "刷具",
+    "officialCategories": [
+      "cat01_07"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/396",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/A07_148_col01_img_01.jpg"
+    ],
+    "note": "中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "volumeStatus": "not-applicable",
+    "shades": [],
+    "compatibleWith": [
+      "marshmallow-finish-powder"
+    ],
+    "aliases": [
+      "棉花糖蜜粉餅專用刷"
+    ],
+    "nameVerified": "2026-12-08"
+  },
+  {
+    "id": "lame-mania",
+    "brand": "CANMAKE",
+    "name": "閃耀雙色眼影盤",
+    "jp": "ラメマニア",
+    "price": 770,
+    "url": "https://www.canmake.com/item/detail/lame-mania/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/lame-mania/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "lame-mania",
+    "category": "眼影",
+    "subtype": "眼影",
+    "officialCategories": [
+      "cat03_01"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/lame-mania/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/C01_194_col01_img_01.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/C01_194_col01_img_02.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "verified-all-options",
+    "shades": [
+      {
+        "code": "01",
+        "name": "アプリコットピューレ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_194_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C01_194_col01_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/lame-mania/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色",
+        "volume": "2.7 g",
+        "netQuantity": 2.7,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316086",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "02",
+        "name": "ピンクプードル",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_194_col02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C01_194_col02_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/lame-mania/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色",
+        "volume": "2.7 g",
+        "netQuantity": 2.7,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317557",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "03",
+        "name": "シュガーユニコーン",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/a56f786976dacaca0e109f3f1189702e.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/LameMania03_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/lame-mania/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色",
+        "volume": "2.7 g",
+        "netQuantity": 2.7,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317564",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "volume": "2.7 g",
+    "netQuantity": 2.7,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316086",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008316086",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317557",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317564"
+    ],
+    "volumeVerified": "2026-12-08"
+  },
+  {
+    "id": "perfect-multi-eyes",
+    "brand": "CANMAKE",
+    "name": "完美霧面眉影盤",
+    "jp": "パーフェクトマルチアイズ",
+    "price": 858,
+    "url": "https://www.canmake.com/item/detail/perfect-multi-eyes/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/perfect-multi-eyes/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "perfect-multi-eyes",
+    "category": "眼影",
+    "subtype": "眼影",
+    "officialCategories": [
+      "cat03_01"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/256",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/C01_20_col03_img_00-1.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/C01_20_col03_img_01.jpg"
+    ],
+    "note": "中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "volumeStatus": "per-option",
+    "shades": [
+      {
+        "code": "03",
+        "name": "アンティークテラコッタ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_20_col03_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C01_20_col03_img_00-1.jpg",
+        "url": "https://www.canmake.com/item/detail/perfect-multi-eyes/",
+        "verified": "2026-12-08"
+      },
+      {
+        "code": "05",
+        "name": "アーモンドモカ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_20_col05_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C01_20_col05_img_00-1.jpg",
+        "url": "https://www.canmake.com/item/detail/perfect-multi-eyes/",
+        "verified": "2026-12-08"
+      },
+      {
+        "code": "08",
+        "name": "スリーズショコラ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_20_col08_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C01_20_col08_img_00-1.jpg",
+        "url": "https://www.canmake.com/item/detail/perfect-multi-eyes/",
+        "verified": "2026-12-08"
+      },
+      {
+        "code": "09",
+        "name": "ロゼパンナコッタ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_20_col09_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C01_20_col09_img_00-1.jpg",
+        "url": "https://www.canmake.com/item/detail/perfect-multi-eyes/",
+        "verified": "2026-12-08",
+        "volume": "2.4 g",
+        "netQuantity": 2.4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317304",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "volume": "依色號",
+    "aliases": [
+      "完美多效眼影盤"
+    ],
+    "nameVerified": "2026-12-08"
+  },
+  {
+    "id": "plumpuku-coordinate-eyes-neo",
+    "brand": "CANMAKE",
+    "name": "淚袋專用盤（怦怦版）",
+    "jp": "プランぷくコーデアイズNeo",
+    "price": 792,
+    "url": "https://www.canmake.com/item/detail/plumpuku-coordinate-eyes-neo/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/plumpuku-coordinate-eyes-neo/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "plumpuku-coordinate-eyes-neo",
+    "category": "眼影",
+    "subtype": "眼影",
+    "officialCategories": [
+      "cat03_01"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/328",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/C01_187_col01_img_00.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/C01_187_colN01_img_01.jpg"
+    ],
+    "note": "中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "volumeStatus": "verified-all-options",
+    "shades": [
+      {
+        "code": "N01",
+        "name": "しらたまプランぷく",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_187_colN01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C01_187_col01_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/plumpuku-coordinate-eyes-neo/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色",
+        "volume": "1.3 g",
+        "netQuantity": 1.3,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317441",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "N02",
+        "name": "チュチュプランぷく",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_187_colN02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C01_187_col02_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/plumpuku-coordinate-eyes-neo/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色",
+        "volume": "1.3 g",
+        "netQuantity": 1.3,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317458",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "volume": "1.3 g",
+    "netQuantity": 1.3,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317441",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317441",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317458"
+    ],
+    "volumeVerified": "2026-12-08",
+    "aliases": [
+      "臥蠶眼影盤 Neo"
+    ],
+    "nameVerified": "2026-12-08"
+  },
+  {
+    "id": "plumpuku-coordinate-eyes",
+    "brand": "CANMAKE",
+    "name": "淚袋專用盤",
+    "jp": "プランぷくコーデアイズ",
+    "price": 792,
+    "url": "https://www.canmake.com/item/detail/plumpuku-coordinate-eyes/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/plumpuku-coordinate-eyes/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "plumpuku-coordinate-eyes",
+    "category": "眼影",
+    "subtype": "眼影",
+    "officialCategories": [
+      "cat03_01"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/246",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/C01_160_col01_img_01-1.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/4901008315980_5.jpg"
+    ],
+    "note": "中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "volumeStatus": "per-option",
+    "shades": [
+      {
+        "code": "01",
+        "name": "アプリコットプランぷく",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_160_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C01_160_col01_img_01-1.jpg",
+        "url": "https://www.canmake.com/item/detail/plumpuku-coordinate-eyes/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色",
+        "volume": "1.4 g",
+        "netQuantity": 1.4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008315980",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "02",
+        "name": "サクラプランぷく",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_160_col02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C01_160_col02_img_01-1.jpg",
+        "url": "https://www.canmake.com/item/detail/plumpuku-coordinate-eyes/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色",
+        "volume": "1.4 g",
+        "netQuantity": 1.4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008315997",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "03",
+        "name": "ミルクティプランぷく",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_160_col03_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C01_160_col03_img_01-1.jpg",
+        "url": "https://www.canmake.com/item/detail/plumpuku-coordinate-eyes/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色",
+        "volume": "1.3 g",
+        "netQuantity": 1.3,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316000",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "limited": true,
+    "volume": "依色號",
+    "aliases": [
+      "臥蠶眼影盤"
+    ],
+    "nameVerified": "2026-12-08"
+  },
+  {
+    "id": "lasting-multi-eyebase-wp",
+    "brand": "CANMAKE",
+    "name": "持久防水眼部打底膏",
+    "jp": "ラスティングマルチアイベース WP",
+    "price": 550,
+    "url": "https://www.canmake.com/item/detail/lasting-multi-eyebase-wp/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/lasting-multi-eyebase-wp/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "lasting-multi-eyebase-wp",
+    "category": "眼影",
+    "subtype": "眼部打底",
+    "officialCategories": [
+      "cat03_01"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/lasting-multi-eyebase-wp/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/C01_23_col01_img_01.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "per-option",
+    "shades": [
+      {
+        "code": "01",
+        "name": "フロスティクリア",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_23_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C01_23_col01_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/lasting-multi-eyebase-wp/",
+        "verified": "2026-12-08"
+      },
+      {
+        "code": "02",
+        "name": "クリームイエロー",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_23_col02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C01_23_col02_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/lasting-multi-eyebase-wp/",
+        "verified": "2026-12-08",
+        "volume": "8 g",
+        "netQuantity": 8,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008311593",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "volume": "依色號"
+  },
+  {
+    "id": "jewelry-shadow-veil",
+    "brand": "CANMAKE",
+    "name": "珠寶光澤眼影",
+    "jp": "ジュエリーシャドウベール",
+    "price": 660,
+    "url": "https://www.canmake.com/item/detail/jewelry-shadow-veil/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/jewelry-shadow-veil/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "jewelry-shadow-veil",
+    "category": "眼影",
+    "subtype": "眼影",
+    "officialCategories": [
+      "cat03_01"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/jewelry-shadow-veil/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/C01_16_col01_img_00-1.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/C01_16_col01_img_01.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "per-option",
+    "shades": [
+      {
+        "code": "01",
+        "name": "イノセントクリスタル",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_16_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C01_16_col01_img_00-1.jpg",
+        "url": "https://www.canmake.com/item/detail/jewelry-shadow-veil/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色"
+      },
+      {
+        "code": "06",
+        "name": "バレリーナベージュ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_16_col06_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C01_16_col06_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/jewelry-shadow-veil/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色",
+        "volume": "2 g",
+        "netQuantity": 2,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314310",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "volume": "依色號"
+  },
+  {
+    "id": "eyeshadow-base",
+    "brand": "CANMAKE",
+    "name": "眼影底膏",
+    "jp": "アイシャドウベース",
+    "price": 550,
+    "url": "https://www.canmake.com/item/detail/eyeshadow-base/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/eyeshadow-base/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "eyeshadow-base",
+    "category": "眼影",
+    "subtype": "眼部打底",
+    "officialCategories": [
+      "cat03_01"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/259",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/EyeshadowBasePP_RGB.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/EyeshadowBasePP_open_RGB.jpg"
+    ],
+    "note": "中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "volumeStatus": "not-stated-in-brand-page",
+    "shades": [
+      {
+        "code": "PP",
+        "name": "ピンクパール",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_10_colPP_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/EyeshadowBasePP_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/eyeshadow-base/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色"
+      }
+    ],
+    "aliases": [
+      "眼影打底膏"
+    ],
+    "nameVerified": "2026-12-08"
+  },
+  {
+    "id": "silky-souffle-eyes-matte-type",
+    "brand": "CANMAKE",
+    "name": "舒芙蕾眼彩組（霧面版）",
+    "jp": "シルキースフレアイズ(マットタイプ)",
+    "price": 825,
+    "url": "https://www.canmake.com/item/detail/silky-souffle-eyes-matte-type/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/silky-souffle-eyes-matte-type/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "silky-souffle-eyes-matte-type",
+    "category": "眼影",
+    "subtype": "眼影",
+    "officialCategories": [
+      "cat03_01"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/257",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/C01_130_colM02_img_00-1.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/C01_130_colM02_img_01.jpg"
+    ],
+    "note": "中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "volumeStatus": "verified-all-options",
+    "shades": [
+      {
+        "code": "M02",
+        "name": "チャイブリック",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_130_colM02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C01_130_colM02_img_00-1.jpg",
+        "url": "https://www.canmake.com/item/detail/silky-souffle-eyes-matte-type/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色 （左上のみ）",
+        "volume": "3.8 g",
+        "netQuantity": 3.8,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314396",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "M06",
+        "name": "リマグレージュ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_130_colM06_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C01_130_colM06_img_00-1.jpg",
+        "url": "https://www.canmake.com/item/detail/silky-souffle-eyes-matte-type/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色 （左上のみ）",
+        "volume": "3.8 g",
+        "netQuantity": 3.8,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008315270",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "M07",
+        "name": "チュチュバレリーナ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_130_colM07_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C01_130_colM07_img_00-1.jpg",
+        "url": "https://www.canmake.com/item/detail/silky-souffle-eyes-matte-type/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色 （左上のみ）",
+        "volume": "3.8 g",
+        "netQuantity": 3.8,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008315287",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "volume": "3.8 g",
+    "netQuantity": 3.8,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314396",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008314396",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008315270",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008315287"
+    ],
+    "volumeVerified": "2026-12-08",
+    "aliases": [
+      "絲滑舒芙蕾眼影（霧面款）"
+    ],
+    "nameVerified": "2026-12-08"
+  },
+  {
+    "id": "petit-palette-eyes-matte-type",
+    "brand": "CANMAKE",
+    "name": "八色迷你眼影盤（霧面款）",
+    "jp": "プティパレットアイズ(マットタイプ)",
+    "price": 1078,
+    "url": "https://www.canmake.com/item/detail/petit-palette-eyes-matte-type/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/petit-palette-eyes-matte-type/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "petit-palette-eyes-matte-type",
+    "category": "眼影",
+    "subtype": "眼影",
+    "officialCategories": [
+      "cat03_01"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/petit-palette-eyes-matte-type/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/C01_185_colM02_img_00-1.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/C01_185_colM02_img_01-1.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "verified-all-options",
+    "shades": [
+      {
+        "code": "M02",
+        "name": "ロマンティックフォグ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_185_colM02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C01_185_colM02_img_00-1.jpg",
+        "url": "https://www.canmake.com/item/detail/petit-palette-eyes-matte-type/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色（右下のみ）",
+        "volume": "2 g",
+        "netQuantity": 2,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317489",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "M03",
+        "name": "ミルキーチェリコッタ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C01_185_colM03_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C01_185_colM03_img_00-1.jpg",
+        "url": "https://www.canmake.com/item/detail/petit-palette-eyes-matte-type/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色（右下のみ）",
+        "volume": "2 g",
+        "netQuantity": 2,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317496",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "volume": "2 g",
+    "netQuantity": 2.0,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317489",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317489",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317496"
+    ],
+    "volumeVerified": "2026-12-08"
+  },
+  {
+    "id": "plumpuku-shade-eyes",
+    "brand": "CANMAKE",
+    "name": "臥蠶陰影眼影盤",
+    "jp": "プランぷくシェードアイズ",
+    "price": 880,
+    "url": "https://www.canmake.com/item/detail/plumpuku-shade-eyes/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/plumpuku-shade-eyes/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "plumpuku-shade-eyes",
+    "category": "眼影",
+    "subtype": "臥蠶眼影",
+    "officialCategories": [
+      "cat03_01",
+      "cat03_04"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/plumpuku-shade-eyes/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2026/10/Plumpuku-Shade-Eyes-K01_RGB.jpg",
+      "https://www.canmake.com/wp-content/uploads/2026/10/Plumpuku-Shade-Eyes-K01_open_RGB.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。 官方亦列於眉妝分類；K01、K02 未另外提供色名。2026-11-18 起於 @cosme TOKYO 先行販售，2027 年 1 月下旬一般販售為官網預定時程，非即時庫存。",
+    "volumeStatus": "not-stated-in-brand-page",
+    "shades": [
+      {
+        "code": "K01",
+        "name": "K01",
+        "image": "https://www.canmake.com/wp-content/uploads/2026/10/K01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2026/10/Plumpuku-Shade-Eyes-K01_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/plumpuku-shade-eyes/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年11月18日@cosmeTOKYO先行発売予定（数量限定）\r\n※2027年1月下旬数量限定発売予定"
+      },
+      {
+        "code": "K02",
+        "name": "K02",
+        "image": "https://www.canmake.com/wp-content/uploads/2026/10/K02.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2026/10/Plumpuku-Shade-Eyes-K02_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/plumpuku-shade-eyes/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年11月18日@cosmeTOKYO先行発売予定（数量限定）\r\n※2027年1月下旬数量限定発売予定"
+      }
+    ],
+    "limited": true
+  },
+  {
+    "id": "metalook-mascara",
+    "brand": "CANMAKE",
+    "name": "精緻捲翹睫毛膏（金屬刷頭睫毛膏）",
+    "jp": "メタルックマスカラ",
+    "price": 990,
+    "url": "https://www.canmake.com/item/detail/metalook-mascara/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/metalook-mascara/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "metalook-mascara",
+    "category": "睫毛膏",
+    "subtype": "睫毛膏",
+    "officialCategories": [
+      "cat03_02"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/220",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/C02_180_col01_img_00.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/C02_180_col01_img_01.jpg"
+    ],
+    "note": "中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "volumeStatus": "per-option",
+    "shades": [
+      {
+        "code": "01",
+        "name": "ブラック",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_180_col01_chip_01.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C02_180_col01_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/metalook-mascara/",
+        "verified": "2026-12-08",
+        "volume": "4 g",
+        "netQuantity": 4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316598",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "03",
+        "name": "スウィートブラック",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_180_col03_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C02_180_col03_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/metalook-mascara/",
+        "verified": "2026-12-08",
+        "volume": "4 g",
+        "netQuantity": 4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317540",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "04",
+        "name": "ビターブラウン",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/006364bbfd839b46d4fdefd30ef1f231.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/Metalook-Masara04_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/metalook-mascara/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年12月下旬発売予定"
+      }
+    ],
+    "volume": "依色號",
+    "aliases": [
+      "金屬梳睫毛膏"
+    ],
+    "nameVerified": "2026-12-08"
+  },
+  {
+    "id": "gokubuto-mascara",
+    "brand": "CANMAKE",
+    "name": "濃密睫毛膏",
+    "jp": "ゴクブトマスカラ",
+    "price": 660,
+    "url": "https://www.canmake.com/item/detail/gokubuto-mascara/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/gokubuto-mascara/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "gokubuto-mascara",
+    "category": "睫毛膏",
+    "subtype": "睫毛膏",
+    "officialCategories": [
+      "cat03_02"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/gokubuto-mascara/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/C02_45_col01_img_00.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/C02_45_col01_img_01.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "per-option",
+    "shades": [
+      {
+        "code": "01",
+        "name": "スーパーブラック",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_45_col01_chip_01.gif",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C02_45_col01_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/gokubuto-mascara/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。"
+      },
+      {
+        "code": "06",
+        "name": "ビターブラウン",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C02_45_col06_chip_01.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C02_45_col06_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/gokubuto-mascara/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。",
+        "volume": "6.8 g",
+        "netQuantity": 6.8,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008311883",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "volume": "依色號"
+  },
+  {
+    "id": "lash-serum-care-and-repair",
+    "brand": "CANMAKE",
+    "name": "修護睫毛美容液",
+    "jp": "ラッシュセラム ケア＆リペア",
+    "price": 825,
+    "url": "https://www.canmake.com/item/detail/lash-serum-care-and-repair/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/lash-serum-care-and-repair/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "lash-serum-care-and-repair",
+    "category": "保養",
+    "subtype": "睫毛美容液",
+    "officialCategories": [
+      "cat03_03"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/lash-serum-care-and-repair/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/C03_204_common_img_01.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/C03_204_col01_img_01.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "verified",
+    "shades": [],
+    "volume": "4 g",
+    "netQuantity": 4.0,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317359",
+    "volumeVerified": "2026-12-08"
+  },
+  {
+    "id": "fit-styler-eyebrow",
+    "brand": "CANMAKE",
+    "name": "服貼造型眉粉盤",
+    "jp": "フィットスタイラーアイブロウ",
+    "price": 880,
+    "url": "https://www.canmake.com/item/detail/fit-styler-eyebrow/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/fit-styler-eyebrow/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "fit-styler-eyebrow",
+    "category": "眉妝",
+    "subtype": "眉粉",
+    "officialCategories": [
+      "cat03_04"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/fit-styler-eyebrow/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/C04_199_col01_img_01.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/C04_199_col01_img_02.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "verified-all-options",
+    "shades": [
+      {
+        "code": "01",
+        "name": "ナチュラルブラウン",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_199_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C04_199_col01_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/fit-styler-eyebrow/",
+        "verified": "2026-12-08",
+        "volume": "2 g",
+        "netQuantity": 2,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317601",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "03",
+        "name": "サクラブラウン",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/486db20596e67331558f7a3d7445376e-3.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/Fit-Styler-Eyebrow-03_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/fit-styler-eyebrow/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年5月下旬発売予定\r\n※2026年7月以降定番導入予定",
+        "volume": "2 g",
+        "netQuantity": 2,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317625",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "volume": "2 g",
+    "netQuantity": 2.0,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317601",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317601",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317625"
+    ],
+    "volumeVerified": "2026-12-08"
+  },
+  {
+    "id": "styling-edge-eyebrow",
+    "brand": "CANMAKE",
+    "name": "武士刀雙頭眉筆",
+    "jp": "スタイリングエッジアイブロウ",
+    "price": 770,
+    "url": "https://www.canmake.com/item/detail/styling-edge-eyebrow/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/styling-edge-eyebrow/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "styling-edge-eyebrow",
+    "category": "眉妝",
+    "subtype": "眉筆",
+    "officialCategories": [
+      "cat03_04"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/400",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/C04_192_col01_img_00.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/C04_192_col01_img_01.jpg"
+    ],
+    "note": "中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "volumeStatus": "verified-all-options",
+    "shades": [
+      {
+        "code": "01",
+        "name": "ナチュラルブラウン",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_192_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C04_192_col01_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/styling-edge-eyebrow/",
+        "verified": "2026-12-08",
+        "volume": "0.13 g",
+        "netQuantity": 0.13,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008315683",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "02",
+        "name": "アッシュブラウン",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_192_col02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C04_192_col02_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/styling-edge-eyebrow/",
+        "verified": "2026-12-08",
+        "volume": "0.13 g",
+        "netQuantity": 0.13,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318424",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "03",
+        "name": "ロージーブラウン",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_192_col03_chip_01-e1756713270772.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C04_192_col03_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/styling-edge-eyebrow/",
+        "verified": "2026-12-08",
+        "volume": "0.13 g",
+        "netQuantity": 0.13,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317274",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "volume": "0.13 g",
+    "netQuantity": 0.13,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008315683",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008315683",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318424",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317274"
+    ],
+    "volumeVerified": "2026-12-08",
+    "aliases": [
+      "精準造型眉筆"
+    ],
+    "nameVerified": "2026-12-08"
+  },
+  {
+    "id": "concealer-brow-mascara",
+    "brand": "CANMAKE",
+    "name": "遮色染眉膏",
+    "jp": "コンシーラーブロウマスカラ",
+    "price": 748,
+    "url": "https://www.canmake.com/item/detail/concealer-brow-mascara/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/concealer-brow-mascara/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "concealer-brow-mascara",
+    "category": "眉妝",
+    "subtype": "染眉膏",
+    "officialCategories": [
+      "cat03_04"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/concealer-brow-mascara/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/06a1d4ec607693393276b5bc00e3f131.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/C04_179_col01_img_01.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "verified-all-options",
+    "shades": [
+      {
+        "code": "01",
+        "name": "ピンクベージュ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_179_col01_chip_01-1.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/06a1d4ec607693393276b5bc00e3f131.jpg",
+        "url": "https://www.canmake.com/item/detail/concealer-brow-mascara/",
+        "verified": "2026-12-08",
+        "volume": "4 g",
+        "netQuantity": 4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317380",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "02",
+        "name": "ホワイトベージュ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_179_col02_chip_01-1.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C04_179_col02_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/concealer-brow-mascara/",
+        "verified": "2026-12-08",
+        "volume": "4 g",
+        "netQuantity": 4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317397",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "B01",
+        "name": "モカベージュ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/d36ff46937046082b6914285e2f25cbc.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/Concealer-Brow-Mascara-B01_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/concealer-brow-mascara/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年11月下旬先行発売予定\r\n※2027年4月以降順次定番導入予定",
+        "volume": "4 g",
+        "netQuantity": 4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318998",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "B02",
+        "name": "アッシュモーヴ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/b98081972ddf8182cbc047abb9e034e5.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/Concealer-Brow-Mascara-B02_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/concealer-brow-mascara/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年11月下旬先行発売予定\r\n※2027年4月以降順次定番導入予定",
+        "volume": "4 g",
+        "netQuantity": 4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317632",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "volume": "4 g",
+    "netQuantity": 4.0,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317380",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317380",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317397",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318998",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317632"
+    ],
+    "volumeVerified": "2026-12-08"
+  },
+  {
+    "id": "3in1-eyebrow",
+    "brand": "CANMAKE",
+    "name": "三合一眉筆",
+    "jp": "3in1アイブロウ",
+    "price": 990,
+    "url": "https://www.canmake.com/item/detail/3in1-eyebrow/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/3in1-eyebrow/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "3in1-eyebrow",
+    "category": "眉妝",
+    "subtype": "眉筆",
+    "officialCategories": [
+      "cat03_04"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/3in1-eyebrow/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/C04_99_col01_img_01.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/C04_99_col01_img_02.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "not-stated-in-brand-page",
+    "shades": [
+      {
+        "code": "01",
+        "name": "ナチュラルブラウン",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_99_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C04_99_col01_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/3in1-eyebrow/",
+        "verified": "2026-12-08",
+        "officialNote": "※ブラシのご使用後は、ゆるみがないようにしっかり回して締めてください。\r\n※ご使用後は必ず、キャップをしっかり閉めて保管してください。"
+      },
+      {
+        "code": "02",
+        "name": "アッシュブラウン",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C04_99_col02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C04_99_col02_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/3in1-eyebrow/",
+        "verified": "2026-12-08",
+        "officialNote": "※ブラシのご使用後は、ゆるみがないようにしっかり回して締めてください。\r\n※ご使用後は必ず、キャップをしっかり閉めて保管してください。"
+      }
+    ]
+  },
+  {
+    "id": "3way-slim-eye-rouge-liner",
+    "brand": "CANMAKE",
+    "name": "三用極細紅潤眼線筆",
+    "jp": "3wayスリムアイルージュライナー",
+    "price": 770,
+    "url": "https://www.canmake.com/item/detail/3way-slim-eye-rouge-liner/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/3way-slim-eye-rouge-liner/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "3way-slim-eye-rouge-liner",
+    "category": "眼線",
+    "subtype": "眼線",
+    "officialCategories": [
+      "cat03_05"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/3way-slim-eye-rouge-liner/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/C05_121_common_img_01.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/C05_121_col01_img_01.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "verified-all-options",
+    "shades": [
+      {
+        "code": "01",
+        "name": "ピュアレッド",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/C05_121_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C05_121_common_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/3way-slim-eye-rouge-liner/",
+        "verified": "2026-12-08",
+        "volume": "0.72 mL",
+        "netQuantity": 0.72,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008313511",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "volume": "0.72 mL",
+    "netQuantity": 0.72,
+    "netUnit": "mL",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008313511",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008313511"
+    ],
+    "volumeVerified": "2026-12-08"
+  },
+  {
+    "id": "creamy-touch-liner-sheer",
+    "brand": "CANMAKE",
+    "name": "柔滑極細眼線膠筆（透色款）",
+    "jp": "クリーミータッチライナー シアー",
+    "price": 715,
+    "url": "https://www.canmake.com/item/detail/creamy-touch-liner-sheer/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/creamy-touch-liner-sheer/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "creamy-touch-liner-sheer",
+    "category": "眼線",
+    "subtype": "眼線",
+    "officialCategories": [
+      "cat03_05"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/creamy-touch-liner-sheer/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/C05_202_common_img_01.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/Creamy-Touch-Liner-Sheer-40th_open_RGB.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "per-option",
+    "shades": [
+      {
+        "code": "40th",
+        "name": "トゥルーレッド",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/CreamyTouchLinerSheer40th.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/C05_202_common_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/creamy-touch-liner-sheer/",
+        "verified": "2026-12-08"
+      },
+      {
+        "code": "01",
+        "name": "チャーミーピンク",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/CreamyTouchLinerSheer01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/Creamy-Touch-Liner-Sheer-01_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/creamy-touch-liner-sheer/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年4月下旬先行発売予定\r\n※2026年7月以降定番導入予定",
+        "volume": "0.08 g",
+        "netQuantity": 0.08,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317373",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "volume": "依色號"
+  },
+  {
+    "id": "muted-tulle-liner",
+    "brand": "CANMAKE",
+    "name": "柔霧薄紗眼線筆",
+    "jp": "ミューテッドチュールライナー",
+    "price": 1078,
+    "url": "https://www.canmake.com/item/detail/muted-tulle-liner/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/muted-tulle-liner/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "muted-tulle-liner",
+    "category": "眼線",
+    "subtype": "眼線",
+    "officialCategories": [
+      "cat03_05"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/muted-tulle-liner/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2026/03/Muted-Tulle-Liner-01_RGB.jpg",
+      "https://www.canmake.com/wp-content/uploads/2026/03/Muted-Tulle-Liner-01_open_RGB.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "verified-all-options",
+    "shades": [
+      {
+        "code": "01",
+        "name": "シアーブラック",
+        "image": "https://www.canmake.com/wp-content/uploads/2026/03/28cdd3ac84c1474e2aad8530ef7688e5.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2026/03/Muted-Tulle-Liner-01_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/muted-tulle-liner/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年3月下旬ロフト・プラザ先行発売予定\r\n※2026年5月下旬発売予定\r\n※2026年7月以降定番導入予定",
+        "volume": "0.5 mL",
+        "netQuantity": 0.5,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317649",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "02",
+        "name": "シアーブラウン",
+        "image": "https://www.canmake.com/wp-content/uploads/2026/03/202622f581f3598c3db08f8d840f8067.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2026/03/Muted-Tulle-Liner-02_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/muted-tulle-liner/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年3月下旬ロフト・プラザ先行発売予定\r\n※2026年5月下旬発売予定\r\n※2026年7月以降定番導入予定",
+        "volume": "0.5 mL",
+        "netQuantity": 0.5,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317656",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "volume": "0.5 mL",
+    "netQuantity": 0.5,
+    "netUnit": "mL",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317649",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317649",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317656"
+    ],
+    "volumeVerified": "2026-12-08"
+  },
+  {
+    "id": "glass-tint-syrup",
+    "brand": "CANMAKE",
+    "name": "玻璃光澤染唇蜜",
+    "jp": "グラスティントシロップ",
+    "price": 1078,
+    "url": "https://www.canmake.com/item/detail/glass-tint-syrup/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/glass-tint-syrup/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "glass-tint-syrup",
+    "category": "唇彩",
+    "subtype": "唇蜜",
+    "officialCategories": [
+      "cat04_01"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/glass-tint-syrup/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/D01_184_col04_img_00_01.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/D01_184_col04_img_00_02.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "verified-all-options",
+    "shades": [
+      {
+        "code": "04",
+        "name": "ブリスフルピンク",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/D01_184_col04_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/D01_184_col04_img_00_01.jpg",
+        "url": "https://www.canmake.com/item/detail/glass-tint-syrup/",
+        "verified": "2026-12-08",
+        "volume": "3.1 g",
+        "netQuantity": 3.1,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317915",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "05",
+        "name": "ライブリーピーチ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/D01_184_col05_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/D01_184_col05_img_00_01.jpg",
+        "url": "https://www.canmake.com/item/detail/glass-tint-syrup/",
+        "verified": "2026-12-08",
+        "volume": "3.1 g",
+        "netQuantity": 3.1,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317922",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "40th",
+        "name": "メモラブルピンクレッド",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/D01_184_col40th_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/D01_184_col40th_img_00_01.jpg",
+        "url": "https://www.canmake.com/item/detail/glass-tint-syrup/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール配合",
+        "volume": "3.1 g",
+        "netQuantity": 3.1,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318684",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "volume": "3.1 g",
+    "netQuantity": 3.1,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317915",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317915",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317922",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318684"
+    ],
+    "volumeVerified": "2026-12-08"
+  },
+  {
+    "id": "mellow-dew-lip-essence",
+    "brand": "CANMAKE",
+    "name": "水潤護唇精華",
+    "jp": "メロウデューリップエッセンス",
+    "price": 638,
+    "url": "https://www.canmake.com/item/detail/mellow-dew-lip-essence/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/mellow-dew-lip-essence/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "mellow-dew-lip-essence",
+    "category": "唇彩",
+    "subtype": "唇蜜",
+    "officialCategories": [
+      "cat04_01",
+      "cat04_03"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/mellow-dew-lip-essence/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/D03_193_col01_img_01.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/e9e5d30c9876b1feece94890ea02d560.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "not-stated-in-brand-page",
+    "shades": [
+      {
+        "code": "01",
+        "name": "クリアピンク",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/D03_193_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/D03_193_col01_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/mellow-dew-lip-essence/",
+        "verified": "2026-12-08"
+      },
+      {
+        "code": "02",
+        "name": "ピュアレッド",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/D03_193_col02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/D03_193_col02_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/mellow-dew-lip-essence/",
+        "verified": "2026-12-08"
+      }
+    ]
+  },
+  {
+    "id": "twinkle-jewelry-plumper",
+    "brand": "CANMAKE",
+    "name": "晶亮豐唇蜜",
+    "jp": "トゥインクルジュエリープランパー",
+    "price": 880,
+    "url": "https://www.canmake.com/item/detail/twinkle-jewelry-plumper/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/twinkle-jewelry-plumper/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "twinkle-jewelry-plumper",
+    "category": "唇彩",
+    "subtype": "唇蜜",
+    "officialCategories": [
+      "cat04_01"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/twinkle-jewelry-plumper/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/12/Twinkle-Jewelry-Plumper-01_BODY_RGB.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/12/Twinkle-Jewelry-Plumper-01_BODYCAP_RGB.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "verified-all-options",
+    "shades": [
+      {
+        "code": "01",
+        "name": "トゥインクルピンク",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/12/e84dfafc4ee53774589c7a68ff9e5e72.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/12/Twinkle-Jewelry-Plumper-01_BODY_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/twinkle-jewelry-plumper/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール配合",
+        "volume": "3.4 g",
+        "netQuantity": 3.4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316840",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "02",
+        "name": "トゥインクルブルー",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/12/f5fadd422eb7eb0faf69964349d849a6.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/12/Twinkle-Jewelry-Plumper-02_BODY_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/twinkle-jewelry-plumper/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール配合",
+        "volume": "3.4 g",
+        "netQuantity": 3.4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316857",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "03",
+        "name": "トゥインクルパープル",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/12/55c5c67e8d8d3a3490ffe6e906dae487.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/12/Twinkle-Jewelry-Plumper-03_BODY_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/twinkle-jewelry-plumper/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール配合",
+        "volume": "3.4 g",
+        "netQuantity": 3.4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316864",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "04",
+        "name": "トゥインクルコーラル",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/12/428ec1ed27795c1b97e211bd5d374509.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/12/Twinkle-Jewelry-Plumper-04_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/twinkle-jewelry-plumper/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年11月下旬先行発売予定\r\n※2027年4月以降順次定番導入予定\r\n※パール配合",
+        "volume": "3.4 g",
+        "netQuantity": 3.4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008312286",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "volume": "3.4 g",
+    "netQuantity": 3.4,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316840",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008316840",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008316857",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008316864",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008312286"
+    ],
+    "volumeVerified": "2026-12-08"
+  },
+  {
+    "id": "luster-veil-rouge",
+    "brand": "CANMAKE",
+    "name": "柔光潤澤唇膏",
+    "jp": "ラスターヴェールルージュ",
+    "price": 1298,
+    "url": "https://www.canmake.com/item/detail/luster-veil-rouge/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/luster-veil-rouge/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "luster-veil-rouge",
+    "category": "唇彩",
+    "subtype": "唇膏",
+    "officialCategories": [
+      "cat04_02"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/luster-veil-rouge/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/D02_203_common_img_01.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/D02_203_col01_img_01.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "verified-all-options",
+    "shades": [
+      {
+        "code": "01",
+        "name": "ライチペシェ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/D02_203_col01_chip_01-1.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/D02_203_col01_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/luster-veil-rouge/",
+        "verified": "2026-12-08",
+        "volume": "3 g",
+        "netQuantity": 3,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317939",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "02",
+        "name": "ロゼフランボワーズ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/D02_203_col02_chip_01-1.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/D02_203_col02_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/luster-veil-rouge/",
+        "verified": "2026-12-08",
+        "volume": "3 g",
+        "netQuantity": 3,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317946",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "03",
+        "name": "グァバシェイク",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/D02_203_col03_chip_01-1.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/D02_203_col03_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/luster-veil-rouge/",
+        "verified": "2026-12-08",
+        "volume": "3 g",
+        "netQuantity": 3,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317953",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "04",
+        "name": "さくらんぼパフェ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/f964725095354170fe12191e886a7eb6.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/Luster_Veil_Rouge-04_open_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/luster-veil-rouge/",
+        "verified": "2026-12-08",
+        "volume": "3 g",
+        "netQuantity": 3,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318776",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "volume": "3 g",
+    "netQuantity": 3.0,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317939",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317939",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317946",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317953",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318776"
+    ],
+    "volumeVerified": "2026-12-08"
+  },
+  {
+    "id": "muchi-puru-tint-sheer-balm",
+    "brand": "CANMAKE",
+    "name": "ㄉㄨㄞ ㄉㄨㄞ 潤澤唇膏（薄透款）",
+    "jp": "むちぷるティント～シアーバーム～",
+    "price": 880,
+    "url": "https://www.canmake.com/item/detail/muchi-puru-tint-sheer-balm/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/muchi-puru-tint-sheer-balm/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "muchi-puru-tint-sheer-balm",
+    "category": "唇彩",
+    "subtype": "唇膏",
+    "officialCategories": [
+      "cat04_02"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/461",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2026/06/MPT01_RGB.jpg",
+      "https://www.canmake.com/wp-content/uploads/2026/07/Muchi-Puru-TintSheer-BalmS01_RGB_Open.jpg"
+    ],
+    "note": "中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "volumeStatus": "verified-all-options",
+    "shades": [
+      {
+        "code": "S01",
+        "name": "アプリコットソルベ",
+        "image": "https://www.canmake.com/wp-content/uploads/2026/06/MPTSB_S01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2026/06/MPT01_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/muchi-puru-tint-sheer-balm/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年7月上旬プラザ先行発売予定\r\n※2026年7月22日～2026年7月28日＠cosmeNAGOYA POPUPにて先行発売予定\r\n※2026年8月上旬ロフト先行発売予定\r\n※2026年9月下旬発売予定",
+        "volume": "1.9 g",
+        "netQuantity": 1.9,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314495",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "S02",
+        "name": "いちごシェイク",
+        "image": "https://www.canmake.com/wp-content/uploads/2026/06/MPTSB_S02.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2026/06/MPT02._RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/muchi-puru-tint-sheer-balm/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年7月上旬プラザ先行発売予定\r\n※2026年7月22日～2026年7月28日＠cosmeNAGOYA POPUPにて先行発売予定\r\n※2026年8月上旬ロフト先行発売予定\r\n※2026年9月下旬発売予定",
+        "volume": "1.9 g",
+        "netQuantity": 1.9,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314501",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "S03",
+        "name": "アップルティー",
+        "image": "https://www.canmake.com/wp-content/uploads/2026/06/MPTSB_S03.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2026/06/MPT03_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/muchi-puru-tint-sheer-balm/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年9月下旬発売予定",
+        "volume": "1.9 g",
+        "netQuantity": 1.9,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314518",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "S04",
+        "name": "カシスジェラート",
+        "image": "https://www.canmake.com/wp-content/uploads/2026/07/MPTSB_S04.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2026/07/Muchi-Puru-TintSheer-BalmS04_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/muchi-puru-tint-sheer-balm/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年11月下旬PLAZA TOKYO+にて先行発売予定\r\n※2026年12月上旬ロフト・プラザにて先行発売予定\r\n※2026年12月下旬先行発売予定\r\n※2027年4月以降定番導入予定",
+        "volume": "1.9 g",
+        "netQuantity": 1.9,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008312705",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "volume": "1.9 g",
+    "netQuantity": 1.9,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314495",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008314495",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008314501",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008314518",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008312705"
+    ],
+    "volumeVerified": "2026-12-08",
+    "aliases": [
+      "水潤豐唇染色唇膏（透色潤唇款）"
+    ],
+    "nameVerified": "2026-12-08"
+  },
+  {
+    "id": "plump-lip-care-scrub",
+    "brand": "CANMAKE",
+    "name": "豐潤美唇磨砂膏",
+    "jp": "プランプリップケアスクラブ",
+    "price": 594,
+    "url": "https://www.canmake.com/item/detail/plump-lip-care-scrub/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/plump-lip-care-scrub/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "plump-lip-care-scrub",
+    "category": "保養",
+    "subtype": "護唇",
+    "officialCategories": [
+      "cat04_03"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/228",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/D03_118_common_img_01-1.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/D03_118_col01_img_01.jpg"
+    ],
+    "note": "中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "volumeStatus": "verified-all-options",
+    "shades": [
+      {
+        "code": "01",
+        "name": "クリア",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/D03_118_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/D03_118_col01_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/plump-lip-care-scrub/",
+        "verified": "2026-12-08",
+        "volume": "2.7 g",
+        "netQuantity": 2.7,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314044",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "02",
+        "name": "クリアピンク",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/D03_118_col02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/D03_118_col02_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/plump-lip-care-scrub/",
+        "verified": "2026-12-08",
+        "volume": "2.7 g",
+        "netQuantity": 2.7,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314662",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "volume": "2.7 g",
+    "netQuantity": 2.7,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314044",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008314044",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008314662"
+    ],
+    "volumeVerified": "2026-12-08",
+    "aliases": [
+      "豐潤去角質護唇膏"
+    ],
+    "nameVerified": "2026-12-08"
+  },
+  {
+    "id": "mellow-dew-lip-mask",
+    "brand": "CANMAKE",
+    "name": "晶露Q彈濃唇膜",
+    "jp": "メロウデューリップマスク",
+    "price": 792,
+    "url": "https://www.canmake.com/item/detail/mellow-dew-lip-mask/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/mellow-dew-lip-mask/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "mellow-dew-lip-mask",
+    "category": "保養",
+    "subtype": "護唇",
+    "officialCategories": [
+      "cat04_03"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/313",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/D03_171_col01_img_00.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/D03_171_col01_img_01.jpg"
+    ],
+    "note": "中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "volumeStatus": "verified-all-options",
+    "shades": [
+      {
+        "code": "01",
+        "name": "クリアピンク",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/D03_171_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/D03_171_col01_img_00.jpg",
+        "url": "https://www.canmake.com/item/detail/mellow-dew-lip-mask/",
+        "verified": "2026-12-08",
+        "volume": "4 g",
+        "netQuantity": 4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316635",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "volume": "4 g",
+    "netQuantity": 4.0,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316635",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008316635"
+    ],
+    "volumeVerified": "2026-12-08",
+    "aliases": [
+      "水潤修護唇膜"
+    ],
+    "nameVerified": "2026-12-08"
+  },
+  {
+    "id": "foundation-colors",
+    "brand": "CANMAKE",
+    "name": "自然潤色指甲油",
+    "jp": "ファンデーションカラーズ",
+    "price": 396,
+    "url": "https://www.canmake.com/item/detail/foundation-colors/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/foundation-colors/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "foundation-colors",
+    "category": "指彩",
+    "subtype": "指甲油",
+    "officialCategories": [
+      "cat05"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/foundation-colors/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/10/E00_111_col01_img_01-1.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/E00_111_col01_img_02.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "per-option",
+    "shades": [
+      {
+        "code": "01",
+        "name": "ナチュラルピンク",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/E00_111_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/10/E00_111_col01_img_01-1.jpg",
+        "url": "https://www.canmake.com/item/detail/foundation-colors/",
+        "verified": "2026-12-08",
+        "officialNote": "※色みが調節できるシアータイプ\r\n透け感指数:♥♥♥(70%)"
+      },
+      {
+        "code": "06",
+        "name": "シアーアプリコット",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/E00_111_col06_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/10/E00_111_col06_img_01-1.jpg",
+        "url": "https://www.canmake.com/item/detail/foundation-colors/",
+        "verified": "2026-12-08",
+        "officialNote": "※色みが調節できるシアータイプ\r\n透け感指数:♥♥♥(70%)",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008315423",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "09",
+        "name": "ダスティピンク",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/E00_111_col09_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/10/E00_111_col09_img_01-1.jpg",
+        "url": "https://www.canmake.com/item/detail/foundation-colors/",
+        "verified": "2026-12-08",
+        "officialNote": "※色みが調節できるシアータイプ\r\n透け感指数:♥♥♥(70%)",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008315614",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "12",
+        "name": "モーヴトープ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/E00_111_col12_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/10/E00_111_col12_img_01-1.jpg",
+        "url": "https://www.canmake.com/item/detail/foundation-colors/",
+        "verified": "2026-12-08",
+        "officialNote": "※色みが調節できるシアータイプ\r\n透け感指数:♥♥♥(70%)",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318134",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "volume": "依色號"
+  },
+  {
+    "id": "colorful-nails",
+    "brand": "CANMAKE",
+    "name": "繽紛指甲油",
+    "jp": "カラフルネイルズ",
+    "price": 396,
+    "url": "https://www.canmake.com/item/detail/colorful-nails/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/colorful-nails/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "colorful-nails",
+    "category": "指彩",
+    "subtype": "指甲油",
+    "officialCategories": [
+      "cat05"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/colorful-nails/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/10/E00_96_colNNH_img_01.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "verified-all-options",
+    "shades": [
+      {
+        "code": "NNH",
+        "name": "ネイルハードナー",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/E00_96_colNNH_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/10/E00_96_colNNH_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/colorful-nails/",
+        "verified": "2026-12-08",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008311555",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "NTC",
+        "name": "トップコート",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/E00_96_colNTC_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/10/E00_96_colNTC_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/colorful-nails/",
+        "verified": "2026-12-08",
+        "officialNote": "※必ずネイルカラーの上からご使用ください。",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008311562",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "N19",
+        "name": "スウィートコーラル",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/E00_96_colN19_chip_01-1.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/10/E00_96_colN19_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/colorful-nails/",
+        "verified": "2026-12-08",
+        "officialNote": "※色味が調整できるシアータイプ\r\n透け感指数:♥♥(40%)",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008311432",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "N24",
+        "name": "トゥインクルドロップ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/E00_96_colN24_chip_01-2.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/10/E00_96_colN24_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/colorful-nails/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色\r\n透け感指数:♥♥♥♥(100%)",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008311487",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "N25",
+        "name": "カシスソーダ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/E00_96_colN25_chip_01-1.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/10/E00_96_colN25_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/colorful-nails/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色\r\n透け感指数:♥♥♥(70%)",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008311494",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "N29",
+        "name": "ミルクシロップ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/E00_96_colN29_chip_01-1.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/10/E00_96_colN29_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/colorful-nails/",
+        "verified": "2026-12-08",
+        "officialNote": "※色味が調整できるシアータイプ\r\n透け感指数:♥♥♥(70%)",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008311531",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "N32",
+        "name": "ミスティドリーム",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/E00_96_colN32_chip_01-1.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/10/E00_96_colN32_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/colorful-nails/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色\r\n透け感指数:♥♥(40%)",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008312446",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "N52",
+        "name": "マーメイドスケール",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/E00_96_colN52_chip_01-1.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/10/E00_96_colN52_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/colorful-nails/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色\r\n透け感指数:♥♥♥♥(100%)",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008313764",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "N66",
+        "name": "ピクシーダスト",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/E00_96_colN66_chip_01-1.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/10/E00_96_colN66_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/colorful-nails/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色\r\n透け感指数:♥♥♥♥(100%)",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314860",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "N82",
+        "name": "クラウドレススカイ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/E00_96_colN82_chip_01-1.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/10/E00_96_colN82_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/colorful-nails/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色\r\n透け感指数:♥♥♥(70%)",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008315478",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "N86",
+        "name": "サンドストーン",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/E00_96_colN86_chip_01-1.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/10/E00_96_colN86_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/colorful-nails/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色\r\n透け感指数:♥♥(40%)",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008315515",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "N99",
+        "name": "TGIF",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/E00_96_colN99_chip_01-1.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/10/E00_96_colN99_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/colorful-nails/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色\r\n透け感指数:♥♥(40%)",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008315676",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "N115",
+        "name": "シェルフロート",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/E00_96_colN115_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/10/E00_96_colN115_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/colorful-nails/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール・ラメ配合色",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318189",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "N119",
+        "name": "パームリーフ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/E00_96_colN119_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/10/E00_96_colN119_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/colorful-nails/",
+        "verified": "2026-12-08",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318226",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "N120",
+        "name": "サンリットオレンジ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/E00_96_colN120_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/10/E00_96_colN120_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/colorful-nails/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール配合",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318233",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "N123",
+        "name": "スズランジェム",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/Colorful-Nails-N123_color_RGB8080.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/Colorful-Nails-N123_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/colorful-nails/",
+        "verified": "2026-12-08",
+        "officialNote": "※パール配合",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318264",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "N127",
+        "name": "りんご飴",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/Colorfuls-Nails-N127_color_RGB.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/Colorfuls-Nails-N127_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/colorful-nails/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年6月下旬発売予定\r\n※パール・ラメ配合色",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318301",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "N128",
+        "name": "ラムネソーダ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/Colorful-Nails-N128_color_RGB.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/Colorfuls-Nails-N128_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/colorful-nails/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年6月下旬発売予定\r\n※パール・ラメ配合色",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318851",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "N130",
+        "name": "わたあめポップ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/Colorful-Nails-N130_color_RGB.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/Colorful-Nails-N130_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/colorful-nails/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年6月下旬発売予定\r\n※パール・ラメ配合色",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318875",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "volume": "8 mL",
+    "netQuantity": 8.0,
+    "netUnit": "mL",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008311555",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008311555",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008311562",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008311432",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008311487",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008311494",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008311531",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008312446",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008313764",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008314860",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008315478",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008315515",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008315676",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318189",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318226",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318233",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318264",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318301",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318851",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318875"
+    ],
+    "volumeVerified": "2026-12-08"
+  },
+  {
+    "id": "gel-volume-top-coat",
+    "brand": "CANMAKE",
+    "name": "凝膠光澤護甲油",
+    "jp": "ジェルボリュームトップコート",
+    "price": 638,
+    "url": "https://www.canmake.com/item/detail/gel-volume-top-coat/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/gel-volume-top-coat/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "gel-volume-top-coat",
+    "category": "指彩",
+    "subtype": "護甲油",
+    "officialCategories": [
+      "cat05"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/gel-volume-top-coat/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/E00_90_col00_img_01.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "not-stated-in-brand-page",
+    "shades": []
+  },
+  {
+    "id": "quick-and-easy-remover",
+    "brand": "CANMAKE",
+    "name": "快速去光水",
+    "jp": "クイック＆イージーリムーバー",
+    "price": 440,
+    "url": "https://www.canmake.com/item/detail/quick-and-easy-remover/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/quick-and-easy-remover/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "quick-and-easy-remover",
+    "category": "指彩",
+    "subtype": "去光水",
+    "officialCategories": [
+      "cat05"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/quick-and-easy-remover/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/E00_89_col00_img_01.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "verified",
+    "shades": [],
+    "volume": "100 mL",
+    "netQuantity": 100.0,
+    "netUnit": "mL",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008307145",
+    "volumeVerified": "2026-12-08"
+  },
+  {
+    "id": "botanical-nail-oil",
+    "brand": "CANMAKE",
+    "name": "植物指緣油",
+    "jp": "ボタニカルネイルオイル",
+    "price": 726,
+    "url": "https://www.canmake.com/item/detail/botanical-nail-oil/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/botanical-nail-oil/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "botanical-nail-oil",
+    "category": "指彩",
+    "subtype": "指緣油",
+    "officialCategories": [
+      "cat05"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/botanical-nail-oil/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/E00_201_common_img_01.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/E00_201_col00_img_01.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "verified",
+    "shades": [],
+    "volume": "9 mL",
+    "netQuantity": 9.0,
+    "netUnit": "mL",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318400",
+    "volumeVerified": "2026-12-08"
+  },
+  {
+    "id": "eau-de-toilette",
+    "brand": "CANMAKE",
+    "name": "Make me Happy 滾珠淡香水",
+    "jp": "オードトワレ",
+    "price": 770,
+    "url": "https://www.canmake.com/item/detail/eau-de-toilette/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/eau-de-toilette/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "eau-de-toilette",
+    "category": "香氛",
+    "subtype": "淡香水",
+    "officialCategories": [
+      "cat06"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/eau-de-toilette/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/F01_139_WHITE_img_01.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/F01_139_common_img_03.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "verified-all-options",
+    "shades": [
+      {
+        "code": "WHITE",
+        "name": "WHITE",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/F01_139_WHITE_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/F01_139_WHITE_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/eau-de-toilette/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。\r\n※ボールの回転が悪い場合は、使用時にボールを2・3回軽く押してください。",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008313306",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "BLUE",
+        "name": "BLUE",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/F01_139_BLUE_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/F01_139_BLUE_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/eau-de-toilette/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。\r\n※ボールの回転が悪い場合は、使用時にボールを2・3回軽く押してください。",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008313313",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "GREEN",
+        "name": "GREEN",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/F01_139_GREEN_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/F01_139_GREEN_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/eau-de-toilette/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。\r\n※ボールの回転が悪い場合は、使用時にボールを2・3回軽く押してください。",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008313320",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "TAUPE",
+        "name": "TAUPE",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/F01_139_TAUPE_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/F01_139_TAUPE_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/eau-de-toilette/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。\r\n※ボールの回転が悪い場合は、使用時にボールを2・3回軽く押してください。",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008311319",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "CITRUS",
+        "name": "CITRUS",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/F01_139_CITRUS_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/F01_139_CITRUS_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/eau-de-toilette/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。\r\n※ボールの回転が悪い場合は、使用時にボールを2・3回軽く押してください。",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008311326",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "LILAC",
+        "name": "LILAC",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/F01_139_LILAC_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/F01_139_LILAC_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/eau-de-toilette/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。\r\n※ボールの回転が悪い場合は、使用時にボールを2・3回軽く押してください。",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008311296",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "SWEET MOMENT",
+        "name": "SWEET MOMENT",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/F01_139_SWEETMOMENT_img_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/F01_139_SWEETMOMENT_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/eau-de-toilette/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。\r\n※ボールの回転が悪い場合は、使用時にボールを2・3回軽く押してください。",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316390",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "momo oolong",
+        "name": "momo oolong",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/F01_139_momooolong_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/F01_139_momooolong_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/eau-de-toilette/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。\r\n※ボールの回転が悪い場合は、使用時にボールを2・3回軽く押してください。",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316406",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "WHITE SAVON",
+        "name": "WHITE SAVON",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/F01_139_WHITESAVON_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/F01_139_WHITESAVON_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/eau-de-toilette/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。\r\n※ボールの回転が悪い場合は、使用時にボールを2・3回軽く押してください。",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318011",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "berry bloom",
+        "name": "berry bloom",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/MMH_Eau-De-Toilette-ball-capberry-bloom_RGB.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/MMH_Eau-De-Toilette-berry-bloom_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/eau-de-toilette/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。\r\n※ボールの回転が悪い場合は、使用時にボールを2・3回軽く押してください。",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318042",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "Peach Blanc",
+        "name": "Peach Blanc",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/MmH_Eau-De-Toilette-PeachBlanc02_open_RGB.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/MmH_Eau-De-Toilette-PeachBlanc_RGB.jpg",
+        "url": "https://www.canmake.com/item/detail/eau-de-toilette/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。\r\n※ボールの回転が悪い場合は、使用時にボールを2・3回軽く押してください。",
+        "volume": "8 mL",
+        "netQuantity": 8,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318059",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "optionLabel": "香調",
+    "variantLabel": "正裝",
+    "volume": "8 mL",
+    "netQuantity": 8.0,
+    "netUnit": "mL",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008313306",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008313306",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008313313",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008313320",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008311319",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008311326",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008311296",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008316390",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008316406",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318011",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318042",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318059"
+    ],
+    "volumeVerified": "2026-12-08"
+  },
+  {
+    "id": "nail-oil",
+    "brand": "CANMAKE",
+    "name": "Make me Happy 香氛指緣油",
+    "jp": "ネイルオイル",
+    "price": 770,
+    "url": "https://www.canmake.com/item/detail/nail-oil/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/nail-oil/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "nail-oil",
+    "category": "指彩",
+    "subtype": "指緣油",
+    "officialCategories": [
+      "cat06"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/nail-oil/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2025/08/F02_178_aromaticherbal_img_01.jpg",
+      "https://www.canmake.com/wp-content/uploads/2025/08/F02_178_common_img_03.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "verified-all-options",
+    "shades": [
+      {
+        "code": "aromatic herbal",
+        "name": "aromatic herbal",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/F02_178_aromaticherbal_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/F02_178_aromaticherbal_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/nail-oil/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。",
+        "volume": "9 mL",
+        "netQuantity": 9,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316413",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "bergamot jasmine",
+        "name": "bergamot jasmine",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/F02_178_bergamotjasmine_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/F02_178_bergamotjasmine_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/nail-oil/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。",
+        "volume": "9 mL",
+        "netQuantity": 9,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316420",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "momo oolong",
+        "name": "momo oolong",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/F02_178_momooolong_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/F02_178_common_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/nail-oil/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。",
+        "volume": "9 mL",
+        "netQuantity": 9,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318073",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "muscat darjeeling",
+        "name": "muscat darjeeling",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/F02_178_muscat-darjeeling_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/F02_178_muscat-darjeeling_img_01.jpg",
+        "url": "https://www.canmake.com/item/detail/nail-oil/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。",
+        "volume": "9 mL",
+        "netQuantity": 9,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318080",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "optionLabel": "香調",
+    "variantLabel": "正裝",
+    "volume": "9 mL",
+    "netQuantity": 9.0,
+    "netUnit": "mL",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316413",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008316413",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008316420",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318073",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318080"
+    ],
+    "volumeVerified": "2026-12-08"
+  },
+  {
+    "id": "dress-couture-perfume",
+    "brand": "CANMAKE",
+    "name": "Make me Happy Dress Couture 淡香精",
+    "jp": "ドレスクチュールパフューム",
+    "price": 1375,
+    "url": "https://www.canmake.com/item/detail/dress-couture-perfume/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/dress-couture-perfume/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "dress-couture-perfume",
+    "category": "香氛",
+    "subtype": "淡香精",
+    "officialCategories": [
+      "cat06"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/dress-couture-perfume/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2026/07/35505dc4308cf59e832806e902d2d51a.jpg",
+      "https://www.canmake.com/wp-content/uploads/2026/07/d65a471fcfdd54f1623bd7f8abfae31d.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "per-option",
+    "shades": [
+      {
+        "code": "WHITE",
+        "name": "WHITE",
+        "image": "https://www.canmake.com/wp-content/uploads/2026/07/WHITE.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2026/07/35505dc4308cf59e832806e902d2d51a.jpg",
+        "url": "https://www.canmake.com/item/detail/dress-couture-perfume/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年8月下旬ロフト・プラザ先行発売予定\r\n※2026年9月下旬発売予定",
+        "volume": "10 mL",
+        "netQuantity": 10,
+        "netUnit": "mL",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316437",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "WHITE SAVON",
+        "name": "WHITE SAVON",
+        "image": "https://www.canmake.com/wp-content/uploads/2026/07/WHITE-SAVON.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2026/07/WHITE-SAVON_pyramid.jpg",
+        "url": "https://www.canmake.com/item/detail/dress-couture-perfume/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年12月下旬発売予定"
+      },
+      {
+        "code": "berry bloom",
+        "name": "berry bloom",
+        "image": "https://www.canmake.com/wp-content/uploads/2026/07/berry-bloom.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2026/07/berry-bloom_pyramid.jpg",
+        "url": "https://www.canmake.com/item/detail/dress-couture-perfume/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年12月下旬発売予定"
+      }
+    ],
+    "optionLabel": "香調",
+    "variantLabel": "正裝",
+    "volume": "依香調"
+  },
+  {
+    "id": "hand-cream",
+    "brand": "CANMAKE",
+    "name": "Make me Happy 護手霜",
+    "jp": "ハンドクリーム",
+    "price": 660,
+    "url": "https://www.canmake.com/item/detail/hand-cream/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/hand-cream/",
+    "priceEvidence": "日本品牌官網含稅標示價格；實體門市售價與庫存另查。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "hand-cream",
+    "category": "保養",
+    "subtype": "護手霜",
+    "officialCategories": [
+      "cat06"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/hand-cream/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.canmake.com/wp-content/uploads/2026/08/f123bac23e4884f95d3e53a9aa5c8fcd.jpg",
+      "https://www.canmake.com/wp-content/uploads/2026/09/WHITE_pyramid.jpg"
+    ],
+    "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "volumeStatus": "verified-all-options",
+    "shades": [
+      {
+        "code": "WHITE",
+        "name": "WHITE",
+        "image": "https://www.canmake.com/wp-content/uploads/2026/08/WHITE.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2026/08/f123bac23e4884f95d3e53a9aa5c8fcd.jpg",
+        "url": "https://www.canmake.com/item/detail/hand-cream/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年10月下旬数量限定発売予定",
+        "volume": "30 g",
+        "netQuantity": 30,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318028",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "momo oolong",
+        "name": "momo oolong",
+        "image": "https://www.canmake.com/wp-content/uploads/2026/08/momo-oolong.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2026/08/e0e19effb7bc50b4fa7d5f826a7eafcf.jpg",
+        "url": "https://www.canmake.com/item/detail/hand-cream/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年10月下旬数量限定発売予定",
+        "volume": "30 g",
+        "netQuantity": 30,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318035",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      },
+      {
+        "code": "berry bloom",
+        "name": "berry bloom",
+        "image": "https://www.canmake.com/wp-content/uploads/2026/08/berry-bloom.png",
+        "imageType": "swatch",
+        "productPhoto": "https://www.canmake.com/wp-content/uploads/2026/08/b680693dfda91391a9eef5b85b9a708e.jpg",
+        "url": "https://www.canmake.com/item/detail/hand-cream/",
+        "verified": "2026-12-08",
+        "officialNote": "※2026年10月下旬数量限定発売予定",
+        "volume": "30 g",
+        "netQuantity": 30,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318066",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
+      }
+    ],
+    "optionLabel": "香調",
+    "variantLabel": "正裝",
+    "limited": true,
+    "volume": "30 g",
+    "netQuantity": 30.0,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318028",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318028",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318035",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318066"
+    ],
+    "volumeVerified": "2026-12-08"
+  },
+  {
+    "id": "marshmallow-finish-powder-refill",
+    "brand": "CANMAKE",
+    "name": "新棉花糖蜜粉餅（補充蕊心）",
+    "jp": "マシュマロフィニッシュパウダー（リフィル）",
+    "category": "蜜粉",
+    "price": 770,
+    "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder/",
+    "images": [
+      "https://www.make-up-solution.com/ec/img/images_ResizeImage/728/4901008306728_M_m.jpg",
+      "https://www.make-up-solution.com/ec/img/images_ResizeImage/735/4901008306735_M_m.jpg"
+    ],
+    "shades": [
+      {
+        "code": "MO",
+        "name": "マットオークル",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_62_colMO_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.make-up-solution.com/ec/img/images_ResizeImage/728/4901008306728_M_m.jpg",
+        "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder/",
+        "verified": "2026-12-08",
+        "volume": "10 g",
+        "netQuantity": 10,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008306728",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified",
+        "productPhotoSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008306728",
+        "productPhotoSourceType": "brand-linked-retailer",
+        "imageVerified": "2026-12-08"
+      },
+      {
+        "code": "MB",
+        "name": "マットベージュオークル",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_62_colMB_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.make-up-solution.com/ec/img/images_ResizeImage/735/4901008306735_M_m.jpg",
+        "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder/",
+        "verified": "2026-12-08",
+        "volume": "10 g",
+        "netQuantity": 10,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008306735",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified",
+        "productPhotoSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008306735",
+        "productPhotoSourceType": "brand-linked-retailer",
+        "imageVerified": "2026-12-08"
+      },
+      {
+        "code": "ML",
+        "name": "マットライトオークル",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_62_colML_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.make-up-solution.com/ec/img/images_ResizeImage/876/4901008308876_M_m.jpg",
+        "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder/",
+        "verified": "2026-12-08",
+        "productPhotoSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008308876",
+        "productPhotoSourceType": "brand-linked-retailer",
+        "imageVerified": "2026-12-08"
+      },
+      {
+        "code": "MI",
+        "name": "マットアイボリーオークル",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_62_colMI_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.make-up-solution.com/ec/img/images_ResizeImage/187/4901008312187_M_m.jpg",
+        "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder/",
+        "verified": "2026-12-08",
+        "volume": "10 g",
+        "netQuantity": 10,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008312187",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified",
+        "productPhotoSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008312187",
+        "productPhotoSourceType": "brand-linked-retailer",
+        "imageVerified": "2026-12-08"
+      }
+    ],
+    "note": "補充蕊為獨立購買規格，需已有相容正裝容器。商品照來自品牌日本官網直接連結的指定商城，已分別核對補充蕊包裝及色號。中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/marshmallow-finish-powder/",
+    "priceEvidence": "日本品牌商品頁明列的補充蕊含稅價格。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "marshmallow-finish-powder-refill",
+    "officialCategories": [
+      "cat01_03"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/218",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "volumeStatus": "verified",
+    "volume": "10 g",
+    "volumeSource": "https://www.canmake.com/item/detail/marshmallow-finish-powder/",
+    "volumeVerified": "2026-12-08",
+    "spf": "SPF50・PA+++",
+    "spfSource": "https://www.canmake.com/item/detail/marshmallow-finish-powder/",
+    "variantLabel": "補充蕊",
+    "package": "refill",
+    "imageRole": "official-retailer-product",
+    "standardProductId": "marshmallow-finish-powder",
+    "aliases": [
+      "棉花糖蜜粉餅（補充蕊）"
+    ],
+    "nameVerified": "2026-12-08",
+    "netQuantity": 10.0,
+    "netUnit": "g",
+    "imageSourceType": "brand-linked-retailer",
+    "imageSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008306728",
+    "imageSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008306728",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008306735",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008308876",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008312187"
+    ]
+  },
+  {
+    "id": "marshmallow-finish-powder-abloom-refill",
+    "brand": "CANMAKE",
+    "name": "花漾棉花糖蜜粉餅（補充蕊）",
+    "jp": "マシュマロフィニッシュパウダー ～Abloom～（リフィル）",
+    "category": "蜜粉",
+    "price": 770,
+    "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder-abloom/",
+    "images": [
+      "https://www.make-up-solution.com/ec/img/images_ResizeImage/260/4901008316260_M_m.jpg",
+      "https://www.make-up-solution.com/ec/img/images_ResizeImage/277/4901008316277_M_m.jpg"
+    ],
+    "shades": [
+      {
+        "code": "01",
+        "name": "ディアレストブーケ",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_131_col01_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.make-up-solution.com/ec/img/images_ResizeImage/260/4901008316260_M_m.jpg",
+        "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder-abloom/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。\r\n※使用されていくうちに、グレー色のような硬い部分が出てきますが こちらは、お皿の底面になります。ケーキングや不良品ではなく標準品のため、品質上問題ございません。",
+        "volume": "4 g",
+        "netQuantity": 4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316260",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified",
+        "productPhotoSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316260",
+        "productPhotoSourceType": "brand-linked-retailer",
+        "imageVerified": "2026-12-08"
+      },
+      {
+        "code": "02",
+        "name": "サクラチュール",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_131_col02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.make-up-solution.com/ec/img/images_ResizeImage/277/4901008316277_M_m.jpg",
+        "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder-abloom/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。\r\n※使用されていくうちに、グレー色のような硬い部分が出てきますが こちらは、お皿の底面になります。ケーキングや不良品ではなく標準品のため、品質上問題ございません。",
+        "volume": "4 g",
+        "netQuantity": 4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316277",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified",
+        "productPhotoSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316277",
+        "productPhotoSourceType": "brand-linked-retailer",
+        "imageVerified": "2026-12-08"
+      },
+      {
+        "code": "03",
+        "name": "プルメリアリース",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_131_col03_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.make-up-solution.com/ec/img/images_ResizeImage/369/4901008316369_M_m.jpg",
+        "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder-abloom/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。\r\n※使用されていくうちに、グレー色のような硬い部分が出てきますが こちらは、お皿の底面になります。ケーキングや不良品ではなく標準品のため、品質上問題ございません。",
+        "volume": "4 g",
+        "netQuantity": 4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316369",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified",
+        "productPhotoSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316369",
+        "productPhotoSourceType": "brand-linked-retailer",
+        "imageVerified": "2026-12-08"
+      }
+    ],
+    "note": "補充蕊為獨立購買規格，需已有相容正裝容器。商品照來自品牌日本官網直接連結的指定商城，已分別核對補充蕊包裝及色號。中文名稱為識別譯名，非已核實的臺灣官方品名。",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/marshmallow-finish-powder-abloom/",
+    "priceEvidence": "日本品牌商品頁明列的補充蕊含稅價格。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "marshmallow-finish-powder-abloom-refill",
+    "officialCategories": [
+      "cat01_03"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/marshmallow-finish-powder-abloom/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "volumeStatus": "verified-all-options",
+    "spf": "SPF19・PA++",
+    "spfSource": "https://www.canmake.com/item/detail/marshmallow-finish-powder-abloom/",
+    "variantLabel": "補充蕊",
+    "package": "refill",
+    "imageRole": "official-retailer-product",
+    "standardProductId": "marshmallow-finish-powder-abloom",
+    "volume": "4 g",
+    "netQuantity": 4.0,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316260",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008316260",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008316277",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008316369"
+    ],
+    "volumeVerified": "2026-12-08",
+    "imageSourceType": "brand-linked-retailer",
+    "imageSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316260",
+    "imageSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008316260",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008316277",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008316369"
+    ]
+  },
+  {
+    "id": "illuminating-finish-powder-abloom-refill",
+    "brand": "CANMAKE",
+    "name": "光透亮澤蜜粉餅（補充蕊心）",
+    "jp": "イルミネイティングフィニッシュパウダー ～Abloom～（リフィル）",
+    "category": "蜜粉",
+    "price": 770,
+    "url": "https://www.canmake.com/item/detail/illuminating-finish-powder-abloom/",
+    "images": [
+      "https://www.make-up-solution.com/ec/img/images_ResizeImage/847/4901008317847_M_m.jpg",
+      "https://www.make-up-solution.com/ec/img/images_ResizeImage/854/4901008317854_M_m.jpg"
+    ],
+    "shades": [
+      {
+        "code": "01",
+        "name": "ハイドレンジアガーデン",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_182_col01_chip_01-1.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.make-up-solution.com/ec/img/images_ResizeImage/847/4901008317847_M_m.jpg",
+        "url": "https://www.canmake.com/item/detail/illuminating-finish-powder-abloom/",
+        "verified": "2026-12-08",
+        "officialNote": "※一部店舗での販売商品です。\r\n※パウダー表面に丸い跡が見えることがあります。これはパウダーを充填する際にできる跡です。\r\n※使用されていくうちに、グレー色のような硬い部分が出てきますが こちらは、お皿の底面になります。ケーキングや不良品ではなく標準品です。\r\nいずれも品質上問題はございません。",
+        "volume": "6.5 g",
+        "netQuantity": 6.5,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317847",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified",
+        "productPhotoSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317847",
+        "productPhotoSourceType": "brand-linked-retailer",
+        "imageVerified": "2026-12-08"
+      },
+      {
+        "code": "02",
+        "name": "エメラルドハーバリウム",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A03_182_col02_chip_01-1.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.make-up-solution.com/ec/img/images_ResizeImage/854/4901008317854_M_m.jpg",
+        "url": "https://www.canmake.com/item/detail/illuminating-finish-powder-abloom/",
+        "verified": "2026-12-08",
+        "officialNote": "※パウダー表面に丸い跡が見えることがあります。これはパウダーを充填する際にできる跡です。\r\n※使用されていくうちに、グレー色のような硬い部分が出てきますが こちらは、お皿の底面になります。ケーキングや不良品ではなく標準品です。\r\nいずれも品質上問題はございません。",
+        "volume": "6.5 g",
+        "netQuantity": 6.5,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317854",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified",
+        "productPhotoSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317854",
+        "productPhotoSourceType": "brand-linked-retailer",
+        "imageVerified": "2026-12-08"
+      }
+    ],
+    "note": "補充蕊為獨立購買規格，需已有相容正裝容器。商品照來自品牌日本官網直接連結的指定商城，已分別核對補充蕊包裝及色號。中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/illuminating-finish-powder-abloom/",
+    "priceEvidence": "日本品牌商品頁明列的補充蕊含稅價格。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "illuminating-finish-powder-abloom-refill",
+    "officialCategories": [
+      "cat01_03"
+    ],
+    "nameTranslationStatus": "official-tw-family",
+    "nameSource": "https://beautyfull.com.tw/products_detail/443",
+    "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
+    "volumeStatus": "verified-all-options",
+    "spf": "SPF24・PA++",
+    "spfSource": "https://www.canmake.com/item/detail/illuminating-finish-powder-abloom/",
+    "variantLabel": "補充蕊",
+    "package": "refill",
+    "imageRole": "official-retailer-product",
+    "standardProductId": "illuminating-finish-powder-abloom",
+    "volume": "6.5 g",
+    "netQuantity": 6.5,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317847",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317847",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317854"
+    ],
+    "volumeVerified": "2026-12-08",
+    "aliases": [
+      "花漾光感提亮蜜粉餅（補充蕊）"
+    ],
+    "nameVerified": "2026-12-08",
+    "imageSourceType": "brand-linked-retailer",
+    "imageSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317847",
+    "imageSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317847",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008317854"
+    ]
+  },
+  {
+    "id": "fit-glow-cushion-refill",
+    "brand": "CANMAKE",
+    "name": "水光服貼氣墊粉餅（補充蕊）",
+    "jp": "フィットグロウクッション（リフィル）",
+    "price": 1430,
+    "url": "https://www.canmake.com/item/detail/fit-glow-cushion/",
+    "verified": "2026-12-08",
+    "priceVerified": "2026-12-08",
+    "priceType": "brand",
+    "priceSource": "https://www.canmake.com/item/detail/fit-glow-cushion/",
+    "priceEvidence": "日本品牌商品頁明列的補充蕊含稅價格。",
+    "imageVerified": "2026-12-08",
+    "lifecycleVerified": "2026-12-08",
+    "lifecycleSource": "https://www.canmake.com/item/",
+    "lifecycleStatus": "listed",
+    "sourceId": "fit-glow-cushion-refill",
+    "category": "底妝",
+    "subtype": "氣墊粉餅",
+    "officialCategories": [
+      "cat01_02"
+    ],
+    "nameTranslationStatus": "provisional-translation",
+    "nameSource": "https://www.canmake.com/item/detail/fit-glow-cushion/",
+    "nameEvidence": "中文名稱為日本品名的識別譯名；尚未核實臺灣官方對應名稱。",
+    "images": [
+      "https://www.make-up-solution.com/ec/img/images_ResizeImage/561/4901008318561_M_m.jpg",
+      "https://www.make-up-solution.com/ec/img/images_ResizeImage/471/4901008314471_M_m.jpg"
+    ],
+    "note": "補充蕊為獨立購買規格，需已有相容正裝容器。商品照來自品牌日本官網直接連結的指定商城，已分別核對補充蕊包裝及色號。中文名稱為識別譯名，非已核實的臺灣官方品名。 官網補充蕊列 01、02、03；本體現行色號為 02、03、04，日本品牌指定商城另將 01 標為廢番，因此只收錄可核對的 02、03，未推定 04 有補充蕊。",
+    "volumeStatus": "verified-all-options",
+    "spf": "SPF50+・PA+++",
+    "spfSource": "https://www.canmake.com/item/detail/fit-glow-cushion/",
+    "shades": [
+      {
+        "code": "02",
+        "name": "ナチュラル",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/A02_190_col02_chip_01.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.make-up-solution.com/ec/img/images_ResizeImage/561/4901008318561_M_m.jpg",
+        "url": "https://www.canmake.com/item/detail/fit-glow-cushion/",
+        "verified": "2026-12-08",
+        "volume": "10 g",
+        "netQuantity": 10,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318561",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified",
+        "productPhotoSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318561",
+        "productPhotoSourceType": "brand-linked-retailer",
+        "imageVerified": "2026-12-08"
+      },
+      {
+        "code": "03",
+        "name": "ピンクナチュラル",
+        "image": "https://www.canmake.com/wp-content/uploads/2025/08/FGC03.jpg",
+        "imageType": "swatch",
+        "productPhoto": "https://www.make-up-solution.com/ec/img/images_ResizeImage/471/4901008314471_M_m.jpg",
+        "url": "https://www.canmake.com/item/detail/fit-glow-cushion/",
+        "verified": "2026-12-08",
+        "volume": "10 g",
+        "netQuantity": 10,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314471",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified",
+        "productPhotoSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008314471",
+        "productPhotoSourceType": "brand-linked-retailer",
+        "imageVerified": "2026-12-08"
+      }
+    ],
+    "variantLabel": "補充蕊",
+    "package": "refill",
+    "imageRole": "official-retailer-product",
+    "standardProductId": "fit-glow-cushion",
+    "volume": "10 g",
+    "netQuantity": 10.0,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318561",
+    "volumeSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318561",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008314471"
+    ],
+    "volumeVerified": "2026-12-08",
+    "imageSourceType": "brand-linked-retailer",
+    "imageSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318561",
+    "imageSources": [
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008318561",
+      "https://www.make-up-solution.com/ec/pro/disp/1/4901008314471"
     ]
   }
 ];
