@@ -193,8 +193,31 @@
     }
     return { state: combine(base, local, remote, ''), conflicts };
   }
+  function reconcile(base, local, remote, cleanFn) {
+    const merged = merge(base, local, remote);
+    const conflicts = [...merged.conflicts];
+    if (conflicts.length) return {state: cleanFn(clone(remote)), conflicts};
+    // Independently valid edits can violate a shared constraint after merging:
+    // a removed cart line/store, too many planned units, or too many attributed
+    // purchases. Normalization is useful for imports but must not silently
+    // discard a concurrent edit that the user just made.
+    const normalized = cleanFn(clone(merged.state));
+    const dependentFields = [
+      ['purchased', state => state.purchased],
+      ['customPrices', state => state.customPrices],
+      ['visitPlan.allocations', state => state.visitPlan?.allocations],
+      ['visitPlan.purchases', state => state.visitPlan?.purchases]
+    ];
+    for (const [path, field] of dependentFields) {
+      if (!equal(field(merged.state) ?? {}, field(normalized) ?? {})) conflicts.push(path);
+    }
+    // assignments is a derived shortcut for one store holding every remaining
+    // unit. Its removal after a concurrent quantity increase is not data loss;
+    // the allocations above remain the authoritative quantities.
+    return {state: conflicts.length ? cleanFn(clone(remote)) : normalized, conflicts};
+  }
   const api = { RELEASE, STORAGE_KEY, LEGACY_KEYS, clean, cleanWorkspace, cleanPrices, cleanObservations,
-    boughtCount, localDate, observationDate, read, write, backupLimit, validDate, equal, clone, merge };
+    boughtCount, localDate, observationDate, read, write, backupLimit, validDate, equal, clone, merge, reconcile };
   root.IPC_STATE = api;
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
 })(globalThis);

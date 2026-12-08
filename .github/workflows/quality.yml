@@ -34,6 +34,7 @@ jobs:
           node tests/concurrent-state.cjs
           node tests/data-quality.cjs
           node tests/source-review.cjs
+          node tests/source-gaps.cjs
           node tests/catalog.cjs
           node tests/catalog-schema.cjs
           node scripts/catalog-maintenance.cjs report > test-results/catalog-report.json

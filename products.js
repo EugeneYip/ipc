@@ -709,7 +709,13 @@ const products=[
         "imageType": "swatch",
         "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A03_196_colMO_img_01-1.jpg",
         "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder-mini/",
-        "verified": "2026-12-08"
+        "verified": "2026-12-08",
+        "volume": "5 g",
+        "netQuantity": 5,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317861",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "MB",
@@ -718,7 +724,13 @@ const products=[
         "imageType": "swatch",
         "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A03_196_colMB_img_01-1.jpg",
         "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder-mini/",
-        "verified": "2026-12-08"
+        "verified": "2026-12-08",
+        "volume": "5 g",
+        "netQuantity": 5,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318653",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "ML",
@@ -727,7 +739,13 @@ const products=[
         "imageType": "swatch",
         "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A03_196_colML_img_01-1.jpg",
         "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder-mini/",
-        "verified": "2026-12-08"
+        "verified": "2026-12-08",
+        "volume": "5 g",
+        "netQuantity": 5,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317878",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "MI",
@@ -736,7 +754,13 @@ const products=[
         "imageType": "swatch",
         "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/A03_196_colMI_img_01-1.jpg",
         "url": "https://www.canmake.com/item/detail/marshmallow-finish-powder-mini/",
-        "verified": "2026-12-08"
+        "verified": "2026-12-08",
+        "volume": "5 g",
+        "netQuantity": 5,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318660",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
     "note": "SPF50・PA+++ 中文系列名稱依臺灣總代理官方商城，規格描述依日本官網。",
@@ -756,14 +780,19 @@ const products=[
     "nameTranslationStatus": "official-tw-family-with-jp-packaging",
     "nameSource": "https://beautyfull.com.tw/products_detail/217",
     "nameEvidence": "採用臺灣官方系列名稱，迷你款或配件描述依日本官網；不表示臺灣有販售此規格。",
-    "volumeStatus": "not-stated-in-brand-page",
+    "volumeStatus": "verified",
     "spf": "SPF50・PA+++",
     "spfSource": "https://www.canmake.com/item/detail/marshmallow-finish-powder-mini/",
     "variantLabel": "迷你款",
     "aliases": [
       "棉花糖蜜粉餅・迷你款"
     ],
-    "nameVerified": "2026-12-08"
+    "nameVerified": "2026-12-08",
+    "volume": "5 g",
+    "netQuantity": 5,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317861",
+    "volumeVerified": "2026-12-08"
   },
   {
     "id": "marshmallow-finish-powder-puff",
@@ -1598,7 +1627,13 @@ const products=[
         "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/D02_167_col02_img_00.jpg",
         "url": "https://www.canmake.com/item/detail/muchi-puru-tint/",
         "verified": "2026-12-08",
-        "officialNote": "※一度くり出した中身は戻りませんので、出し過ぎにご注意ください。\r\n※清涼感のあるすーっとした使い心地です。"
+        "officialNote": "※一度くり出した中身は戻りませんので、出し過ぎにご注意ください。\r\n※清涼感のあるすーっとした使い心地です。",
+        "volume": "2.5 g",
+        "netQuantity": 2.5,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316826",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "05",
@@ -1608,7 +1643,13 @@ const products=[
         "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/D02_167_col05_img_00.jpg",
         "url": "https://www.canmake.com/item/detail/muchi-puru-tint/",
         "verified": "2026-12-08",
-        "officialNote": "※一度くり出した中身は戻りませんので、出し過ぎにご注意ください。\r\n※清涼感のあるすーっとした使い心地です。"
+        "officialNote": "※一度くり出した中身は戻りませんので、出し過ぎにご注意ください。\r\n※清涼感のあるすーっとした使い心地です。",
+        "volume": "2.7 g",
+        "netQuantity": 2.7,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317977",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "06",
@@ -1618,7 +1659,13 @@ const products=[
         "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/D02_167_col06_img_00.jpg",
         "url": "https://www.canmake.com/item/detail/muchi-puru-tint/",
         "verified": "2026-12-08",
-        "officialNote": "※一度くり出した中身は戻りませんので、出し過ぎにご注意ください。\r\n※清涼感のあるすーっとした使い心地です。"
+        "officialNote": "※一度くり出した中身は戻りませんので、出し過ぎにご注意ください。\r\n※清涼感のあるすーっとした使い心地です。",
+        "volume": "2.5 g",
+        "netQuantity": 2.5,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317984",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "07",
@@ -1628,7 +1675,13 @@ const products=[
         "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/D02_167_col07_img_00.jpg",
         "url": "https://www.canmake.com/item/detail/muchi-puru-tint/",
         "verified": "2026-12-08",
-        "officialNote": "※一度くり出した中身は戻りませんので、出し過ぎにご注意ください。\r\n※清涼感のあるすーっとした使い心地です。"
+        "officialNote": "※一度くり出した中身は戻りませんので、出し過ぎにご注意ください。\r\n※清涼感のあるすーっとした使い心地です。",
+        "volume": "2.5 g",
+        "netQuantity": 2.5,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008317991",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "40thx",
@@ -1638,7 +1691,13 @@ const products=[
         "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/Muchi-Puru-Tint-40thx_RGB.jpg",
         "url": "https://www.canmake.com/item/detail/muchi-puru-tint/",
         "verified": "2026-12-08",
-        "officialNote": "※一度くり出した中身は戻りませんので、出し過ぎにご注意ください。\r\n※清涼感のあるすーっとした使い心地です。"
+        "officialNote": "※一度くり出した中身は戻りませんので、出し過ぎにご注意ください。\r\n※清涼感のあるすーっとした使い心地です。",
+        "volume": "2.5 g",
+        "netQuantity": 2.5,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318677",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "08",
@@ -1648,7 +1707,13 @@ const products=[
         "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/Muchi-Puru-Tint-08_RGB.jpg",
         "url": "https://www.canmake.com/item/detail/muchi-puru-tint/",
         "verified": "2026-12-08",
-        "officialNote": "※2026年5月下旬発売予定\r\n※2026年7月以降定番導入予定\r\n\r\n※一度くり出した中身は戻りませんので、出し過ぎにご注意ください。\r\n※清涼感のあるすーっとした使い心地です。"
+        "officialNote": "※2026年5月下旬発売予定\r\n※2026年7月以降定番導入予定\r\n\r\n※一度くり出した中身は戻りませんので、出し過ぎにご注意ください。\r\n※清涼感のあるすーっとした使い心地です。",
+        "volume": "2.5 g",
+        "netQuantity": 2.5,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008318769",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
     "note": "旋出的膏體無法轉回。 中文系列名稱依臺灣總代理官方商城；色號與規格以日本來源為準。",
@@ -1668,11 +1733,12 @@ const products=[
     "nameTranslationStatus": "official-tw-family",
     "nameSource": "https://beautyfull.com.tw/products_detail/314",
     "nameEvidence": "系列名稱依品牌臺灣官網連結之總代理官方商城；日本色號、價格與容量另外依日本來源核對。",
-    "volumeStatus": "not-stated-in-brand-page",
+    "volumeStatus": "per-option",
     "aliases": [
       "水潤豐唇染色唇膏"
     ],
-    "nameVerified": "2026-12-08"
+    "nameVerified": "2026-12-08",
+    "volume": "依色號"
   },
   {
     "id": "silky-souffle-eyes",
@@ -1766,7 +1832,13 @@ const products=[
         "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042877/img3_01.png",
         "jan": "4939553042877",
         "janSource": "https://www.cezanne.co.jp/lineup/4939553042877/",
-        "janVerified": "2026-12-08"
+        "janVerified": "2026-12-08",
+        "volume": "2.2 g",
+        "netQuantity": 2.2,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042877",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "02",
@@ -1774,7 +1846,13 @@ const products=[
         "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042877/img3_02.png",
         "jan": "4939553042884",
         "janSource": "https://www.cezanne.co.jp/lineup/4939553042877/",
-        "janVerified": "2026-12-08"
+        "janVerified": "2026-12-08",
+        "volume": "2.2 g",
+        "netQuantity": 2.2,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042884",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "03",
@@ -1782,7 +1860,13 @@ const products=[
         "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042877/img3_03.png",
         "jan": "4939553043058",
         "janSource": "https://www.cezanne.co.jp/lineup/4939553042877/",
-        "janVerified": "2026-12-08"
+        "janVerified": "2026-12-08",
+        "volume": "2.2 g",
+        "netQuantity": 2.2,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553043058",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "04",
@@ -1790,7 +1874,13 @@ const products=[
         "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042877/img3_04.png",
         "jan": "4939553043065",
         "janSource": "https://www.cezanne.co.jp/lineup/4939553042877/",
-        "janVerified": "2026-12-08"
+        "janVerified": "2026-12-08",
+        "volume": "2.2 g",
+        "netQuantity": 2.2,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553043065",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "05",
@@ -1798,12 +1888,24 @@ const products=[
         "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042877/img3_05.png",
         "jan": "4939553043072",
         "janSource": "https://www.cezanne.co.jp/lineup/4939553042877/",
-        "janVerified": "2026-12-08"
+        "janVerified": "2026-12-08",
+        "volume": "2.2 g",
+        "netQuantity": 2.2,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553043072",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "06",
         "name": "フラワーコーラル",
-        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042877/img3_06.png"
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042877/img3_06.png",
+        "volume": "2 g",
+        "netQuantity": 2,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553530794",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
     "note": "附刷具。",
@@ -1813,7 +1915,9 @@ const products=[
     "priceType": "brand",
     "imageVerified": "2026-12-08",
     "imageSource": "https://www.cezanne.co.jp/lineup/4939553042877/",
-    "priceEvidenceMethod": "brand-tax-inclusive-reference-price"
+    "priceEvidenceMethod": "brand-tax-inclusive-reference-price",
+    "volume": "依色號",
+    "volumeStatus": "per-option"
   },
   {
     "id": "cezanne-watery-tint-lip",
@@ -1830,17 +1934,35 @@ const products=[
       {
         "code": "01",
         "name": "ナチュラルピンク",
-        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042013/img3_01.png"
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042013/img3_01.png",
+        "volume": "4 g",
+        "netQuantity": 4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042013",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "02",
         "name": "コーラルレッド",
-        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042013/img3_02.png"
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042013/img3_02.png",
+        "volume": "4 g",
+        "netQuantity": 4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042020",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "05",
         "name": "プラムレッド",
-        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042013/img3_05.png"
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042013/img3_05.png",
+        "volume": "4 g",
+        "netQuantity": 4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042068",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "06",
@@ -1855,22 +1977,46 @@ const products=[
       {
         "code": "09",
         "name": "ピオニーピンク",
-        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042013/img3_09.png"
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042013/img3_09.png",
+        "volume": "4 g",
+        "netQuantity": 4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553530381",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "10",
         "name": "モモピューレ",
-        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042013/img3_10.png"
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042013/img3_10.png",
+        "volume": "4 g",
+        "netQuantity": 4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553530749",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "11",
         "name": "サクララテ",
-        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042013/img3_11.png"
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042013/img3_11.png",
+        "volume": "4 g",
+        "netQuantity": 4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553530992",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "P1",
         "name": "コーラルブーケ",
-        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042013/img3_P1.png"
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042013/img3_P1.png",
+        "volume": "4 g",
+        "netQuantity": 4,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042730",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
     "note": "色票為官網唇部示意照片。",
@@ -1880,7 +2026,9 @@ const products=[
     "priceType": "brand",
     "imageVerified": "2026-12-08",
     "imageSource": "https://www.cezanne.co.jp/lineup/4939553042013/",
-    "priceEvidenceMethod": "brand-tax-inclusive-reference-price"
+    "priceEvidenceMethod": "brand-tax-inclusive-reference-price",
+    "volume": "依色號",
+    "volumeStatus": "per-option"
   },
   {
     "id": "cezanne-natural-lotion",
@@ -2180,42 +2328,90 @@ const products=[
       {
         "code": "01",
         "name": "ライトブラウン",
-        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553040903/img3_01.png"
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553040903/img3_01.png",
+        "volume": "0.02 g",
+        "netQuantity": 0.02,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042105",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "02",
         "name": "オリーブブラウン",
-        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553040903/img2_02.png"
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553040903/img2_02.png",
+        "volume": "0.02 g",
+        "netQuantity": 0.02,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553040903",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "03",
         "name": "ナチュラルブラウン",
-        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553040903/img2_03.png"
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553040903/img2_03.png",
+        "volume": "0.02 g",
+        "netQuantity": 0.02,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553040910",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "04",
         "name": "ディープブラウン",
-        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553040903/img2_04.png"
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553040903/img2_04.png",
+        "volume": "0.02 g",
+        "netQuantity": 0.02,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553041221",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "05",
         "name": "ナチュラルグレー",
-        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553040903/img2_05.png"
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553040903/img2_05.png",
+        "volume": "0.02 g",
+        "netQuantity": 0.02,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042310",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "06",
         "name": "ベリーブラウン",
-        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553040903/img2_06.png"
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553040903/img2_06.png",
+        "volume": "0.02 g",
+        "netQuantity": 0.02,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042556",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "07",
         "name": "モーヴブラウン",
-        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553040903/img2_07.png"
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553040903/img2_07.png",
+        "volume": "0.02 g",
+        "netQuantity": 0.02,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042662",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "08",
         "name": "ビターグレージュ",
-        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553040903/img2_08.png"
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553040903/img2_08.png",
+        "volume": "0.02 g",
+        "netQuantity": 0.02,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553043133",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
     "note": "0.9 mm 圓芯；色號照片為眉部示意。",
@@ -2229,7 +2425,13 @@ const products=[
     "priceType": "brand",
     "imageVerified": "2026-12-08",
     "imageSource": "https://www.cezanne.co.jp/lineup/4939553040903/",
-    "priceEvidenceMethod": "brand-tax-inclusive-reference-price"
+    "priceEvidenceMethod": "brand-tax-inclusive-reference-price",
+    "volume": "0.02 g",
+    "netQuantity": 0.02,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042105",
+    "volumeVerified": "2026-12-08",
+    "volumeStatus": "verified"
   },
   {
     "id": "cezanne-beige-tone-eye-shadow",
@@ -2246,22 +2448,46 @@ const products=[
       {
         "code": "01",
         "name": "ナッツベージュ",
-        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042334/img2_01.png"
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042334/img2_01.png",
+        "volume": "4.3 g",
+        "netQuantity": 4.3,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042327",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "02",
         "name": "ロージーベージュ",
-        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042334/img2_02.png"
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042334/img2_02.png",
+        "volume": "4.3 g",
+        "netQuantity": 4.3,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042334",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "04",
         "name": "ミモザベージュ",
-        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042334/img2_04.png"
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042334/img2_04.png",
+        "volume": "4.3 g",
+        "netQuantity": 4.3,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042617",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "06",
         "name": "ピーチベージュ",
-        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042334/img2_06.png"
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553042334/img2_06.png",
+        "volume": "4.3 g",
+        "netQuantity": 4.3,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553043140",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
     "note": "含亮片、珠光及霧面三種質地；附雙頭眼影棒。",
@@ -2274,7 +2500,13 @@ const products=[
     "priceType": "brand",
     "imageVerified": "2026-12-08",
     "imageSource": "https://www.cezanne.co.jp/lineup/4939553042334/",
-    "priceEvidenceMethod": "brand-tax-inclusive-reference-price"
+    "priceEvidenceMethod": "brand-tax-inclusive-reference-price",
+    "volume": "4.3 g",
+    "netQuantity": 4.3,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553042327",
+    "volumeVerified": "2026-12-08",
+    "volumeStatus": "verified"
   },
   {
     "id": "cezanne-pearl-glow-highlight-n",
@@ -2291,12 +2523,24 @@ const products=[
       {
         "code": "03",
         "name": "オーロラミント",
-        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553530817/img2_01.png"
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553530817/img2_01.png",
+        "volume": "2.5 g",
+        "netQuantity": 2.5,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553530817",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "05",
         "name": "ムーンベージュ",
-        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553530817/img2_02.png"
+        "image": "https://www.cezanne.co.jp/uploads/lineup/4939553530817/img2_02.png",
+        "volume": "2.5 g",
+        "netQuantity": 2.5,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553530824",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
     ],
     "note": "附刷具。官網目前列示 03 與 05 色。",
@@ -2310,7 +2554,13 @@ const products=[
     "priceType": "brand",
     "imageVerified": "2026-12-08",
     "imageSource": "https://www.cezanne.co.jp/lineup/4939553530817/",
-    "priceEvidenceMethod": "brand-tax-inclusive-reference-price"
+    "priceEvidenceMethod": "brand-tax-inclusive-reference-price",
+    "volume": "2.5 g",
+    "netQuantity": 2.5,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4939553530817",
+    "volumeVerified": "2026-12-08",
+    "volumeStatus": "verified"
   },
   {
     "id": "cezanne-moist-cleansing-balm",
@@ -2661,7 +2911,10 @@ const products=[
     "priceVerified": "2026-12-08",
     "volumeSource": "https://www.shop.rohto.co.jp/category/skincare/hadalabo/gokujyun-premium-eyecream/173884.html",
     "volumeVerified": "2026-12-08",
-    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web"
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web",
+    "jan": "4987241173884",
+    "janSource": "https://jp.rohto.com/hadalabo/gokujun-premium-eyecream/",
+    "janVerified": "2026-12-08"
   },
   {
     "id": "hadalabo-167012",
@@ -3078,7 +3331,10 @@ const products=[
     "priceVerified": "2026-12-08",
     "volumeSource": "https://www.shop.rohto.co.jp/category/skincare/melanocc/173242.html",
     "volumeVerified": "2026-12-08",
-    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web"
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web",
+    "jan": "4987241173242",
+    "janSource": "https://jp.rohto.com/melanocc/deep-clear/",
+    "janVerified": "2026-12-08"
   },
   {
     "id": "melanocc-191048",
@@ -3110,7 +3366,10 @@ const products=[
     "priceVerified": "2026-12-08",
     "volumeSource": "https://www.shop.rohto.co.jp/category/skincare/melanocc/191048.html",
     "volumeVerified": "2026-12-08",
-    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web"
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web",
+    "jan": "4987241191048",
+    "janSource": "https://jp.rohto.com/melanocc/deep-uv-milk/",
+    "janVerified": "2026-12-08"
   },
   {
     "id": "melanocc-168583",
@@ -3142,7 +3401,10 @@ const products=[
     "priceVerified": "2026-12-08",
     "volumeSource": "https://www.shop.rohto.co.jp/category/skincare/melanocc/168583.html",
     "volumeVerified": "2026-12-08",
-    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web"
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web",
+    "jan": "4987241168583",
+    "janSource": "https://jp.rohto.com/melanocc/premium-essence/",
+    "janVerified": "2026-12-08"
   },
   {
     "id": "melanocc-169658",
@@ -3174,7 +3436,10 @@ const products=[
     "priceVerified": "2026-12-08",
     "volumeSource": "https://www.shop.rohto.co.jp/category/skincare/melanocc/169658.html",
     "volumeVerified": "2026-12-08",
-    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web"
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web",
+    "jan": "4987241169658",
+    "janSource": "https://jp.rohto.com/melanocc/essence/",
+    "janVerified": "2026-12-08"
   },
   {
     "id": "melanocc-188833",
@@ -3206,7 +3471,10 @@ const products=[
     "priceVerified": "2026-12-08",
     "volumeSource": "https://www.shop.rohto.co.jp/category/skincare/melanocc/188833.html",
     "volumeVerified": "2026-12-08",
-    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web"
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web",
+    "jan": "4987241188833",
+    "janSource": "https://jp.rohto.com/melanocc/milk/",
+    "janVerified": "2026-12-08"
   },
   {
     "id": "melanocc-169702",
@@ -3238,7 +3506,10 @@ const products=[
     "priceVerified": "2026-12-08",
     "volumeSource": "https://www.shop.rohto.co.jp/category/skincare/melanocc/169702.html",
     "volumeVerified": "2026-12-08",
-    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web"
+    "priceEvidenceMethod": "official-store-normal-tax-inclusive-price-via-web",
+    "jan": "4987241169702",
+    "janSource": "https://jp.rohto.com/melanocc/gel/",
+    "janVerified": "2026-12-08"
   },
   {
     "id": "anessa-perfect-uv-milk-na",
@@ -23472,7 +23743,7 @@ const products=[
       "https://www.canmake.com/wp-content/uploads/2025/08/e9e5d30c9876b1feece94890ea02d560.jpg"
     ],
     "note": "中文名稱為識別譯名，非已核實的臺灣官方品名。",
-    "volumeStatus": "not-stated-in-brand-page",
+    "volumeStatus": "verified",
     "shades": [
       {
         "code": "01",
@@ -23481,7 +23752,13 @@ const products=[
         "imageType": "swatch",
         "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/D03_193_col01_img_01.jpg",
         "url": "https://www.canmake.com/item/detail/mellow-dew-lip-essence/",
-        "verified": "2026-12-08"
+        "verified": "2026-12-08",
+        "volume": "7 g",
+        "netQuantity": 7,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316642",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       },
       {
         "code": "02",
@@ -23490,9 +23767,20 @@ const products=[
         "imageType": "swatch",
         "productPhoto": "https://www.canmake.com/wp-content/uploads/2025/08/D03_193_col02_img_01.jpg",
         "url": "https://www.canmake.com/item/detail/mellow-dew-lip-essence/",
-        "verified": "2026-12-08"
+        "verified": "2026-12-08",
+        "volume": "7 g",
+        "netQuantity": 7,
+        "netUnit": "g",
+        "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316680",
+        "volumeVerified": "2026-12-08",
+        "volumeStatus": "verified"
       }
-    ]
+    ],
+    "volume": "7 g",
+    "netQuantity": 7,
+    "netUnit": "g",
+    "volumeSource": "https://www.make-up-solution.com/ec/pro/disp/1/4901008316642",
+    "volumeVerified": "2026-12-08"
   },
   {
     "id": "twinkle-jewelry-plumper",

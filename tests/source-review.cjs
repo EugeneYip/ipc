@@ -4,12 +4,17 @@ const read = path => fs.readFileSync(path, 'utf8');
 const { products, groups, metadata, make } = new Function(read('products.js') + '\n' + read('catalog-schema.js') + '\nreturn {products, groups:IPC_SERIES_GROUPS, metadata:IPC_METADATA, make:createCatalogMetadata}')();
 const byId = new Map(products.map(product => [product.id, product]));
 const legacy = JSON.parse(read('docs/legacy-data-review-v2.10.json'));
+const later = new Map(JSON.parse(read('docs/source-gaps-review-v2.11.json')).products.map(entry => [entry.id, entry]));
 assert.equal(legacy.products.length, 61);
 assert.equal(legacy.series.length, 8);
 for (const entry of legacy.products) {
   const product = byId.get(entry.id);
   assert.ok(entry.checked && product, entry.id);
-  for (const [field, value] of Object.entries(entry.patch)) assert.deepEqual(product[field], value, entry.id + '.' + field);
+  const update = later.get(entry.id);
+  for (const [field, value] of Object.entries(entry.patch)) {
+    const expected = update?.removeFields?.includes(field) ? undefined : Object.prototype.hasOwnProperty.call(update?.patch || {}, field) ? update.patch[field] : value;
+    assert.deepEqual(product[field], expected, entry.id + '.' + field);
+  }
   const price = entry.evidence.find(evidence => evidence.field === 'price');
   assert.equal(product.price, price.observed.amount, entry.id + ' reviewed amount');
   assert.equal(product.priceVerified, '2026-12-08');
@@ -54,5 +59,5 @@ for (const entry of photos.entries) {
 assert.match(byId.get('esprique-purely-veil-cheek').shades.find(shade => shade.code === 'RO-7c').productPhotoNote, /粉盒需另購/);
 assert.equal(metadata.stats.priceDates, 548);
 assert.equal(metadata.stats.imageDates, 548);
-assert.equal(metadata.stats.jan, 128);
+assert.equal(metadata.stats.jan, 135);
 console.log('61 legacy source reviews, 8 verified package families, 16 explicit JAN additions, IPSA capacity/photo identity, and 21 exact ESPRIQUE SKU photos passed');
